@@ -250,7 +250,7 @@ export function bindQuizExit(el, results, timer, leave) {
     dialog.setAttribute('aria-labelledby', 'exitMessage');
     dialog.innerHTML = `<p id="exitMessage">演習を終了しますか？<br><span class="exit-note">解答した分は保存済みです。途中からの再開はできないため、次回は新しい演習として始まります。</span></p>
       <form method="dialog">
-        <button class="btn primary" autofocus value="continue">続ける</button>
+        <button class="btn primary" value="continue">続ける</button>
         <button class="btn" value="exit">終了する</button>
       </form>`;
     el.append(dialog);

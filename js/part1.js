@@ -51,7 +51,7 @@ export const p1Options = {
         const dialog = document.createElement('dialog');
         dialog.className = 'photo-dialog';
         dialog.setAttribute('aria-label', '拡大写真');
-        dialog.innerHTML = `<img src="${esc(q.image)}" alt=""><form method="dialog"><button class="btn primary wide" autofocus>閉じる</button></form>`;
+        dialog.innerHTML = `<img src="${esc(q.image)}" alt=""><form method="dialog"><button class="btn primary wide">閉じる</button></form>`;
         root.append(dialog);
         dialog.onclick = e => { if (e.target === dialog) dialog.close(); };
         dialog.onclose = () => dialog.remove();
