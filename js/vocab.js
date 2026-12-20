@@ -349,12 +349,13 @@ export function renderVocab(el, data, part) {
       if (Math.abs(dx) < Math.abs(dy)) return;
       card.style.transform = `translateX(${dx}px) rotate(${dx / 24}deg)`;
       card.style.borderColor = dx > 40 ? '#2E7D5B' : dx < -40 ? '#D64541' : '';
+      card.style.background = dx > 40 ? '#DFF2E4' : dx < -40 ? '#FBE3E0' : '';
     });
     const endDrag = e => {
       if (dragX === null) return;
       const dx = e.clientX - dragX;
       dragX = null;
-      card.style.transform = ''; card.style.borderColor = '';
+      card.style.transform = ''; card.style.borderColor = ''; card.style.background = '';
       if (dx > 90) answer('know');
       else if (dx < -90) answer('unsure');
     };

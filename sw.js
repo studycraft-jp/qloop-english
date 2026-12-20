@@ -1,6 +1,6 @@
 // アプリ本体(js/css/html)を変更して公開したら、VERSION を上げること。
 // data/*.json だけ変えた場合は上げなくてよい（開くたびに裏で更新される）。
-const VERSION = 'v83';
+const VERSION = 'v84';
 const APP_CACHE_PREFIX = 'toeic-';
 const SHELL_PREFIX = `${APP_CACHE_PREFIX}shell-`;
 const SHELL = `${SHELL_PREFIX}${VERSION}`;
