@@ -342,6 +342,8 @@ export function renderVocab(el, data, part) {
     card.addEventListener('pointerdown', e => {
       if (el.querySelector('#vBack').hidden || e.target.closest('button, a')) return;
       dragX = e.clientX; dragY = e.clientY;
+      card.style.transition = 'none';
+      card.setPointerCapture?.(e.pointerId);
     });
     card.addEventListener('pointermove', e => {
       if (dragX === null) return;
@@ -355,6 +357,7 @@ export function renderVocab(el, data, part) {
       if (dragX === null) return;
       const dx = e.clientX - dragX;
       dragX = null;
+      card.style.transition = '';
       card.style.transform = ''; card.style.borderColor = ''; card.style.background = '';
       if (dx > 90) answer('know');
       else if (dx < -90) answer('unsure');
