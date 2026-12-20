@@ -337,6 +337,29 @@ export function renderVocab(el, data, part) {
       reveal();
     };
     el.querySelectorAll('[data-r]').forEach(b => b.onclick = () => answer(b.dataset.r));
+    const card = el.querySelector('#vCard');
+    let dragX = null, dragY = 0;
+    card.addEventListener('pointerdown', e => {
+      if (el.querySelector('#vBack').hidden || e.target.closest('button, a')) return;
+      dragX = e.clientX; dragY = e.clientY;
+    });
+    card.addEventListener('pointermove', e => {
+      if (dragX === null) return;
+      const dx = e.clientX - dragX, dy = e.clientY - dragY;
+      if (Math.abs(dx) < Math.abs(dy)) return;
+      card.style.transform = `translateX(${dx}px) rotate(${dx / 24}deg)`;
+      card.style.borderColor = dx > 40 ? '#2E7D5B' : dx < -40 ? '#D64541' : '';
+    });
+    const endDrag = e => {
+      if (dragX === null) return;
+      const dx = e.clientX - dragX;
+      dragX = null;
+      card.style.transform = ''; card.style.borderColor = '';
+      if (dx > 90) answer('know');
+      else if (dx < -90) answer('unsure');
+    };
+    card.addEventListener('pointerup', endDrag);
+    card.addEventListener('pointercancel', endDrag);
   }
 
   function undoButton() {

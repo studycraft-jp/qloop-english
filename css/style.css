@@ -205,7 +205,7 @@ p{margin:0}
 .reslist .t small{display:block;color:var(--ink-soft);font-size:12px}
 
 /* ---------- vocab card ---------- */
-.vcard{text-align:center;justify-items:center;padding-block:28px}
+.vcard{text-align:center;justify-items:center;padding-block:28px;touch-action:pan-y;transition:transform .15s ease}
 .vword{font-family:var(--f-body);font-size:clamp(28px,9vw,42px);font-weight:800;line-height:1.2;overflow-wrap:break-word;word-break:normal;max-width:100%}
 .vmean{font-size:24px;font-weight:700}
 .vmean .tag{font-size:13px;vertical-align:3px;margin-right:6px}
