@@ -1,4 +1,5 @@
 import { initUpdates } from './pwa.js';
+import { initAdFree } from './adfree.js';
 import { getSettings, setSettings, getInstallGuide, setInstallGuideDismissed } from './storage.js';
 import { renderVocab } from './vocab.js';
 import { renderReading } from './reading.js';
@@ -149,6 +150,7 @@ function initInstallGuide() {
 }
 
 function init() {
+  initAdFree();
   applyTheme();
   initInstallGuide();
   const main = document.querySelector('main');

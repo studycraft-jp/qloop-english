@@ -20,6 +20,7 @@
 | `toeic.history` | 解いた問題の履歴（最新1,000件）。`{ id, k, c, ok, t }` の配列 |
 | `toeic.ui.installGuide` | ホーム画面への案内を閉じたか。`{ dismissed: true }` または `{ dismissed: false }` |
 | `toeic.ui.vocabMigration` | 版2→版3移行時の集計（`prevKnown`, `nextKnown`, `addedFromMastered`, `conflictFlagMastered`） |
+| `toeic.adfree` | 友達用リンクで有効化した広告なしの印。`{ v: 1, hash }`。バックアップには含めない |
 | `toeic.schema` | データの版。未設定は版1、版2を経て現行は版3 |
 
 - `load('known', {})` は保存値を読み、未保存・壊れたJSON・想定外の型なら第2引数を返す。

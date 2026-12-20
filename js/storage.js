@@ -134,6 +134,8 @@ function snapshot() {
 export function exportBackup(date) {
   if (!migrate()) throw new Error('Unable to save storage schema');
   const dump = snapshot();
+  // 広告なしの印はバックアップで他の端末へ移せないようにする。
+  delete dump[PREFIX + 'adfree'];
   if (date) dump[PREFIX + 'settings'] = JSON.stringify({ ...getSettings(), lastBackupDate: date });
   return dump;
 }
@@ -154,6 +156,9 @@ function replaceBackup(previous, next) {
 export function restoreBackup(json) {
   const next = parseBackup(json);
   const previous = snapshot();
+  // バックアップ内の印では広告なしにせず、この端末の印だけを残す。
+  delete next[PREFIX + 'adfree'];
+  if (previous[PREFIX + 'adfree']) next[PREFIX + 'adfree'] = previous[PREFIX + 'adfree'];
   try {
     replaceBackup(previous, next);
     if (!migrate()) throw new Error('Unable to migrate backup');
