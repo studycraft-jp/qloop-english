@@ -51,7 +51,7 @@ function progressRing(completed, remaining, allKnown = false) {
   </div>`;
 }
 
-export function renderVocab(el, data) {
+export function renderVocab(el, data, part) {
   const words = data.vocab;
   let previous;
   let queue = [], done = 0, total = 0;
@@ -389,7 +389,7 @@ export function renderVocab(el, data) {
     el.querySelector('#vDone').onclick = leave;
   }
 
-  if (el.dataset.resumeList) {
+  if (part !== null && el.dataset.resumeList) {
     const args = JSON.parse(el.dataset.resumeList);
     delete el.dataset.resumeList;
     renderVocabList(el, words, start, ...args);
