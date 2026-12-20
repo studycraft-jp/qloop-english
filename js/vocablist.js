@@ -69,7 +69,7 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
       <label class="word-range">表示範囲<select id="vlRange"></select></label>
       <label class="word-range">優先度<select id="vlPriority">${priorityOptions(priority)}</select></label>
       <label class="vl-hide"><input type="checkbox" role="switch" id="vlHide" ${hide ? 'checked' : ''}> 意味を隠す（タップで表示）</label>
-      <p class="hint vl-known-note">覚えた単語は出題から外れます。チェック単語はまた出てきます。</p>
+      <p class="hint vl-known-note">覚えた単語は出題から外れます。チェックした単語はまた出てきます。</p>
       </details>
     </div>
     <ul class="vl-list" id="vlList"></ul>
@@ -165,7 +165,7 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
     shown = 0;
     list.replaceChildren();
     el.querySelector('#vlCount').textContent = `${filtered.length.toLocaleString('ja-JP')} 語`;
-    el.querySelector('.vl-title').textContent = status === 'known' ? '覚えた単語' : status === 'unsure' ? 'チェック単語' : '単語一覧';
+    el.querySelector('.vl-title').textContent = status === 'known' ? '覚えた' : status === 'unsure' ? 'チェック' : '単語一覧';
     el.querySelector('#vlClear').hidden = !!filtered.length;
     if (filtered.length) {
       appendPage();

@@ -107,11 +107,11 @@ export function renderVocab(el, data) {
       <div class="vocab-progress" role="progressbar" aria-label="覚えた単語の進捗" aria-valuemin="0" aria-valuemax="${words.length}" aria-valuenow="${knownCount}">
         <span style="width:${knownPct}%"></span>
       </div>
-      <p class="hint">覚えた単語は出題から外れます。チェック単語はまた出てきます。</p>
+      <p class="hint">覚えた単語は出題から外れます。チェックした単語はまた出てきます。</p>
       <div class="list-card">
         ${wordRow('vList', '単語一覧', `${selected.length.toLocaleString('ja-JP')} 語`, icon('M4 5h16v14H4zM8 9h8M8 13h5'), 'navy')}
-        ${wordRow('vKnown', '覚えた単語', `${knownCount.toLocaleString('ja-JP')} 語`, check, 'red')}
-        ${wordRow('vUnsure', 'チェック単語', `${unsureCount.toLocaleString('ja-JP')} 語`, icon('M6 21V4h11v9H6'), 'yellow')}
+        ${wordRow('vKnown', '覚えた', `${knownCount.toLocaleString('ja-JP')} 語`, check, 'red')}
+        ${wordRow('vUnsure', 'チェック', `${unsureCount.toLocaleString('ja-JP')} 語`, icon('M6 21V4h11v9H6'), 'yellow')}
         ${speechSupported ? `${wordRow('vListenSeq', '順番に聞き流す', '英語 → 日本語', icon('M4 15v-3a8 8 0 0 1 16 0v3M4 15h3v5H4zM17 15h3v5h-3z'), 'green')}
         ${wordRow('vListenRandom', 'ランダムに聞き流す', '英語 → 日本語', icon('M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5'), 'green')}` : ''}
       </div>
@@ -119,7 +119,7 @@ export function renderVocab(el, data) {
         <summary><b class="closed-label">学習設定</b><b class="open-label">学習設定を閉じる</b> <span>${rangeLabel(words.length, range)} · ${priority ? priorityLabel({ priority }) : '全優先度'}</span></summary>
         <label class="word-range">出題する単語の範囲<select id="vRange">${rangeOptions(words, range, known, priority)}</select></label>
         <label class="word-range">優先度<select id="vPriority">${priorityOptions(priority)}</select></label>
-        <p class="hint">優先度は仕事や出張で使う場面を想定した目安です。チェック単語から、まだ見ていない順・最後に見た日が古い順に出題します。</p>
+        <p class="hint">優先度は仕事や出張で使う場面を想定した目安です。チェックした単語から、まだ見ていない順・最後に見た日が古い順に出題します。</p>
         <div class="daily-setting">
           <label for="vLimit">1日の単語数</label>
           <div class="stepper">

@@ -7,7 +7,7 @@ import { BLOCK, rangeLabel, priorityOptions, priorityLabel } from './vocablist.j
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 const TARGETS = [
-  ['all', 'すべて'], ['unsure', 'チェック単語'], ['known', '覚えた単語'],
+  ['all', 'すべて'], ['unsure', 'チェック'], ['known', '覚えた'],
 ];
 const LEGACY_TARGET_MAP = { flag: 'unsure', new: 'unsure', learning: 'unsure', done: 'known', known: 'known' };
 const GAPS = [1, 2, 3];
