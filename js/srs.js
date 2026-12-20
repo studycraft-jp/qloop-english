@@ -12,7 +12,7 @@ export function addDays(str, n) {
   return dateStr(new Date(y, m - 1, d + n));
 }
 
-// rating: 'know'(覚えた) | 'unsure'(あやしい) | 'unknown'(わからない)
+// rating: 'know'(覚えた) | 'unsure'(チェック) | 'unknown'(わからない)
 export function rate(entry, rating, today = dateStr()) {
   const prev = entry ?? { box: 0, first: today };
   const first = prev.first ?? today;

@@ -10,7 +10,7 @@ fetch('data/vocab-audio.json', { cache: 'no-cache' })
   .catch(() => {});
 
 const PAGE = 48;
-const STATUS = [['all', 'すべて'], ['unsure', 'あやしい'], ['known', '覚えた']];
+const STATUS = [['all', 'すべて'], ['unsure', 'チェック'], ['known', '覚えた']];
 
 export const BLOCK = 1000;
 const PRIORITY = ['すべて', '最優先', '標準', '発展'];
@@ -69,7 +69,7 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
       <label class="word-range">表示範囲<select id="vlRange"></select></label>
       <label class="word-range">優先度<select id="vlPriority">${priorityOptions(priority)}</select></label>
       <label class="vl-hide"><input type="checkbox" role="switch" id="vlHide" ${hide ? 'checked' : ''}> 意味を隠す（タップで表示）</label>
-      <p class="hint vl-known-note">覚えた単語は出題から外れます。あやしい単語はまた出てきます。</p>
+      <p class="hint vl-known-note">覚えた単語は出題から外れます。チェック単語はまた出てきます。</p>
       </details>
     </div>
     <ul class="vl-list" id="vlList"></ul>
@@ -132,9 +132,9 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
       <div class="vl-main"><div class="vl-entry">
         <b class="vl-w">${esc(w.word)}</b>
         <div class="vl-m${hide ? ' masked' : ''}">${esc(w.meaning)}</div>
-        <small class="hint vl-status-hint">${esc(w.pos)} · ${isKnown ? '覚えた' : 'あやしい'}</small></div>
+        <small class="hint vl-status-hint">${esc(w.pos)} · ${isKnown ? '覚えた' : 'チェック'}</small></div>
         <div class="vl-marks">
-          <button type="button" class="vl-known vl-state" aria-pressed="${isKnown}" aria-label="${esc(w.word)}の状態を切り替え（現在：${isKnown ? '覚えた' : 'あやしい'}）">${isKnown ? '覚えた' : 'あやしい'}</button>
+          <button type="button" class="vl-known vl-state" aria-pressed="${isKnown}" aria-label="${esc(w.word)}の状態を切り替え（現在：${isKnown ? '覚えた' : 'チェック'}）">${isKnown ? '覚えた' : 'チェック'}</button>
           <span class="vl-chev" aria-hidden="true">›</span>
         </div>
       </div>
@@ -165,7 +165,7 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
     shown = 0;
     list.replaceChildren();
     el.querySelector('#vlCount').textContent = `${filtered.length.toLocaleString('ja-JP')} 語`;
-    el.querySelector('.vl-title').textContent = status === 'known' ? '覚えた単語' : status === 'unsure' ? 'あやしい単語' : '単語一覧';
+    el.querySelector('.vl-title').textContent = status === 'known' ? '覚えた単語' : status === 'unsure' ? 'チェック単語' : '単語一覧';
     el.querySelector('#vlClear').hidden = !!filtered.length;
     if (filtered.length) {
       appendPage();
@@ -266,9 +266,9 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
       known = getKnownWords();
       const isKnown = !!known[w.id];
       button.setAttribute('aria-pressed', String(isKnown));
-      button.textContent = isKnown ? '覚えた' : 'あやしい';
-      button.setAttribute('aria-label', `${w.word}の状態を切り替え（現在：${isKnown ? '覚えた' : 'あやしい'}）`);
-      r.querySelector('.vl-status-hint').textContent = `${w.pos} · ${isKnown ? '覚えた' : 'あやしい'}`;
+      button.textContent = isKnown ? '覚えた' : 'チェック';
+      button.setAttribute('aria-label', `${w.word}の状態を切り替え（現在：${isKnown ? '覚えた' : 'チェック'}）`);
+      r.querySelector('.vl-status-hint').textContent = `${w.pos} · ${isKnown ? '覚えた' : 'チェック'}`;
       updateCounts();
       return;
     }

@@ -107,11 +107,11 @@ export function renderVocab(el, data) {
       <div class="vocab-progress" role="progressbar" aria-label="覚えた単語の進捗" aria-valuemin="0" aria-valuemax="${words.length}" aria-valuenow="${knownCount}">
         <span style="width:${knownPct}%"></span>
       </div>
-      <p class="hint">覚えた単語は出題から外れます。あやしい単語はまた出てきます。</p>
+      <p class="hint">覚えた単語は出題から外れます。チェック単語はまた出てきます。</p>
       <div class="list-card">
         ${wordRow('vList', '単語一覧', `${selected.length.toLocaleString('ja-JP')} 語`, icon('M4 5h16v14H4zM8 9h8M8 13h5'), 'navy')}
         ${wordRow('vKnown', '覚えた単語', `${knownCount.toLocaleString('ja-JP')} 語`, check, 'red')}
-        ${wordRow('vUnsure', 'あやしい単語', `${unsureCount.toLocaleString('ja-JP')} 語`, icon('M6 21V4h11v9H6'), 'yellow')}
+        ${wordRow('vUnsure', 'チェック単語', `${unsureCount.toLocaleString('ja-JP')} 語`, icon('M6 21V4h11v9H6'), 'yellow')}
         ${speechSupported ? `${wordRow('vListenSeq', '順番に聞き流す', '英語 → 日本語', icon('M4 15v-3a8 8 0 0 1 16 0v3M4 15h3v5H4zM17 15h3v5h-3z'), 'green')}
         ${wordRow('vListenRandom', 'ランダムに聞き流す', '英語 → 日本語', icon('M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5'), 'green')}` : ''}
       </div>
@@ -119,7 +119,7 @@ export function renderVocab(el, data) {
         <summary><b class="closed-label">学習設定</b><b class="open-label">学習設定を閉じる</b> <span>${rangeLabel(words.length, range)} · ${priority ? priorityLabel({ priority }) : '全優先度'}</span></summary>
         <label class="word-range">出題する単語の範囲<select id="vRange">${rangeOptions(words, range, known, priority)}</select></label>
         <label class="word-range">優先度<select id="vPriority">${priorityOptions(priority)}</select></label>
-        <p class="hint">優先度は仕事や出張で使う場面を想定した目安です。あやしい単語から、まだ見ていない順・最後に見た日が古い順に出題します。</p>
+        <p class="hint">優先度は仕事や出張で使う場面を想定した目安です。チェック単語から、まだ見ていない順・最後に見た日が古い順に出題します。</p>
         <div class="daily-setting">
           <label for="vLimit">1日の単語数</label>
           <div class="stepper">
@@ -144,7 +144,7 @@ export function renderVocab(el, data) {
         planEl.innerHTML = `
           ${progressRing(completed, 0, true)}
           <div class="daily-breakdown">全 ${words.length.toLocaleString('ja-JP')} 語を覚えました${days ? `　·　<span>連続 ${days} 日</span>` : ''}</div>
-          <div class="all-known-actions"><button type="button" class="btn sm" id="vReturnUnsure">覚えた単語をあやしいに戻す</button></div>`;
+          <div class="all-known-actions"><button type="button" class="btn sm" id="vReturnUnsure">覚えた単語をチェックに戻す</button></div>`;
         planEl.querySelector('#vReturnUnsure').onclick = () => renderVocabList(el, words, start, 'known');
         launch.hidden = true;
         return;
@@ -153,7 +153,7 @@ export function renderVocab(el, data) {
         planEl.innerHTML = `
           ${progressRing(completed, 0, true)}
           <div class="daily-breakdown">この条件の単語は全部覚えました${days ? `　·　<span>連続 ${days} 日</span>` : ''}</div>
-          <p class="hint">学習設定で範囲や優先度を変えるか、覚えた単語からあやしいに戻せます。</p>
+          <p class="hint">学習設定で範囲や優先度を変えるか、覚えた単語からチェックに戻せます。</p>
           <div class="all-known-actions"><button type="button" class="btn sm" id="vReturnUnsure">覚えた単語を見る</button></div>`;
         planEl.querySelector('#vReturnUnsure').onclick = () => renderVocabList(el, words, start, 'known', range, priority);
         launch.hidden = true;
@@ -162,7 +162,7 @@ export function renderVocab(el, data) {
       const reachedLimit = !q.length && unsureSelected.length > 0;
       planEl.innerHTML = `
         ${progressRing(completed, q.length)}
-        <div class="daily-breakdown">あやしい ${unsureSelected.length.toLocaleString('ja-JP')} 語${days ? `　·　<span>連続 ${days} 日</span>` : ''}</div>
+        <div class="daily-breakdown">チェック ${unsureSelected.length.toLocaleString('ja-JP')} 語${days ? `　·　<span>連続 ${days} 日</span>` : ''}</div>
         ${reachedLimit ? '<p class="hint">今日の目標数に達しました。1日の単語数は下の学習設定から増やせます。</p>' : ''}`;
       launch.hidden = !q.length;
     }
@@ -255,7 +255,7 @@ export function renderVocab(el, data) {
       <div class="actionbar">
         <div class="in" id="vShowRow"><button class="btn primary wide" id="vShow">答えを見る</button></div>
         <div class="in two" id="vRate" hidden>
-          <button class="btn r-unsure" data-r="unsure">あやしい</button>
+          <button class="btn r-unsure" data-r="unsure">チェック</button>
           <button class="btn r-know" data-r="know">覚えた</button>
         </div>
       </div>`;
