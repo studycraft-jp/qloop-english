@@ -2200,3 +2200,10 @@ mark.fill.is-active-blank {
   .group-chips { gap: 4px; }
   .group-chip { padding: 5px 6px; }
 }
+
+/* 合言葉入力カードの横はみ出し防止（.panelのgrid列が中身の幅に引っ張られないように） */
+.adfree-card { grid-template-columns: minmax(0, 1fr); max-width: 100%; box-sizing: border-box; }
+.adfree-card .hint { overflow-wrap: anywhere; }
+.adfree-row { width: 100%; max-width: 100%; box-sizing: border-box; }
+.adfree-row input { flex: 1 1 0; width: 0; min-width: 0; box-sizing: border-box; }
+.adfree-row .btn { flex: 0 0 auto; width: auto; padding-inline: 18px; }
