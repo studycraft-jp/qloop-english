@@ -1,5 +1,6 @@
 import { load, save, update } from './storage.js';
-import { answerReason, answerTime, questionTools, esc, safeHttpsUrl } from './quiz.js';
+import { answerReason, answerTime, questionTools, esc } from './quiz.js';
+import { photoCreditHtml } from './credit.js';
 import { playSegments, sequenceSegments, dialogueSegments, speechSupported, stopSpeech, unlockAudio } from './speech.js';
 import { formLink } from './forms.js';
 import { bilingualMockSourceHtml, setSplitMode, scrollSourceToEvidence } from './bilingual.js';
@@ -251,12 +252,8 @@ function questionHTML(item, chosen, review = false) {
   const { part, group: g, q, n } = item;
   let media = '';
   if (part === 1) {
-    const creditUrl = safeHttpsUrl(g.credit?.url);
-    const creditLink = creditUrl
-      ? `<a href="${esc(creditUrl)}" target="_blank" rel="noopener noreferrer">写真提供元</a>`
-      : '写真提供元';
     media = `<figure class="photo"><img src="${esc(g.image)}" alt="出題写真"></figure>
-    <p class="credit">${creditLink}　${esc(g.credit?.artist)} / ${esc(g.credit?.license)}</p>`;
+    ${photoCreditHtml(g.credit, { hideTitle: !review })}`;
   }
   if (part <= 4) media += `${button('mockPlay', '▶ 音声を再生', 'wide')}<p class="hint" id="mockAudio" role="status"></p>`;
   if (part >= 6) {
@@ -535,15 +532,11 @@ function showScore(el, items, result, home) {
 
       function sourceHtmlFor(curItem) {
         if (part === 1) {
-          const creditUrl = safeHttpsUrl(group.credit?.url);
-          const creditLink = creditUrl
-            ? `<a href="${esc(creditUrl)}" target="_blank" rel="noopener noreferrer">写真提供元</a>`
-            : '写真提供元';
           return `<div class="split-p1-media">
             <figure class="photo"><img src="${esc(group.image)}" alt="出題写真"></figure>
             ${button('mockPlay', '▶ 音声を再生', 'wide')}
             <p class="hint" id="mockAudio" role="status"></p>
-            <p class="credit">${creditLink}　${esc(group.credit?.artist)} / ${esc(group.credit?.license)}</p>
+            ${photoCreditHtml(group.credit)}
           </div>`;
         }
         if (part <= 4) {

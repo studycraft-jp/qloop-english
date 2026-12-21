@@ -853,7 +853,8 @@ input[role="switch"]:checked::before { left: 21px; background: var(--accent-ink)
 .photo-hint { position: absolute; right: 8px; bottom: 8px; background: rgba(16,42,67,.78); color: #fff; font-size: 11px; padding: 3px 8px; border-radius: 999px; }
 .photo-dialog { width: min(94vw, 620px); max-height: 90dvh; padding: 12px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); color: var(--ink); }
 .photo-dialog::backdrop { background: rgba(0, 0, 0, .7); }
-.photo-dialog img { display: block; width: 100%; max-height: 74dvh; object-fit: contain; border-radius: 10px; margin-bottom: 12px; }
+.photo-dialog img { display: block; width: 100%; max-height: 70dvh; object-fit: contain; border-radius: 10px; margin-bottom: 8px; }
+.photo-dialog .credit { margin: 0 0 10px; }
 .script-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-block: 6px; }
 .script-en { display: grid; gap: 4px; }
 .script-line { text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 15px; line-height: 1.6; color: var(--ink); }
@@ -1401,10 +1402,10 @@ input[role="switch"]:checked::before {
 }
 .footer-row {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 6px;
+  justify-content: flex-start;
+  gap: 0 14px;
 }
 .footer-row a {
   display: inline-flex;
@@ -2196,7 +2197,7 @@ mark.fill.is-active-blank {
 /* 360px幅の微調整 */
 @media (max-width: 370px) {
   .word-row { gap: 8px; }
-  .footer-row { gap: 4px; }
+  .footer-row { gap: 0 10px; }
   .group-chips { gap: 4px; }
   .group-chip { padding: 5px 6px; }
 }
@@ -2207,3 +2208,25 @@ mark.fill.is-active-blank {
 .adfree-row { width: 100%; max-width: 100%; box-sizing: border-box; }
 .adfree-row input { flex: 1 1 0; width: 0; min-width: 0; box-sizing: border-box; }
 .adfree-row .btn { flex: 0 0 auto; width: auto; padding-inline: 18px; }
+
+/* クレジット・出典一覧ページ (credits.html) */
+.credits-summary { font-size: 14px; display: grid; gap: 8px; }
+.credits-lic-summary { display: flex; flex-wrap: wrap; gap: 6px 14px; list-style: none; padding-left: 0 !important; }
+.credits-filters { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.credits-list { display: grid; gap: 10px; margin-top: 6px; }
+.credit-item {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface-2);
+  display: grid;
+  gap: 4px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.credit-item-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.credit-id { font-weight: 700; color: var(--ink); font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 12px; }
+.credit-scope { font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--ink-soft); }
+.credit-note { font-size: 11px; color: var(--ink-soft); }
+.credit-item-title { font-weight: 700; color: var(--ink); overflow-wrap: anywhere; }
+.credit-item-meta { color: var(--ink-soft); overflow-wrap: anywhere; }

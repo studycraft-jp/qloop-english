@@ -11,7 +11,7 @@
 
 ## Part 1の写真
 
-Wikimedia Commonsから採用した100枚。写真ごとの作品名、作者表示、ライセンス、原典URLは [part1.json](../data/part1.json) の `credit` に記録している。演習では [part1.js](../js/part1.js) がクレジットと原典リンクを表示する。写真はアプリ用に縮小。CC BY-SAの写真には画面にも縮小表示を明記した。
+Wikimedia Commonsから採用した100枚。写真ごとの作品名、作者表示、ライセンス、原典URLは [part1.json](../data/part1.json) の `credit` に記録している。演習では [part1.js](../js/part1.js) と [credit.js](../js/credit.js) が作者・版ごとのライセンスURLリンク・原典リンクを表示する（CC 2.0/3.0 は解答後・一覧で作品タイトルも表示）。写真はアプリ用に幅640pxへ縮小しており、CC BY / CC BY-SA 写真すべてに縮小表示を統一明記した（CC BY-SA 写真は改変画像の同一条件共有も明記）。利用者向けの一覧ページは [credits.html](../credits.html)。
 
 | credit.license の集計 | 枚数 |
 |---|---:|
@@ -28,7 +28,7 @@ ph098 は「Allentown Project 042」。原典の説明に英語版からの初�
 
 ### 模試専用 Part 1 写真（`img/mock/`）
 
-通常演習（`img/p1/`）とは重複しない Wikimedia Commons の CC0 写真を縮小（幅640px）して採用し、各模試 JSON の `credit` に記録している。
+通常演習（`img/p1/`）とは重複しない Wikimedia Commons の CC0 写真を縮小（高さ約640px・幅960px）して採用し、各模試 JSON の `credit` に記録している。
 
 - **第2回ハーフ模試（[mock02.json](../data/mock02.json)）**
   - `img/mock/m02_p1_01.jpg`: `File:Desks in an open office space (Unsplash).jpg` / Crew crew / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Desks_in_an_open_office_space_(Unsplash).jpg)

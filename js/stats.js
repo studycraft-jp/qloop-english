@@ -482,6 +482,7 @@ export function renderStats(el, data) {
         <div class="footer-row">
           <a href="privacy.html">プライバシーポリシー</a>
           <a href="terms.html">利用規約</a>
+          <a href="credits.html">クレジット</a>
           <a href="https://www.instagram.com/qloop_english/" target="_blank" rel="noopener noreferrer">Instagram</a>
           <a href="https://x.com/qloop_english" target="_blank" rel="noopener noreferrer">X</a>
         </div>

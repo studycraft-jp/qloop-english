@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAF7F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1622" media="(prefers-color-scheme: dark)">
+<meta name="description" content="Q Loop English で使用している写真・音声・フォント・アイコン等の出典とライセンス一覧です。">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=b3">
+<link rel="icon" href="icons/favicon-32.png?v=b3" type="image/png" sizes="32x32">
+<link rel="icon" href="icons/favicon-16.png?v=b3" type="image/png" sizes="16x16">
+<link rel="icon" href="icons/q-loop.svg?v=b3" type="image/svg+xml" sizes="any">
+<link rel="preload" href="fonts/LINESeedJP-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/LINESeedJP-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<title>クレジット・出典一覧｜Q Loop English</title>
+</head>
+<body>
+<div class="app legal-page">
+  <header class="app-brand">
+    <span>Q Loop English</span>
+    <a class="btn sm legal-back" href="./#stats">← アプリに戻る</a>
+  </header>
+
+  <main>
+    <h1 class="brand">クレジット・出典一覧</h1>
+    <article class="panel legal-doc">
+      <p>Q Loop English で使用している写真素材、音声、フォント、アイコン・OGP画像の出典とライセンスをまとめています。</p>
+
+      <section>
+        <h2>1. 音声</h2>
+        <ul>
+          <li><strong>日本語音声（単語）</strong>: VOICEVOX:No.7（ノーマル、speaker 29）を使用しています。
+            <a href="https://voiceseven.com/" target="_blank" rel="noopener noreferrer">No.7公式サイト</a> ／
+            <a href="https://voicevox.hiroshiba.jp/term/" target="_blank" rel="noopener noreferrer">VOICEVOX利用規約</a>
+          </li>
+          <li><strong>英語音声（単語・Part 1〜4・模試）</strong>:
+            <a href="https://github.com/rhasspy/piper" target="_blank" rel="noopener noreferrer">Piper TTS</a> および
+            <a href="https://huggingface.co/rhasspy/piper-voices" target="_blank" rel="noopener noreferrer">piper-voices</a>
+            （<code>en_US-lessac-medium</code>, <code>en_US-amy-medium</code>, <code>en_US-ryan-medium</code>, <code>en_US-joe-medium</code>）を用いて事前生成した固定MP3を使用しています。固定音声が利用できない環境では、ブラウザ・OSの音声合成（Web Speech API）を使用します。
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. フォント・アイコン・アプリ本体</h2>
+        <ul>
+          <li><strong>表示フォント</strong>: LINE Seed JP（© LY Corporation、<a href="fonts/OFL.txt" target="_blank" rel="noopener noreferrer">SIL Open Font License 1.1</a>）をアプリ表示用の文字セットにサブセット化して同梱しています。</li>
+          <li><strong>アイコン・OGP画像</strong>: <code>icons/q-loop.svg</code>、各種PNGアイコン（favicon / Apple Touch Icon / PWAアイコン）、OGP画像（<code>img/ogp.png</code>）は運営者が自作したオリジナルデザインです（OGP画像の文字には LINE Seed JP を使用しています）。</li>
+          <li><strong>アプリ本体</strong>: 素のHTML・CSS・JavaScriptで構成しており、外部CDNや外部ライブラリは読み込んでいません。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. 写真素材（Part 1・模試）のライセンスについて</h2>
+        <p>Part 1通常問題（100点）および模試（第1〜3回）で使用している写真は、すべて <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> から採用しています。</p>
+        <ul>
+          <li>Part 1通常問題の写真（100点）はアプリ表示用に幅640pxへ縮小して配信しています。模試専用の写真（第2回・第3回の計6点）は高さ約640px（幅960px）へ縮小して配信しています。</li>
+          <li>第1回ハーフ模試のPart 1（3問）は、Part 1通常問題のCC0写真（<code>ph008</code>・<code>ph041</code>・<code>ph099</code>）を重複使用しています。</li>
+          <li>Creative Commons ライセンス（CC BY / CC BY-SA 等）が付与された写真素材は、それぞれのライセンス条件に従います。特に CC BY-SA の写真を改変した画像は、元と同じ版の CC BY-SA ライセンス（同一条件）で共有されます。本サービスの利用規約によって各ライセンスで認められた利用を制限するものではありません。</li>
+        </ul>
+        <div id="photoSummary" class="credits-summary" role="status">写真クレジットを読み込んでいます…</div>
+        <div id="photoFilters" class="chips credits-filters" role="group" aria-label="写真の絞り込み" hidden></div>
+        <div id="photoList" class="credits-list"></div>
+      </section>
+
+      <p class="legal-date">2026年12月21日 作成</p>
+    </article>
+
+    <nav class="legal-nav" aria-label="関連ページ">
+      <a class="form-link" href="terms.html">利用規約を見る</a>
+      <a class="form-link" href="privacy.html">プライバシーポリシーを見る</a>
+      <a class="form-link" href="./#stats">記録タブに戻る</a>
+    </nav>
+  </main>
+
+  <footer class="trademark-note">
+    <p>TOEIC®はETSの登録商標です。本サービスはETSの承認・推奨を受けたものではありません（非公式アプリです）。</p>
+    <p lang="en">TOEIC is a registered trademark of ETS. This product is not endorsed or approved by ETS.</p>
+  </footer>
+</div>
+<script type="module" src="js/legal-theme.js"></script>
+<script type="module" src="js/credits.js"></script>
+</body>
+</html>
