@@ -80,3 +80,23 @@ export function initAdFree() {
 export function isAdFree() {
   return active;
 }
+
+// 入力欄から合言葉を適用する。リンク全体でも合言葉単体でも受け付ける。
+// ホーム画面アプリとSafariで保存場所が分かれるため、普段使う側で貼れるようにする。
+// 平文の合言葉は保存せず、ハッシュ化して許可リストと照合するだけ。
+export async function applyAdFreeInput(input) {
+  const text = String(input ?? '').trim();
+  if (!text) return false;
+  let token = text;
+  const match = text.match(/[?&#]friend=([^&\s#]+)/);
+  if (match) {
+    try { token = decodeURIComponent(match[1]); } catch { token = match[1]; }
+  }
+  if (!/^[A-Za-z0-9_-]{32,128}$/.test(token)) return false;
+  const hash = await sha256Hex(token).catch(() => '');
+  if (!ALLOWED_HASHES.has(hash)) return false;
+  if (!save('adfree', { v: 1, hash })) return false;
+  active = true;
+  applyState();
+  return true;
+}

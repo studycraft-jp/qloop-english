@@ -12,6 +12,7 @@ import { p1Options } from './part1.js';
 import { speechSupported, stopSpeech } from './speech.js';
 import { getPlanState, statsCountdownHTML, examSettingsHTML, bindExamSettings } from './plan.js';
 import { setSplitMode, scrollSourceToEvidence } from './bilingual.js';
+import { isAdFree, applyAdFreeInput } from './adfree.js';
 
 // 学習の種類（ログのキー）。単語以外は [正解数, 解答数]
 const KINDS = [['p1', 'Part 1'], ['ls', 'Part 2'], ['p3', 'Part 3'], ['p4', 'Part 4'], ['p5', 'Part 5'], ['p6', 'Part 6'], ['p7', 'Part 7']];
@@ -465,6 +466,17 @@ export function renderStats(el, data) {
       <button class="btn" id="bkExport">バックアップを書き出す</button>
       <button class="btn" id="bkImport">バックアップを読み込む</button>
     </div></details>
+    <section class="panel adfree-card" aria-label="合言葉の入力">
+      <h3>合言葉を持っている人へ</h3>
+      ${isAdFree()
+        ? '<p class="hint">この端末では合言葉が適用済みです。広告は表示されません。</p>'
+        : `<p class="hint">もらったリンクを、普段使っているこの画面に貼り付けてください。</p>
+      <div class="adfree-row">
+        <input id="adfreeInput" type="text" placeholder="リンクを貼り付け" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="合言葉リンク">
+        <button class="btn primary sm" id="adfreeApply" type="button">適用</button>
+      </div>
+      <p class="hint" id="adfreeStatus" role="status"></p>`}
+    </section>
     <footer class="trademark-note">
       <nav class="footer-links" aria-label="アプリ情報・お問い合わせ">
         <div class="footer-row">
@@ -482,6 +494,22 @@ export function renderStats(el, data) {
     </footer>`;
 
   el.querySelector('#footerFeedback').append(formLink('feedback'));
+  const adfreeInput = el.querySelector('#adfreeInput');
+  if (adfreeInput) {
+    const applyAdfree = async () => {
+      const status = el.querySelector('#adfreeStatus');
+      const ok = await applyAdFreeInput(adfreeInput.value).catch(() => false);
+      if (ok) {
+        adfreeInput.value = '';
+        el.querySelector('.adfree-card').innerHTML =
+          '<h3>合言葉を持っている人へ</h3><p class="hint">適用しました。この端末では広告が表示されません。</p>';
+      } else {
+        status.textContent = '合言葉が確認できませんでした。リンク全体を貼り付けているか確認してください。';
+      }
+    };
+    el.querySelector('#adfreeApply').onclick = applyAdfree;
+    adfreeInput.addEventListener('keydown', e => { if (e.key === 'Enter') applyAdfree(); });
+  }
   const settings = el.querySelector('#statsSettings');
   const openGoal = el.querySelector('#openExamSettings');
   if (openGoal) {

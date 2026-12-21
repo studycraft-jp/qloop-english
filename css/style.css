@@ -774,6 +774,10 @@ details:not([open]) > summary .open-label, details[open] > summary .closed-label
 .practice-settings .word-range { margin-block: 12px; }
 .stats-group { margin-block: 16px; border-top: 1px solid var(--line); }
 .stats-group summary { cursor: pointer; min-height: 44px; padding-block: 12px; font-weight: 700; }
+.adfree-card { margin-block: 16px; }
+.adfree-row { display: flex; gap: 8px; }
+.adfree-row input { flex: 1; min-width: 0; min-height: 44px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-2); color: var(--ink); font: inherit; font-size: 15px; }
+.adfree-row .btn { border-radius: 999px; flex: none; }
 .form-link {
   display: inline-flex; align-items: center; justify-content: center; gap: 6px;
   justify-self: start;
