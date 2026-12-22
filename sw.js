@@ -1,6 +1,6 @@
 // アプリ本体(js/css/html)を変更して公開したら、VERSION を上げること。
 // data/*.json だけ変えた場合は上げなくてよい（開くたびに裏で更新される）。
-const VERSION = 'v93';
+const VERSION = 'v94';
 const APP_CACHE_PREFIX = 'toeic-';
 const SHELL_PREFIX = `${APP_CACHE_PREFIX}shell-`;
 const SHELL = `${SHELL_PREFIX}${VERSION}`;
@@ -148,6 +148,15 @@ self.addEventListener('fetch', e => {
     e.respondWith(cache.then(async store => (await store.match(req)) || await fresh));
     return;
   }
-  // 本体: 保存済み優先
-  e.respondWith(caches.open(SHELL).then(cache => cache.match(req, { ignoreSearch: true })).then(hit => hit || fetch(req)));
+  // 本体: 保存済み優先。Cloudflareが .html を拡張子なしのURLへ転送するため、
+  // 転送済みの応答をそのまま返すとSafariがページ遷移を拒否する。中身だけ詰め替えて返す。
+  e.respondWith((async () => {
+    const cache = await caches.open(SHELL);
+    const res = (await cache.match(req, { ignoreSearch: true })) || await fetch(req);
+    if (!res.redirected) return res;
+    const headers = new Headers(res.headers);
+    headers.delete('content-encoding');
+    headers.delete('content-length');
+    return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
+  })());
 });
