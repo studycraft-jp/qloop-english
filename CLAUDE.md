@@ -56,7 +56,7 @@ img/p1/                  Part 1 の写真（出典は data/part1.json に記載�
 
 ## 固定 MP3 音声（問題・単語・模試を追加したとき）
 
-- 英語（Part 1〜4・模試・単語）は Piper TTS（MIT・無料・ローカル実行）、日本語（単語聞き流し）は VOICEVOX:No.7 ノーマル（`speaker=29`・要クレジット表記）で事前生成した MP3 を `audio/` と `data/*-audio.json` に配置している。
+- 英語（Part 1〜4・模試・単語）は Piper TTS（MIT・無料・ローカル実行）、日本語（単語聞き流し）は VOICEVOX Nemo 女声6（`style_id=10006`・要クレジット表記「VOICEVOX Nemo」）で事前生成した MP3 を `audio/` と `data/*-audio.json` に配置している。
 - **未生成の ID があっても壊れない**：`data/*-audio.json` に未登録の ID は自動でブラウザの音声合成（Web Speech API）にフォールバックする。
 - 問題・模試・単語を追加したあと、以下をローカル実行すると **未生成の ID だけ自動で差分生成** される（`data/*.json` と `audio/` のみの追加なら `sw.js` の `VERSION` は上げなくてよい）：
   - Part 1：`python scripts/generate_part1_mp3.py all`
@@ -64,7 +64,17 @@ img/p1/                  Part 1 の写真（出典は data/part1.json に記載�
   - Part 3・4：`python scripts/generate_part34_mp3.py all`
   - 模試：`python scripts/generate_mock_mp3.py all`
   - 単語（英語）：`python scripts/generate_vocab_en_mp3.py all`
-  - 単語（日本語）：VOICEVOX 起動後に `python scripts/generate_vocab_ja_voicevox.py all`
+  - 単語（日本語）：下の「単語の日本語音声」の手順を使う（`generate_vocab_ja_voicevox.py` は旧い声 No.7 用なので**使わない**）
+
+### 単語の日本語音声
+
+- 声と設定：VOICEVOX Nemo 女声6（`style_id=10006`）、1.3倍速、-16 LUFS、モノラル MP3 24kHz 48kbps。VOICEVOX Nemo エンジン（`http://127.0.0.1:50121`）を起動しておく。
+- 生成は `scripts/regenerate_all_audio.py`。**必ず ID を指定**して、直す・追加する語だけを作る（指定しないと全5,000本が対象になる）。
+  1. 対象確認：`python scripts/regenerate_all_audio.py --section vocab_ja --ids v001,v002 --dry-run`（ファイルで渡すなら `--id-file <ファイル>`）
+  2. 生成：同じ指定で `--dry-run` を外し、`--out-dir <空のフォルダ>` を付ける
+  3. できた `ja/*.mp3` を `audio/ja/` にコピーする。新しい ID は `data/vocab-audio.json` にも登録する（このスクリプトは書き換えない）
+- 読み間違いは `scripts/vocab_ja_overrides.json`（ID別：`word`・`meaning`・読み上げ `text`・任意の休止秒数 `pause`）で直す。表示用の `meaning` は変えない。`meaning` を変えた語は上書き表も見直す（食い違うと生成がエラーになる）。
+- 整形規則を変えたら `python scripts/test_clean_ja_meaning.py` を実行する（上書きの件数もテストしているので、増やしたら件数を直す）。
 
 ## 動作確認
 
