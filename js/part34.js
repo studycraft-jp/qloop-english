@@ -1,6 +1,6 @@
 import { addSetPractice } from './setquiz.js';
 import { esc } from './quiz.js';
-import { speechSupported, bindPlayback, playRow, dialogueSegments } from './speech.js';
+import { speechSupported, bindPlayback, playRow, dialogueSegments, addSpeedPicker } from './speech.js';
 import { choicesTr, lines } from './trhtml.js';
 import { bilingualPart34Html } from './bilingual.js';
 
@@ -25,8 +25,7 @@ function makeOptions(part) {
   return {
     kind,
     title: set => `${noun}：${set.topic ?? ''}`,
-    stimulus: (set, { showFull }) => `${playRow()}
-        ${showFull ? '' : '<p class="hint">スクリプトと全文訳は、この音声の全問に答えた後に表示されます。</p>'}`,
+    stimulus: () => playRow(),
     bind: (root, set, state, opts) => {
       const segments = () => {
         const list = dialogueSegments(set.lines, set.speakers);
@@ -39,11 +38,11 @@ function makeOptions(part) {
       bindPlayback(root, segments, state, opts);
     },
     question: (q, set) => `<div class="qmeta"><span class="tag subj">Part ${part}</span>
-      ${set.topic ? `<span class="tag">${esc(set.topic)}</span>` : ''}${audioMap[set.id] ? '<span class="tag">固定音声</span>' : ''}</div><p class="qtext">${esc(q.question)}</p>`,
-    extra: (q, set, n, showFull) => choicesTr(q, { question: q.question_ja }) + (!showFull ? '' : `<div class="point"><div class="pt">スクリプト</div>${
+      ${set.topic ? `<span class="tag">${esc(set.topic)}</span>` : ''}</div><p class="qtext">${esc(q.question)}</p>`,
+    extra: (q, set, n, showFull) => choicesTr(q, { question: q.question_ja }) + (!showFull ? '' : `<details class="script-fold"><summary>スクリプト・訳を開く</summary><div class="point"><div class="pt">スクリプト</div>${
       set.lines.map(l => `<p class="en" style="font-weight:400;margin:4px 0"><b>${esc(set.speakers[l.s]?.name ?? '')}</b>　${esc(l.text)}</p>`).join('')}${
-      set.translation_ja ? `<div class="pt" style="margin-top:12px">全文の訳</div>${lines(set.translation_ja)}` : ''}</div>`),
-    reviewSource: set => `${playRow()}${bilingualPart34Html(set)}`,
+      set.translation_ja ? `<div class="pt" style="margin-top:12px">全文の訳</div>${lines(set.translation_ja)}` : ''}</div></details>`),
+    reviewSource: set => `${playRow()}<details class="script-fold"><summary>スクリプト・訳を開く</summary>${bilingualPart34Html(set)}</details>`,
     reviewExtra: q => q.question_ja
       ? `<div class="point"><div class="pt">設問の訳</div><p class="tr qja">${esc(q.question_ja)}</p></div>` : '',
     genre: () => `Part ${part}`,
@@ -88,6 +87,7 @@ function makeRender(part, opts) {
         resetValue: 'すべて',
         onChange: v => { topic = v; home(); },
       });
+      addSpeedPicker(el, '#startBtn');
     }
     home();
   };

@@ -1,6 +1,6 @@
 import { esc, addSinglePractice } from './quiz.js';
 import { photoCreditHtml } from './credit.js';
-import { speechSupported, bindPlayback, playRow, sequenceSegments } from './speech.js';
+import { speechSupported, bindPlayback, playRow, sequenceSegments, addSpeedPicker } from './speech.js';
 import { choicesTr } from './trhtml.js';
 
 const KINDS = { すべて: null, 人物: 'people', '物・場所': 'scene' };
@@ -25,9 +25,9 @@ loadAudioMap();
 export const p1Options = {
   kind: 'p1',
   hideChoices: () => true,
-  question: q => `<div class="qmeta"><span class="tag subj">写真描写</span><span class="tag">${KIND_NAME[q.kind] ?? ''}</span>${audioMap[q.id] ? '<span class="tag">固定音声</span>' : ''}</div>
+  question: q => `<div class="qmeta"><span class="tag subj">写真描写</span><span class="tag">${KIND_NAME[q.kind] ?? ''}</span></div>
     <figure class="photo"><button type="button" class="photo-zoom" aria-label="写真を拡大表示"><img src="${esc(q.image)}" alt="" decoding="async"><span class="photo-hint">タップで拡大</span></button></figure>
-    ${photoCreditHtml(q.credit, { hideTitle: true })}
+    ${photoCreditHtml(q.credit, { compact: true })}
     ${playRow()}
     <p class="qtext">写真を見て、最も適切な文を選びましょう。</p>`,
   bind: (root, q, state, opts) => {
@@ -47,7 +47,7 @@ export const p1Options = {
         const dialog = document.createElement('dialog');
         dialog.className = 'photo-dialog';
         dialog.setAttribute('aria-label', '拡大写真');
-        dialog.innerHTML = `<img src="${esc(q.image)}" alt="">${photoCreditHtml(q.credit, { hideTitle: true })}<form method="dialog"><button class="btn primary wide">閉じる</button></form>`;
+        dialog.innerHTML = `<img src="${esc(q.image)}" alt="">${photoCreditHtml(q.credit, { compact: true })}<form method="dialog"><button class="btn primary wide">閉じる</button></form>`;
         root.append(dialog);
         dialog.onclick = e => { if (e.target === dialog) dialog.close(); };
         dialog.onclose = () => dialog.remove();
@@ -57,14 +57,14 @@ export const p1Options = {
   },
   extra: q => {
     const words = (q.words ?? []).map(w => `<li><b>${esc(w.en)}</b> ${esc(w.ja)}</li>`).join('');
-    return `${choicesTr(q)}${words ? `<div class="point"><div class="pt">語彙</div><ul class="vlist">${words}</ul></div>` : ''}${photoCreditHtml(q.credit)}`;
+    return `${choicesTr(q)}${words ? `<div class="point"><div class="pt">語彙</div><ul class="vlist">${words}</ul></div>` : ''}${photoCreditHtml(q.credit, { compact: true })}`;
   },
   reviewSource: q => `<div class="split-p1-media">
     <figure class="photo"><button type="button" class="photo-zoom" aria-label="写真を拡大表示"><img src="${esc(q.image)}" alt="" decoding="async"><span class="photo-hint">タップで拡大</span></button></figure>
     ${playRow()}
-    ${photoCreditHtml(q.credit)}
+    ${photoCreditHtml(q.credit, { compact: true })}
   </div>`,
-  reviewQuestion: q => `<div class="qmeta"><span class="tag subj">写真描写</span><span class="tag">${KIND_NAME[q.kind] ?? ''}</span>${audioMap[q.id] ? '<span class="tag">固定音声</span>' : ''}</div>
+  reviewQuestion: q => `<div class="qmeta"><span class="tag subj">写真描写</span><span class="tag">${KIND_NAME[q.kind] ?? ''}</span></div>
     <p class="qtext">写真を見て、最も適切な文を選びましょう。</p>`,
   reviewExtra: q => {
     const words = (q.words ?? []).map(w => `<li><b>${esc(w.en)}</b> ${esc(w.ja)}</li>`).join('');
@@ -101,6 +101,7 @@ export function renderPart1(el, data) {
       resetValue: 'すべて',
       onChange: v => { kindLabel = v; home(); },
     });
+    addSpeedPicker(el, '#p1Start');
   }
   home();
 }

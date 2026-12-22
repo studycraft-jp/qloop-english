@@ -316,6 +316,15 @@ export function bindSpeedControl(root, onChange) {
   });
 }
 
+// 速度は解く前に決める。開始画面の「始める」ボタンの前に置く。
+export function addSpeedPicker(el, startSelector) {
+  const box = document.createElement('div');
+  box.className = 'speed-picker';
+  box.innerHTML = speedControl(listeningSpeed(), '速度');
+  el.querySelector(startSelector).before(box);
+  bindSpeedControl(box, f => setSettings({ listeningSpeed: f }));
+}
+
 // リスニング問題の再生欄。中身は bindPlayback が作る。
 export const playRow = () => '<div class="playrow"></div>';
 
@@ -323,23 +332,23 @@ const listeningSpeed = () => normalizeSpeed(getSettings().listeningSpeed);
 
 // getSegments() は [{ text, label, voice?, pitch?, gap? }] を返す。
 // state は問題または会話ごとに共有する（本番モードの1回再生）。復習・見返しでは渡さない。
-export function bindPlayback(root, getSegments, state, { onSkip } = {}) {
+export function bindPlayback(root, getSegments, state, { onSkip, solving = false } = {}) {
   const row = root.querySelector('.playrow');
   const segments = getSegments();
   const options = segments.map((s, k) => `<option value="${k}">${s.label ?? k + 1}</option>`).join('');
   row.innerHTML = `
     <div class="play-main">
-      <button type="button" class="btn primary" data-act="play">▶ 再生</button>
+      <button type="button" class="btn primary play-btn" data-act="play"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="play-label">▶ 再生</span></button>
       <button type="button" class="btn" data-act="skip" hidden>採点せずスキップ</button>
-      <button type="button" class="btn" data-act="repeat" aria-expanded="false">区間リピート</button>
+      ${solving ? '' : '<button type="button" class="btn" data-act="repeat" aria-expanded="false">区間リピート</button>'}
     </div>
-    ${speedControl(listeningSpeed(), '速度', true)}
+    ${solving ? '' : `${speedControl(listeningSpeed(), '速度')}
     <div class="repeat-panel" hidden>
       <label>開始<select data-from>${options}</select></label>
       <label>終了<select data-to>${options}</select></label>
       <button type="button" class="btn sm" data-act="loop">くり返し再生</button>
       <p class="hint">選んだ区間を、止めるまでくり返します。</p>
-    </div>
+    </div>`}
     <span class="hint play-status" role="status"></span>`;
   const playBtn = row.querySelector('[data-act="play"]');
   const skipBtn = row.querySelector('[data-act="skip"]');
@@ -349,7 +358,7 @@ export function bindPlayback(root, getSegments, state, { onSkip } = {}) {
   const from = row.querySelector('[data-from]');
   const to = row.querySelector('[data-to]');
   const status = row.querySelector('.play-status');
-  to.value = String(segments.length - 1);
+  if (to) to.value = String(segments.length - 1);
   const progress = state ?? {};
   let mode = '';
   let generation = 0;
@@ -361,13 +370,14 @@ export function bindPlayback(root, getSegments, state, { onSkip } = {}) {
     if (!row.isConnected) return;
     if (!isPlaying()) mode = '';
     const active = mode || (state?.used && isPlaying() ? 'play' : '');
-    playBtn.textContent = active === 'play' ? (state ? '再生中…' : '■ 停止')
+    playBtn.classList.toggle('is-playing', !!active && isPlaying());
+    playBtn.querySelector('.play-label').textContent = active === 'play' ? (state ? '再生中…' : '■ 停止')
       : progress.failed ? '▶ 再試行' : state?.used ? '再生済み' : progress.finished ? '▶ もう一度' : '▶ 再生';
-    loopBtn.textContent = active === 'loop' ? '■ 停止' : 'くり返し再生';
+    if (loopBtn) loopBtn.textContent = active === 'loop' ? '■ 停止' : 'くり返し再生';
     playBtn.disabled = !!state?.used || active === 'loop';
     skipBtn.hidden = !progress.failed || !!state || !onSkip;
-    repeatBtn.hidden = !!state;
-    if (state) panel.hidden = true;
+    if (repeatBtn) repeatBtn.hidden = !!state;
+    if (state && panel) panel.hidden = true;
     status.classList.toggle('audio-error', !!progress.failed);
     if (progress.failed) status.textContent = '音声を再生できませんでした。端末の音声設定を確認して再試行するか、採点せずスキップできます。';
     else if (active) status.textContent = `${active === 'loop' ? '区間リピート中' : '再生中'}（${progress.index + 1} / ${segments.length}）`;
@@ -405,8 +415,8 @@ export function bindPlayback(root, getSegments, state, { onSkip } = {}) {
   if (state) state.render = render;
   playBtn.onclick = start;
   skipBtn.onclick = () => { stopSpeech(); onSkip?.(); };
-  loopBtn.onclick = loop;
-  repeatBtn.onclick = () => {
+  if (loopBtn) loopBtn.onclick = loop;
+  if (repeatBtn) repeatBtn.onclick = () => {
     panel.hidden = !panel.hidden;
     repeatBtn.setAttribute('aria-expanded', String(!panel.hidden));
     if (panel.hidden && mode === 'loop') stopSpeech();

@@ -174,7 +174,7 @@ export function runSetQuiz(el, opts) {
         groupIdx++;
         showGroup();
       };
-      bind?.(el, set, playback, { onSkip });
+      bind?.(el, set, playback, { onSkip, solving: true });
       bindQuizExit(el, results, timer, leave);
 
       const nextBtn = el.querySelector('#qNext');

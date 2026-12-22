@@ -255,7 +255,8 @@ mark.fill{background:var(--ok-soft);color:var(--ink);border-radius:4px;padding:0
 .docsep{border:0;border-top:1px dashed var(--line);margin:6px 0}
 
 /* Part 1 写真 */
-.qcard:has(.playrow, #mockPlay) .photo img { width: 100%; height: auto; max-height: 36svh; object-fit: cover; }
+.qcard:has(#mockPlay) .photo img { width: 100%; height: auto; max-height: 36svh; object-fit: cover; }
+.qcard:has(.playrow) .photo img { width: 100%; height: auto; max-height: 42svh; object-fit: contain; }
 .play-status:empty { display: none; }
 .hint.audio-error { color: var(--ng); font-weight: 700; }
 .photo { margin: 0 0 12px; border-radius: 14px; overflow: hidden; background: var(--surface-2); border: 1px solid var(--line); }
@@ -2309,3 +2310,25 @@ body.inquiz #toastHost{bottom:calc(var(--bar-clearance,90px) + env(safe-area-ins
   dialog::backdrop{animation:none!important}
   .mock-cards .mock-segbtn[aria-selected="true"]{transform:none}
 }
+
+/* ---------- リスニング画面の簡素化 ---------- */
+.credit-line{display:flex;justify-content:flex-end;margin:-6px 0 0;font-size:11px;white-space:nowrap;min-width:0}
+.credit-line span{overflow:hidden;text-overflow:ellipsis;min-width:0}
+.credit-line b{font-weight:700;flex:none}
+.play-btn{display:flex;align-items:center;justify-content:center;gap:10px}
+.eq{display:inline-flex;align-items:flex-end;gap:3px;height:16px;flex:none}
+.eq i{width:3px;height:6px;border-radius:2px;background:currentColor}
+.play-btn.is-playing .eq i{animation:eq .7s ease-in-out infinite alternate}
+.play-btn.is-playing .eq i:nth-child(2){animation-delay:-.45s}
+.play-btn.is-playing .eq i:nth-child(3){animation-delay:-.2s}
+@keyframes eq{from{height:4px}to{height:16px}}
+.choices-blind{grid-template-columns:1fr 1fr;gap:10px}
+.choices-blind .choice{display:flex;justify-content:center;min-height:64px}
+.choices-blind .key{width:40px;height:40px;font-size:18px}
+.choices-blind .ctext{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.speed-picker{margin-top:12px}
+.script-fold>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:6px;font-size:14px;font-weight:800;color:var(--accent)}
+.script-fold>summary::before{content:"▸"}
+.script-fold[open]>summary::before{content:"▾"}
+.script-fold>summary::-webkit-details-marker{display:none}
+.script-fold>summary{list-style:none}

@@ -1,6 +1,6 @@
 import { choicesTr } from './trhtml.js';
 import { esc, addSinglePractice } from './quiz.js';
-import { speechSupported, bindPlayback, playRow, splitSentences, speak, scaledRate, englishVoices, playSegments, stopSpeech, unlockAudio } from './speech.js';
+import { speechSupported, bindPlayback, playRow, splitSentences, speak, scaledRate, englishVoices, playSegments, stopSpeech, unlockAudio, addSpeedPicker } from './speech.js';
 import { getSettings, setSettings } from './storage.js';
 import { bilingualPart2Html } from './bilingual.js';
 
@@ -130,7 +130,7 @@ customElements.define('part2-sound-check', Part2SoundCheck);
 export const lsOptions = {
   kind: 'ls',
   hideChoices: q => q.readChoices,
-  question: q => `<div class="qmeta"><span class="tag subj">${TYPE_NAME[q.type]}</span>${audioMap[q.id] ? '<span class="tag">固定音声</span>' : ''}</div>
+  question: q => `<div class="qmeta"><span class="tag subj">${TYPE_NAME[q.type]}</span></div>
     ${playRow()}
     <p class="qtext">${esc(q.question)}</p>`,
   bind: (root, q, state, opts) => {
@@ -163,10 +163,10 @@ export const lsOptions = {
     const lineHtml = lines.map((line, idx) => speechSupported
       ? `<button type="button" class="script-line" data-line="${idx}" title="タップしてこの文を再生">${esc(line)}</button>`
       : `<p class="en">${esc(line)}</p>`).join('');
-    return `<div class="point p2-script"><div class="pt">スクリプト${speechSupported ? '（文をタップして再生）' : ''}</div>${quick}<div class="script-en">${lineHtml}</div>${q.script_ja ? `<p class="tr script-ja">${esc(q.script_ja)}</p>` : ''}<span class="hint p2-audio-err" role="status"></span></div>${choicesTr(q, { question: q.type === 'talk' ? q.question_ja : '' })}`;
+    return `<details class="script-fold"><summary>スクリプト・訳を開く</summary><div class="point p2-script"><div class="pt">スクリプト${speechSupported ? '（文をタップして再生）' : ''}</div>${quick}<div class="script-en">${lineHtml}</div>${q.script_ja ? `<p class="tr script-ja">${esc(q.script_ja)}</p>` : ''}<span class="hint p2-audio-err" role="status"></span></div></details>${choicesTr(q, { question: q.type === 'talk' ? q.question_ja : '' })}`;
   },
-  reviewSource: q => `${playRow()}${bilingualPart2Html(q, speechSupported)}`,
-  reviewQuestion: q => `<div class="qmeta"><span class="tag subj">${TYPE_NAME[q.type]}</span>${audioMap[q.id] ? '<span class="tag">固定音声</span>' : ''}</div>
+  reviewSource: q => `${playRow()}<details class="script-fold"><summary>スクリプト・訳を開く</summary>${bilingualPart2Html(q, speechSupported)}</details>`,
+  reviewQuestion: q => `<div class="qmeta"><span class="tag subj">${TYPE_NAME[q.type]}</span></div>
     <p class="qtext">${esc(q.question)}</p>`,
   reviewExtra: q => q.type === 'talk' && q.question_ja
     ? `<div class="point"><div class="pt">設問の訳</div><p class="tr qja">${esc(q.question_ja)}</p></div>` : '',
@@ -262,6 +262,7 @@ export function renderListening(el, data) {
         onChange: v => { typeLabel = v; home(); },
       }
     );
+    addSpeedPicker(el, '#lsStart');
   }
 
   home();
