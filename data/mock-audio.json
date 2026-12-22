@@ -1049,5 +1049,214 @@
     "files": [
       "audio/mock/m05-048_0.mp3"
     ]
+  },
+  "m06-001": {
+    "files": [
+      "audio/mock/m06-001_0.mp3",
+      "audio/mock/m06-001_1.mp3",
+      "audio/mock/m06-001_2.mp3",
+      "audio/mock/m06-001_3.mp3"
+    ]
+  },
+  "m06-002": {
+    "files": [
+      "audio/mock/m06-002_0.mp3",
+      "audio/mock/m06-002_1.mp3",
+      "audio/mock/m06-002_2.mp3",
+      "audio/mock/m06-002_3.mp3"
+    ]
+  },
+  "m06-003": {
+    "files": [
+      "audio/mock/m06-003_0.mp3",
+      "audio/mock/m06-003_1.mp3",
+      "audio/mock/m06-003_2.mp3",
+      "audio/mock/m06-003_3.mp3"
+    ]
+  },
+  "m06-004": {
+    "files": [
+      "audio/mock/m06-004_0.mp3",
+      "audio/mock/m06-004_1.mp3",
+      "audio/mock/m06-004_2.mp3",
+      "audio/mock/m06-004_3.mp3"
+    ]
+  },
+  "m06-005": {
+    "files": [
+      "audio/mock/m06-005_0.mp3",
+      "audio/mock/m06-005_1.mp3",
+      "audio/mock/m06-005_2.mp3",
+      "audio/mock/m06-005_3.mp3"
+    ]
+  },
+  "m06-006": {
+    "files": [
+      "audio/mock/m06-006_0.mp3",
+      "audio/mock/m06-006_1.mp3",
+      "audio/mock/m06-006_2.mp3",
+      "audio/mock/m06-006_3.mp3"
+    ]
+  },
+  "m06-007": {
+    "files": [
+      "audio/mock/m06-007_0.mp3",
+      "audio/mock/m06-007_1.mp3",
+      "audio/mock/m06-007_2.mp3",
+      "audio/mock/m06-007_3.mp3"
+    ]
+  },
+  "m06-008": {
+    "files": [
+      "audio/mock/m06-008_0.mp3",
+      "audio/mock/m06-008_1.mp3",
+      "audio/mock/m06-008_2.mp3",
+      "audio/mock/m06-008_3.mp3"
+    ]
+  },
+  "m06-009": {
+    "files": [
+      "audio/mock/m06-009_0.mp3",
+      "audio/mock/m06-009_1.mp3",
+      "audio/mock/m06-009_2.mp3",
+      "audio/mock/m06-009_3.mp3"
+    ]
+  },
+  "m06-010": {
+    "files": [
+      "audio/mock/m06-010_0.mp3",
+      "audio/mock/m06-010_1.mp3",
+      "audio/mock/m06-010_2.mp3",
+      "audio/mock/m06-010_3.mp3"
+    ]
+  },
+  "m06-011": {
+    "files": [
+      "audio/mock/m06-011_0.mp3",
+      "audio/mock/m06-011_1.mp3",
+      "audio/mock/m06-011_2.mp3",
+      "audio/mock/m06-011_3.mp3"
+    ]
+  },
+  "m06-012": {
+    "files": [
+      "audio/mock/m06-012_0.mp3",
+      "audio/mock/m06-012_1.mp3",
+      "audio/mock/m06-012_2.mp3",
+      "audio/mock/m06-012_3.mp3"
+    ]
+  },
+  "m06-013": {
+    "files": [
+      "audio/mock/m06-013_0.mp3",
+      "audio/mock/m06-013_1.mp3",
+      "audio/mock/m06-013_2.mp3",
+      "audio/mock/m06-013_3.mp3"
+    ]
+  },
+  "m06-014": {
+    "files": [
+      "audio/mock/m06-014_0.mp3",
+      "audio/mock/m06-014_1.mp3",
+      "audio/mock/m06-014_2.mp3",
+      "audio/mock/m06-014_3.mp3"
+    ]
+  },
+  "m06-015": {
+    "files": [
+      "audio/mock/m06-015_0.mp3",
+      "audio/mock/m06-015_1.mp3",
+      "audio/mock/m06-015_2.mp3",
+      "audio/mock/m06-015_3.mp3"
+    ]
+  },
+  "m06-016": {
+    "files": [
+      "audio/mock/m06-016_0.mp3",
+      "audio/mock/m06-016_1.mp3",
+      "audio/mock/m06-016_2.mp3",
+      "audio/mock/m06-016_3.mp3"
+    ]
+  },
+  "m06-017": {
+    "files": [
+      "audio/mock/m06-017_0.mp3",
+      "audio/mock/m06-017_1.mp3",
+      "audio/mock/m06-017_2.mp3",
+      "audio/mock/m06-017_3.mp3"
+    ]
+  },
+  "m06-018": {
+    "files": [
+      "audio/mock/m06-018_0.mp3",
+      "audio/mock/m06-018_1.mp3",
+      "audio/mock/m06-018_2.mp3",
+      "audio/mock/m06-018_3.mp3"
+    ]
+  },
+  "m06-021": {
+    "files": [
+      "audio/mock/m06-021_0.mp3",
+      "audio/mock/m06-021_1.mp3",
+      "audio/mock/m06-021_2.mp3",
+      "audio/mock/m06-021_3.mp3"
+    ]
+  },
+  "m06-024": {
+    "files": [
+      "audio/mock/m06-024_0.mp3",
+      "audio/mock/m06-024_1.mp3",
+      "audio/mock/m06-024_2.mp3",
+      "audio/mock/m06-024_3.mp3"
+    ]
+  },
+  "m06-027": {
+    "files": [
+      "audio/mock/m06-027_0.mp3",
+      "audio/mock/m06-027_1.mp3",
+      "audio/mock/m06-027_2.mp3",
+      "audio/mock/m06-027_3.mp3"
+    ]
+  },
+  "m06-030": {
+    "files": [
+      "audio/mock/m06-030_0.mp3",
+      "audio/mock/m06-030_1.mp3",
+      "audio/mock/m06-030_2.mp3",
+      "audio/mock/m06-030_3.mp3"
+    ]
+  },
+  "m06-033": {
+    "files": [
+      "audio/mock/m06-033_0.mp3",
+      "audio/mock/m06-033_1.mp3",
+      "audio/mock/m06-033_2.mp3",
+      "audio/mock/m06-033_3.mp3"
+    ]
+  },
+  "m06-036": {
+    "files": [
+      "audio/mock/m06-036_0.mp3"
+    ]
+  },
+  "m06-039": {
+    "files": [
+      "audio/mock/m06-039_0.mp3"
+    ]
+  },
+  "m06-042": {
+    "files": [
+      "audio/mock/m06-042_0.mp3"
+    ]
+  },
+  "m06-045": {
+    "files": [
+      "audio/mock/m06-045_0.mp3"
+    ]
+  },
+  "m06-048": {
+    "files": [
+      "audio/mock/m06-048_0.mp3"
+    ]
   }
 }
