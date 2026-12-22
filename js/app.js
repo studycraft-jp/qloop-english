@@ -1,6 +1,7 @@
 import { initUpdates } from './pwa.js';
 import { initMotion } from './motion.js';
 import { initAdFree } from './adfree.js';
+import { skeleton, hideSplash } from './intro.js';
 import { getSettings, setSettings, getInstallGuide, setInstallGuideDismissed } from './storage.js';
 import { renderVocab } from './vocab.js';
 import { renderReading } from './reading.js';
@@ -86,7 +87,8 @@ async function showView(name, part) {
   status.hidden = reload.hidden = true;
   if (sources[name].some(key => !data[key].length)) {
     status.hidden = false;
-    status.textContent = '練習に使う教材を読み込んでいます…';
+    status.innerHTML = skeleton(name, '練習に使う教材を読み込んでいます…');
+    hideSplash();
     try {
       await Promise.all(sources[name].map(loadData));
     } catch (error) {
@@ -95,12 +97,14 @@ async function showView(name, part) {
       status.textContent = '学習データを読み込めませんでした。通信状況を確認して、再読み込みしてください。';
       if (!navigator.onLine) status.textContent = 'この教材はまだ端末に保存されていません。オンラインに戻ってから再読み込みしてください。';
       reload.hidden = false;
+      hideSplash();
       return;
     }
     if (current !== navigation) return;
     status.hidden = true;
   }
   renderers[name](el, data, part);
+  hideSplash();
 }
 
 const renderers = { vocab: renderVocab, part5: renderReading, listening: renderListeningTab, mock: renderMock, stats: renderStats };

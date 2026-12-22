@@ -1,4 +1,5 @@
 import { load, save, update } from './storage.js';
+import { skeleton } from './intro.js';
 import { toast, smooth } from './motion.js';
 import { answerReason, answerTime, questionTools, esc } from './quiz.js';
 import { photoCreditHtml } from './credit.js';
@@ -37,7 +38,7 @@ export async function renderMock(el) {
   const active = node => el.contains(node) && el.classList.contains('active');
   const find = selector => el.querySelector(selector);
   function loading() {
-    el.innerHTML = '<p role="status" class="load-status">読み込み中…</p>';
+    el.innerHTML = `<div role="status">${skeleton('mock', '読み込み中…')}</div>`;
     return el.firstElementChild;
   }
   function failed(node) {

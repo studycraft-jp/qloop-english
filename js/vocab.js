@@ -6,6 +6,7 @@ import { renderHomePlan } from './plan.js';
 import { renderVocabList, rangeOptions, inRange, priorityLabel, rangeLabel, BLOCK, priorityOptions } from './vocablist.js';
 import { renderVocabListen } from './vocabaudio.js';
 import { formLink } from './forms.js';
+import { staggerOnce } from './intro.js';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -131,6 +132,7 @@ export function renderVocab(el, data, part) {
         <p class="hint" id="limitHint" role="status"></p>
       </details>`;
 
+    staggerOnce(el.querySelector('.list-card'));
     const input = el.querySelector('#vLimit');
     const hint = el.querySelector('#limitHint');
     const launch = el.querySelector('#vStart');
