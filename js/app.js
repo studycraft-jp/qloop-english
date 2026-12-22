@@ -1,4 +1,5 @@
 import { initUpdates } from './pwa.js';
+import { initMotion } from './motion.js';
 import { initAdFree } from './adfree.js';
 import { getSettings, setSettings, getInstallGuide, setInstallGuideDismissed } from './storage.js';
 import { renderVocab } from './vocab.js';
@@ -152,6 +153,7 @@ function initInstallGuide() {
 function init() {
   initAdFree();
   applyTheme();
+  initMotion();
   initInstallGuide();
   const main = document.querySelector('main');
   let observedBar, observedHeader;

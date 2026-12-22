@@ -239,6 +239,8 @@ export function renderVocab(el, data, part) {
         <div class="prog"><span style="width:${done / total * 100}%"></span></div>
       </div>
       <div class="qcard vcard is-front" id="vCard">
+        <span class="swipe-label know" aria-hidden="true">覚えた →</span>
+        <span class="swipe-label unsure" aria-hidden="true">← チェック</span>
         <div class="qmeta"><span class="tag">${priorityLabel(w)}</span>${(w.tags ?? []).map(t => `<span class="tag subj">${esc(t)}</span>`).join('')}</div>
         <div class="vword">${esc(w.word)}</div>
         ${speechSupported ? '<button class="btn sm" id="vSpeak" type="button" aria-pressed="false">▶ 発音</button>' : ''}
@@ -338,32 +340,48 @@ export function renderVocab(el, data, part) {
     };
     el.querySelectorAll('[data-r]').forEach(b => b.onclick = () => answer(b.dataset.r));
     const card = el.querySelector('#vCard');
-    let dragX = null, dragY = 0;
+    let start = null, dx = 0, dragged = false, leaving = false;
+    const paint = () => {
+      card.dataset.swipe = dx > 40 ? 'know' : dx < -40 ? 'unsure' : '';
+      card.style.transform = dx ? `translateX(${dx}px) rotate(${dx / 24}deg)` : '';
+    };
     card.addEventListener('pointerdown', e => {
-      if (el.querySelector('#vBack').hidden || e.target.closest('button, a')) return;
-      dragX = e.clientX; dragY = e.clientY;
-      card.style.transition = 'none';
-      card.setPointerCapture?.(e.pointerId);
+      dragged = false;
+      if (leaving || !e.isPrimary || e.target.closest('button, a')) return;
+      start = { x: e.clientX, y: e.clientY };
     });
     card.addEventListener('pointermove', e => {
-      if (dragX === null) return;
-      const dx = e.clientX - dragX, dy = e.clientY - dragY;
-      if (Math.abs(dx) < Math.abs(dy)) return;
-      card.style.transform = `translateX(${dx}px) rotate(${dx / 24}deg)`;
-      card.style.borderColor = dx > 40 ? '#2E7D5B' : dx < -40 ? '#D64541' : '';
-      card.style.background = dx > 40 ? '#DFF2E4' : dx < -40 ? '#FBE3E0' : '';
+      if (!start) return;
+      const x = e.clientX - start.x, y = e.clientY - start.y;
+      if (!dragged) {
+        if (Math.abs(x) < 10 || Math.abs(x) <= Math.abs(y)) return;
+        dragged = true;
+        card.style.transition = 'none';
+        card.setPointerCapture?.(e.pointerId);
+      }
+      dx = x;
+      paint();
     });
     const endDrag = e => {
-      if (dragX === null) return;
-      const dx = e.clientX - dragX;
-      dragX = null;
+      if (!start) return;
+      start = null;
+      if (!dragged) return;
       card.style.transition = '';
-      card.style.transform = ''; card.style.borderColor = ''; card.style.background = '';
-      if (dx > 90) answer('know');
-      else if (dx < -90) answer('unsure');
+      // 縦スクロールなどで中断されたときは、振り分けずに戻す。
+      const rating = e.type === 'pointerup' && Math.abs(dx) > 90 ? (dx > 0 ? 'know' : 'unsure') : null;
+      if (!rating) { dx = 0; paint(); return; }
+      leaving = true;
+      const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!still) {
+        card.style.transform = `translateX(${dx > 0 ? 120 : -120}%) rotate(${dx > 0 ? 12 : -12}deg)`;
+        card.style.opacity = '0';
+      }
+      setTimeout(() => { if (card.isConnected) answer(rating); }, still ? 0 : 180);
     };
     card.addEventListener('pointerup', endDrag);
     card.addEventListener('pointercancel', endDrag);
+    // ドラッグの終わりに起きる click では、意味を開かない。
+    card.addEventListener('click', e => { if (dragged) e.stopImmediatePropagation(); }, true);
   }
 
   function undoButton() {

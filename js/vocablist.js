@@ -1,5 +1,6 @@
 import { speak, stopSpeech, speechSupported, playSegments, unlockAudio } from './speech.js';
-import { getKnownWords, setKnownWord } from './storage.js';
+import { getKnownWords, setKnownWord, getMyWords, removeMyWord, restoreMyWord } from './storage.js';
+import { toast } from './motion.js';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -49,6 +50,9 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
   range = saved?.range ?? range;
   priority = saved?.priority ?? priority;
   let filtered = [], shown = 0;
+  // 追加した単語は収録単語の前に並べる。範囲や優先度で絞り込んだときは出さない。
+  let mine = getMyWords();
+  const myRows = () => (range === -1 && !priority ? mine : []);
   const tagCount = new Map();
   for (const w of words) for (const t of w.tags ?? []) tagCount.set(t, (tagCount.get(t) ?? 0) + 1);
   const tags = [...tagCount.entries()].sort((a, b) => b[1] - a[1]);
@@ -99,6 +103,7 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
       else unsureN++;
       for (const t of word.tags ?? []) counts.set(t, (counts.get(t) ?? 0) + 1);
     }
+    for (const word of myRows()) known[word.id] ? knownN++ : unsureN++;
     el.querySelectorAll('#vlTags [data-t] .cn').forEach(node => {
       node.textContent = counts.get(node.parentElement.dataset.t) ?? 0;
     });
@@ -120,25 +125,29 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
 
   function matches() {
     const k = q.normalize('NFKC').trim().toLowerCase();
-    return words.filter((w, i) => inSelection(w, i) &&
-      (!tag || (w.tags ?? []).includes(tag)) &&
+    const hit = w => (!tag || (w.tags ?? []).includes(tag)) &&
       matchesStatus(w) &&
-      (!k || w.word.toLowerCase().includes(k) || (w.meaning ?? '').toLowerCase().includes(k)));
+      (!k || w.word.toLowerCase().includes(k) || (w.meaning ?? '').toLowerCase().includes(k));
+    return [...myRows().filter(hit), ...words.filter((w, i) => inSelection(w, i) && hit(w))];
   }
 
+  const isMine = w => mine.includes(w);
   function row(w) {
     const isKnown = !!known[w.id];
-    return `<li class="vl-row" data-id="${esc(w.id)}">
-      <div class="vl-main"><div class="vl-entry">
+    const own = isMine(w);
+    const pos = own ? '追加した単語' : w.pos;
+    return `<li class="vl-row${own ? ' vl-own' : ''}" data-id="${esc(w.id)}">
+      ${own ? `<button type="button" class="vl-del" aria-label="${esc(w.word)}を削除">削除</button>` : ''}
+      <div class="vl-slide"><div class="vl-main"><div class="vl-entry">
         <b class="vl-w">${esc(w.word)}</b>
         <div class="vl-m${hide ? ' masked' : ''}">${esc(w.meaning)}</div>
-        <small class="hint vl-status-hint">${esc(w.pos)} · ${isKnown ? '覚えた' : 'チェック'}</small></div>
+        <small class="hint vl-status-hint">${esc(pos)} · ${isKnown ? '覚えた' : 'チェック'}</small></div>
         <div class="vl-marks">
           <button type="button" class="vl-known vl-state" aria-pressed="${isKnown}" aria-label="${esc(w.word)}の状態を切り替え（現在：${isKnown ? '覚えた' : 'チェック'}）">${isKnown ? '覚えた' : 'チェック'}</button>
           <span class="vl-chev" aria-hidden="true">›</span>
         </div>
       </div>
-      <div class="vl-ex" hidden><span class="tag">${priorityLabel(w)}</span><p>${esc(w.example)}</p><p class="hint">${esc(w.example_ja)}</p></div>
+      <div class="vl-ex" hidden><span class="tag">${own ? '追加' : priorityLabel(w)}</span><p>${esc(w.example)}</p><p class="hint">${esc(w.example_ja)}</p></div></div>
     </li>`;
   }
 
@@ -203,6 +212,73 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
     listSessions.set(key, { q: el.querySelector('#vlQ').value, tag, status, hide, range, priority, shown,
       scroll: window.scrollY, open: el.querySelector('.vl-filter').open });
   }
+  // 追加・削除のあとは、表示位置を保って並べ直す。
+  function refresh() {
+    const y = window.scrollY, count = shown;
+    mine = getMyWords();
+    updateCounts();
+    observer.disconnect();
+    filtered = matches();
+    shown = 0;
+    list.replaceChildren();
+    el.querySelector('#vlCount').textContent = `${filtered.length.toLocaleString('ja-JP')} 語`;
+    el.querySelector('#vlClear').hidden = !!filtered.length;
+    if (!filtered.length) { list.innerHTML = '<li class="empty">条件に合う単語がありません。</li>'; return; }
+    do appendPage(); while (shown < Math.min(filtered.length, count));
+    if (shown < filtered.length) observer.observe(sentinel);
+    window.scrollTo(0, y);
+  }
+  window.addEventListener('mywords-changed', refresh);
+
+  // 追加した単語の行だけ、左スワイプで削除ボタンを出す（スワイプだけでは消さない）。
+  let swipe = null, opened = null, swiped = false;
+  const close = () => { opened?.classList.remove('open'); opened = null; };
+  list.addEventListener('pointerdown', e => {
+    swiped = false;
+    const r = e.target.closest('.vl-own');
+    if (!r || e.target.closest('.vl-del')) return;
+    swipe = { r, x: e.clientX, y: e.clientY, base: r === opened ? -88 : 0, dx: 0, on: false };
+  });
+  list.addEventListener('pointermove', e => {
+    if (!swipe) return;
+    const x = e.clientX - swipe.x, y = e.clientY - swipe.y;
+    if (!swipe.on) {
+      if (Math.abs(x) < 10 || Math.abs(x) <= Math.abs(y)) return;
+      swipe.on = true;
+      if (opened !== swipe.r) close();
+      swipe.r.classList.add('dragging');
+      swipe.r.setPointerCapture?.(e.pointerId);
+    }
+    swipe.dx = Math.max(-88, Math.min(0, swipe.base + x));
+    swipe.r.querySelector('.vl-slide').style.transform = `translateX(${swipe.dx}px)`;
+  });
+  const endSwipe = () => {
+    if (!swipe) return;
+    const { r, on, dx } = swipe;
+    swipe = null;
+    if (!on) return;
+    swiped = true;
+    r.classList.remove('dragging');
+    r.querySelector('.vl-slide').style.transform = '';
+    r.classList.toggle('open', dx < -44);
+    opened = dx < -44 ? r : null;
+  };
+  list.addEventListener('pointerup', endSwipe);
+  list.addEventListener('pointercancel', endSwipe);
+  function remove(id) {
+    const removed = removeMyWord(id);
+    if (!removed) { alert('削除できませんでした。'); return; }
+    opened = null;
+    refresh();
+    toast(`「${removed.word.word}」を削除しました`, {
+      action: '元に戻す',
+      onAction: () => {
+        if (!restoreMyWord(removed)) return alert('元に戻せませんでした。');
+        window.dispatchEvent(new Event('mywords-changed'));
+      },
+    });
+  }
+
   function onLeave() {
     remember();
     el.dataset.resumeList = JSON.stringify([normalizedInitial, initialRange, initialPriority]);
@@ -212,6 +288,7 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
   let timer;
   function dispose() {
     el.removeEventListener('view-leave', onLeave);
+    window.removeEventListener('mywords-changed', refresh);
     clearTimeout(timer);
     observer.disconnect();
     observer.takeRecords();
@@ -257,7 +334,10 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
   // 行をタップ: 意味を表示・例文を開閉・単語を読み上げ
   list.onclick = e => {
     const r = e.target.closest('.vl-row'); if (!r) return;
-    const w = words.find(x => x.id === r.dataset.id); if (!w) return;
+    if (swiped) { swiped = false; return; }
+    if (e.target.closest('.vl-del')) return remove(r.dataset.id);
+    if (opened) return close();
+    const w = mine.find(x => x.id === r.dataset.id) ?? words.find(x => x.id === r.dataset.id); if (!w) return;
     const button = e.target.closest('.vl-state');
     if (button) {
       const nextKnown = button.getAttribute('aria-pressed') !== 'true';
@@ -268,7 +348,7 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
       button.setAttribute('aria-pressed', String(isKnown));
       button.textContent = isKnown ? '覚えた' : 'チェック';
       button.setAttribute('aria-label', `${w.word}の状態を切り替え（現在：${isKnown ? '覚えた' : 'チェック'}）`);
-      r.querySelector('.vl-status-hint').textContent = `${w.pos} · ${isKnown ? '覚えた' : 'チェック'}`;
+      r.querySelector('.vl-status-hint').textContent = `${isMine(w) ? '追加した単語' : w.pos} · ${isKnown ? '覚えた' : 'チェック'}`;
       updateCounts();
       return;
     }

@@ -55,6 +55,28 @@ export function setWordMark(id, key, marked) {
   return setKnownWord(id, !marked);
 }
 
+// 自分で追加した単語。学習記録とは別のキーに保存し、id は収録単語（v〜）と重ならない u〜 を使う。
+export const getMyWords = () => load('mywords', []).filter(w =>
+  isRecord(w) && typeof w.id === 'string' && typeof w.word === 'string' && typeof w.meaning === 'string');
+export function addMyWord({ word, meaning, example = '' }) {
+  const id = 'u' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  return save('mywords', [{ id, word, meaning, example }, ...getMyWords()]);
+}
+// 削除した単語と位置を返す（元に戻すときに使う）。
+export function removeMyWord(id) {
+  const list = getMyWords();
+  const index = list.findIndex(w => w.id === id);
+  if (index < 0) return null;
+  const [word] = list.splice(index, 1);
+  return save('mywords', list) ? { word, index } : null;
+}
+export function restoreMyWord({ word, index }) {
+  const list = getMyWords();
+  if (list.some(w => w.id === word.id)) return true;
+  list.splice(index, 0, word);
+  return save('mywords', list);
+}
+
 export const getInstallGuide = () => ({ dismissed: load('ui.installGuide', {}).dismissed === true });
 export const setInstallGuideDismissed = dismissed => save('ui.installGuide', { dismissed: dismissed === true });
 export const getLastChoices = () => load('ui.lastChoice', {});
