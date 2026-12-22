@@ -2332,3 +2332,45 @@ body.inquiz #toastHost{bottom:calc(var(--bar-clearance,90px) + env(safe-area-ins
 .script-fold[open]>summary::before{content:"▾"}
 .script-fold>summary::-webkit-details-marker{display:none}
 .script-fold>summary{list-style:none}
+
+/* ---------- ロード画面 ---------- */
+/* スクリプトが動かなくても閉じ込めないよう、6秒後には自動で消える。 */
+.splash{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:var(--paper);transition:opacity .2s ease;animation:splash-out 0s linear 6s forwards}
+.splash.leaving{opacity:0;pointer-events:none}
+.splash img{width:72px;height:72px}
+.splash-name{margin:0;font-size:24px;font-weight:800;color:var(--navy)}
+.splash-name span{color:var(--red)}
+.splash-dots{display:flex;gap:8px;margin:0}
+.splash-dots i{width:8px;height:8px;border-radius:50%;background:var(--navy);animation:dot .9s ease-in-out infinite}
+.splash-dots i:nth-child(2){animation-delay:.15s}
+.splash-dots i:nth-child(3){background:var(--red-cta);animation-delay:.3s}
+@keyframes splash-out{to{visibility:hidden}}
+@keyframes dot{0%,60%,100%{opacity:.3}30%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.splash{animation:splash-out 0s linear 6s forwards!important}}
+
+/* ---------- ヘッダーの文字・ホームの行 ---------- */
+.brand-letter{display:inline-block;white-space:pre;font-style:normal;animation:letter-in .16s ease-out backwards}
+@keyframes letter-in{from{opacity:0;transform:translateY(6px)}}
+.list-card.stagger>.word-row{animation:row-in .22s ease-out backwards}
+.list-card.stagger>.word-row:nth-child(2){animation-delay:50ms}
+.list-card.stagger>.word-row:nth-child(3){animation-delay:100ms}
+.list-card.stagger>.word-row:nth-child(4){animation-delay:150ms}
+.list-card.stagger>.word-row:nth-child(5){animation-delay:200ms}
+body.splashing .list-card.stagger>.word-row{animation-play-state:paused}
+@keyframes row-in{from{opacity:0;transform:translateY(8px)}}
+
+/* ---------- 読み込み中の骨組み ---------- */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skeleton{display:flex;flex-direction:column;gap:14px}
+.skeleton i{display:block;font-style:normal}
+.sk,.skeleton .sk{border-radius:8px;background:color-mix(in srgb,var(--ink) 9%,transparent)}
+.skeleton .sk-title{width:36%;height:20px}
+.skeleton .sk-ring{width:140px;height:140px;align-self:center;border-radius:50%;background:none;border:12px solid color-mix(in srgb,var(--ink) 9%,transparent)}
+.skeleton .sk-button{height:56px;border-radius:14px}
+.skeleton .sk-card{height:180px;border-radius:14px}
+.skeleton .sk-cols{display:flex;gap:8px}
+.skeleton .sk-stat{flex:1;height:58px}
+.skeleton .sk-row{display:flex;align-items:center;gap:12px;min-height:48px}
+.skeleton .sk-icon{width:40px;height:40px;flex:none}
+.skeleton .sk-line{width:44%;height:16px}
+.skeleton .sk-num{width:56px;height:14px;margin-left:auto}
