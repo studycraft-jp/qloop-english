@@ -1,4 +1,5 @@
 import { load, save, update } from './storage.js';
+import { toast, smooth } from './motion.js';
 import { answerReason, answerTime, questionTools, esc } from './quiz.js';
 import { photoCreditHtml } from './credit.js';
 import { playSegments, sequenceSegments, dialogueSegments, speechSupported, stopSpeech, unlockAudio } from './speech.js';
@@ -52,6 +53,11 @@ export async function renderMock(el) {
     if (!Array.isArray(entries) || !entries.length) throw new Error('一覧がありません');
   } catch { return failed(node); }
   if (!active(node)) return;
+  // 前回見たときより回が増えていたら知らせる（初回は記録するだけ）。
+  const seen = load('ui.mockSeen', []);
+  const added = seen.length ? entries.filter(e => !seen.includes(e.id)) : [];
+  if (added.length) toast(`お知らせ：模試 ${added.map(e => e.title.match(/^第\d+回/)?.[0] ?? e.title).join('・')}を追加しました`, { duration: 4000 });
+  if (added.length || !seen.length) save('ui.mockSeen', entries.map(e => e.id));
   const history = load(HISTORY, []).filter(h => h && Number.isFinite(h.date));
   const progress = load(PROGRESS, {});
   const shortLabel = (entry, index) => entry.short || entry.title.match(/^第\d+回/)?.[0] || `第${index + 1}回`;
@@ -76,8 +82,8 @@ export async function renderMock(el) {
   }
 
   el.innerHTML = `
-    <div class="mock-seg" role="tablist" aria-label="模試の回を選択">
-      ${entries.map((entry, index) => `<button type="button" class="segbtn mock-segbtn" role="tab" data-mock-idx="${index}" aria-selected="${index === selectedIndex}">${esc(shortLabel(entry, index))}${progress[entry.id] ? '<span class="mock-progress-dot" aria-label="途中保存あり">途中</span>' : ''}</button>`).join('')}
+    <div class="mock-seg mock-cards" role="tablist" aria-label="模試の回を選択">
+      ${entries.map((entry, index) => `<button type="button" class="segbtn mock-segbtn" role="tab" data-mock-idx="${index}" aria-selected="${index === selectedIndex}"><b>${esc(shortLabel(entry, index))}</b><small>${entry.questions}問・${entry.minutes}分</small>${progress[entry.id] ? '<span class="mock-progress-dot" aria-label="途中保存あり">途中</span>' : ''}</button>`).join('')}
     </div>
     <div id="mockPanel" role="tabpanel"></div>
     <h2 class="sec">受験履歴</h2>
@@ -87,9 +93,12 @@ export async function renderMock(el) {
       : '<p class="hint">上の模試の「受験前の確認へ」から始められます。終了後はここで結果を見返せます。</p>'}`;
 
   const tabs = [...el.querySelectorAll('.mock-segbtn')];
+  let ready = false;
   const panel = find('#mockPanel');
 
-  function selectMock(index, focusTab = false) {
+  const strip = find('.mock-cards');
+  const center = btn => btn.offsetLeft - (strip.clientWidth - btn.offsetWidth) / 2;
+  function selectMock(index, focusTab = false, scroll = true) {
     selectedIndex = Math.max(0, Math.min(entries.length - 1, index));
     const entry = entries[selectedIndex];
     save('ui.mock', entry.id);
@@ -99,7 +108,7 @@ export async function renderMock(el) {
       btn.tabIndex = current ? 0 : -1;
     });
     const activeTab = tabs[selectedIndex];
-    activeTab?.scrollIntoView({ inline: 'nearest', block: 'nearest' });
+    if (scroll && activeTab) strip.scrollTo({ left: center(activeTab), behavior: ready ? smooth() : 'auto' });
     if (focusTab) activeTab?.focus({ preventScroll: true });
     panel.innerHTML = cardHTML(entry, selectedIndex);
     panel.querySelector('[data-open]').onclick = () => open(entry, progress[entry.id]);
@@ -116,6 +125,22 @@ export async function renderMock(el) {
     };
   });
   selectMock(selectedIndex);
+  ready = true;
+  // スクロールが止まった位置のカードを選ぶ。
+  let timer, touching = false;
+  const settle = () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      if (touching || !active(strip)) return;
+      const at = strip.scrollLeft;
+      const distance = btn => Math.abs(center(btn) - at);
+      const best = tabs.reduce((a, btn, i) => (distance(btn) < distance(tabs[a]) ? i : a), 0);
+      if (best !== selectedIndex) selectMock(best, false, false);
+    }, 140);
+  };
+  strip.addEventListener('scroll', settle, { passive: true });
+  strip.addEventListener('touchstart', () => { touching = true; }, { passive: true });
+  for (const type of ['touchend', 'touchcancel']) strip.addEventListener(type, () => { touching = false; settle(); }, { passive: true });
 
   el.querySelectorAll('[data-history]').forEach(b => b.onclick = () => {
     const result = history[b.dataset.history];
