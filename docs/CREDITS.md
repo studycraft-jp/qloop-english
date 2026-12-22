@@ -38,6 +38,18 @@ ph098 は「Allentown Project 042」。原典の説明に英語版からの初�
   - `img/mock/m03_p1_01.jpg`: `File:Street Fruit Seller at work (Unsplash).jpg` / Igor Ovsyannykov igorovsyannykov / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Street_Fruit_Seller_at_work_(Unsplash).jpg)
   - `img/mock/m03_p1_02.jpg`: `File:Conference room behind glass (Unsplash).jpg` / Crew crew / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Conference_room_behind_glass_(Unsplash).jpg)
   - `img/mock/m03_p1_03.jpg`: `File:Reading room (Unsplash).jpg` / Samuel Zeller samuelzeller / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reading_room_(Unsplash).jpg)
+- **第4回ハーフ模試（[mock04.json](../data/mock04.json)）**
+  - `img/mock/m04_p1_01.jpg`: `File:Large meeting room (Unsplash).jpg` / Breather breather / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Large_meeting_room_(Unsplash).jpg)
+  - `img/mock/m04_p1_02.jpg`: `File:Brewing coffee in a jug (Unsplash).jpg` / Karl Fredrickson kfred / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brewing_coffee_in_a_jug_(Unsplash).jpg)
+  - `img/mock/m04_p1_03.jpg`: `File:Curved wooden bridge (Unsplash).jpg` / Brage Neslein Korsnes bragekorsnes / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Curved_wooden_bridge_(Unsplash).jpg)
+- **第5回ハーフ模試（[mock05.json](../data/mock05.json)）**
+  - `img/mock/m05_p1_01.jpg`: `File:Kitchen (Unsplash).jpg` / Naomi Hébert naomish / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kitchen_(Unsplash).jpg)
+  - `img/mock/m05_p1_02.jpg`: `File:Empty train aisle (Unsplash).jpg` / Andrew Scofield apotropaic / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Empty_train_aisle_(Unsplash).jpg)
+  - `img/mock/m05_p1_03.jpg`: `File:Woodworking workshop (Unsplash).jpg` / s w wengenroad / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Woodworking_workshop_(Unsplash).jpg)
+- **第6回ハーフ模試（[mock06.json](../data/mock06.json)）**
+  - `img/mock/m06_p1_01.jpg`: `File:Coffee and coffee cake (Unsplash).jpg` / Stephanie McCabe stephaniemccabe / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coffee_and_coffee_cake_(Unsplash).jpg)
+  - `img/mock/m06_p1_02.jpg`: `File:Passenger train crosses the river bridge (Unsplash).jpg` / Ezra Jeffrey emcomeau / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Passenger_train_crosses_the_river_bridge_(Unsplash).jpg)
+  - `img/mock/m06_p1_03.jpg`: `File:Bike parked on corner of street (Unsplash).jpg` / wu yi takeshi2 / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bike_parked_on_corner_of_street_(Unsplash).jpg)
 
 ## 英語音声
 
