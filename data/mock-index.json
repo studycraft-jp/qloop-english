@@ -46,5 +46,21 @@
       8,
       27
     ]
+  },
+  {
+    "id": "mock04",
+    "title": "第4回 ハーフ模試",
+    "file": "mock04.json",
+    "questions": 100,
+    "minutes": 60,
+    "partCounts": [
+      3,
+      14,
+      18,
+      15,
+      15,
+      8,
+      27
+    ]
   }
 ]

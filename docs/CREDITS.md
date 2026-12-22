@@ -38,6 +38,10 @@ ph098 は「Allentown Project 042」。原典の説明に英語版からの初�
   - `img/mock/m03_p1_01.jpg`: `File:Street Fruit Seller at work (Unsplash).jpg` / Igor Ovsyannykov igorovsyannykov / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Street_Fruit_Seller_at_work_(Unsplash).jpg)
   - `img/mock/m03_p1_02.jpg`: `File:Conference room behind glass (Unsplash).jpg` / Crew crew / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Conference_room_behind_glass_(Unsplash).jpg)
   - `img/mock/m03_p1_03.jpg`: `File:Reading room (Unsplash).jpg` / Samuel Zeller samuelzeller / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reading_room_(Unsplash).jpg)
+- **第4回ハーフ模試（[mock04.json](../data/mock04.json)）**
+  - `img/mock/m04_p1_01.jpg`: `File:Large meeting room (Unsplash).jpg` / Breather breather / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Large_meeting_room_(Unsplash).jpg)
+  - `img/mock/m04_p1_02.jpg`: `File:Brewing coffee in a jug (Unsplash).jpg` / Karl Fredrickson kfred / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brewing_coffee_in_a_jug_(Unsplash).jpg)
+  - `img/mock/m04_p1_03.jpg`: `File:Curved wooden bridge (Unsplash).jpg` / Brage Neslein Korsnes bragekorsnes / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Curved_wooden_bridge_(Unsplash).jpg)
 
 ## 英語音声
 
