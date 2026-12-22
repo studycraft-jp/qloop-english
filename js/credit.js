@@ -68,6 +68,12 @@ export function licenseLinkHtml(license) {
  */
 export function photoCreditHtml(c, opts = {}) {
   if (!c) return '';
+  // 解く画面向けの1行表示。タイトルと加工の説明はクレジットページに載せる。
+  if (opts.compact) {
+    const source = safeHttpsUrl(c.url);
+    return `<p class="credit credit-line">${c.artist ? `<span>${esc(c.artist)}</span>&nbsp;/&nbsp;` : ''}<b>${licenseLinkHtml(c.license)}${source
+      ? `・<a href="${esc(source)}" target="_blank" rel="noopener noreferrer">出典</a>` : ''}</b></p>`;
+  }
   const prefix = opts.prefix ?? '写真: ';
   const includeTitle = !opts.hideTitle && (opts.showTitle || needsPhotoTitle(c.license));
   const title = includeTitle ? cleanPhotoTitle(c.title) : '';

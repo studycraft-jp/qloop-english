@@ -488,7 +488,7 @@ export function runQuiz(el, opts) {
         <div class="prog"><span style="width:${i / items.length * 100}%"></span></div>
       </div>
       <div class="qcard">${question(q)}</div>
-      <ul class="choices">${q.choices.map((c, k) => `<li><button class="choice" data-k="${k}" aria-pressed="false">
+      <ul class="choices${hidden && kind === 'p1' ? ' choices-blind' : ''}">${q.choices.map((c, k) => `<li><button class="choice" data-k="${k}" aria-pressed="false">
         <span class="key">${LETTERS[k]}</span><span class="ctext">${hidden ? '—' : esc(c)}</span></button></li>`).join('')}</ul>
       <div id="qFb"></div>
       <div class="actionbar"><div class="in"><span class="hint" id="answerHint">選択肢を選んで「解答する」を押してください。</span><button class="btn primary wide" id="qConfirm" hidden>解答する</button><button class="btn primary wide" id="qNext" hidden></button></div></div>`;
@@ -496,7 +496,7 @@ export function runQuiz(el, opts) {
     timer.start(el);
     playback = once ? {} : null;
     const onSkip = once ? null : () => { timer.stop(); skipped++; i++; show(); };
-    bind?.(el, q, playback, { onSkip });
+    bind?.(el, q, playback, { onSkip, solving: true });
     bindQuizExit(el, results, timer, leave);
     const confirmBtn = el.querySelector('#qConfirm');
     const hint = el.querySelector('#answerHint');
