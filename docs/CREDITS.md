@@ -41,24 +41,22 @@ ph098 は「Allentown Project 042」。原典の説明に英語版からの初�
 
 ## 英語音声
 
-固定MP3はPiperで事前生成する。Part 1・2はlessac、Part 3・4は下記4話者、模試はlessacとryanを使用する設定。根拠は [Part 1](../scripts/generate_part1_mp3.py)、[Part 2](../scripts/generate_part2_mp3.py)、[Part 3・4](../scripts/generate_part34_mp3.py)、[模試](../scripts/generate_mock_mp3.py) の生成スクリプト。単語英語5,000件は `85ec333` の `generate_vocab_en_mp3.py` がlessacを指定し、`3a388d7` で追加完了。
+2026年12月22日に、商用利用可能な以下の音声へ全7,617本（1.3倍速・-16 LUFS正規化）を再生成した。生成手順・モデルファイルのSHA-256ハッシュ・生成設定の詳細は [AUDIO.md](AUDIO.md) を参照。
 
-旧 [rhasspy/piper のライセンス](https://github.com/rhasspy/piper/blob/master/LICENSE.md) はMIT。確認時のローカルPythonの `piper-tts 1.9.2` のパッケージ表記はGPL-3.0-or-later。収録時のエンジンの正確な版・モデルファイルのハッシュは未確認。スクリプトの取得先はモデル配布元の可変の `main`。
+| 役割 | モデル・話者 | 本数 | ライセンス・根拠 |
+|---|---|---:|---|
+| 英語・女性1（単語・Part 1・2・3・4・模試） | [Piper TTS](https://github.com/rhasspy/piper) `en_US-ljspeech-medium` | 7,227 | 学習データ（LJ Speech）はパブリックドメイン（[MODEL_CARD 写し](licenses/en_US-ljspeech-medium-MODEL_CARD.txt)）、配布リポジトリはMIT。クレジット表記不要。 |
+| 英語・女性2（Part 3・4） | Kokoro-82M（fp32）`af_heart` | 21 | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)）。 |
+| 英語・男性1（Part 3・4・模試） | Kokoro-82M（fp32）`am_puck` | 354 | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)）。 |
+| 英語・男性2（Part 3・4） | Kokoro-82M（fp32）`am_fenrir` | 15 | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)）。 |
 
-| 使用モデル | 配布元のモデルカードで確認できる学習データの条件 |
-|---|---|
-| [en_US-lessac-medium](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/lessac/medium/MODEL_CARD) | Lessac Blizzard 2013。[研究用データの個別契約](https://www.cstr.ed.ac.uk/projects/blizzard/2013/lessac_blizzard2013/license.html)を参照。 |
-| [en_US-amy-medium](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/amy/medium/MODEL_CARD) | [MycroftAI/mimic3-voices](https://github.com/MycroftAI/mimic3-voices) を参照。対応する個別ライセンスは未確認。 |
-| [en_US-ryan-medium](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ryan/medium/MODEL_CARD) | RyanSpeech、CC BY-NC-SA 4.0。 |
-| [en_US-joe-medium](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/joe/medium/MODEL_CARD) | 学習データ欄にCC0の記載。 |
-
-上表の根拠は各カードのDataset欄。生成に使用した各モデル重み自体の個別許諾、生成MP3の再配布に適用される条件は未確認。
+※ 旧音声（lessac / amy / ryan / joe）は2026年12月22日の再生成により差し替え済み。
 
 ## 日本語音声
 
-単語の日本語音声は **VOICEVOX:No.7**（ノーマル、speaker 29）。[生成スクリプト](../scripts/generate_vocab_ja_voicevox.py) と [利用規約ページのクレジット](../terms.html) で確認した。現行の表記は個人の非商用利用について公式が指定する文字列と一致する。商用利用はNo.7の条件を参照。[VOICEVOX音声モデル規約](https://github.com/VOICEVOX/voicevox_vvm/blob/main/TERMS.txt)・[No.7公式利用規約](https://voiceseven.com/)・[VOICEVOXソフトウェア利用規約](https://voicevox.hiroshiba.jp/term/)
+単語の日本語音声（5,000本）は **VOICEVOX Nemo**（女声6・ノーマル、`style_id=10006`、`VOICEVOX Nemo 0.26.0`）で1.3倍速・-16 LUFS正規化により再生成した。クレジット表記「VOICEVOX Nemo」により商用・非商用で利用可能（[VOICEVOX Nemo 利用規約](https://voicevox.hiroshiba.jp/nemo/term/)）。クレジットは [利用規約](../terms.html)・[クレジット一覧](../credits.html)・単語聞き流し画面（[vocabaudio.js](../js/vocabaudio.js)）に表示している。
 
-[Azure Speech用スクリプト](../scripts/generate_vocab_ja_mp3.py) は存在する。導入コミット `9fa40d5` 時点の `audio/ja` は0件。対象版の全5,000ファイルのGit blobを、VOICEVOX生成と記録されたコミットと照合した。内訳は `4ae59f3` の10件、`dc01e73` の1,990件、`7e84ae7` の2,000件、`604927b` の1,000件。Azure製として収録されたファイルは履歴上0件。
+※ 旧音声（VOICEVOX:No.7）は2026年12月22日の再生成により差し替え済み。
 
 ## フォント、ライブラリ、ロゴ
 

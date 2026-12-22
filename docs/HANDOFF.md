@@ -1,7 +1,6 @@
-# 引き継ぎメモ（2026-12-21 更新）
+# 引き継ぎメモ（2026-12-22 更新）
 
-- 完了（`feature/photo-credits-2026-12-21`、最新 `origin/main` ベース）: 写真クレジット表示の統一（`js/credit.js` 新設: 版ごとのCCライセンスURLリンク、2.0/3.0作品タイトル表示、CC BY/BY-SA縮小・同一条件共有表示の統一）を `js/part1.js`・`js/mock.js` に適用。
-- 完了: `terms.html` 第3条にCCライセンス素材の例外規定を追記し、利用者向けクレジットページ `credits.html`（`js/credits.js`）を新設。記録タブフッター（`js/stats.js`）・`terms.html`・`privacy.html`・`sitemap.xml` からリンク。
-- 完了: 公開リポジトリから未参照参考画像2点（`docs/ref/current-word-list.jpg`, `docs/ref/fish-app-install-guide.jpg`）を削除。`docs/CREDITS.md` の模試写真サイズ記載を実態（960×640）に修正。`sw.js` を `v89` → `v90` へ更新（`js/adfree.js` 等の最新変更を保持）。
-- 確認済み: ローカルHTTPサーバー配信での各HTML/JS/JSON応答、`sw.js` キャッシュ一覧整合、`js/adfree.js`・記録タブ合言葉カード等の維持、`data/*.json`・学習記録キー未変更を確認。
-- 次のステップ: Cloudflare Pages のプレビューURLで実表示確認後、`main` へマージして本番（`https://english.studycraftjp.com/`）へ反映。
+- 完了（`feature/voice-regenerate-2026-12-21`）: Q Loop English の全12,617本を商用利用可能な5声（Piper `en_US-ljspeech-medium` 7,227 / Kokoro fp32 `af_heart` 21・`am_puck` 354・`am_fenrir` 15 / VOICEVOX Nemo 女声6 5,000）へ1.3倍速・-16 LUFS正規化で全件再生成（失敗0件・計130.23 MB、旧149.03 MBから18.80 MB削減）。
+- 完了: 旧 `audio/` はリポジトリ外の `C:\Users\22aoi\toeic_audio_backup_2026-12-21` へ退避し、新音声へ差し替え。`data/part1-audio.json`・`data/part2-audio.json` の `voice` 記載を更新（問題データ・ID・学習記録キーは未変更）。
+- 完了: `docs/AUDIO.md`（モデル版・SHA-256・設定・実績）、`docs/CREDITS.md`、`docs/licenses/en_US-ljspeech-medium-MODEL_CARD.txt`、`docs/licenses/kokoro-APACHE-2.0.txt`、`credits.html`、`terms.html`、`js/vocabaudio.js`、`sw.js`（`v90` → `v91`、`/audio/` キャッシュ非経由）を更新。
+- 次のステップ: ユーザーの承認後にコミット・`main` マージ・プッシュし、本番（`https://english.studycraftjp.com/`）および iPhone Safari／ホーム画面アプリで代表音声の再生を確認。確認完了後に退避済み旧音声の削除可否を相談する。

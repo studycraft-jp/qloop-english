@@ -137,7 +137,7 @@ export function renderVocabListen(el, words, onBack, initialOrder) {
         <label class="word-range">英語と日本語の間<select id="laGap">${GAPS.map(g => `<option value="${g}" ${prefs.gap === g ? 'selected' : ''}>${g}秒</option>`).join('')}</select></label>
         <label class="chk"><input type="checkbox" role="switch" id="laExample" ${prefs.example ? 'checked' : ''}> 例文も読む（英語のみ）</label>
       </details>
-      <p class="hint">画面を見なくても、英語 → 間 → 日本語の順に続けて読み上げます。聞き流しは学習記録に含めません。端末によっては、画面を消したりほかのアプリに切り替えたりすると止まります。「日本語固定音声」タグの単語は収録済みの音声（VOICEVOX:No.7）で再生します。</p>`;
+      <p class="hint">画面を見なくても、英語 → 間 → 日本語の順に続けて読み上げます。聞き流しは学習記録に含めません。端末によっては、画面を消したりほかのアプリに切り替えたりすると止まります。「日本語固定音声」タグの単語は収録済みの音声（VOICEVOX Nemo）で再生します。</p>`;
 
     el.querySelector('#laExit').onclick = leave;
     el.querySelector('#laPlay').onclick = () => (playing ? pause() : play());
@@ -196,7 +196,7 @@ export function renderVocabListen(el, words, onBack, initialOrder) {
       el.querySelector('#laNow').textContent = '条件に合う単語がありません。設定を変更してください。';
       return;
     }
-    el.querySelector('#laMeta').innerHTML = `<span class="tag">${priorityLabel(w)}</span><span class="tag">${esc(w.pos)}</span>${vocabAudio[w.id]?.ja ? '<span class="tag" title="VOICEVOX:No.7 の収録音声で再生します">日本語固定音声</span>' : ''}`;
+    el.querySelector('#laMeta').innerHTML = `<span class="tag">${priorityLabel(w)}</span><span class="tag">${esc(w.pos)}</span>${vocabAudio[w.id]?.ja ? '<span class="tag" title="VOICEVOX Nemo の収録音声で再生します">日本語固定音声</span>' : ''}`;
     el.querySelector('#laWord').textContent = w.word;
     el.querySelector('#laMean').textContent = w.meaning;
     const ex = el.querySelector('#laEx');

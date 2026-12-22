@@ -1,6 +1,6 @@
 // アプリ本体(js/css/html)を変更して公開したら、VERSION を上げること。
 // data/*.json だけ変えた場合は上げなくてよい（開くたびに裏で更新される）。
-const VERSION = 'v90';
+const VERSION = 'v91';
 const APP_CACHE_PREFIX = 'toeic-';
 const SHELL_PREFIX = `${APP_CACHE_PREFIX}shell-`;
 const SHELL = `${SHELL_PREFIX}${VERSION}`;
@@ -118,6 +118,7 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  if (new URL(req.url).pathname.includes('/audio/')) return;
 
   // 模試は開いた時だけ取得。最新版を優先し、オフライン時は前回の内容を使う。
   if (new URL(req.url).pathname.includes('/data/mock')) {
