@@ -1,0 +1,298 @@
+{
+ "v254": {
+  "word": "beneficiary",
+  "meaning": "受取人、受益者",
+  "text": "受取にん、受益者"
+ },
+ "v258": {
+  "word": "underwriter",
+  "meaning": "保険引受人、証券引受人",
+  "text": "保険引受にん、証券引受にん"
+ },
+ "v399": {
+  "word": "courier",
+  "meaning": "宅配業者、配達人",
+  "text": "宅配業者、配達にん"
+ },
+ "v411": {
+  "word": "loading dock",
+  "meaning": "荷積み場、搬入口",
+  "text": "にづみば。搬入ぐち",
+  "pause": 0.52
+ },
+ "v502": {
+  "word": "shred",
+  "meaning": "細断する",
+  "text": "さいだんする"
+ },
+ "v510": {
+  "word": "recipient",
+  "meaning": "受取人、宛先",
+  "text": "受取にん、宛先"
+ },
+ "v552": {
+  "word": "spreadsheet",
+  "meaning": "表計算シート",
+  "text": "ヒョー計算シート"
+ },
+ "v582": {
+  "word": "gate",
+  "meaning": "搭乗口、ゲート",
+  "text": "搭乗ぐち、ゲート"
+ },
+ "v655": {
+  "word": "per diem",
+  "meaning": "日当",
+  "text": "にっとう"
+ },
+ "v746": {
+  "word": "tenant",
+  "meaning": "賃借人、入居者",
+  "text": "賃借にん、入居者"
+ },
+ "v829": {
+  "word": "girder",
+  "meaning": "桁、大梁",
+  "text": "桁、おおばり"
+ },
+ "v838": {
+  "word": "masonry",
+  "meaning": "石工事、組積造",
+  "text": "いしこうじ、そせきぞう"
+ },
+ "v1435": {
+  "word": "hindsight",
+  "meaning": "後知恵、後から見た判断",
+  "text": "あとぢえ、後から見た判断"
+ },
+ "v1445": {
+  "word": "stability",
+  "meaning": "安定性",
+  "text": "あんてえせえ"
+ },
+ "v1483": {
+  "word": "foresight",
+  "meaning": "先見の明",
+  "text": "先見のめい"
+ },
+ "v1541": {
+  "word": "auditor",
+  "meaning": "監査役、会計監査人",
+  "text": "監査役、会計監査ニン"
+ },
+ "v1549": {
+  "word": "counsel",
+  "meaning": "弁護人、法律顧問",
+  "text": "弁護にん、法律顧問"
+ },
+ "v1594": {
+  "word": "mediator",
+  "meaning": "仲裁人、調停者",
+  "text": "仲裁にん、調停者"
+ },
+ "v1605": {
+  "word": "heir",
+  "meaning": "相続人",
+  "text": "相続にん"
+ },
+ "v1608": {
+  "word": "appraiser",
+  "meaning": "鑑定人、査定人",
+  "text": "鑑定にん、査定にん"
+ },
+ "v1610": {
+  "word": "lessee",
+  "meaning": "賃借人",
+  "text": "賃借にん"
+ },
+ "v1630": {
+  "word": "arbitrator",
+  "meaning": "仲裁人",
+  "text": "仲裁にん"
+ },
+ "v1710": {
+  "word": "shelf",
+  "meaning": "棚板",
+  "text": "棚いた"
+ },
+ "v1795": {
+  "word": "be fenced in",
+  "meaning": "柵で囲まれている",
+  "text": "さくで囲まれている"
+ },
+ "v1861": {
+  "word": "shortfall",
+  "meaning": "不足額、未達",
+  "text": "不足額、みたつ"
+ },
+ "v1998": {
+  "word": "spicy",
+  "meaning": "辛い",
+  "text": "からい"
+ },
+ "v2006": {
+  "word": "upholstery",
+  "meaning": "布張り、椅子の張り地",
+  "text": "ぬのばり、いすのはりじ"
+ },
+ "v2034": {
+  "word": "pastry",
+  "meaning": "焼き菓子、ペストリー",
+  "text": "焼きがし、ペストリー"
+ },
+ "v2192": {
+  "word": "gross profit",
+  "meaning": "売上総利益、粗利益",
+  "text": "売上総利益、あら利益"
+ },
+ "v2398": {
+  "word": "annual",
+  "meaning": "年1回の、年間の",
+  "text": "ねん1回の、年間の"
+ },
+ "v2405": {
+  "word": "collector",
+  "meaning": "徴収人、回収業者",
+  "text": "徴収にん、回収業者"
+ },
+ "v2498": {
+  "word": "identity",
+  "meaning": "独自性、アイデンティティ",
+  "text": "独自せえ、アイデンティティ"
+ },
+ "v2551": {
+  "word": "chapter",
+  "meaning": "章、支部",
+  "text": "しょう、支部"
+ },
+ "v2776": {
+  "word": "biodegradable",
+  "meaning": "生分解性の",
+  "text": "せえ分解性の"
+ },
+ "v2819": {
+  "word": "wing",
+  "meaning": "(建物の)翼棟",
+  "text": "建物のよくとお"
+ },
+ "v2871": {
+  "word": "species",
+  "meaning": "種、生物種",
+  "text": "しゅ、生物しゅ"
+ },
+ "v2999": {
+  "word": "drain",
+  "meaning": "排水する、空にする",
+  "text": "排水する、からにする"
+ },
+ "v3017": {
+  "word": "conflict of interest",
+  "meaning": "利益相反",
+  "text": "利益そうはん"
+ },
+ "v3238": {
+  "word": "socket",
+  "meaning": "差し込み口、ソケット",
+  "text": "差し込みぐち、ソケット"
+ },
+ "v3373": {
+  "word": "birdbath",
+  "meaning": "鳥の水浴び場",
+  "text": "鳥の水あびば"
+ },
+ "v3466": {
+  "word": "under the terms of",
+  "meaning": "〜の条件の下で",
+  "text": "条件のもとで"
+ },
+ "v3547": {
+  "word": "non-compete",
+  "meaning": "競業避止の",
+  "text": "きょうぎょう避止の"
+ },
+ "v4134": {
+  "word": "vestibule",
+  "meaning": "玄関の間、入口ホール",
+  "text": "玄関のま、入口ホール"
+ },
+ "v4232": {
+  "word": "tweak",
+  "meaning": "微調整する",
+  "text": "ビ調整する"
+ },
+ "v4256": {
+  "word": "township",
+  "meaning": "町区、郡区",
+  "text": "町区、ぐんく"
+ },
+ "v4544": {
+  "word": "fine-tune",
+  "meaning": "微調整する",
+  "text": "ビ調整する"
+ },
+ "v4560": {
+  "word": "porter",
+  "meaning": "荷物運搬人",
+  "text": "荷物運搬にん"
+ },
+ "v4806": {
+  "word": "payee",
+  "meaning": "受取人",
+  "text": "受取にん"
+ },
+ "v4835": {
+  "word": "payer",
+  "meaning": "支払人",
+  "text": "支払にん"
+ },
+ "v4915": {
+  "word": "empty",
+  "meaning": "空の、空いている",
+  "text": "からの、空いている"
+ },
+ "v4971": {
+  "word": "time zone",
+  "meaning": "時間帯、時差",
+  "text": "時間たい、時差"
+ },
+ "v2616": {
+  "word": "either",
+  "meaning": "〜もまた（ない）、どちらか",
+  "text": "否定文で、なになにもまたない。どちらか"
+ },
+ "v3069": {
+  "word": "turn out",
+  "meaning": "結果的に〜になる、集まる",
+  "text": "結果的になになにになる、集まる"
+ },
+ "v3417": {
+  "word": "as if",
+  "meaning": "まるで〜のように",
+  "text": "まるでなになにのように"
+ },
+ "v4388": {
+  "word": "docent",
+  "meaning": "ガイド（美術館の）",
+  "text": "美術館のガイド"
+ },
+ "v4557": {
+  "word": "solely",
+  "meaning": "ただ〜だけ、単独で",
+  "text": "ただなになにだけ、単独で"
+ },
+ "v1788": {
+  "word": "be unattended",
+  "meaning": "無人である",
+  "text": "むじんである"
+ },
+ "v2577": {
+  "word": "volume",
+  "meaning": "巻、量",
+  "text": "かん、量"
+ },
+ "v4783": {
+  "word": "edition",
+  "meaning": "版、号",
+  "text": "版、ごう"
+ }
+}

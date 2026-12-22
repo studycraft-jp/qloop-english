@@ -18,6 +18,7 @@ Usage:
   python scripts/regenerate_all_audio.py --section part1 part2 part34 mock
   python scripts/regenerate_all_audio.py --section vocab_ja
   python scripts/regenerate_all_audio.py --section all
+  python scripts/regenerate_all_audio.py --section vocab_ja --id-file scripts/vocab_ja_fix_ids.txt --dry-run
 """
 
 from __future__ import annotations
@@ -44,6 +45,7 @@ SPEED = 1.3
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 DEFAULT_OUT_DIR = ROOT / "audio_new"
+JA_OVERRIDES = ROOT / "scripts" / "vocab_ja_overrides.json"
 
 DEFAULT_WORDS_MODELS = Path(r"C:\Users\22aoi\OneDrive\デスクトップ\Q loop Words\音声移行\models")
 DEFAULT_TEMP_KOKORO = Path(os.environ.get("TEMP", "")) / "kokoro-models"
@@ -72,20 +74,70 @@ def split_sentences(text: str) -> list[str]:
     return [line.strip() for line in SENT_SPLIT.sub(repl, s).split("\n") if line.strip()]
 
 
+# 助詞を残す「〜」始まりの表現（「〜できる」が「きる」にならないようにする）
+KEEP_PARTICLE = re.compile(
+    r"^[〜～](?:(?=できる|できない|では|でない|である|にもかかわらず|とは)|(?=よりも$))"
+)
+ANNOTATIONS = {"米", "英", "形", "集合的", "原料", "範囲"}
+PARTICLES = "について|に対して|にとって|によって|を|に|が|は|へ|と|で|から|まで|より|の"
+
+
+def _clean_bracket(m: re.Match[str]) -> str:
+    """括弧ごと消すのは注記だけ。語義の一部（費用を）などは中身を残す。"""
+    inner = m.group(1).strip()
+    plain = unicodedata.normalize("NFKC", inner)
+    if re.search(r"[A-Za-z]", plain):
+        if re.fullmatch(r"[A-Z]+", plain):  # 大文字略語（IPO など）は読む
+            return inner
+        gloss = [g for g in re.findall(r"「([^」]*)」", inner) if re.search(r"[ぁ-んァ-ヶ一-龠]", g)]
+        return "、" + "、".join(gloss) + "、" if gloss else ""
+    if inner in ANNOTATIONS or inner.startswith(("〜", "～", "…")):
+        return ""
+    return inner
+
+
 def clean_ja_meaning(text: str) -> str:
     """Strip leading tilde + particle (〜を/〜に/〜が etc.) while keeping standalone meanings."""
     out: list[str] = []
     for part in re.split(r"[、／/;；]", str(text or "")):
         p = part.strip()
-        p = re.sub(r"^（[〜～][^）]*）", "", p)
-        p = re.sub(r"^[〜～](について|に対して|にとって|によって)(?=.)", "", p)
-        p = re.sub(r"^[〜～](を|に|が|は|へ|と|で|から|まで|より|の)(?=.)", "", p)
+        p = re.sub(r"^[（(][〜～][^（）()]*[）)]", "", p)
+        p = re.sub(r"[（(]([^（）()]*)[）)]", _clean_bracket, p)
+        p = re.sub(rf"…+(?:{PARTICLES})", "", p).replace("…", "")
+        if not KEEP_PARTICLE.match(p):
+            p = re.sub(r"^[〜～](について|に対して|にとって|によって)(?=.)", "", p)
+            p = re.sub(r"^[〜～](を|に|が|は|へ|と|で|から|まで|より|の)(?=.)", "", p)
         p = p.replace("〜", "").replace("～", "")
         p = re.sub(r"[（）()]", "", p)
-        p = p.strip()
+        p = p.strip("、 　")
         if p:
             out.append(p)
     return "、".join(out)
+
+
+def load_ja_overrides() -> dict[str, dict]:
+    return json.loads(JA_OVERRIDES.read_text("utf-8"))
+
+
+def ja_reading_text(word: dict, overrides: dict[str, dict]) -> str:
+    """日本語音声の読み上げ用テキスト。ID別の上書きがあれば優先する。"""
+    o = overrides.get(word["id"])
+    if o is None:
+        return clean_ja_meaning(word.get("meaning", ""))
+    if o["meaning"] != word.get("meaning", ""):
+        raise ValueError(
+            f"{word['id']}: meaning が上書き表の作成時から変わっています。{JA_OVERRIDES.name} を見直してください"
+        )
+    return o["text"]
+
+
+def set_pause(query: dict, seconds: float) -> None:
+    """読点などの休止の長さ（話速をかける前の秒数）を差し替える。"""
+    pauses = [a["pause_mora"] for a in query["accent_phrases"] if a.get("pause_mora")]
+    if not pauses:
+        raise ValueError("pause を指定した読み上げテキストに休止がありません")
+    for mora in pauses:
+        mora["vowel_length"] = seconds
 
 
 def build_jobs(sections: set[str]) -> list[dict]:
@@ -106,15 +158,17 @@ def build_jobs(sections: set[str]) -> list[dict]:
                     "bitrate": "48k",
                 })
         if "vocab_ja" in sections:
+            overrides = load_ja_overrides()
             for w in vocab:
                 wid = w["id"]
-                ja_text = clean_ja_meaning(w.get("meaning", ""))
+                ja_text = ja_reading_text(w, overrides)
                 jobs.append({
                     "section": "vocab_ja",
                     "id": wid,
                     "rel_path": f"ja/{wid}.mp3",
                     "voice": "nemo_female6",
                     "text": ja_text,
+                    "pause": overrides.get(wid, {}).get("pause"),
                     "sr": 24000,
                     "bitrate": "48k",
                 })
@@ -313,6 +367,9 @@ def main(argv: list[str]) -> None:
     parser.add_argument("--nemo-url", default=DEFAULT_NEMO_URL)
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
+    ids_group = parser.add_mutually_exclusive_group()
+    ids_group.add_argument("--ids", help="対象の単語IDをカンマ区切りで指定（--section vocab_ja 専用）")
+    ids_group.add_argument("--id-file", type=Path, help="対象の単語IDを書いたファイル（--section vocab_ja 専用）")
     parser.add_argument("--report-name", default="generation_report.json")
     args = parser.parse_args(argv)
 
@@ -325,7 +382,21 @@ def main(argv: list[str]) -> None:
         else:
             sections.add(s)
 
+    wanted: list[str] | None = None
+    if args.ids is not None or args.id_file is not None:
+        if sections != {"vocab_ja"}:
+            parser.error("--ids / --id-file は --section vocab_ja と一緒に使ってください")
+        raw = args.ids if args.ids is not None else args.id_file.read_text("utf-8")
+        wanted = [x for x in re.split(r"[,\s]+", raw) if x]
+        if not wanted:
+            parser.error("対象IDが空です")
+
     jobs = build_jobs(sections)
+    if wanted is not None:
+        unknown = sorted(set(wanted) - {j["id"] for j in jobs})
+        if unknown:
+            parser.error(f"存在しないIDがあります: {unknown}")
+        jobs = [j for j in jobs if j["id"] in set(wanted)]
     voice_counts = Counter(j["voice"] for j in jobs)
     empty_texts = [j for j in jobs if not str(j["text"]).strip()]
     print(f"Planned jobs: {len(jobs)} | Voices: {dict(voice_counts)} | Empty texts: {len(empty_texts)}")
@@ -340,6 +411,10 @@ def main(argv: list[str]) -> None:
         print("ERROR: Empty texts found:", [j["id"] for j in empty_texts[:10]])
         sys.exit(1)
     if args.dry_run:
+        if wanted is not None:
+            n_over = sum(j["id"] in load_ja_overrides() for j in jobs)
+            print(f"対象: {len(jobs)}件（clean_ja_meaning {len(jobs) - n_over} / ID別上書き {n_over}）")
+            print(",".join(j["id"] for j in jobs))
         return
 
     needed_voices = set(voice_counts.keys())
@@ -395,6 +470,8 @@ def main(argv: list[str]) -> None:
                 req = urllib.request.Request(q_url, data=b"", method="POST")
                 with urllib.request.urlopen(req, timeout=60) as r:
                     query = json.loads(r.read().decode("utf-8"))
+                if job["pause"] is not None:
+                    set_pause(query, job["pause"])
                 query["speedScale"] = SPEED
                 query["outputSamplingRate"] = 24000
                 query["outputStereo"] = False
