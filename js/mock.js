@@ -98,17 +98,22 @@ export async function renderMock(el) {
 
   const strip = find('.mock-cards');
   const center = btn => btn.offsetLeft - (strip.clientWidth - btn.offsetWidth) / 2;
+  // ボタンやキーで選んだときの自動スクロール中は、途中のカードを選ばない。
+  let heading = false;
   function selectMock(index, focusTab = false, scroll = true) {
     selectedIndex = Math.max(0, Math.min(entries.length - 1, index));
     const entry = entries[selectedIndex];
-    save('ui.mock', entry.id);
+    if (scroll) save('ui.mock', entry.id);
     tabs.forEach((btn, i) => {
       const current = i === selectedIndex;
       btn.setAttribute('aria-selected', String(current));
       btn.tabIndex = current ? 0 : -1;
     });
     const activeTab = tabs[selectedIndex];
-    if (scroll && activeTab) strip.scrollTo({ left: center(activeTab), behavior: ready ? smooth() : 'auto' });
+    if (scroll && activeTab) {
+      heading = ready && Math.abs(center(activeTab) - strip.scrollLeft) > 1;
+      strip.scrollTo({ left: center(activeTab), behavior: ready ? smooth() : 'auto' });
+    }
     if (focusTab) activeTab?.focus({ preventScroll: true });
     panel.innerHTML = cardHTML(entry, selectedIndex);
     panel.querySelector('[data-open]').onclick = () => open(entry, progress[entry.id]);
@@ -126,21 +131,25 @@ export async function renderMock(el) {
   });
   selectMock(selectedIndex);
   ready = true;
-  // スクロールが止まった位置のカードを選ぶ。
-  let timer, touching = false;
-  const settle = () => {
-    clearTimeout(timer);
-    timer = setTimeout(() => {
-      if (touching || !active(strip)) return;
+  // 指の動きに合わせて、中央にいちばん近いカードをすぐ選ぶ（描画1回につき1回だけ調べる）。
+  let frame = 0, timer;
+  strip.addEventListener('scroll', () => {
+    frame ||= requestAnimationFrame(() => {
+      frame = 0;
+      if (heading || !active(strip)) return;
       const at = strip.scrollLeft;
       const distance = btn => Math.abs(center(btn) - at);
       const best = tabs.reduce((a, btn, i) => (distance(btn) < distance(tabs[a]) ? i : a), 0);
       if (best !== selectedIndex) selectMock(best, false, false);
-    }, 140);
-  };
-  strip.addEventListener('scroll', settle, { passive: true });
-  strip.addEventListener('touchstart', () => { touching = true; }, { passive: true });
-  for (const type of ['touchend', 'touchcancel']) strip.addEventListener(type, () => { touching = false; settle(); }, { passive: true });
+    });
+    // 保存はスクロールが落ち着いてから1回だけ。
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      heading = false;
+      if (active(strip)) save('ui.mock', entries[selectedIndex].id);
+    }, 150);
+  }, { passive: true });
+  strip.addEventListener('touchstart', () => { heading = false; }, { passive: true });
 
   el.querySelectorAll('[data-history]').forEach(b => b.onclick = () => {
     const result = history[b.dataset.history];

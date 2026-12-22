@@ -2231,7 +2231,7 @@ mark.fill.is-active-blank {
 .credit-item-title { font-weight: 700; color: var(--ink); overflow-wrap: anywhere; }
 .credit-item-meta { color: var(--ink-soft); overflow-wrap: anywhere; }
 
-/* ---------- モーション（ドロワー・バナー・トースト・＋ボタン・スワイプ） ---------- */
+/* ---------- モーション（ドロワー・バナー・トースト・スワイプ） ---------- */
 .menu-btn{width:40px;height:40px;border:0;background:var(--surface-2)}
 .menu-btn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 .app-brand > span{flex:1}
@@ -2270,21 +2270,10 @@ body.inquiz .app{padding-top:calc(env(safe-area-inset-top,0px) + 4px + var(--off
 
 #toastHost{position:fixed;left:0;right:0;bottom:calc(var(--tab-clearance,90px) + env(safe-area-inset-bottom,0px));z-index:20;display:flex;justify-content:center;padding:0 16px;pointer-events:none}
 body.inquiz #toastHost{bottom:calc(var(--bar-clearance,90px) + env(safe-area-inset-bottom,0px))}
-body:has(#view-vocab.active :is(#vList,.vl-list)) #toastHost{bottom:calc(var(--tab-clearance,90px) + 68px)}
 .toast{display:flex;align-items:center;gap:12px;max-width:100%;padding:10px 18px;border-radius:999px;background:#16283A;color:#fff;font-size:14px;border:1px solid #3A5573;pointer-events:auto;animation:rise-in .2s ease}
 .toast button{border:0;background:none;color:#9CC8FF;font-weight:800;min-height:32px;white-space:nowrap}
 .toast.leaving{animation:fade-out .22s ease forwards}
 
-.fab{display:none;position:fixed;right:max(16px,calc(50% - 304px));bottom:calc(var(--tab-clearance,90px) - 4px + env(safe-area-inset-bottom,0px));z-index:11;flex-direction:column;align-items:flex-end;gap:10px}
-body:has(#view-vocab.active :is(#vList,.vl-list)):not(.inquiz) .fab{display:flex}
-body:has(#view-vocab.active :is(#vList,.vl-list)):not(.inquiz) .app{padding-bottom:calc(var(--tab-clearance,112px) + 64px)}
-.fab-btn{width:56px;height:56px;border-radius:50%;border:0;background:var(--accent-cta);color:#fff;position:relative;box-shadow:0 4px 12px rgba(0,0,0,.25)}
-.fab-btn span::before,.fab-btn span::after{content:'';position:absolute;left:18px;top:26.5px;width:20px;height:3px;border-radius:2px;background:currentColor}
-.fab-btn span::after{transform:rotate(90deg)}
-.fab-btn span{position:absolute;inset:0;transition:transform .2s ease}
-.fab-btn[aria-expanded="true"] span{transform:rotate(45deg)}
-.fab-menu{display:grid;gap:8px;justify-items:end;animation:rise-in .18s ease}
-.fab-menu button{min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid var(--line);background:var(--surface);box-shadow:0 3px 10px rgba(0,0,0,.18)}
 
 .vl-own{position:relative;overflow:hidden;touch-action:pan-y}
 .vl-own .vl-slide{position:relative;z-index:1;background:var(--paper);transition:transform .2s ease}
@@ -2303,7 +2292,7 @@ body:has(#view-vocab.active :is(#vList,.vl-list)):not(.inquiz) .app{padding-bott
 .vcard[data-swipe="know"] .swipe-label.know,.vcard[data-swipe="unsure"] .swipe-label.unsure{opacity:1}
 
 .mock-cards{position:relative;scroll-snap-type:x mandatory;gap:10px;padding:4px calc(50% - 72px)}
-.mock-cards .mock-segbtn{flex:0 0 144px;flex-direction:column;gap:2px;min-height:96px;scroll-snap-align:center;border:2px solid var(--line);border-radius:16px;background:var(--surface);transition:transform .2s ease,border-color .2s ease,background-color .2s ease}
+.mock-cards .mock-segbtn{flex:0 0 144px;flex-direction:column;gap:2px;min-height:96px;scroll-snap-align:center;border:2px solid var(--line);border-radius:16px;background:var(--surface);transition:transform .1s ease-out}
 .mock-cards .mock-segbtn b{font-size:18px}
 .mock-cards .mock-segbtn small{font-size:12px;opacity:.8}
 .mock-cards .mock-segbtn[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:var(--navy-ink);transform:scale(1.04)}
