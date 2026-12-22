@@ -1,5 +1,6 @@
-// 画面の動き（ドロワー・通知バナー・トースト・＋ボタン）と、追加した単語の入力欄。
+// 画面の動き（ドロワー・通知バナー・トースト）と、追加した単語の入力欄。
 import { getSettings, setSettings, addMyWord } from './storage.js';
+import { speechSupported } from './speech.js';
 
 const $ = id => document.getElementById(id);
 const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -70,12 +71,10 @@ function clickWhenReady(selector) {
 
 const tab = view => document.querySelector(`.tab[data-view="${view}"]`).click();
 function go(target) {
-  if (target === 'vocab') return tab('vocab');
-  if (target === 'mock') return tab('mock');
-  if (target === 'stats') return tab('stats');
-  if (target === 'list') { tab('vocab'); return clickWhenReady('#view-vocab.active #vList'); }
-  tab('stats');
-  clickWhenReady('#view-stats.active #findQuestions');
+  if (target === 'mock' || target === 'stats') return tab(target);
+  if (target === 'listen' && !speechSupported) return toast('この端末では音声を使えません。');
+  tab('vocab');
+  clickWhenReady(`#view-vocab.active ${target === 'list' ? '#vList' : '#vListenSeq'}`);
 }
 
 /* ---------- 文字サイズ ---------- */
@@ -90,7 +89,8 @@ function initDrawer() {
   const menu = make('button', { type: 'button', class: 'iconbtn menu-btn', id: 'menuBtn', 'aria-label': 'メニューを開く', 'aria-haspopup': 'dialog' },
     '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>');
   document.querySelector('.app-brand').prepend(menu);
-  const items = [['vocab', '単語'], ['list', '単語一覧'], ['explain', '解説'], ['mock', '模試'], ['stats', '学習記録']];
+  const items = [['list', '単語一覧'], ['add', '単語の追加'], ['listen', '聞き流し'], ['mock', '模試'], ['stats', '学習記録']];
+  const addWord = initAddWord();
   const drawer = make('dialog', { class: 'drawer', 'aria-label': 'メニュー' }, `
     <div class="drawer-panel">
       <div class="drawer-head"><b>メニュー</b><button type="button" class="iconbtn" data-close aria-label="メニューを閉じる">×</button></div>
@@ -118,7 +118,12 @@ function initDrawer() {
   menu.onclick = () => { show(); openDialog(drawer); };
   q('[data-close]').onclick = () => closeDialog(drawer);
   drawer.querySelectorAll('[data-go]').forEach(button => {
-    button.onclick = async () => { await closeDialog(drawer); go(button.dataset.go); };
+    button.onclick = async () => {
+      await closeDialog(drawer);
+      if (button.dataset.go !== 'add') return go(button.dataset.go);
+      addWord.querySelector('form').reset();
+      openDialog(addWord);
+    };
   });
   const put = patch => { if (!setSettings(patch)) toast('設定を保存できませんでした。'); };
   q('#dwScale').oninput = e => { put({ textScale: Number(e.target.value) }); applyTextScale(); show(); };
@@ -186,44 +191,6 @@ function initBanners() {
   observer.observe(update);
 }
 
-/* ---------- ＋ボタン ---------- */
-function initFab() {
-  const fab = make('div', { class: 'fab' }, `
-    <div class="fab-menu" id="fabMenu" hidden>
-      <button type="button" data-act="add">単語を追加</button>
-      <button type="button" data-act="listen">聞き流し</button>
-      <button type="button" data-act="list">単語一覧</button>
-    </div>
-    <button type="button" class="fab-btn" aria-expanded="false" aria-controls="fabMenu" aria-label="単語のメニューを開く"><span aria-hidden="true"></span></button>`);
-  document.body.append(fab);
-  const button = fab.querySelector('.fab-btn');
-  const menu = fab.querySelector('.fab-menu');
-  const toggle = open => {
-    button.setAttribute('aria-expanded', String(open));
-    button.setAttribute('aria-label', open ? '単語のメニューを閉じる' : '単語のメニューを開く');
-    menu.hidden = !open;
-  };
-  button.onclick = () => toggle(menu.hidden);
-  document.addEventListener('click', e => { if (!menu.hidden && !fab.contains(e.target)) toggle(false); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) toggle(false); });
-  window.addEventListener('hashchange', () => toggle(false));
-  document.querySelector('.tabbar').addEventListener('click', () => toggle(false));
-  const dialog = initAddWord();
-  menu.addEventListener('click', e => {
-    const act = e.target.dataset.act;
-    if (!act) return;
-    toggle(false);
-    if (act === 'add') { dialog.querySelector('form').reset(); openDialog(dialog); }
-    else if (act === 'list') { if (!document.querySelector('#view-vocab .vl-list')) go('list'); }
-    else if (!$('view-vocab').querySelector('#vListenSeq')) {
-      // 単語一覧からは、いったん単語の最初の画面に戻ってから聞き流しを開く。
-      if ($('view-vocab').querySelector('#vStart')) return toast('この端末では音声を使えません。');
-      tab('vocab');
-      clickWhenReady('#view-vocab.active #vListenSeq');
-    } else $('view-vocab').querySelector('#vListenSeq').click();
-  });
-}
-
 function initAddWord() {
   const dialog = make('dialog', { class: 'sheet', 'aria-label': '単語を追加' }, `
     <form class="sheet-panel" novalidate>
@@ -261,5 +228,4 @@ export function initMotion() {
   document.body.append(make('div', { id: 'toastHost', 'aria-live': 'polite' }));
   initDrawer();
   initBanners();
-  initFab();
 }
