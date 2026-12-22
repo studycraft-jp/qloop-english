@@ -40,19 +40,24 @@ function renderItem(item) {
 
 async function init() {
   try {
-    const [part1, mock01, mock02, mock03] = await Promise.all([
+    const [part1, mockIndex] = await Promise.all([
       fetchJson('data/part1.json'),
-      fetchJson('data/mock01.json'),
-      fetchJson('data/mock02.json'),
-      fetchJson('data/mock03.json'),
+      fetchJson('data/mock-index.json'),
     ]);
+    const mockEntries = Array.isArray(mockIndex) ? mockIndex : [];
+    const mocks = await Promise.all(mockEntries.map(async (entry, idx) => {
+      const m = String(entry?.id ?? '').match(/(\d+)$/);
+      const num = m ? Number(m[1]) : idx + 1;
+      const file = entry?.file ?? `${entry?.id ?? `mock${String(num).padStart(2, '0')}`}.json`;
+      return { num, mock: await fetchJson(`data/${file}`) };
+    }));
 
     const mockRefByImage = new Map();
     const mockDedicated = [];
-    for (const [num, mock] of [[1, mock01], [2, mock02], [3, mock03]]) {
+    for (const { num, mock } of mocks) {
       for (const g of mock.groups ?? []) {
         if (!g.image) continue;
-        const qid = g.questions?.[0]?.id ?? `m0${num}`;
+        const qid = g.questions?.[0]?.id ?? `m${String(num).padStart(2, '0')}`;
         const label = `第${num}回模試 ${qid}`;
         if (g.image.startsWith('img/p1/')) {
           const prev = mockRefByImage.get(g.image) ?? [];
@@ -63,7 +68,7 @@ async function init() {
             id: qid,
             scope: `第${num}回模試（専用）`,
             group: 'mock',
-            note: '高さ約640px・幅960pxに縮小',
+            note: num <= 3 ? '高さ約640px・幅960pxに縮小' : '幅640pxに縮小',
             credit: g.credit,
           });
         }
