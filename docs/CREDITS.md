@@ -58,6 +58,10 @@ ph098 は「Allentown Project 042」。原典の説明に英語版からの初�
   - `img/mock/m08_p1_01.jpg`: `File:Merida canoe (Unsplash).jpg` / Kenny Abella abellakenny2010 / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Merida_canoe_(Unsplash).jpg)
   - `img/mock/m08_p1_02.jpg`: `File:Loaves of Bread (Unsplash).jpg` / Clark Young clark1 / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Loaves_of_Bread_(Unsplash).jpg)
   - `img/mock/m08_p1_03.jpg`: `File:Red bicycle (Unsplash).jpg` / Dakota Corbin thedakotacorbin / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Red_bicycle_(Unsplash).jpg)
+- **第9回ハーフ模試（[mock09.json](../data/mock09.json)）**
+  - `img/mock/m09_p1_01.jpg`: `File:Piano time (Unsplash).jpg` / Tadas Mikuckis tadasmikuckis / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Piano_time_(Unsplash).jpg)
+  - `img/mock/m09_p1_02.jpg`: `File:A tent in the snow at Stevens Pass (Unsplash).jpg` / frigid frigid / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_tent_in_the_snow_at_Stevens_Pass_(Unsplash).jpg)
+  - `img/mock/m09_p1_03.jpg`: `File:Antique sewing machine (Unsplash).jpg` / Annie Spratt anniespratt / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Antique_sewing_machine_(Unsplash).jpg)
 
 ## 英語音声
 
