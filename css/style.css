@@ -2154,10 +2154,15 @@ mark.fill.is-active-blank {
 main > .view > :not(.actionbar):not(.qbar):not(.vl-top){zoom:var(--text-zoom,1)}
 
 dialog.drawer,dialog.sheet{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;color:var(--ink);overflow:hidden}
-dialog.drawer::backdrop,dialog.sheet::backdrop{background:rgba(8,16,28,.45);animation:fade-in .2s ease}
-.drawer.closing::backdrop,.sheet.closing::backdrop{animation:fade-out .2s ease forwards}
-.drawer-panel{width:min(320px,84%);height:100%;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;background:var(--surface);border-right:1px solid var(--line);padding:calc(12px + env(safe-area-inset-top,0px)) 16px calc(20px + env(safe-area-inset-bottom,0px));animation:drawer-in .22s ease;transition:transform .18s ease}
-.drawer.closing .drawer-panel{animation:drawer-out .2s ease forwards}
+dialog.drawer::backdrop{background:none}
+dialog.sheet::backdrop{background:rgba(8,16,28,.45);animation:fade-in .2s ease}
+.sheet.closing::backdrop{animation:fade-out .2s ease forwards}
+.drawer-panel{position:relative;width:min(320px,84%);height:100%;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;background:var(--surface);border-right:1px solid var(--line);padding:calc(12px + env(safe-area-inset-top,0px)) 16px calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-100%);will-change:transform}
+.drawer-shade{position:absolute;inset:0;background:rgba(8,16,28,.45);opacity:0;will-change:opacity;pointer-events:none}
+.drawer-panel,.drawer-shade{transition:transform var(--drawer-ms,.32s) cubic-bezier(.4,.1,.3,1),opacity var(--drawer-ms,.32s) cubic-bezier(.4,.1,.3,1)}
+.drawer.is-open .drawer-panel{transform:translateX(0);transition:transform .22s ease}
+.drawer.is-open .drawer-shade{opacity:1;transition:opacity .22s ease}
+.drawer.dragging .drawer-panel,.drawer.dragging .drawer-shade{transition:none}
 .drawer-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
 .drawer-item{width:100%;display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:6px 4px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left}
 .drawer-item i{font-style:normal;color:var(--ink-soft)}
@@ -2209,8 +2214,6 @@ body.inquiz #toastHost{bottom:calc(var(--bar-clearance,90px) + env(safe-area-ins
 
 @keyframes fade-in{from{opacity:0}}
 @keyframes fade-out{to{opacity:0}}
-@keyframes drawer-in{from{transform:translateX(-100%)}}
-@keyframes drawer-out{to{transform:translateX(-100%)}}
 @keyframes drop-in{from{transform:translateY(-100%)}}
 @keyframes rise-in{from{transform:translateY(16px);opacity:0}}
 @keyframes pop-in{from{transform:scale(.94);opacity:0}}
