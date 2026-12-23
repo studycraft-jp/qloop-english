@@ -44,8 +44,6 @@ export function renderPart7(el, data) {
       count: all.reduce((sum, s) => sum + (f === 'すべて' || s.format === f ? s.questions.length : 0), 0),
     }));
     el.innerHTML = `
-      <div class="summary"></div>
-      <p class="hint" style="margin-top:12px">文書を読んで設問に答えます。「選択肢を開く」を押すと、A〜Dの文が出ます。</p>
       <button class="cta primary" id="p7Start"><b><span data-size></span>問を始める</b><span data-condition></span><i>→</i></button>`;
     addSetPractice(el, pool(), p7Options, home, qTotal, {
       options: typeOptions,
