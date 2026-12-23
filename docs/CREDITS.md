@@ -28,7 +28,7 @@ ph098 は「Allentown Project 042」。原典の説明に英語版からの初�
 
 ### 模試専用 Part 1 写真（`img/mock/`）
 
-通常演習（`img/p1/`）とは重複しない Wikimedia Commons の CC0 写真を縮小（高さ約640px・幅960px）して採用し、各模試 JSON の `credit` に記録している。
+通常演習（`img/p1/`）とは重複しない Wikimedia Commons の CC0 写真を縮小（第2・3回は高さ約640px・幅960px、第4回以降は幅640px）して採用し、各模試 JSON の `credit` に記録している。
 
 - **第2回ハーフ模試（[mock02.json](../data/mock02.json)）**
   - `img/mock/m02_p1_01.jpg`: `File:Desks in an open office space (Unsplash).jpg` / Crew crew / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Desks_in_an_open_office_space_(Unsplash).jpg)
@@ -50,16 +50,32 @@ ph098 は「Allentown Project 042」。原典の説明に英語版からの初�
   - `img/mock/m06_p1_01.jpg`: `File:Coffee and coffee cake (Unsplash).jpg` / Stephanie McCabe stephaniemccabe / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coffee_and_coffee_cake_(Unsplash).jpg)
   - `img/mock/m06_p1_02.jpg`: `File:Passenger train crosses the river bridge (Unsplash).jpg` / Ezra Jeffrey emcomeau / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Passenger_train_crosses_the_river_bridge_(Unsplash).jpg)
   - `img/mock/m06_p1_03.jpg`: `File:Bike parked on corner of street (Unsplash).jpg` / wu yi takeshi2 / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bike_parked_on_corner_of_street_(Unsplash).jpg)
+- **第7回ハーフ模試（[mock07.json](../data/mock07.json)）**
+  - `img/mock/m07_p1_01.jpg`: `File:Head shaved by barber (Unsplash).jpg` / Phùng Hải pminhai / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Head_shaved_by_barber_(Unsplash).jpg)
+  - `img/mock/m07_p1_02.jpg`: `File:Row of wooden boats (Unsplash).jpg` / David Cohen dcp / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Row_of_wooden_boats_(Unsplash).jpg)
+  - `img/mock/m07_p1_03.jpg`: `File:White bench yellow tulips (Unsplash).jpg` / Dimitri Tyan dimitri_tyan / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:White_bench_yellow_tulips_(Unsplash).jpg)
+- **第8回ハーフ模試（[mock08.json](../data/mock08.json)）**
+  - `img/mock/m08_p1_01.jpg`: `File:Merida canoe (Unsplash).jpg` / Kenny Abella abellakenny2010 / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Merida_canoe_(Unsplash).jpg)
+  - `img/mock/m08_p1_02.jpg`: `File:Loaves of Bread (Unsplash).jpg` / Clark Young clark1 / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Loaves_of_Bread_(Unsplash).jpg)
+  - `img/mock/m08_p1_03.jpg`: `File:Red bicycle (Unsplash).jpg` / Dakota Corbin thedakotacorbin / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Red_bicycle_(Unsplash).jpg)
+- **第9回ハーフ模試（[mock09.json](../data/mock09.json)）**
+  - `img/mock/m09_p1_01.jpg`: `File:Piano time (Unsplash).jpg` / Tadas Mikuckis tadasmikuckis / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Piano_time_(Unsplash).jpg)
+  - `img/mock/m09_p1_02.jpg`: `File:A tent in the snow at Stevens Pass (Unsplash).jpg` / frigid frigid / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_tent_in_the_snow_at_Stevens_Pass_(Unsplash).jpg)
+  - `img/mock/m09_p1_03.jpg`: `File:Antique sewing machine (Unsplash).jpg` / Annie Spratt anniespratt / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Antique_sewing_machine_(Unsplash).jpg)
+- **第10回ハーフ模試（[mock10.json](../data/mock10.json)）**
+  - `img/mock/m10_p1_01.jpg`: `File:Cooking Onions (Unsplash).jpg` / Fancy Crave fancycraveofficial / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cooking_Onions_(Unsplash).jpg)
+  - `img/mock/m10_p1_02.jpg`: `File:Tourist beach chairs at Rantum beach (Unsplash).jpg` / Michael Kleinjohann freshmademedia / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tourist_beach_chairs_at_Rantum_beach_(Unsplash).jpg)
+  - `img/mock/m10_p1_03.jpg`: `File:Spiral staircase (Unsplash).jpg` / chuttersnap chuttersnap / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spiral_staircase_(Unsplash).jpg)
 
 ## 英語音声
 
-2026年12月22日に、商用利用可能な以下の音声へ全7,617本（1.3倍速・-16 LUFS正規化）を再生成した。生成手順・モデルファイルのSHA-256ハッシュ・生成設定の詳細は [AUDIO.md](AUDIO.md) を参照。
+2026年12月22日に、商用利用可能な以下の音声へ全7,617本（1.3倍速・-16 LUFS正規化）を再生成した。その後に追加した第4〜10回模試の679本も同じ声・同じ設定で生成し、現在は8,296本。生成手順・モデルファイルのSHA-256ハッシュ・生成設定の詳細は [AUDIO.md](AUDIO.md) を参照。
 
 | 役割 | モデル・話者 | 本数 | ライセンス・根拠 |
 |---|---|---:|---|
-| 英語・女性1（単語・Part 1・2・3・4・模試） | [Piper TTS](https://github.com/rhasspy/piper) `en_US-ljspeech-medium` | 7,227 | 学習データ（LJ Speech）はパブリックドメイン（[MODEL_CARD 写し](licenses/en_US-ljspeech-medium-MODEL_CARD.txt)）、配布リポジトリはMIT。クレジット表記不要。 |
+| 英語・女性1（単語・Part 1・2・3・4・模試） | [Piper TTS](https://github.com/rhasspy/piper) `en_US-ljspeech-medium` | 7,822 | 学習データ（LJ Speech）はパブリックドメイン（[MODEL_CARD 写し](licenses/en_US-ljspeech-medium-MODEL_CARD.txt)）、配布リポジトリはMIT。クレジット表記不要。 |
 | 英語・女性2（Part 3・4） | Kokoro-82M（fp32）`af_heart` | 21 | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)）。 |
-| 英語・男性1（Part 3・4・模試） | Kokoro-82M（fp32）`am_puck` | 354 | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)）。 |
+| 英語・男性1（Part 3・4・模試） | Kokoro-82M（fp32）`am_puck` | 438 | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)）。 |
 | 英語・男性2（Part 3・4） | Kokoro-82M（fp32）`am_fenrir` | 15 | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)）。 |
 
 ※ 旧音声（lessac / amy / ryan / joe）は2026年12月22日の再生成により差し替え済み。

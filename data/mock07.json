@@ -1,0 +1,2688 @@
+{
+  "id": "mock07",
+  "version": 1,
+  "minutes": 60,
+  "groups": [
+    {
+      "part": 1,
+      "image": "img/mock/m07_p1_01.jpg",
+      "credit": {
+        "title": "File:Head shaved by barber (Unsplash).jpg",
+        "artist": "Phùng Hải pminhai",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Head_shaved_by_barber_(Unsplash).jpg"
+      },
+      "questions": [
+        {
+          "id": "m07-001",
+          "explanation": "後頭部の髪にバリカンを当てて、男性の髪が整えられています。",
+          "choices": [
+            {
+              "en": "A man is washing his hands at a sink.",
+              "ja": "男性が流しで手を洗っている。"
+            },
+            {
+              "en": "A barber is sweeping the floor of a shop.",
+              "ja": "理容師が店の床を掃いている。"
+            },
+            {
+              "en": "A customer is looking at himself in a mirror.",
+              "ja": "客が鏡で自分の姿を見ている。"
+            },
+            {
+              "en": "A man's hair is being trimmed with clippers.",
+              "ja": "男性の髪がバリカンで整えられている。"
+            }
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "image": "img/mock/m07_p1_02.jpg",
+      "credit": {
+        "title": "File:Row of wooden boats (Unsplash).jpg",
+        "artist": "David Cohen dcp",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Row_of_wooden_boats_(Unsplash).jpg"
+      },
+      "questions": [
+        {
+          "id": "m07-002",
+          "explanation": "同じ形の手こぎボートが横に並び、中にオールが置かれています。",
+          "choices": [
+            {
+              "en": "Some people are climbing into a rowboat.",
+              "ja": "何人かが手こぎボートに乗り込んでいる。"
+            },
+            {
+              "en": "A sail is being raised above the deck of a ship.",
+              "ja": "船の甲板の上で帆が揚げられている。"
+            },
+            {
+              "en": "Rowboats are lined up next to one another.",
+              "ja": "手こぎボートが隣り合って並んでいる。"
+            },
+            {
+              "en": "Wooden planks are being loaded onto a truck.",
+              "ja": "木の板がトラックに積み込まれている。"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "image": "img/mock/m07_p1_03.jpg",
+      "credit": {
+        "title": "File:White bench yellow tulips (Unsplash).jpg",
+        "artist": "Dimitri Tyan dimitri_tyan",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:White_bench_yellow_tulips_(Unsplash).jpg"
+      },
+      "questions": [
+        {
+          "id": "m07-003",
+          "explanation": "黄色いチューリップの前に白いベンチがあり、誰も座っていません。",
+          "choices": [
+            {
+              "en": "A gardener is watering a row of tulips.",
+              "ja": "庭師がチューリップの列に水をやっている。"
+            },
+            {
+              "en": "Some flowers have been arranged in a vase.",
+              "ja": "花が花瓶に生けられている。"
+            },
+            {
+              "en": "A couple is resting on a bench beside a building.",
+              "ja": "男女が建物のそばのベンチで休んでいる。"
+            },
+            {
+              "en": "A bench has been placed in front of some flowers.",
+              "ja": "ベンチが花の前に置かれている。"
+            }
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "source": "Who left this toolbox by the loading ramp?",
+      "translation": "この工具箱を搬入スロープのそばに置いていったのは誰ですか。",
+      "questions": [
+        {
+          "id": "m07-004",
+          "explanation": "置いた人を尋ねる Who 疑問文に、電気工事の人たちだろうと推測で答えています。",
+          "choices": [
+            {
+              "en": "It weighs about nine kilos.",
+              "ja": "重さは9キロほどです。"
+            },
+            {
+              "en": "Probably one of the electricians.",
+              "ja": "たぶん電気工事の人のどなたかです。"
+            },
+            {
+              "en": "No, the ramp is fairly steep.",
+              "ja": "いいえ、スロープはかなり急です。"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "source": "When are you expecting the revised floor plan?",
+      "translation": "修正した間取り図はいつ届く見込みですか。",
+      "questions": [
+        {
+          "id": "m07-005",
+          "explanation": "時期を尋ねる When 疑問文に、設計者が週末までと約束したと答えています。",
+          "choices": [
+            {
+              "en": "On the wall beside the staircase.",
+              "ja": "階段横の壁です。"
+            },
+            {
+              "en": "There are four floors in total.",
+              "ja": "全部で4階あります。"
+            },
+            {
+              "en": "The architect promised it by the weekend.",
+              "ja": "設計士が週末までにと約束してくれました。"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "source": "Where should I put the signed waivers?",
+      "translation": "署名済みの同意書はどこに置けばよいですか。",
+      "questions": [
+        {
+          "id": "m07-006",
+          "explanation": "置き場所を尋ねる Where 疑問文に、私が預かると申し出る応答が自然です。",
+          "choices": [
+            {
+              "en": "I can take them from you.",
+              "ja": "私がお預かりします。"
+            },
+            {
+              "en": "By signing on the second line.",
+              "ja": "2行目に署名することによってです。"
+            },
+            {
+              "en": "Yes, you should wave to them.",
+              "ja": "はい、彼らに手を振るべきです。"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "source": "Why has the lobby fountain been turned off?",
+      "translation": "ロビーの噴水はなぜ止められているのですか。",
+      "questions": [
+        {
+          "id": "m07-007",
+          "explanation": "理由を尋ねる Why 疑問文に、ポンプから水漏れしていたと答えています。",
+          "choices": [
+            {
+              "en": "Turn left after the lobby.",
+              "ja": "ロビーを過ぎたら左です。"
+            },
+            {
+              "en": "About ten meters tall.",
+              "ja": "高さは10メートルほどです。"
+            },
+            {
+              "en": "Its pump was leaking.",
+              "ja": "ポンプから水が漏れていたんです。"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "source": "How did the taste panel react to the new ginger syrup?",
+      "translation": "試食会の参加者は新しいジンジャーシロップにどんな反応でしたか。",
+      "questions": [
+        {
+          "id": "m07-008",
+          "explanation": "反応を尋ねる How 疑問文に、少し辛すぎると感じた人が多かったと答えています。",
+          "choices": [
+            {
+              "en": "In a glass bottle, I think.",
+              "ja": "ガラス瓶に入れて、だと思います。"
+            },
+            {
+              "en": "Most of them found it a little too spicy.",
+              "ja": "ほとんどの人が少し辛すぎると感じたようです。"
+            },
+            {
+              "en": "The panel meets in Room Six.",
+              "ja": "委員会は6号室で開かれます。"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "source": "Do you want the brochures folded or flat?",
+      "translation": "パンフレットは折った状態と平らな状態のどちらがよいですか。",
+      "questions": [
+        {
+          "id": "m07-009",
+          "explanation": "二択の質問に、封筒に入る必要があると条件を示し、折ってほしいことを伝えています。",
+          "choices": [
+            {
+              "en": "They need to fit into envelopes.",
+              "ja": "封筒に入る必要があるんです。"
+            },
+            {
+              "en": "A flat on Cooper Street.",
+              "ja": "クーパー通りのアパートです。"
+            },
+            {
+              "en": "Yes, I read the brochure.",
+              "ja": "はい、パンフレットを読みました。"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "source": "Isn't Ms. Farrow joining us for the site visit?",
+      "translation": "ファローさんは現地視察に同行しないのですか。",
+      "questions": [
+        {
+          "id": "m07-010",
+          "explanation": "同行するかを確認する否定疑問文に、現地で直接合流すると答えています。",
+          "choices": [
+            {
+              "en": "The view is wonderful from here.",
+              "ja": "ここからの眺めは最高です。"
+            },
+            {
+              "en": "I joined the company in May.",
+              "ja": "私は5月に入社しました。"
+            },
+            {
+              "en": "She's meeting us at the gate.",
+              "ja": "現地の門で合流します。"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "source": "Could you water the office plants while I'm away?",
+      "translation": "私の不在中、オフィスの植物に水をやってもらえますか。",
+      "questions": [
+        {
+          "id": "m07-011",
+          "explanation": "依頼に対し、どのくらいの頻度で必要かと聞き返す応答が自然です。",
+          "choices": [
+            {
+              "en": "How often do they need it?",
+              "ja": "どのくらいの頻度で必要ですか。"
+            },
+            {
+              "en": "The plant opened a second production line.",
+              "ja": "工場は2本目の生産ラインを稼働させました。"
+            },
+            {
+              "en": "Just a glass of water, thanks.",
+              "ja": "お水を1杯だけお願いします。"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "source": "The parking meter won't accept my card.",
+      "translation": "駐車メーターが私のカードを受け付けません。",
+      "questions": [
+        {
+          "id": "m07-012",
+          "explanation": "困っているという発言に、駐車アプリを使うという解決策を示しています。",
+          "choices": [
+            {
+              "en": "I'll send her a birthday card.",
+              "ja": "彼女に誕生日カードを送ります。"
+            },
+            {
+              "en": "Try paying through the parking app instead.",
+              "ja": "代わりに駐車アプリで払ってみてください。"
+            },
+            {
+              "en": "About two hundred meters from here.",
+              "ja": "ここから約200メートルです。"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "source": "Which of these fabrics is easiest to wash?",
+      "translation": "これらの生地のうち、一番洗いやすいのはどれですか。",
+      "questions": [
+        {
+          "id": "m07-013",
+          "explanation": "どの生地かを尋ねる Which 疑問文に、縞模様のものと答えています。",
+          "choices": [
+            {
+              "en": "Easier than I expected.",
+              "ja": "思ったより簡単です。"
+            },
+            {
+              "en": "The one with the narrow stripes.",
+              "ja": "細い縞模様のものです。"
+            },
+            {
+              "en": "Next to the washing machines.",
+              "ja": "洗濯機の隣です。"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "source": "You've already submitted the grant application, haven't you?",
+      "translation": "助成金の申請書はもう提出しましたよね。",
+      "questions": [
+        {
+          "id": "m07-014",
+          "explanation": "提出済みかを確認する付加疑問文に、予算表がまだ未完成だと答え、未提出であることを伝えています。",
+          "choices": [
+            {
+              "en": "He was granted a day off.",
+              "ja": "彼は1日休みをもらいました。"
+            },
+            {
+              "en": "Yes, the applicants were friendly.",
+              "ja": "はい、応募者たちは感じがよかったです。"
+            },
+            {
+              "en": "I'm still waiting for the budget figures.",
+              "ja": "まだ予算の数字を待っているところです。"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "source": "What time does the hardware shop open on Sundays?",
+      "translation": "金物店は日曜日は何時に開きますか。",
+      "questions": [
+        {
+          "id": "m07-015",
+          "explanation": "開店時刻を尋ねる質問に、日曜は閉まっていると思うと前提を正しています。",
+          "choices": [
+            {
+              "en": "I believe it's closed all day.",
+              "ja": "一日中閉まっていると思います。"
+            },
+            {
+              "en": "Some hinges and a box of screws.",
+              "ja": "ちょうつがいとねじを1箱です。"
+            },
+            {
+              "en": "It took about an hour.",
+              "ja": "1時間ほどかかりました。"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "source": "Would you like me to dim the lights before your talk?",
+      "translation": "講演の前に照明を暗くしましょうか。",
+      "questions": [
+        {
+          "id": "m07-016",
+          "explanation": "申し出に対し、最初のスライドが暗いので頼むと受け入れています。",
+          "choices": [
+            {
+              "en": "Please do, my first slides are rather dark.",
+              "ja": "お願いします、最初の数枚のスライドがかなり暗いので。"
+            },
+            {
+              "en": "No, the box isn't very light.",
+              "ja": "いいえ、その箱はあまり軽くありません。"
+            },
+            {
+              "en": "We talked for half an hour.",
+              "ja": "私たちは30分話しました。"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "source": "Has anyone told the caterer about the extra guests?",
+      "translation": "追加のお客様のことを誰かケータリング業者に伝えましたか。",
+      "questions": [
+        {
+          "id": "m07-017",
+          "explanation": "伝えたかを尋ねる質問に、今朝イヴェットが電話したと答えています。",
+          "choices": [
+            {
+              "en": "The guest towels are upstairs.",
+              "ja": "来客用のタオルは上の階です。"
+            },
+            {
+              "en": "Yvette called them this morning.",
+              "ja": "イヴェットが今朝電話しました。"
+            },
+            {
+              "en": "Soup, salad, and two desserts.",
+              "ja": "スープ、サラダ、デザート2品です。"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "source": "Excuse me, I think I left a gray scarf on the number nine tram yesterday evening. Is this the right counter? / It is, but items found after six o'clock are sorted at the depot first. They normally reach us by noon the next day. / I see. I have a dentist appointment at eleven thirty, so I couldn't come back until about one. / That works well. If you fill out this description card now, I can set the scarf aside as soon as it arrives.",
+      "translation": "すみません、昨日の夕方、9番の路面電車に灰色のマフラーを忘れたようなのですが。窓口はこちらで合っていますか。／はい、ただ6時以降に見つかった物はまず車庫で仕分けされます。通常は翌日の正午までにこちらへ届きます。／そうですか。11時半に歯医者の予約があるので、1時ごろまで戻って来られません。／それならちょうどいいです。今この特徴記入カードを書いていただければ、マフラーが届き次第、取り置いておきます。",
+      "questions": [
+        {
+          "id": "m07-018",
+          "prompt": "Where most likely are the speakers?",
+          "translation": "話し手たちはどこにいると考えられますか。",
+          "explanation": "路面電車の忘れ物について窓口で尋ねているので、遺失物の窓口だと分かります。",
+          "choices": [
+            {
+              "en": "At a clothing shop",
+              "ja": "衣料品店。"
+            },
+            {
+              "en": "At a lost-and-found counter",
+              "ja": "遺失物の窓口。"
+            },
+            {
+              "en": "At a dental clinic",
+              "ja": "歯科医院。"
+            },
+            {
+              "en": "At a tram repair depot",
+              "ja": "路面電車の修理車庫。"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "m07-019",
+          "prompt": "What does the man say about items found after six o'clock?",
+          "translation": "男性は6時以降に見つかった物について何と言っていますか。",
+          "explanation": "sorted at the depot first と述べており、窓口より先に車庫へ回ります。",
+          "choices": [
+            {
+              "en": "They are taken to another location first.",
+              "ja": "先に別の場所へ運ばれる。"
+            },
+            {
+              "en": "They are kept for only one day.",
+              "ja": "1日しか保管されない。"
+            },
+            {
+              "en": "They must be claimed in the evening.",
+              "ja": "夕方に受け取らなければならない。"
+            },
+            {
+              "en": "They are listed on a Web site.",
+              "ja": "ウェブサイトに掲載される。"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "m07-020",
+          "prompt": "What does the man ask the woman to do?",
+          "translation": "男性は女性に何をするよう頼んでいますか。",
+          "explanation": "fill out this description card now と、特徴を書くカードへの記入を求めています。",
+          "choices": [
+            {
+              "en": "Complete a card",
+              "ja": "カードに記入する。"
+            },
+            {
+              "en": "Show a tram ticket",
+              "ja": "路面電車の切符を見せる。"
+            },
+            {
+              "en": "Call the depot at noon",
+              "ja": "正午に車庫へ電話する。"
+            },
+            {
+              "en": "Reschedule an appointment",
+              "ja": "予約を変更する。"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "source": "Rohan, the choir director wants to rent our upstairs hall for rehearsals every Wednesday starting in October. / Wednesdays are fine, but the folding partition up there is stuck halfway. They'd only have use of the smaller side. / There are forty singers, so that won't do. Didn't we get a quote for fixing it last spring? / We did, though I'd have to dig it out. Let me ring the contractor and see if the price still stands.",
+      "translation": "ローハン、合唱団の指揮者が、10月から毎週水曜日に2階のホールを練習用に借りたいそうです。／水曜日は構いませんが、上の間仕切りが途中で動かなくなっています。狭い側しか使えませんよ。／歌い手は40人なので、それでは無理ですね。去年の春に修理の見積もりを取りませんでしたか。／取りましたが、探さないと出てきません。業者に電話して、金額がまだ有効か聞いてみます。",
+      "questions": [
+        {
+          "id": "m07-021",
+          "prompt": "What does the choir director want to do?",
+          "translation": "合唱団の指揮者は何をしたいのですか。",
+          "explanation": "rent our upstairs hall for rehearsals と、練習用にホールを借りたいと伝えています。",
+          "choices": [
+            {
+              "en": "Record a concert in October",
+              "ja": "10月にコンサートを録音する。"
+            },
+            {
+              "en": "Hire forty more singers",
+              "ja": "歌い手をさらに40人雇う。"
+            },
+            {
+              "en": "Use a hall once a week",
+              "ja": "週に1回ホールを使う。"
+            },
+            {
+              "en": "Move rehearsals downstairs",
+              "ja": "練習を下の階に移す。"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-022",
+          "prompt": "What problem does the man mention?",
+          "translation": "男性はどんな問題に触れていますか。",
+          "explanation": "folding partition ... is stuck halfway と、間仕切りが途中で動かないと述べています。",
+          "choices": [
+            {
+              "en": "A hall is already reserved.",
+              "ja": "ホールがすでに予約されている。"
+            },
+            {
+              "en": "A partition will not move.",
+              "ja": "間仕切りが動かない。"
+            },
+            {
+              "en": "A staircase is being repaired.",
+              "ja": "階段が修理中である。"
+            },
+            {
+              "en": "A payment has not arrived.",
+              "ja": "支払いが届いていない。"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "m07-023",
+          "prompt": "What will the man probably do next?",
+          "translation": "男性はおそらく次に何をしますか。",
+          "explanation": "Let me ring the contractor と、業者に電話すると言っています。",
+          "choices": [
+            {
+              "en": "Contact a contractor",
+              "ja": "業者に連絡する。"
+            },
+            {
+              "en": "Measure the upstairs hall",
+              "ja": "2階のホールの寸法を測る。"
+            },
+            {
+              "en": "Write to the choir director",
+              "ja": "合唱団の指揮者に手紙を書く。"
+            },
+            {
+              "en": "Print a rental agreement",
+              "ja": "賃貸契約書を印刷する。"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "source": "Hi, I'm calling about the beekeeping class you advertised. Do I have to bring my own protective suit? / No, we lend suits and gloves to everyone. The only thing we ask is that you wear boots that cover your ankles. / Great. And is the June session still open? My sister would like to come along as well. / June has a single place left, I'm afraid, but nobody has signed up for July yet. Shall I put you both down for that one?",
+      "translation": "こんにちは、広告に出ていた養蜂教室の件でお電話しました。防護服は自分で持って行く必要がありますか。／いいえ、防護服と手袋は皆さんにお貸しします。お願いしているのは、足首まで隠れるブーツを履いてくることだけです。／よかったです。それと、6月の回はまだ空いていますか。姉も一緒に参加したいと言っているのですが。／あいにく6月は残り1名ですが、7月はまだどなたも申し込んでいません。お二人ともそちらでお取りしましょうか。",
+      "questions": [
+        {
+          "id": "m07-024",
+          "prompt": "What must participants bring to the class?",
+          "translation": "参加者は教室に何を用意していかなければなりませんか。",
+          "explanation": "防護服と手袋は貸し出され、足首を覆うブーツだけは自分で履いてくるよう求められています。",
+          "choices": [
+            {
+              "en": "Suitable footwear",
+              "ja": "適切な履物。"
+            },
+            {
+              "en": "A pair of gloves",
+              "ja": "手袋1組。"
+            },
+            {
+              "en": "A protective suit",
+              "ja": "防護服。"
+            },
+            {
+              "en": "A printed advertisement",
+              "ja": "印刷した広告。"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "m07-025",
+          "prompt": "What does the woman say about her sister?",
+          "translation": "女性は姉について何と言っていますか。",
+          "explanation": "My sister would like to come along as well と、一緒に参加したがっていると話しています。",
+          "choices": [
+            {
+              "en": "She already keeps bees at home.",
+              "ja": "すでに自宅でハチを飼っている。"
+            },
+            {
+              "en": "She recommended the instructor.",
+              "ja": "講師を推薦した。"
+            },
+            {
+              "en": "She hopes to take the class too.",
+              "ja": "自分も教室に参加したがっている。"
+            },
+            {
+              "en": "She is unavailable in July.",
+              "ja": "7月は都合がつかない。"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-026",
+          "prompt": "Why does the man suggest the July session?",
+          "translation": "男性はなぜ7月の回を勧めているのですか。",
+          "explanation": "June has a single place left と、6月は残り1名分しか空きがないためです。",
+          "choices": [
+            {
+              "en": "The July session costs less than the others.",
+              "ja": "7月の回はほかより安いから。"
+            },
+            {
+              "en": "The weather is better for bees in July.",
+              "ja": "7月のほうがハチに適した天候だから。"
+            },
+            {
+              "en": "The June session has been canceled.",
+              "ja": "6月の回が中止になったから。"
+            },
+            {
+              "en": "The June session is almost full.",
+              "ja": "6月の回がほぼ満席だから。"
+            }
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "source": "Piotr, the bottling line has stopped three times since lunch. What's going on? / It's the new labels. The glue is thicker than what we used before, and it's clogging the rollers. / We promised the Dunhaven order for tomorrow morning. Could we go back to the old labels just for that batch? / We have about two thousand of them in the storeroom. That's more than enough. I'll get the rollers cleaned and switch them over.",
+      "translation": "ピョートル、昼食後に瓶詰めラインが3回も止まっています。何が起きているのですか。／新しいラベルのせいです。以前使っていたものより接着剤が濃くて、ローラーに詰まってしまうんです。／ダンヘイヴン社の注文は明日の朝と約束しています。その分だけ以前のラベルに戻せませんか。／倉庫に2,000枚ほどあります。十分足りますよ。ローラーを掃除させて切り替えます。",
+      "questions": [
+        {
+          "id": "m07-027",
+          "prompt": "What is causing the problem?",
+          "translation": "問題の原因は何ですか。",
+          "explanation": "新しいラベルの接着剤が濃く、ローラーに詰まっていると説明しています。",
+          "choices": [
+            {
+              "en": "A shortage of bottles",
+              "ja": "瓶の不足。"
+            },
+            {
+              "en": "A worn electrical cable",
+              "ja": "傷んだ電気ケーブル。"
+            },
+            {
+              "en": "The speed of a new machine",
+              "ja": "新しい機械の速度。"
+            },
+            {
+              "en": "The glue on some labels",
+              "ja": "一部のラベルの接着剤。"
+            }
+          ],
+          "answer": 3
+        },
+        {
+          "id": "m07-028",
+          "prompt": "What does the woman suggest?",
+          "translation": "女性は何を提案していますか。",
+          "explanation": "go back to the old labels just for that batch と、その注文分だけ以前のラベルを使う案を出しています。",
+          "choices": [
+            {
+              "en": "Postponing a delivery by a day",
+              "ja": "配達を1日延期すること。"
+            },
+            {
+              "en": "Asking the evening staff to come early",
+              "ja": "夜勤のスタッフに早く来てもらうこと。"
+            },
+            {
+              "en": "Using previous materials for one order",
+              "ja": "1件の注文に以前の資材を使うこと。"
+            },
+            {
+              "en": "Buying thinner glue from a supplier",
+              "ja": "仕入先からより薄い接着剤を買うこと。"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-029",
+          "prompt": "What does the man imply when he says, \"That's more than enough\"?",
+          "translation": "男性が「十分足りますよ」と言うとき、何を示唆していますか。",
+          "explanation": "倉庫に残る旧ラベルの枚数を述べた直後の発言で、明日の注文分をまかなえるという意味です。",
+          "choices": [
+            {
+              "en": "The Dunhaven order can be completed.",
+              "ja": "ダンヘイヴン社の注文を仕上げられる。"
+            },
+            {
+              "en": "The storeroom has no space left.",
+              "ja": "倉庫にもう空きがない。"
+            },
+            {
+              "en": "The rollers have been cleaned too often.",
+              "ja": "ローラーを掃除しすぎている。"
+            },
+            {
+              "en": "The line should run more slowly.",
+              "ja": "ラインはもっとゆっくり動かすべきだ。"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "source": "Good morning. I booked a window table for the breakfast talk, but the sign says breakfast has been moved to the terrace. / Yes, the speaker's film needs a darker room, so the main dining room is being set up for that and breakfast is outside. / Oh, I'm not dressed for the wind out there. Are there any heaters? / There's one at each end, and I also have some blankets. Let me bring you one while you look at the menu.",
+      "translation": "おはようございます。朝食講演会で窓側の席を予約したのですが、案内板には朝食がテラスに移ったとあります。／はい、講師の映像には暗めの部屋が必要なので、メインダイニングをその準備に充て、朝食は屋外になりました。／あら、外の風に合う服装ではないんです。暖房はありますか。／両端に1台ずつありますし、ひざ掛けもございます。メニューをご覧の間に1枚お持ちします。",
+      "questions": [
+        {
+          "id": "m07-030",
+          "prompt": "Why was breakfast moved to the terrace?",
+          "translation": "朝食はなぜテラスに移されたのですか。",
+          "explanation": "講師の映像用に、メインダイニングを暗い部屋として準備しているためです。",
+          "choices": [
+            {
+              "en": "The dining room is needed for a film.",
+              "ja": "ダイニングが映像の上映に必要なため。"
+            },
+            {
+              "en": "The guests asked to sit outside.",
+              "ja": "客が屋外に座りたいと頼んだため。"
+            },
+            {
+              "en": "The dining room windows are being cleaned.",
+              "ja": "ダイニングの窓を清掃中のため。"
+            },
+            {
+              "en": "The number of guests has increased.",
+              "ja": "客の数が増えたため。"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "m07-031",
+          "prompt": "What is the woman concerned about?",
+          "translation": "女性は何を心配していますか。",
+          "explanation": "I'm not dressed for the wind と、風のある屋外で寒くないかを気にしています。",
+          "choices": [
+            {
+              "en": "Missing the talk",
+              "ja": "講演を聞き逃すこと。"
+            },
+            {
+              "en": "Paying an extra charge",
+              "ja": "追加料金を払うこと。"
+            },
+            {
+              "en": "Feeling cold",
+              "ja": "寒く感じること。"
+            },
+            {
+              "en": "Sitting far from the speaker",
+              "ja": "講師から離れて座ること。"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-032",
+          "prompt": "What does the man offer to do?",
+          "translation": "男性は何をすると申し出ていますか。",
+          "explanation": "直前に some blankets とあり、Let me bring you one はひざ掛けを持ってくるという申し出です。",
+          "choices": [
+            {
+              "en": "Fetch an item for her",
+              "ja": "彼女のために物を取ってくる。"
+            },
+            {
+              "en": "Move a heater",
+              "ja": "暖房を動かす。"
+            },
+            {
+              "en": "Reserve a window table",
+              "ja": "窓側の席を予約する。"
+            },
+            {
+              "en": "Take a photograph",
+              "ja": "写真を撮る。"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "source": "Hello, Mr. Abara. I read your article on night markets, and I'd like to include it in our spring travel anthology. / That's kind of you. I should mention that a magazine holds the rights to it until the end of January. / That's no obstacle, since we go to print in March. We'd need it shortened by about a third, though. / I'd rather do the cutting myself. Could you tell me the exact word limit by e-mail?",
+      "translation": "こんにちは、アバラさん。夜市についての記事を読みまして、春の旅行記集に収録したいと思っています。／ありがとうございます。ただ、1月末まではある雑誌がその記事の権利を持っているとお伝えしておかなければなりません。／印刷は3月なので問題ありません。ただ、3分の1ほど短くしていただく必要があります。／短くする作業は自分でやりたいです。正確な語数制限をメールで教えていただけますか。",
+      "questions": [
+        {
+          "id": "m07-033",
+          "prompt": "Who most likely is the woman?",
+          "translation": "女性は誰だと考えられますか。",
+          "explanation": "記事を自社の旅行記集に収録したい、印刷は3月だと話しており、本の編集者だと分かります。",
+          "choices": [
+            {
+              "en": "A market organizer",
+              "ja": "市場の主催者。"
+            },
+            {
+              "en": "A travel agent",
+              "ja": "旅行代理店員。"
+            },
+            {
+              "en": "A magazine photographer",
+              "ja": "雑誌のカメラマン。"
+            },
+            {
+              "en": "A book editor",
+              "ja": "書籍の編集者。"
+            }
+          ],
+          "answer": 3
+        },
+        {
+          "id": "m07-034",
+          "prompt": "What will happen at the end of January?",
+          "translation": "1月末に何が起こりますか。",
+          "explanation": "雑誌が記事の権利を持つのは1月末までだと男性が述べています。",
+          "choices": [
+            {
+              "en": "A magazine's rights will expire.",
+              "ja": "雑誌の権利が切れる。"
+            },
+            {
+              "en": "An anthology will be printed.",
+              "ja": "作品集が印刷される。"
+            },
+            {
+              "en": "A night market will open.",
+              "ja": "夜市が開かれる。"
+            },
+            {
+              "en": "An article will first appear.",
+              "ja": "記事が初めて掲載される。"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "m07-035",
+          "prompt": "What does the man ask for?",
+          "translation": "男性は何を求めていますか。",
+          "explanation": "自分で短くするので the exact word limit をメールで知らせてほしいと頼んでいます。",
+          "choices": [
+            {
+              "en": "An advance copy of a book",
+              "ja": "本の見本。"
+            },
+            {
+              "en": "A later printing date",
+              "ja": "印刷日の延期。"
+            },
+            {
+              "en": "Information about a length requirement",
+              "ja": "長さの条件についての情報。"
+            },
+            {
+              "en": "Help with cutting some text",
+              "ja": "文章を削る作業の手伝い。"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "source": "Welcome to this evening's performance at the Tansley Theater. Tonight the role of the lighthouse keeper will be played by Imogen Vale, as Conrad Pell has lost his voice. The play runs for two hours with one break after the second act. During the break, you can see the original stage models on display in the upper gallery. If you need to step out while the play is in progress, please use the side doors rather than the center aisle.",
+      "translation": "タンズリー劇場、今夜の公演へようこそ。今夜の灯台守の役は、コンラッド・ペルが声を痛めたため、イモジェン・ヴェイルが務めます。上演時間は2時間で、第2幕の後に1回休憩があります。休憩中は、上階のギャラリーで初演時の舞台模型をご覧いただけます。上演中に席を外される場合は、中央通路ではなく側面の扉をご利用ください。",
+      "questions": [
+        {
+          "id": "m07-036",
+          "prompt": "Why has a cast change been made?",
+          "translation": "なぜ配役が変更されたのですか。",
+          "explanation": "Conrad Pell has lost his voice と、本来の俳優が声を痛めたことが理由です。",
+          "choices": [
+            {
+              "en": "A performer missed a train.",
+              "ja": "出演者が電車に乗り遅れたから。"
+            },
+            {
+              "en": "A role was added to the play.",
+              "ja": "劇に役が追加されたから。"
+            },
+            {
+              "en": "A performer has a voice problem.",
+              "ja": "出演者の声に問題があるから。"
+            },
+            {
+              "en": "A performer is directing instead.",
+              "ja": "出演者が代わりに演出をしているから。"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-037",
+          "prompt": "What can listeners do during the break?",
+          "translation": "聞き手は休憩中に何ができますか。",
+          "explanation": "上階のギャラリーに舞台模型が展示されていると案内しています。",
+          "choices": [
+            {
+              "en": "Meet the cast",
+              "ja": "出演者に会う。"
+            },
+            {
+              "en": "Tour the backstage area",
+              "ja": "舞台裏を見学する。"
+            },
+            {
+              "en": "Buy an illustrated program",
+              "ja": "挿絵入りのプログラムを買う。"
+            },
+            {
+              "en": "View some models",
+              "ja": "模型を見る。"
+            }
+          ],
+          "answer": 3
+        },
+        {
+          "id": "m07-038",
+          "prompt": "What are listeners asked to do if they leave during the play?",
+          "translation": "上演中に退席する場合、聞き手は何をするよう求められていますか。",
+          "explanation": "use the side doors rather than the center aisle と案内されています。",
+          "choices": [
+            {
+              "en": "Wait for the second act to end",
+              "ja": "第2幕が終わるまで待つ。"
+            },
+            {
+              "en": "Speak to an usher in the aisle",
+              "ja": "通路の案内係に声をかける。"
+            },
+            {
+              "en": "Keep their tickets with them",
+              "ja": "チケットを持っておく。"
+            },
+            {
+              "en": "Go through the side doors",
+              "ja": "側面の扉を通る。"
+            }
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "source": "Hello, Mr. Lindgate, this is Beatriz from Ambry Upholstery. We've taken the old cover off your armchair, and I'm afraid one of the wooden legs has a deep crack. We could glue it, but I wouldn't trust that for long. A new leg would add forty-five dollars and two days to the job. I won't go any further until I hear from you, so please ring me at the workshop before we close at five.",
+      "translation": "こんにちは、リンゲートさん、アンブリー張替工房のベアトリスです。肘掛け椅子の古い張り地を外したところ、残念ながら木製の脚の1本に深いひびがありました。接着することもできますが、長持ちするとは思えません。新しい脚にすると、45ドルと2日が余分にかかります。お返事をいただくまで作業は進めませんので、5時の閉店前に工房までお電話ください。",
+      "questions": [
+        {
+          "id": "m07-039",
+          "prompt": "What did the speaker discover?",
+          "translation": "話し手は何を見つけましたか。",
+          "explanation": "one of the wooden legs has a deep crack と、脚のひびを報告しています。",
+          "choices": [
+            {
+              "en": "A mistake in an order form",
+              "ja": "注文書の間違い。"
+            },
+            {
+              "en": "A stain on some new fabric",
+              "ja": "新しい布の染み。"
+            },
+            {
+              "en": "Damage to part of a chair",
+              "ja": "椅子の一部の損傷。"
+            },
+            {
+              "en": "An item hidden in a cushion",
+              "ja": "クッションの中に隠れていた物。"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-040",
+          "prompt": "What does the speaker mean when she says, \"I wouldn't trust that for long\"?",
+          "translation": "話し手が「長持ちするとは思えません」と言うとき、何を意味していますか。",
+          "explanation": "接着もできるがと述べた直後で、その直し方では長くもたないという意味です。",
+          "choices": [
+            {
+              "en": "A repair method may not last.",
+              "ja": "ある修理方法は長くもたないかもしれない。"
+            },
+            {
+              "en": "A supplier is often late.",
+              "ja": "仕入先がよく遅れる。"
+            },
+            {
+              "en": "A price is likely to change.",
+              "ja": "価格が変わりそうだ。"
+            },
+            {
+              "en": "A customer has waited too long.",
+              "ja": "客を待たせすぎた。"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "m07-041",
+          "prompt": "What does the speaker ask Mr. Lindgate to do?",
+          "translation": "話し手はリンゲートさんに何をするよう頼んでいますか。",
+          "explanation": "5時の閉店前に工房へ電話してほしいと伝えています。",
+          "choices": [
+            {
+              "en": "Choose a different fabric",
+              "ja": "別の布を選ぶ。"
+            },
+            {
+              "en": "Call the workshop today",
+              "ja": "今日中に工房へ電話する。"
+            },
+            {
+              "en": "Collect the chair in two days",
+              "ja": "2日後に椅子を引き取る。"
+            },
+            {
+              "en": "Pay forty-five dollars online",
+              "ja": "オンラインで45ドルを払う。"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "source": "Before we head up the trail, a few words about today's walk. Last week's storm brought down a footbridge, so instead of following the stream we'll climb along the ridge. It's a steeper route, but it's actually shorter, and you'll get a view of all three lakes. There's no shade up there and nowhere to refill a bottle, so please fill yours at the tap behind me now. We'll set off in ten minutes.",
+      "translation": "登山道に入る前に、今日のコースについて少しお話しします。先週の嵐で歩道橋が落ちたため、沢沿いではなく尾根沿いを登ります。傾斜はきつくなりますが、実は距離は短く、3つの湖がすべて見渡せます。上には日陰も水をくめる場所もないので、今、私の後ろの蛇口で水筒をいっぱいにしてください。10分後に出発します。",
+      "questions": [
+        {
+          "id": "m07-042",
+          "prompt": "Why was the route changed?",
+          "translation": "なぜ経路が変更されたのですか。",
+          "explanation": "先週の嵐で歩道橋が落ちたためだと説明しています。",
+          "choices": [
+            {
+              "en": "A stream has dried up.",
+              "ja": "沢が干上がったため。"
+            },
+            {
+              "en": "A group arrived late.",
+              "ja": "団体の到着が遅れたため。"
+            },
+            {
+              "en": "A lake is being cleaned.",
+              "ja": "湖を清掃しているため。"
+            },
+            {
+              "en": "A bridge was destroyed.",
+              "ja": "橋が壊れたため。"
+            }
+          ],
+          "answer": 3
+        },
+        {
+          "id": "m07-043",
+          "prompt": "What does the speaker say about the ridge route?",
+          "translation": "話し手は尾根の経路について何と言っていますか。",
+          "explanation": "steeper route, but it's actually shorter と、元の経路より短いと述べています。",
+          "choices": [
+            {
+              "en": "It has plenty of shade.",
+              "ja": "日陰が多い。"
+            },
+            {
+              "en": "It is popular with beginners.",
+              "ja": "初心者に人気がある。"
+            },
+            {
+              "en": "It covers less distance.",
+              "ja": "歩く距離が短い。"
+            },
+            {
+              "en": "It passes behind three lakes.",
+              "ja": "3つの湖の裏を通る。"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-044",
+          "prompt": "What should listeners do before they leave?",
+          "translation": "聞き手は出発前に何をすべきですか。",
+          "explanation": "上では水をくめないため、後ろの蛇口で水筒を満たすよう指示しています。",
+          "choices": [
+            {
+              "en": "Put on warmer clothes",
+              "ja": "より暖かい服を着る。"
+            },
+            {
+              "en": "Get some water",
+              "ja": "水をくむ。"
+            },
+            {
+              "en": "Sign a safety form",
+              "ja": "安全確認書に署名する。"
+            },
+            {
+              "en": "Pick up a trail map",
+              "ja": "登山道の地図を受け取る。"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "source": "This is Lorna Achterberg with your Wednesday small-business spot. My guest today, Femi Oduya, began by mending umbrellas at a street stall. Eight years later, his firm repairs luggage for two airlines and employs thirty people. What interests me is that he has never borrowed any money. He'll explain how he managed that in a moment, and afterward he'll answer your questions, so start sending them to the studio now.",
+      "translation": "水曜の中小企業コーナー、ローナ・アクターバーグです。今日のゲスト、フェミ・オドゥヤさんは、露店で傘を直すことから始めました。8年後の今、彼の会社は航空会社2社のかばんを修理し、30人を雇っています。興味深いのは、彼がこれまで一度もお金を借りていないことです。どうやってそれを成し遂げたのかをこの後お話しいただき、続いて皆さんの質問にも答えてもらいますので、今からスタジオへお送りください。",
+      "questions": [
+        {
+          "id": "m07-045",
+          "prompt": "What does Mr. Oduya's firm do?",
+          "translation": "オドゥヤさんの会社は何をしていますか。",
+          "explanation": "現在は航空会社2社のかばんを修理している（repairs luggage）と紹介されています。",
+          "choices": [
+            {
+              "en": "It fixes bags.",
+              "ja": "かばんを修理している。"
+            },
+            {
+              "en": "It designs umbrellas.",
+              "ja": "傘をデザインしている。"
+            },
+            {
+              "en": "It trains airline staff.",
+              "ja": "航空会社の社員を研修している。"
+            },
+            {
+              "en": "It rents out market stalls.",
+              "ja": "露店を貸し出している。"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "m07-046",
+          "prompt": "What does the speaker find interesting about Mr. Oduya?",
+          "translation": "話し手はオドゥヤさんのどんな点に興味を持っていますか。",
+          "explanation": "he has never borrowed any money と、借金をせずにきた点を挙げています。",
+          "choices": [
+            {
+              "en": "He employs only former customers.",
+              "ja": "元顧客だけを雇っている。"
+            },
+            {
+              "en": "He expanded without taking out loans.",
+              "ja": "融資を受けずに事業を広げた。"
+            },
+            {
+              "en": "He still works at a street stall.",
+              "ja": "今も露店で働いている。"
+            },
+            {
+              "en": "He once worked as a pilot.",
+              "ja": "以前パイロットとして働いていた。"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "m07-047",
+          "prompt": "What are listeners invited to do?",
+          "translation": "聞き手は何をするよう勧められていますか。",
+          "explanation": "質問に答えてもらうので、今からスタジオへ送るよう呼びかけています。",
+          "choices": [
+            {
+              "en": "Visit the studio",
+              "ja": "スタジオを訪れる。"
+            },
+            {
+              "en": "Enter a competition",
+              "ja": "コンテストに応募する。"
+            },
+            {
+              "en": "Send in old luggage",
+              "ja": "古いかばんを送る。"
+            },
+            {
+              "en": "Submit questions",
+              "ja": "質問を送る。"
+            }
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "source": "Hi, everyone, it's Yusuf from the records office with some good news. The scanning of our paper contracts is finished, a month earlier than we'd planned. From Monday, you can search for any contract by client name on the shared drive. We'd still like you to look out for errors, because a few older pages were very faint. If a page is unreadable, don't try to correct it yourself, just tell me the file number and I'll scan it again.",
+      "translation": "皆さん、記録管理室のユスフです、よいお知らせがあります。紙の契約書のスキャンが、予定より1か月早く終わりました。月曜日からは、どの契約書も共有ドライブで顧客名から検索できます。ただ、古いページの中にはとても薄いものもあったので、誤りがないか気をつけて見てください。読めないページがあれば、自分で直そうとせず、ファイル番号を私に知らせてくれれば再度スキャンします。",
+      "questions": [
+        {
+          "id": "m07-048",
+          "prompt": "What does the speaker say about the scanning project?",
+          "translation": "話し手はスキャン作業について何と言っていますか。",
+          "explanation": "a month earlier than we'd planned と、予定より早く終わったと伝えています。",
+          "choices": [
+            {
+              "en": "It was completed ahead of schedule.",
+              "ja": "予定より早く完了した。"
+            },
+            {
+              "en": "It cost more than expected.",
+              "ja": "予想より費用がかかった。"
+            },
+            {
+              "en": "It will begin on Monday.",
+              "ja": "月曜日に始まる。"
+            },
+            {
+              "en": "It was done by an outside firm.",
+              "ja": "外部の会社が行った。"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "m07-049",
+          "prompt": "What will listeners be able to do from Monday?",
+          "translation": "聞き手は月曜日から何ができるようになりますか。",
+          "explanation": "共有ドライブで顧客名から契約書を検索できるようになります。",
+          "choices": [
+            {
+              "en": "Sign contracts electronically",
+              "ja": "契約書に電子署名する。"
+            },
+            {
+              "en": "Borrow paper files for a month",
+              "ja": "紙のファイルを1か月借りる。"
+            },
+            {
+              "en": "Look up contracts by client name",
+              "ja": "顧客名で契約書を調べる。"
+            },
+            {
+              "en": "Scan documents at their desks",
+              "ja": "自分の机で書類をスキャンする。"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-050",
+          "prompt": "What should listeners do if a page cannot be read?",
+          "translation": "ページが読めない場合、聞き手は何をすべきですか。",
+          "explanation": "自分で直さず、ファイル番号を話し手に知らせるよう求めています。",
+          "choices": [
+            {
+              "en": "Correct the page themselves",
+              "ja": "自分でページを直す。"
+            },
+            {
+              "en": "Report a file number",
+              "ja": "ファイル番号を報告する。"
+            },
+            {
+              "en": "Check the original contract",
+              "ja": "契約書の原本を確認する。"
+            },
+            {
+              "en": "Contact the client directly",
+              "ja": "顧客に直接連絡する。"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "part": 5,
+      "questions": [
+        {
+          "id": "m07-051",
+          "prompt": "The orchard ships its pears in padded crates so that the fruit arrives -----.",
+          "translation": "その果樹園は、果実が傷まずに届くよう、緩衝材入りの箱で洋ナシを出荷しています。",
+          "explanation": "自動詞 arrive の後で主語の状態を補う形容詞 undamaged が適切です。",
+          "choices": [
+            {
+              "en": "undamaging",
+              "ja": "害を与えない"
+            },
+            {
+              "en": "damage",
+              "ja": "損傷（する）"
+            },
+            {
+              "en": "undamaged",
+              "ja": "傷のない"
+            },
+            {
+              "en": "damages",
+              "ja": "損害賠償金"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-052",
+          "prompt": "Employees who cycle to work may store their helmets in the lockers ----- the stairwell.",
+          "translation": "自転車で通勤する社員は、階段の下にあるロッカーにヘルメットを保管できます。",
+          "explanation": "ロッカーの位置を「階段の下に」と示す前置詞 beneath が適切です。",
+          "choices": [
+            {
+              "en": "during",
+              "ja": "〜の間に"
+            },
+            {
+              "en": "beneath",
+              "ja": "〜の下に"
+            },
+            {
+              "en": "except",
+              "ja": "〜を除いて"
+            },
+            {
+              "en": "into",
+              "ja": "〜の中へ"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "m07-053",
+          "prompt": "Ms. Calloway edited the entire manuscript by ----- because her assistant was on leave.",
+          "translation": "アシスタントが休暇中だったため、キャロウェイさんは原稿すべてを一人で編集しました。",
+          "explanation": "by oneself で「一人で」を表すので、再帰代名詞 herself が適切です。",
+          "choices": [
+            {
+              "en": "her",
+              "ja": "彼女の・彼女を"
+            },
+            {
+              "en": "hers",
+              "ja": "彼女のもの"
+            },
+            {
+              "en": "herself",
+              "ja": "彼女自身"
+            },
+            {
+              "en": "she",
+              "ja": "彼女は"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-054",
+          "prompt": "The technician could not ----- the source of the noise, so a specialist was called in.",
+          "translation": "技術者が騒音の原因を突き止められなかったため、専門家が呼ばれました。",
+          "explanation": "「原因を突き止める」という意味になる動詞 locate が適切です。",
+          "choices": [
+            {
+              "en": "invite",
+              "ja": "招待する"
+            },
+            {
+              "en": "persuade",
+              "ja": "説得する"
+            },
+            {
+              "en": "attend",
+              "ja": "出席する"
+            },
+            {
+              "en": "locate",
+              "ja": "突き止める"
+            }
+          ],
+          "answer": 3
+        },
+        {
+          "id": "m07-055",
+          "prompt": "By the time the auditors arrive on Friday, we ----- all of last year's receipts.",
+          "translation": "監査員が金曜日に到着するまでに、私たちは昨年の領収書をすべて整理し終えているでしょう。",
+          "explanation": "By the time + 現在形で未来の期限を示すので、未来完了形が適切です。",
+          "choices": [
+            {
+              "en": "will have sorted",
+              "ja": "整理し終えているだろう"
+            },
+            {
+              "en": "have sorted",
+              "ja": "整理したところだ"
+            },
+            {
+              "en": "had sorted",
+              "ja": "整理し終えていた"
+            },
+            {
+              "en": "were sorting",
+              "ja": "整理していた"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "m07-056",
+          "prompt": "The factory tour is suitable for children, ----- they are accompanied by an adult.",
+          "translation": "大人が付き添うのであれば、その工場見学は子どもにも適しています。",
+          "explanation": "「〜という条件で」と条件を示す接続詞 provided が適切です。",
+          "choices": [
+            {
+              "en": "provided",
+              "ja": "〜という条件で"
+            },
+            {
+              "en": "whereas",
+              "ja": "〜である一方で"
+            },
+            {
+              "en": "despite",
+              "ja": "〜にもかかわらず"
+            },
+            {
+              "en": "unless",
+              "ja": "〜でない限り"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "m07-057",
+          "prompt": "The clerk spoke so ----- that passengers at the back of the bus had to ask her to repeat the stop.",
+          "translation": "係員の話し声がとても小さかったので、バスの後方の乗客は停留所名を言い直してもらわなければなりませんでした。",
+          "explanation": "動詞 spoke を修飾し「小さな声で」を表す副詞 softly が適切です。",
+          "choices": [
+            {
+              "en": "softer",
+              "ja": "より柔らかい"
+            },
+            {
+              "en": "softness",
+              "ja": "柔らかさ"
+            },
+            {
+              "en": "soften",
+              "ja": "柔らかくする"
+            },
+            {
+              "en": "softly",
+              "ja": "小さな声で"
+            }
+          ],
+          "answer": 3
+        },
+        {
+          "id": "m07-058",
+          "prompt": "Any refund ----- more than one hundred dollars must be approved by a shift manager.",
+          "translation": "100ドルを超える返金はすべて、シフト責任者の承認が必要です。",
+          "explanation": "直後の more than one hundred dollars を目的語にとり refund を後ろから修飾する現在分詞 totaling が適切です。",
+          "choices": [
+            {
+              "en": "totals",
+              "ja": "合計（になる）"
+            },
+            {
+              "en": "totaling",
+              "ja": "合計〜になる"
+            },
+            {
+              "en": "totaled",
+              "ja": "合計された"
+            },
+            {
+              "en": "totally",
+              "ja": "まったく"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "m07-059",
+          "prompt": "The landlord offered a lower rent in ----- for a longer lease.",
+          "translation": "家主は、より長い賃貸契約と引き換えに家賃の引き下げを申し出ました。",
+          "explanation": "in exchange for で「〜と引き換えに」を表します。",
+          "choices": [
+            {
+              "en": "advance",
+              "ja": "前進"
+            },
+            {
+              "en": "exchange",
+              "ja": "引き換え"
+            },
+            {
+              "en": "addition",
+              "ja": "追加"
+            },
+            {
+              "en": "charge",
+              "ja": "担当"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "m07-060",
+          "prompt": "Of the four proposals the council received, the one from the youth club was the -----.",
+          "translation": "議会が受け取った4つの提案のうち、青少年クラブのものが最も詳細でした。",
+          "explanation": "Of the four proposals と直前の the から、最上級 most detailed が適切です。",
+          "choices": [
+            {
+              "en": "more detailed",
+              "ja": "より詳細な"
+            },
+            {
+              "en": "as detailed",
+              "ja": "同じくらい詳細な"
+            },
+            {
+              "en": "detailing",
+              "ja": "詳述している"
+            },
+            {
+              "en": "most detailed",
+              "ja": "最も詳細な"
+            }
+          ],
+          "answer": 3
+        },
+        {
+          "id": "m07-061",
+          "prompt": "The new kettle is popular mainly because it boils water ----- making any noise.",
+          "translation": "新しいやかんは、主に音を立てずにお湯を沸かせることから人気です。",
+          "explanation": "後ろの動名詞 making と結び付き「音を立てずに」とする前置詞 without が適切です。",
+          "choices": [
+            {
+              "en": "beyond",
+              "ja": "〜を越えて"
+            },
+            {
+              "en": "against",
+              "ja": "〜に反対して"
+            },
+            {
+              "en": "without",
+              "ja": "〜なしで"
+            },
+            {
+              "en": "until",
+              "ja": "〜まで"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-062",
+          "prompt": "The town's tourism office publishes a ----- of family-run guesthouses every spring.",
+          "translation": "その町の観光局は毎年春に、家族経営の民宿の一覧冊子を発行しています。",
+          "explanation": "発行するものとして「名簿・一覧冊子」を表す名詞 directory が適切です。",
+          "choices": [
+            {
+              "en": "direction",
+              "ja": "方向"
+            },
+            {
+              "en": "directory",
+              "ja": "名簿・一覧冊子"
+            },
+            {
+              "en": "director",
+              "ja": "責任者"
+            },
+            {
+              "en": "directness",
+              "ja": "率直さ"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "m07-063",
+          "prompt": "The shipment was delayed at the border ----- an error in the customs form.",
+          "translation": "税関書類の誤りのため、貨物は国境で足止めされました。",
+          "explanation": "後ろに名詞句 an error が続き、理由を表す前置詞句 because of が適切です。",
+          "choices": [
+            {
+              "en": "because",
+              "ja": "〜なので"
+            },
+            {
+              "en": "because of",
+              "ja": "〜のために"
+            },
+            {
+              "en": "so that",
+              "ja": "〜するように"
+            },
+            {
+              "en": "in order to",
+              "ja": "〜するために"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "m07-064",
+          "prompt": "Volunteers are asked to ----- the museum's fragile textiles only with clean cotton gloves.",
+          "translation": "ボランティアは、博物館の壊れやすい織物を扱う際、必ず清潔な綿手袋を着用するよう求められています。",
+          "explanation": "「織物を手で扱う」という意味になる動詞 handle が適切です。",
+          "choices": [
+            {
+              "en": "handle",
+              "ja": "扱う"
+            },
+            {
+              "en": "resign",
+              "ja": "辞任する"
+            },
+            {
+              "en": "commute",
+              "ja": "通勤する"
+            },
+            {
+              "en": "compete",
+              "ja": "競争する"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "m07-065",
+          "prompt": "----- wishes to reserve a parking space should write to the reception desk by Tuesday.",
+          "translation": "駐車場所の予約を希望する人は誰でも、火曜日までに受付へ書面で連絡してください。",
+          "explanation": "wishes と should write の両方に対する主語となり「〜する人は誰でも」を表す Whoever が適切です。",
+          "choices": [
+            {
+              "en": "Whatever",
+              "ja": "〜するものは何でも"
+            },
+            {
+              "en": "Whoever",
+              "ja": "〜する人は誰でも"
+            },
+            {
+              "en": "Someone",
+              "ja": "誰か"
+            },
+            {
+              "en": "Those",
+              "ja": "それらの人々"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "part": 6,
+      "source": "To: Reading Circle Members\nFrom: Odile Marchetta, Pennyfield Books\nDate: February 11\nSubject: A change to our March meeting\n\nDear readers,\n\nOur March meeting will take place on the 20th, one week later than usual, [1] our reading room is being repainted. I apologize to those of you who had already [2] the original date.\n\nThe extra week may be welcome, however. This month's novel is nearly six hundred pages long. [3]\n\nCopies are still available at the front counter, and members receive fifteen percent off. As always, please let me know [4] you plan to attend so that I can put out enough chairs.",
+      "translation": "宛先：読書サークル会員各位\n差出人：ペニーフィールド書店 オディール・マルケッタ\n日付：2月11日\n件名：3月の会合の変更について\n\n読書会の皆さま\n\n読書室の塗り替えのため、3月の会合はいつもより1週間遅い20日に行います。すでに元の日程で予定を組んでいた方々にはおわびいたします。\n\nとはいえ、1週間延びたことは歓迎されるかもしれません。今月の小説は600ページ近くあります。まだ読み終えていない方も、これで結末までたどり着けるはずです。\n\n本は店頭カウンターにまだ在庫があり、会員は15パーセント引きになります。いつものとおり、十分な数の椅子を並べられるよう、出席されるかどうかをお知らせください。",
+      "questions": [
+        {
+          "id": "m07-066",
+          "prompt": "1",
+          "explanation": "後ろに主語と動詞のある節が続き、日程変更の理由を述べているので、接続詞 because が適切です。",
+          "choices": [
+            {
+              "en": "because",
+              "ja": "〜なので"
+            },
+            {
+              "en": "due to",
+              "ja": "〜のために"
+            },
+            {
+              "en": "although",
+              "ja": "〜だけれども"
+            },
+            {
+              "en": "so",
+              "ja": "だから"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "m07-067",
+          "prompt": "2",
+          "explanation": "had already に続く過去完了で「その日程で予定を組んでいた」となる planned around が適切です。",
+          "choices": [
+            {
+              "en": "broken into",
+              "ja": "〜に押し入った"
+            },
+            {
+              "en": "grown out of",
+              "ja": "〜から脱した"
+            },
+            {
+              "en": "planned around",
+              "ja": "〜に合わせて予定を組んだ"
+            },
+            {
+              "en": "looked after",
+              "ja": "〜の世話をした"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-068",
+          "prompt": "3",
+          "explanation": "本が長いという直前の文を受け、延期で読み終える時間ができると述べる文が自然につながります。",
+          "choices": [
+            {
+              "en": "Those of you who are still reading should now be able to reach the end.",
+              "ja": "まだ読み終えていない方も、これで結末までたどり着けるはずです。"
+            },
+            {
+              "en": "The author has decided not to write another book this year.",
+              "ja": "著者は今年はもう本を書かないことにしました。"
+            },
+            {
+              "en": "The painters will choose the color of the walls themselves.",
+              "ja": "塗装業者が壁の色を自分たちで選びます。"
+            },
+            {
+              "en": "We will therefore stop selling novels at the front counter.",
+              "ja": "そのため、店頭カウンターでの小説の販売をやめます。"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "m07-069",
+          "prompt": "4",
+          "explanation": "let me know の目的語となる節を導き「〜するかどうか」を表す whether が適切です。",
+          "choices": [
+            {
+              "en": "unless",
+              "ja": "〜でない限り"
+            },
+            {
+              "en": "which",
+              "ja": "どちらの"
+            },
+            {
+              "en": "whether",
+              "ja": "〜かどうか"
+            },
+            {
+              "en": "while",
+              "ja": "〜する間に"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "part": 6,
+      "source": "CORRAN ISLAND SEAWEED FARM\nVisitor Information\n\nOur farm has been harvesting kelp by hand for more than forty years, and we now [1] small groups to see how it is done. Tours begin at the drying sheds and finish on the shore.\n\nThe starting time depends on the tide and is therefore different every day. [2]\n\nThe shore can be slippery, so we ask guests to wear shoes with a [3] grip on wet stone. Dogs are welcome as long as they are kept on a lead.\n\nEach tour ends with a bowl of seaweed soup, [4] in our farmhouse kitchen.",
+      "translation": "コラン島海藻農場\n来場者のご案内\n\n当農場は40年以上にわたり手作業で昆布を収穫しており、現在は少人数のグループをお迎えして、その様子をご覧いただいています。見学は乾燥小屋から始まり、海岸で終わります。\n\n開始時刻は潮の満ち引きによるため、毎日異なります。訪問予定の前日の夕方に、当農場のウェブサイトでご確認ください。\n\n海岸は滑りやすいことがあるため、ぬれた石の上でもしっかり踏ん張れる靴をお履きください。リードにつないでいただければ、犬もご一緒にどうぞ。\n\nどの見学も、農家の台所で用意した海藻スープ1杯で締めくくります。",
+      "questions": [
+        {
+          "id": "m07-070",
+          "prompt": "1",
+          "explanation": "and でつながれた現在の習慣的な内容で、目的語 small groups をとる invite が適切です。",
+          "choices": [
+            {
+              "en": "inviting",
+              "ja": "招いている"
+            },
+            {
+              "en": "invite",
+              "ja": "招く"
+            },
+            {
+              "en": "invitation",
+              "ja": "招待"
+            },
+            {
+              "en": "are invited",
+              "ja": "招かれる"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "m07-071",
+          "prompt": "2",
+          "explanation": "開始時刻が毎日異なるという直前の文を受け、確認の方法を伝える文が自然です。",
+          "choices": [
+            {
+              "en": "Kelp can also be used to make paper and soap.",
+              "ja": "昆布は紙や石けんを作るのにも使えます。"
+            },
+            {
+              "en": "The sheds were rebuilt after a fire ten years ago.",
+              "ja": "小屋は10年前の火災の後に建て直されました。"
+            },
+            {
+              "en": "Tours always leave at ten o'clock in the morning.",
+              "ja": "見学は必ず午前10時に出発します。"
+            },
+            {
+              "en": "Please check our Web site on the evening before your visit.",
+              "ja": "訪問予定の前日の夕方に、当農場のウェブサイトでご確認ください。"
+            }
+          ],
+          "answer": 3
+        },
+        {
+          "id": "m07-072",
+          "prompt": "3",
+          "explanation": "滑りやすい海岸を歩くための靴なので「しっかりした」を表す firm が適切です。",
+          "choices": [
+            {
+              "en": "brief",
+              "ja": "短い"
+            },
+            {
+              "en": "vacant",
+              "ja": "空いている"
+            },
+            {
+              "en": "firm",
+              "ja": "しっかりした"
+            },
+            {
+              "en": "polite",
+              "ja": "礼儀正しい"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-073",
+          "prompt": "4",
+          "explanation": "soup を後ろから修飾し「用意された」を表す過去分詞 prepared が適切です。",
+          "choices": [
+            {
+              "en": "preparing",
+              "ja": "用意している"
+            },
+            {
+              "en": "prepares",
+              "ja": "用意する"
+            },
+            {
+              "en": "preparation",
+              "ja": "準備"
+            },
+            {
+              "en": "prepared",
+              "ja": "用意された"
+            }
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "source": "WANTED: OLD MAPS OF THE KESSEL VALLEY\n\nThe Kessel Valley Railway Trust is preparing an exhibition on the towns that grew up along the old line. We are looking for maps, timetables, and station photographs from before 1960.\n\nYou do not have to give your items away. We will copy them while you wait and hand them straight back. Everyone who contributes will be named on a panel at the entrance and will receive two tickets for the opening evening.\n\nBring your items to the signal house between 10 A.M. and 3 P.M. on any Saturday in May. If something is too large to carry, write to us at trust@kesselrail.example and we will come to you.",
+      "translation": "求む：ケッセル渓谷の古い地図\n\nケッセル渓谷鉄道トラストは、旧路線沿いに発展した町についての展示を準備しています。1960年より前の地図、時刻表、駅の写真を探しています。\n\nお持ちの品を手放していただく必要はありません。お待ちいただく間に複製し、その場でお返しします。ご協力いただいた方は全員、入口のパネルにお名前を掲載し、開会の夕べのチケットを2枚差し上げます。\n\n5月の土曜日、午前10時から午後3時の間に、信号所までお持ちください。大きすぎて運べないものがあれば、trust@kesselrail.example までご連絡いただければこちらから伺います。",
+      "questions": [
+        {
+          "id": "m07-074",
+          "prompt": "What is the purpose of the notice?",
+          "translation": "このお知らせの目的は何ですか。",
+          "explanation": "展示のために古い地図や写真を探しており、提供を呼びかけています。",
+          "choices": [
+            {
+              "en": "To advertise maps for sale",
+              "ja": "地図の販売を宣伝すること。"
+            },
+            {
+              "en": "To announce the reopening of a railway",
+              "ja": "鉄道の再開を知らせること。"
+            },
+            {
+              "en": "To request materials for an exhibition",
+              "ja": "展示のための資料を募ること。"
+            },
+            {
+              "en": "To recruit guides for a signal house",
+              "ja": "信号所の案内係を募集すること。"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-075",
+          "prompt": "What will happen to the items people bring?",
+          "translation": "持ち込まれた品はどうなりますか。",
+          "explanation": "copy them while you wait and hand them straight back と、その場で複製して返すとあります。",
+          "choices": [
+            {
+              "en": "They will be kept until the exhibition ends.",
+              "ja": "展示が終わるまで保管される。"
+            },
+            {
+              "en": "They will be copied and returned at once.",
+              "ja": "複製され、すぐに返される。"
+            },
+            {
+              "en": "They will be sold to support the Trust.",
+              "ja": "トラストの支援のために売られる。"
+            },
+            {
+              "en": "They will be repaired free of charge.",
+              "ja": "無料で修復される。"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "m07-076",
+          "prompt": "What should people with very large items do?",
+          "translation": "とても大きな品を持っている人はどうすべきですか。",
+          "explanation": "運べない場合は書面で連絡すれば、トラスト側が訪問すると書かれています。",
+          "choices": [
+            {
+              "en": "Come to the opening evening",
+              "ja": "開会の夕べに来る。"
+            },
+            {
+              "en": "Bring a photograph of the item",
+              "ja": "品物の写真を持ってくる。"
+            },
+            {
+              "en": "Visit the signal house on a weekday",
+              "ja": "平日に信号所を訪れる。"
+            },
+            {
+              "en": "Contact the Trust in writing",
+              "ja": "トラストに書面で連絡する。"
+            }
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "source": "Ingela Moss [1:04 P.M.]: The florist just called. They can't get white tulips for Saturday's opening.\nBram Tolliver [1:06 P.M.]: At all? The window display was built around them.\nIngela Moss [1:07 P.M.]: They have yellow ones, or they can order white roses at the same price.\nSuda Prawat [1:09 P.M.]: The painted background is pale green. Yellow would look cheerful, but the sign is in yellow lettering too.\nBram Tolliver [1:10 P.M.]: Good point. Nobody would be able to read it. Roses it is, then.\nIngela Moss [1:12 P.M.]: I'll confirm now. They need to know by two o'clock.\nSuda Prawat [1:13 P.M.]: I'll bring taller vases from the storeroom, since roses have longer stems.",
+      "translation": "インゲラ・モス［午後1時4分］：たった今、花屋から電話がありました。土曜日の開店用の白いチューリップが手に入らないそうです。\nブラム・トリヴァー［午後1時6分］：まったくですか。ウィンドウの飾りはあれを中心に作ったんですよ。\nインゲラ・モス［午後1時7分］：黄色ならあるそうで、白いバラなら同じ値段で取り寄せられるとのことです。\nスダ・プラワット［午後1時9分］：背景の絵は薄い緑色です。黄色は明るくていいですが、看板の文字も黄色ですよ。\nブラム・トリヴァー［午後1時10分］：確かに。誰も読めなくなりますね。では、バラにしましょう。\nインゲラ・モス［午後1時12分］：今から確定の連絡をします。2時までに返事が必要だそうです。\nスダ・プラワット［午後1時13分］：バラのほうが茎が長いので、倉庫から背の高い花瓶を持ってきます。",
+      "questions": [
+        {
+          "id": "m07-077",
+          "prompt": "What problem are the writers discussing?",
+          "translation": "書き手たちはどんな問題について話し合っていますか。",
+          "explanation": "花屋が開店用の白いチューリップを用意できないことが発端です。",
+          "choices": [
+            {
+              "en": "A sign has been painted incorrectly.",
+              "ja": "看板が間違って塗られた。"
+            },
+            {
+              "en": "An opening has been postponed.",
+              "ja": "開店が延期された。"
+            },
+            {
+              "en": "Some vases were broken.",
+              "ja": "花瓶がいくつか割れた。"
+            },
+            {
+              "en": "Some flowers cannot be obtained.",
+              "ja": "ある花が手に入らない。"
+            }
+          ],
+          "answer": 3
+        },
+        {
+          "id": "m07-078",
+          "prompt": "At 1:10 P.M., what does Mr. Tolliver most likely mean when he writes, \"Good point\"?",
+          "translation": "午後1時10分に、トリヴァーさんが「確かに」と書いたのは、おそらくどういう意味ですか。",
+          "explanation": "看板の文字も黄色だという指摘を受け、黄色い花では文字が読めなくなると同意しています。",
+          "choices": [
+            {
+              "en": "The green background should be repainted.",
+              "ja": "緑の背景を塗り直すべきだ。"
+            },
+            {
+              "en": "Yellow flowers would make the sign hard to see.",
+              "ja": "黄色い花では看板が見づらくなる。"
+            },
+            {
+              "en": "White roses are too expensive for the display.",
+              "ja": "白いバラは飾りには高すぎる。"
+            },
+            {
+              "en": "Tulips look more cheerful than roses.",
+              "ja": "チューリップのほうがバラより明るく見える。"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "m07-079",
+          "prompt": "What will Ms. Moss most likely do next?",
+          "translation": "モスさんはおそらく次に何をしますか。",
+          "explanation": "2時までに返事が必要なので、今から確定の連絡をすると書いています。",
+          "choices": [
+            {
+              "en": "Look for vases in the storeroom",
+              "ja": "倉庫で花瓶を探す。"
+            },
+            {
+              "en": "Give the florist an answer",
+              "ja": "花屋に返事をする。"
+            },
+            {
+              "en": "Take apart a window display",
+              "ja": "ウィンドウの飾りを解体する。"
+            },
+            {
+              "en": "Change the lettering on a sign",
+              "ja": "看板の文字を変える。"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "source": "OSTREY — Commuters in Ostrey may soon travel to work above the traffic. The city council voted on Monday to build a cable car between the hillside suburb of Upper Fenn and the central market. The ride will take nine minutes, compared with about thirty-five by bus.\n\nThe plan had been rejected twice because of its cost. It passed this time after engineers proposed reusing the towers of an abandoned quarry lift, which cut the budget by nearly half.\n\nNot everyone is satisfied. Shopkeepers on Fenn Road worry that fewer people will pass their doors. In response, the council has promised a stop halfway up the hill, beside the road's main row of shops. Work is due to begin in the autumn.",
+      "translation": "オストリー発 — オストリーの通勤者は、まもなく車の列の上を通って職場へ向かうようになるかもしれません。市議会は月曜日、丘の上の郊外アッパー・フェンと中央市場を結ぶロープウェーの建設を可決しました。乗車時間は9分で、バスでは約35分かかります。\n\nこの計画は費用を理由に2度否決されていました。今回可決されたのは、廃止された採石場のリフトの鉄塔を再利用する案を技術者が出し、予算がほぼ半分に減ったためです。\n\n全員が満足しているわけではありません。フェン通りの商店主たちは、店の前を通る人が減ることを心配しています。これに対し市議会は、丘の中腹、同通りの主な商店街のそばに停留所を設けると約束しました。工事は秋に始まる予定です。",
+      "questions": [
+        {
+          "id": "m07-080",
+          "prompt": "What is the article mainly about?",
+          "translation": "記事は主に何についてですか。",
+          "explanation": "市議会がロープウェーの建設を可決したことを伝える記事です。",
+          "choices": [
+            {
+              "en": "A new form of public transportation",
+              "ja": "新しい公共交通機関。"
+            },
+            {
+              "en": "The closing of a hillside quarry",
+              "ja": "丘の採石場の閉鎖。"
+            },
+            {
+              "en": "A plan to widen a busy road",
+              "ja": "混雑する道路を広げる計画。"
+            },
+            {
+              "en": "The relocation of a central market",
+              "ja": "中央市場の移転。"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "m07-081",
+          "prompt": "Why was the plan approved this time?",
+          "translation": "計画が今回可決されたのはなぜですか。",
+          "explanation": "廃止されたリフトの鉄塔を再利用する案で、予算がほぼ半分に減ったためです。",
+          "choices": [
+            {
+              "en": "Its route was made shorter.",
+              "ja": "経路が短くなったため。"
+            },
+            {
+              "en": "Bus fares had risen sharply.",
+              "ja": "バスの運賃が急に上がったため。"
+            },
+            {
+              "en": "Residents collected signatures.",
+              "ja": "住民が署名を集めたため。"
+            },
+            {
+              "en": "Its cost was greatly reduced.",
+              "ja": "費用が大幅に減ったため。"
+            }
+          ],
+          "answer": 3
+        },
+        {
+          "id": "m07-082",
+          "prompt": "How has the council responded to the shopkeepers' concerns?",
+          "translation": "市議会は商店主たちの心配にどう応えましたか。",
+          "explanation": "商店街のそばに停留所を設けると約束しています。",
+          "choices": [
+            {
+              "en": "By offering them space in the market",
+              "ja": "市場の中に場所を提供すると申し出た。"
+            },
+            {
+              "en": "By delaying the work until the autumn",
+              "ja": "工事を秋まで遅らせた。"
+            },
+            {
+              "en": "By lowering the rents on Fenn Road",
+              "ja": "フェン通りの賃料を下げた。"
+            },
+            {
+              "en": "By agreeing to add a stop near their shops",
+              "ja": "店の近くに停留所を加えることに同意した。"
+            }
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "source": "To: All kitchen and dining room staff\nFrom: Marguerite Oyelaran, Manager\nDate: August 4\nSubject: Leftover bread\n\nWe have been throwing away around six kilos of bread every night. From next Monday, that will stop.\n\nAt closing time, please put any unsold loaves in the blue crates by the back door. A driver from the Copperwell Food Bank will collect them at 10:30 every night. Bread that has already been served to a table cannot be donated, so it should go into the compost bin as before.\n\nThe driver cannot wait, because ours is the first of eight stops. Whoever locks up should therefore have the crates ready by 10:20.",
+      "translation": "宛先：厨房・ホール担当者各位\n差出人：支配人 マルグリット・オイェララン\n日付：8月4日\n件名：残ったパンについて\n\n当店では毎晩およそ6キロのパンを捨てています。来週の月曜日から、それをやめます。\n\n閉店時に、売れ残ったパンを裏口のそばの青い箱に入れてください。コッパーウェル・フードバンクの運転手が毎晩10時30分に回収に来ます。一度テーブルに出したパンは寄付できないので、これまでどおり堆肥用の容器に入れてください。\n\n運転手は当店を含む8か所の1か所目として来るため、待つことができません。そのため、戸締まりの担当者は10時20分までに箱を準備しておいてください。",
+      "questions": [
+        {
+          "id": "m07-083",
+          "prompt": "Why was the memo written?",
+          "translation": "この社内連絡はなぜ書かれましたか。",
+          "explanation": "毎晩捨てていたパンを寄付に回す新しい手順を説明しています。",
+          "choices": [
+            {
+              "en": "To explain a new way of dealing with unsold food",
+              "ja": "売れ残った食品の新しい扱い方を説明するため。"
+            },
+            {
+              "en": "To complain about the quality of some bread",
+              "ja": "パンの品質について苦情を言うため。"
+            },
+            {
+              "en": "To ask staff to bake fewer loaves each day",
+              "ja": "毎日焼くパンを減らすよう頼むため。"
+            },
+            {
+              "en": "To introduce a driver who has joined the restaurant",
+              "ja": "レストランに加わった運転手を紹介するため。"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "m07-084",
+          "prompt": "What should staff do with bread that has been served to a table?",
+          "translation": "テーブルに出したパンを、スタッフはどうすべきですか。",
+          "explanation": "寄付できないので compost bin as before、これまでどおり堆肥用容器に入れるとあります。",
+          "choices": [
+            {
+              "en": "Place it in a blue crate",
+              "ja": "青い箱に入れる。"
+            },
+            {
+              "en": "Put it in the compost bin",
+              "ja": "堆肥用の容器に入れる。"
+            },
+            {
+              "en": "Offer it to other customers",
+              "ja": "ほかの客に出す。"
+            },
+            {
+              "en": "Take it home after work",
+              "ja": "仕事の後に持ち帰る。"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "m07-085",
+          "prompt": "What is suggested about the driver?",
+          "translation": "運転手について何が示唆されていますか。",
+          "explanation": "ours is the first of eight stops とあり、この後ほかの場所も回ると分かります。",
+          "choices": [
+            {
+              "en": "The driver will visit other places afterward.",
+              "ja": "その後ほかの場所も訪れる。"
+            },
+            {
+              "en": "The driver will help staff lock the doors.",
+              "ja": "スタッフの戸締まりを手伝う。"
+            },
+            {
+              "en": "The driver has a key to the back door.",
+              "ja": "裏口の鍵を持っている。"
+            },
+            {
+              "en": "The driver usually arrives before closing time.",
+              "ja": "普段は閉店時刻より前に来る。"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "source": "WHITLOW HALL — ROOMS FOR PRIVATE EVENTS\n\n- Orangery: up to 40 guests, $300 per half day, garden access\n- Music Room: up to 60 guests, $420 per half day, grand piano\n- Long Gallery: up to 120 guests, $700 per half day, stage and sound system\n\nA half day is either 9 A.M. to 1 P.M. or 2 P.M. to 6 P.M. on any day of the week. Evening use is possible in the Music Room only and costs an extra $90. Registered charities receive 10 percent off the room rate. Outside catering is allowed in every room except the Orangery.\n\n--- Email ---\nTo: bookings@whitlowhall.example\nFrom: Anselm Brodie\nDate: April 2\nSubject: Spring luncheon\n\nDear Whitlow Hall,\n\nOur group, Paws for Company, is a registered charity that takes trained dogs to visit people in hospitals. We would like to hold a thank-you luncheon for our volunteers from 9 A.M. to 1 P.M. on May 17. We expect between 45 and 50 people.\n\nOne of our members owns a café and will provide the food, so we will not need your kitchen. Another member has offered to play the piano while we eat.\n\nCould you also tell me whether four or five of our dogs could attend? They are used to crowds and are very calm.\n\nSincerely,\nAnselm Brodie",
+      "translation": "ウィットロー館 — 貸し切り行事用のお部屋\n\n- オランジェリー：40名まで、半日300ドル、庭園に出られます\n- 音楽室：60名まで、半日420ドル、グランドピアノあり\n- ロングギャラリー：120名まで、半日700ドル、舞台と音響設備あり\n\n半日とは、どの曜日も午前9時から午後1時まで、または午後2時から午後6時までです。夜間のご利用は音楽室のみ可能で、90ドルの追加料金がかかります。登録慈善団体は室料が10パーセント引きになります。外部のケータリングは、オランジェリー以外のすべてのお部屋でご利用いただけます。\n\n--- メール ---\n宛先：bookings@whitlowhall.example\n差出人：アンセルム・ブロディ\n日付：4月2日\n件名：春の昼食会について\n\nウィットロー館御中\n\n私たちの団体「ポーズ・フォー・カンパニー」は、訓練を受けた犬を連れて病院の方々を訪ねる登録慈善団体です。5月17日の午前9時から午後1時まで、ボランティアへの感謝の昼食会を開きたいと考えています。参加者は45名から50名の見込みです。\n\n会員の一人がカフェを経営していて料理を提供してくれるので、そちらの厨房は必要ありません。別の会員が、食事の間にピアノを弾くと申し出てくれています。\n\nまた、犬が4、5匹参加してもよいかどうかも教えていただけますか。人混みに慣れていて、とてもおとなしい犬たちです。\n\n敬具\nアンセルム・ブロディ",
+      "questions": [
+        {
+          "id": "m07-086",
+          "prompt": "What is indicated about the Orangery?",
+          "translation": "オランジェリーについて何が示されていますか。",
+          "explanation": "料理の規則に、外部のケータリングは except the Orangery とあり、この部屋では使えません。",
+          "choices": [
+            {
+              "en": "It is available in the evening.",
+              "ja": "夜間も利用できる。"
+            },
+            {
+              "en": "Food from outside cannot be brought in.",
+              "ja": "外部の料理を持ち込めない。"
+            },
+            {
+              "en": "It has its own sound system.",
+              "ja": "専用の音響設備がある。"
+            },
+            {
+              "en": "It is the largest of the rooms.",
+              "ja": "部屋の中で最も広い。"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "m07-087",
+          "prompt": "What does Paws for Company do?",
+          "translation": "ポーズ・フォー・カンパニーは何をしている団体ですか。",
+          "explanation": "訓練した犬を連れて病院の人々を訪ねる団体だと説明しています。",
+          "choices": [
+            {
+              "en": "It finds homes for lost dogs.",
+              "ja": "迷い犬の引き取り先を探している。"
+            },
+            {
+              "en": "It trains staff to work in hospitals.",
+              "ja": "病院で働く職員を研修している。"
+            },
+            {
+              "en": "It brings animals to visit patients.",
+              "ja": "動物を連れて患者を訪問している。"
+            },
+            {
+              "en": "It delivers meals to volunteers.",
+              "ja": "ボランティアに食事を届けている。"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-088",
+          "prompt": "Which room would best suit Mr. Brodie's event, and at what room rate after the discount?",
+          "translation": "ブロディさんの催しに最も合う部屋はどれで、割引後の室料はいくらですか。",
+          "explanation": "最大50名とピアノから音楽室が合い、420ドルから慈善団体割引の10パーセントを引くと378ドルです。",
+          "choices": [
+            {
+              "en": "The Orangery, for $270",
+              "ja": "オランジェリー、270ドル。"
+            },
+            {
+              "en": "The Music Room, for $378",
+              "ja": "音楽室、378ドル。"
+            },
+            {
+              "en": "The Music Room, for $420",
+              "ja": "音楽室、420ドル。"
+            },
+            {
+              "en": "The Long Gallery, for $630",
+              "ja": "ロングギャラリー、630ドル。"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "m07-089",
+          "prompt": "What is mentioned about the food for the luncheon?",
+          "translation": "昼食会の料理について何が述べられていますか。",
+          "explanation": "カフェを経営する会員が料理を提供すると書かれています。",
+          "choices": [
+            {
+              "en": "It will be cooked in Whitlow Hall's kitchen.",
+              "ja": "ウィットロー館の厨房で調理される。"
+            },
+            {
+              "en": "A member of the group will supply it.",
+              "ja": "団体の会員が用意する。"
+            },
+            {
+              "en": "It will be served in the garden.",
+              "ja": "庭園で出される。"
+            },
+            {
+              "en": "Each volunteer will bring one dish.",
+              "ja": "ボランティアがそれぞれ1品持ち寄る。"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "m07-090",
+          "prompt": "What does Mr. Brodie ask about?",
+          "translation": "ブロディさんは何について尋ねていますか。",
+          "explanation": "犬が4、5匹参加してもよいかを問い合わせています。",
+          "choices": [
+            {
+              "en": "Whether a piano can be moved",
+              "ja": "ピアノを動かせるか。"
+            },
+            {
+              "en": "Whether the event can end later",
+              "ja": "催しの終了を遅らせられるか。"
+            },
+            {
+              "en": "Whether parking is available",
+              "ja": "駐車場が使えるか。"
+            },
+            {
+              "en": "Whether some animals may attend",
+              "ja": "動物が参加してもよいか。"
+            }
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "source": "Tidewell Bathrooms — Customer Order\n\nOrder number: 70318\nCustomer: Henrike Solano\nDelivery date: Tuesday, October 9, between 8 A.M. and noon\n\n- Oval mirror, 60 cm — $85\n- Corner shelf, oak — $40\n- Wall lamp, brass (2) — $130\n- Towel rail, heated — $145\n\nTotal: $400 (paid)\n\nItems may be returned within 30 days if they are unused and in their original boxes. Electrical items must be fitted by a qualified electrician; otherwise, the guarantee will not apply.\n\n--- Email ---\nTo: help@tidewellbathrooms.example\nFrom: Henrike Solano\nDate: October 10\nSubject: Order 70318\n\nHello,\n\nMy order came yesterday, and your driver was very helpful. He even carried the boxes upstairs for me. However, when I opened everything last night, I found that one of the two lamps is silver rather than brass.\n\nI would like to exchange it for the right color. My electrician, who is also fitting the towel rail, is coming on October 16, so I would need the new lamp before then. If that is not possible, I would prefer to have my money back for the pair, as I do not want lamps that do not match.\n\nI could bring the silver lamp to your Brackwell store on Saturday if that would speed things up.\n\nBest regards,\nHenrike Solano",
+      "translation": "タイドウェル・バスルームズ — お客様ご注文書\n\n注文番号：70318\nお客様：ヘンリケ・ソラノ\n配達日：10月9日（火）午前8時から正午の間\n\n- 楕円形の鏡、60センチ — 85ドル\n- コーナー棚、オーク材 — 40ドル\n- 壁付けランプ、真ちゅう製（2点） — 130ドル\n- タオル掛け、温熱式 — 145ドル\n\n合計：400ドル（支払い済み）\n\n未使用で元の箱に入った商品は、30日以内であれば返品できます。電気製品の取り付けは有資格の電気工事士が行う必要があり、そうでない場合、保証は適用されません。\n\n--- メール ---\n宛先：help@tidewellbathrooms.example\n差出人：ヘンリケ・ソラノ\n日付：10月10日\n件名：注文番号70318\n\nこんにちは\n\n昨日注文の品が届き、運転手の方はとても親切でした。箱を上の階まで運んでくださったほどです。しかし、昨晩すべて開けてみると、2点のランプのうち1点が真ちゅう製ではなく銀色でした。\n\n正しい色のものと交換していただきたいです。タオル掛けも取り付けてくれる電気工事士が10月16日に来るので、それまでに新しいランプが必要です。それが無理なら、不ぞろいのランプは困るので、2点分とも返金していただきたいです。\n\nそのほうが早ければ、土曜日に銀色のランプをブラックウェル店へ持って行くこともできます。\n\nよろしくお願いいたします\nヘンリケ・ソラノ",
+      "questions": [
+        {
+          "id": "m07-091",
+          "prompt": "What is stated about the order?",
+          "translation": "注文について何が述べられていますか。",
+          "explanation": "合計欄に400ドル（paid）とあり、支払いが済んでいます。",
+          "choices": [
+            {
+              "en": "It includes installation.",
+              "ja": "取り付けが含まれている。"
+            },
+            {
+              "en": "It was delivered in two parts.",
+              "ja": "2回に分けて配達された。"
+            },
+            {
+              "en": "It qualified for a discount.",
+              "ja": "割引の対象になった。"
+            },
+            {
+              "en": "It has been paid for in full.",
+              "ja": "全額支払われている。"
+            }
+          ],
+          "answer": 3
+        },
+        {
+          "id": "m07-092",
+          "prompt": "What did Ms. Solano appreciate about the driver?",
+          "translation": "ソラノさんは運転手のどんな点に感謝していますか。",
+          "explanation": "箱を上の階まで運んでくれたと書いています。",
+          "choices": [
+            {
+              "en": "He arrived earlier than expected.",
+              "ja": "予定より早く到着した。"
+            },
+            {
+              "en": "He opened the boxes to check them.",
+              "ja": "箱を開けて確認した。"
+            },
+            {
+              "en": "He took the boxes to an upper floor.",
+              "ja": "箱を上の階まで運んだ。"
+            },
+            {
+              "en": "He removed her old mirror.",
+              "ja": "古い鏡を引き取った。"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-093",
+          "prompt": "What is the problem with the order?",
+          "translation": "注文品にどんな問題がありますか。",
+          "explanation": "真ちゅう製のはずのランプの1点が銀色だったと伝えています。",
+          "choices": [
+            {
+              "en": "One item is missing.",
+              "ja": "1点が不足している。"
+            },
+            {
+              "en": "A mirror is cracked.",
+              "ja": "鏡にひびが入っている。"
+            },
+            {
+              "en": "One item is the wrong color.",
+              "ja": "1点の色が違う。"
+            },
+            {
+              "en": "A shelf is too large.",
+              "ja": "棚が大きすぎる。"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-094",
+          "prompt": "How much money would Ms. Solano receive if she returned both lamps?",
+          "translation": "ソラノさんがランプを2点とも返品した場合、いくら受け取りますか。",
+          "explanation": "注文書では壁付けランプ2点で130ドルです。",
+          "choices": [
+            {
+              "en": "$65",
+              "ja": "65ドル。"
+            },
+            {
+              "en": "$130",
+              "ja": "130ドル。"
+            },
+            {
+              "en": "$145",
+              "ja": "145ドル。"
+            },
+            {
+              "en": "$400",
+              "ja": "400ドル。"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "id": "m07-095",
+          "prompt": "What is suggested about the electrician's visit on October 16?",
+          "translation": "10月16日の電気工事士の訪問について何が示唆されていますか。",
+          "explanation": "有資格者の取り付けが保証の条件で、温熱式タオル掛けもこの日に取り付けてもらう予定です。",
+          "choices": [
+            {
+              "en": "It was arranged by the Tidewell driver.",
+              "ja": "タイドウェル社の運転手が手配した。"
+            },
+            {
+              "en": "It should keep the towel rail's guarantee valid.",
+              "ja": "タオル掛けの保証を有効に保つはずである。"
+            },
+            {
+              "en": "It will take place at the Brackwell store.",
+              "ja": "ブラックウェル店で行われる。"
+            },
+            {
+              "en": "It will be too late to return any items.",
+              "ja": "どの商品も返品できない時期になる。"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "source": "THE LANTERN QUARTERLY — SHORT STORY PRIZE\n\nWe welcome stories of up to 3,000 words on this year's theme, \"The Last Stop.\" Writers may enter one story each. Entries must not have been published before, either in print or online.\n\nDeadline: June 30\nResults: September 15, by e-mail\nFirst prize: $1,000 and publication in our winter issue\nSecond prize: $400\n\nEntry is free for subscribers and costs $12 for everyone else. Our judge this year is the novelist Tove Akerman, who won our very first prize twenty years ago.\n\n--- Email ---\nTo: Dario Fennimore\nFrom: prize@lanternquarterly.example\nDate: July 8\nSubject: Your story, \"Platform Nine\"\n\nDear Mr. Fennimore,\n\nThank you for sending us \"Platform Nine,\" which reached us on June 28. The entry fee was not charged, as our records show that you have been a subscriber since January.\n\nThere is one difficulty. Your story is 3,240 words long. We do not wish to turn it away for that reason alone, so you may send us a shorter version by July 15. Please change nothing else, since our first readers have already begun their work.\n\nKind regards,\nWilhelmina Crane, Prize Coordinator",
+      "translation": "ランタン・クォータリー誌 — 短編小説賞\n\n今年のテーマ「終点」について、3,000語以内の短編を募集します。応募は1人1編までです。印刷物・オンラインを問わず、未発表の作品に限ります。\n\n締め切り：6月30日\n結果発表：9月15日、メールにて\n1等賞：1,000ドルおよび冬号への掲載\n2等賞：400ドル\n\n応募は定期購読者が無料、それ以外の方は12ドルです。今年の審査員は、20年前に本賞の第1回受賞者となった小説家トーヴェ・オーケルマンさんです。\n\n--- メール ---\n宛先：ダリオ・フェニモア\n差出人：prize@lanternquarterly.example\n日付：7月8日\n件名：応募作「9番線」について\n\nフェニモア様\n\n6月28日に届きました「9番線」をお送りいただき、ありがとうございます。記録によると1月から定期購読されていますので、応募料はいただいておりません。\n\n1点、困ったことがあります。作品の長さが3,240語あります。それだけの理由でお断りしたくはありませんので、7月15日までに短くしたものをお送りいただいて構いません。一次選考の担当者がすでに作業を始めておりますので、ほかの部分は変更しないでください。\n\n敬具\n賞担当 ウィルヘルミナ・クレイン",
+      "questions": [
+        {
+          "id": "m07-096",
+          "prompt": "What is a rule of the competition?",
+          "translation": "このコンテストの規則はどれですか。",
+          "explanation": "Writers may enter one story each と、応募は1人1編に限られています。",
+          "choices": [
+            {
+              "en": "Each writer may submit only one story.",
+              "ja": "1人1編しか応募できない。"
+            },
+            {
+              "en": "Stories must be at least 3,000 words long.",
+              "ja": "作品は3,000語以上でなければならない。"
+            },
+            {
+              "en": "Stories must have appeared online.",
+              "ja": "作品はオンラインで公表済みでなければならない。"
+            },
+            {
+              "en": "Each writer must choose a different theme.",
+              "ja": "応募者はそれぞれ別のテーマを選ばなければならない。"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "m07-097",
+          "prompt": "What is indicated about Ms. Akerman?",
+          "translation": "オーケルマンさんについて何が示されていますか。",
+          "explanation": "won our very first prize twenty years ago と、過去の受賞者であることが書かれています。",
+          "choices": [
+            {
+              "en": "She once won the prize herself.",
+              "ja": "自身もかつてこの賞を受賞した。"
+            },
+            {
+              "en": "She founded the magazine.",
+              "ja": "この雑誌を創刊した。"
+            },
+            {
+              "en": "She has judged the prize for twenty years.",
+              "ja": "20年間この賞の審査員を務めている。"
+            },
+            {
+              "en": "She will publish a novel in the winter.",
+              "ja": "冬に小説を出版する。"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "id": "m07-098",
+          "prompt": "Why did Mr. Fennimore not pay $12?",
+          "translation": "フェニモアさんはなぜ12ドルを払わなかったのですか。",
+          "explanation": "購読者は応募無料で、記録では1月から定期購読しています。",
+          "choices": [
+            {
+              "en": "He entered before a deadline.",
+              "ja": "締め切り前に応募したから。"
+            },
+            {
+              "en": "He is a previous winner.",
+              "ja": "過去の受賞者だから。"
+            },
+            {
+              "en": "He works for the magazine.",
+              "ja": "雑誌社に勤めているから。"
+            },
+            {
+              "en": "He subscribes to the magazine.",
+              "ja": "雑誌を定期購読しているから。"
+            }
+          ],
+          "answer": 3
+        },
+        {
+          "id": "m07-099",
+          "prompt": "What does Ms. Crane ask Mr. Fennimore to do?",
+          "translation": "クレインさんはフェニモアさんに何をするよう求めていますか。",
+          "explanation": "3,240語で上限の3,000語を超えているため、短くした版を7月15日までに送るよう伝えています。",
+          "choices": [
+            {
+              "en": "Change the title of his story",
+              "ja": "作品の題名を変える。"
+            },
+            {
+              "en": "Send a payment by July 15",
+              "ja": "7月15日までに支払いを送る。"
+            },
+            {
+              "en": "Reduce the length of his story",
+              "ja": "作品を短くする。"
+            },
+            {
+              "en": "Suggest another reader for his story",
+              "ja": "作品の別の読み手を推薦する。"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "id": "m07-100",
+          "prompt": "When will Mr. Fennimore most likely learn the results?",
+          "translation": "フェニモアさんはおそらくいつ結果を知りますか。",
+          "explanation": "募集要項に、結果は9月15日にメールで知らせるとあります。",
+          "choices": [
+            {
+              "en": "On September 15",
+              "ja": "9月15日。"
+            },
+            {
+              "en": "On June 30",
+              "ja": "6月30日。"
+            },
+            {
+              "en": "On July 15",
+              "ja": "7月15日。"
+            },
+            {
+              "en": "On July 8",
+              "ja": "7月8日。"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
