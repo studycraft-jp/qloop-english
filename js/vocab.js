@@ -56,6 +56,8 @@ export function renderVocab(el, data, part) {
   const words = data.vocab;
   let previous;
   let queue = [], done = 0, total = 0;
+  let tally = { unsure: 0, know: 0 };
+  let lastNote = '';
 
   function leave() { stopSpeech(); document.body.classList.remove('inquiz'); start(); }
 
@@ -225,7 +227,7 @@ export function renderVocab(el, data, part) {
       const open = !!el.querySelector('.study-settings')?.open;
       renderVocabListen(el, words, () => start(open), 'shuffle');
     });
-    launch.addEventListener('click', () => { queue = q.slice(); done = 0; total = q.length; showCard(); });
+    launch.addEventListener('click', () => { queue = q.slice(); done = 0; total = q.length; tally = { unsure: 0, know: 0 }; lastNote = ''; showCard(); });
   }
 
   function showCard() {
@@ -256,7 +258,12 @@ export function renderVocab(el, data, part) {
         </div>
         <p class="hint play-status" id="vAudioStatus" role="status"></p>
       </div>
-      <div class="actionbar">
+      <div class="actionbar vbar">
+        <p class="in vnote" id="vNote" role="status">${lastNote || '左はチェック、右は覚えた'}</p>
+        <div class="in two vtally">
+          <span data-tally="unsure">チェック <b>${tally.unsure}</b></span>
+          <span data-tally="know">覚えた <b>${tally.know}</b></span>
+        </div>
         <div class="in" id="vShowRow"><button class="btn primary wide" id="vShow">答えを見る</button></div>
         <div class="in two" id="vRate" hidden>
           <button class="btn r-unsure" data-r="unsure">チェック</button>
@@ -399,7 +406,9 @@ export function renderVocab(el, data, part) {
     stopSpeech();
     queue = previous.queue;
     done = previous.done;
+    tally = previous.tally;
     previous = null;
+    lastNote = '戻しました。選び直せます。';
     showCard();
   }
 
@@ -409,10 +418,39 @@ export function renderVocab(el, data, part) {
     const date = dateStr();
     const revert = applyCard(w.id, date, r);
     if (!revert) return alert('保存できませんでした。もう一度お試しください。');
-    previous = { queue: queue.slice(), done, revert };
+    previous = { queue: queue.slice(), done, revert, tally };
+    tally = { ...tally, [r]: tally[r] + 1 };
+    lastNote = `<b>${esc(w.word)}</b> → ${r === 'know' ? '覚えた' : 'チェック'}に入れました`;
+    // カードを払ったときはカード自体が動くので、語だけを飛ばすのはボタンで選んだときに限る。
+    const word = el.querySelector('#vCard')?.dataset.swipe ? null : el.querySelector('.vword');
+    const from = word?.getBoundingClientRect();
     queue.shift();
     done++;
     showCard();
+    dropInto(r, w.word, from);
+  }
+
+  // 選んだ語が、下の「チェック」か「覚えた」へ入っていくのを見せる。次のカードはもう操作できる。
+  function dropInto(r, text, from) {
+    const box = el.querySelector(`[data-tally="${r}"]`);
+    if (!box) return;
+    box.classList.add('is-bump');
+    if (!from?.width || window.matchMedia('(prefers-reduced-motion: reduce)').matches || !document.body.animate) return;
+    const to = box.getBoundingClientRect();
+    const ghost = document.createElement('span');
+    ghost.className = `vghost ${r}`;
+    ghost.setAttribute('aria-hidden', 'true');
+    ghost.textContent = text;
+    ghost.style.left = `${from.left + from.width / 2}px`;
+    ghost.style.top = `${from.top + from.height / 2}px`;
+    document.body.append(ghost);
+    const dx = to.left + to.width / 2 - from.left - from.width / 2;
+    const dy = to.top + to.height / 2 - from.top - from.height / 2;
+    const flight = ghost.animate([
+      { transform: 'translate(-50%,-50%)', opacity: 1 },
+      { transform: `translate(calc(-50% + ${dx}px),calc(-50% + ${dy}px)) scale(.5)`, opacity: .2 },
+    ], { duration: 320, easing: 'cubic-bezier(.3,0,.6,1)' });
+    flight.onfinish = flight.oncancel = () => ghost.remove();
   }
 
   function finish() {

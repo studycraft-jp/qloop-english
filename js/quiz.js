@@ -2,6 +2,7 @@ import { load, getSettings, setSettings, recordResult, recordHistory, getSolved,
 import { dateStr } from './srs.js';
 import { stopSpeech } from './speech.js';
 import { setSplitMode, scrollSourceToEvidence } from './bilingual.js';
+import { smooth } from './motion.js';
 
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export function safeHttpsUrl(url) {
@@ -200,46 +201,116 @@ export function createPracticeTimer(kind, practice) {
 export function passageLayout(kind) {
   let fixed = true;
   return el => {
-    if (kind !== 'p6' && kind !== 'p7') return;
+    if (kind !== 'p6') return;
     const body = el.querySelector('.stimbody');
     const toggle = document.createElement('button');
     toggle.className = 'btn sm passage-toggle';
     body.before(toggle);
-    let jumpBtn = null;
-    if (kind === 'p7') {
-      toggle.classList.add('reading-toggle');
-      jumpBtn = document.createElement('button');
-      jumpBtn.type = 'button';
-      jumpBtn.className = 'btn sm passage-jump';
-      jumpBtn.textContent = '設問へ ↓';
-      jumpBtn.onclick = () => el.querySelector('.qcard')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      toggle.after(jumpBtn);
-    }
     body.tabIndex = 0;
     function layout() {
       body.classList.toggle('fixed-passage', fixed);
-      el.querySelector('.stim')?.classList.toggle('is-fixed', fixed && kind === 'p7');
       toggle.textContent = fixed ? '本文の固定を解除' : '本文を固定する';
-      if (jumpBtn) jumpBtn.hidden = fixed;
       const gap = body.querySelector('.gap.cur');
       if (fixed && gap) {
         const top = gap.getBoundingClientRect().top - body.getBoundingClientRect().top;
         body.scrollTop += top - body.clientHeight / 2;
       }
     }
-    toggle.onclick = () => {
-      const readingTop = el.querySelector('.qbar').getBoundingClientRect().bottom + toggle.offsetHeight;
-      const offset = fixed ? body.scrollTop : Math.max(0, readingTop - body.getBoundingClientRect().top);
-      fixed = !fixed;
-      layout();
-      if (kind === 'p7') {
-        if (fixed) body.scrollTop = offset;
-        const top = body.getBoundingClientRect().top + (fixed ? 0 : offset);
-        window.scrollBy(0, top - readingTop);
-      }
-    };
+    toggle.onclick = () => { fixed = !fixed; layout(); };
     layout();
   };
+}
+
+// From / To / Date のような「項目: 値」が続く行は、段落ごとの間をあけずにまとめる。
+const FIELD = /^[A-Z][^:]{0,24}: \S.{0,60}$/;
+export const linesHtml = (text, inline = esc) => {
+  const lines = text.split('\n');
+  const field = lines.map(t => FIELD.test(t));
+  return lines.map((t, i) => {
+    const joined = field[i] && (field[i - 1] || field[i + 1]);
+    return `<p${joined ? ` class="field${field[i + 1] ? '' : ' is-last'}"` : ''}>${inline(t)}</p>`;
+  }).join('');
+};
+
+// 語句だけの短い選択肢は、開いたときに2列で並べて本文の場所を残す。
+export const shortChoices = texts => texts.every(t => t.length <= 22 && t.split(' ').every(word => word.length <= 11));
+
+// Part 6・7 の解答画面の、本文と切り替えの段。続けて設問と選択肢（id は readChoices）を置く。
+export const readingHtml = (passage, position = '') => `<section class="stim" aria-label="本文">
+    <div class="read-head"></div>
+    <div class="read-body"><div class="stimbody">${passage}</div></div>
+  </section>
+  <div class="read-row">${position}<button type="button" class="btn sm read-toggle" aria-expanded="false" aria-controls="readChoices"></button></div>`;
+
+// Part 6・7 の解答画面。残りの高さをすべて本文に使い、設問と A〜D は下に短く置く（css の .read-fit）。
+// 選択肢の文は押したときだけ開く。本文は下側だけが縮むので、読んでいた行は動かない。
+// 文書が複数のときは、文書名を押すとその先頭へ移る。Part 6 は解いている空所が隠れるときだけ、そこまで本文を送る。
+export function readingLayout(el, { kind = 'p7', documents = [], count = 1, open = false, scroll = 0, onToggle } = {}) {
+  const fit = el.querySelector('.read-fit');
+  const head = fit.querySelector('.read-head');
+  const body = fit.querySelector('.stimbody');
+  body.tabIndex = 0;
+  head.hidden = !documents.length;
+  head.innerHTML = documents.length ? `<div class="doc-tabs" role="group" aria-label="文書を切り替え">
+      ${documents.map((name, k) => `<button type="button" class="doc-tab" data-doc="${k}"><b>${k + 1}</b> ${esc(name)}</button>`).join('')}
+      <i class="doc-line" aria-hidden="true"></i></div>` : '';
+  if (kind === 'p7') body.querySelector('.dh')?.insertAdjacentHTML('beforeend',
+    `<small class="read-pace">目安 ${Math.max(1, Math.round(PACE.p7 * count / 60))}分</small>`);
+
+  const toggle = fit.querySelector('.read-toggle');
+  const setOpen = on => {
+    fit.classList.toggle('is-open', on);
+    toggle.setAttribute('aria-expanded', String(on));
+    toggle.textContent = on ? '選択肢を閉じる' : '選択肢を開く';
+  };
+  const gap = body.querySelector('.gap.cur');
+  const showGap = () => {
+    if (!gap || !gap.isConnected) return;
+    const box = body.getBoundingClientRect(), at = gap.getBoundingClientRect();
+    const scale = box.height / body.clientHeight || 1;
+    const top = (at.top - box.top) / scale, bottom = (at.bottom - box.top) / scale;
+    if (top >= 30 && bottom <= body.clientHeight - 36) return;
+    body.scrollTo({ top: Math.max(0, body.scrollTop + top - body.clientHeight * .4), behavior: smooth() });
+  };
+  setOpen(open);
+  toggle.onclick = () => {
+    setOpen(!fit.classList.contains('is-open'));
+    onToggle?.(fit.classList.contains('is-open'));
+    showGap();
+  };
+  body.scrollTop = scroll;
+  requestAnimationFrame(() => {
+    if (!body.isConnected) return;
+    if (scroll) body.scrollTop = scroll;
+    showGap();
+  });
+
+  const tabs = [...head.querySelectorAll('.doc-tab')];
+  if (!tabs.length) return;
+  const docs = [...body.querySelectorAll('.doc')];
+  const line = head.querySelector('.doc-line');
+  let current = -1, holdUntil = 0;
+  const mark = k => {
+    if (k === current) return;
+    current = k;
+    tabs.forEach((tab, i) => tab.setAttribute('aria-current', String(i === k)));
+    line.style.transform = `translateX(${tabs[k].offsetLeft}px) scaleX(${tabs[k].offsetWidth / 100})`;
+  };
+  const sync = () => {
+    if (performance.now() < holdUntil) return;
+    const atEnd = body.scrollTop > 0 && body.scrollTop + body.clientHeight >= body.scrollHeight - 2;
+    const at = body.scrollTop + body.clientHeight * .35;
+    const k = atEnd ? docs.length - 1 : docs.filter(doc => doc.offsetTop <= at).length - 1;
+    mark(Math.max(0, k));
+  };
+  body.addEventListener('scroll', sync, { passive: true });
+  tabs.forEach((tab, k) => tab.onclick = () => {
+    // 押した文書までの移動中に、途中の文書へ印が移らないようにする。
+    holdUntil = performance.now() + 600;
+    mark(k);
+    body.scrollTo({ top: Math.max(0, docs[k].offsetTop - 4), behavior: smooth() });
+  });
+  mark(0);
 }
 
 export function bindQuizExit(el, results, timer, leave) {
@@ -269,29 +340,44 @@ function addQuestionCount(el, kind, pool, total, onExam, typeSummary = '') {
   const saved = getSettings().questionCounts?.[kind];
   const count = Number.isSafeInteger(saved) && saved > 0 && saved <= total ? saved : DEFAULT_COUNT[kind];
   const start = el.querySelector('.cta.primary');
-  el.prepend(start);
+  // 上から「どの問題から → 何問 → 始める」の順に並べる。
+  el.querySelector('.start-step').after(start);
   const part = kind === 'ls' ? 2 : kind.slice(1);
+  const presets = [...new Set([5, DEFAULT_COUNT[kind], exam])].filter(n => n <= total).sort((a, b) => a - b);
   start.insertAdjacentHTML('beforebegin', `
+    <section class="start-step">
+      <h2 class="step-label" id="countLabel-${kind}">1回の問題数</h2>
+      <div class="count-seg slide-seg" role="group" aria-labelledby="countLabel-${kind}">
+        <i class="seg-mark" aria-hidden="true"></i>
+        ${presets.map(n => `<button class="count-seg-btn" type="button" data-count="${n}" aria-pressed="false">${n}問${n === exam ? '<small>本番と同じ</small>' : ''}</button>`).join('')}
+        <button class="count-seg-btn" type="button" data-custom aria-pressed="false" hidden></button>
+      </div>
+    </section>
     <details class="practice-settings">
     <summary>出題設定　<span></span></summary>
     <div class="question-count">
-      <label for="count-${kind}">1回の問題数</label>
+      <label for="count-${kind}">問題数を自分で決める</label>
       <div><input id="count-${kind}" type="number" min="1" max="${total}" aria-describedby="countNote-${kind}" required inputmode="numeric" value="${count}"> 問</div>
     </div>
-    <p class="hint">本番の目安　Part ${part} は ${exam}問${kind === 'ls' ? '（応答問題）' : ''} ／ ${part <= 4 ? 'リスニング' : 'リーディング'}全体で100問</p>
-    <p id="countNote-${kind}" class="hint count-note" role="status"></p></details>
-    <div class="count-seg" role="group" aria-label="1回の問題数">
-      <button class="count-seg-btn" type="button" data-count="5" aria-pressed="false">5問</button>
-      <button class="count-seg-btn" type="button" data-count="${exam}" aria-pressed="false">${exam}問</button>
-    </div>`);
+    <p id="countNote-${kind}" class="hint count-note" role="status"></p>
+    <p class="hint">本番の目安　Part ${part} は ${exam}問${kind === 'ls' ? '（応答問題）' : ''} ／ ${part <= 4 ? 'リスニング' : 'リーディング'}全体で100問</p></details>`);
   const input = el.querySelector('.question-count input');
   const note = el.querySelector('.count-note');
   const settings = el.querySelector('.practice-settings');
-  const segBtns = el.querySelectorAll('.count-seg-btn');
+  const seg = el.querySelector('.count-seg');
+  const segBtns = seg.querySelectorAll('.count-seg-btn');
+  const customBtn = seg.querySelector('[data-custom]');
+  const sizeEl = start.querySelector('[data-size]');
   const toggle = addPracticeMode(el, kind);
   function syncCountSeg() {
     const val = valid() ? input.valueAsNumber : NaN;
+    // 自分で決めた数も、選ばれていることが分かるように並べて出す。
+    const custom = !Number.isNaN(val) && !presets.includes(val);
+    customBtn.hidden = !custom;
+    if (custom) { customBtn.dataset.count = val; customBtn.textContent = `${val}問`; }
+    else delete customBtn.dataset.count;
     segBtns.forEach(btn => btn.setAttribute('aria-pressed', String(val === Number(btn.dataset.count))));
+    slideMark(seg);
   }
   function describe() {
     const label = PACE[kind] ? 'タイマー' : '本番モード';
@@ -304,8 +390,17 @@ function addQuestionCount(el, kind, pool, total, onExam, typeSummary = '') {
   toggle.addEventListener('change', describe);
   describe();
   function preview(value) {
-    start.querySelector('[data-size]').textContent = Math.min(value, pool().length);
-    note.textContent = value > pool().length ? `現在の条件に合う${pool().length}問を出題します。` : '';
+    const size = String(Math.min(value, pool().length));
+    if (sizeEl.textContent && sizeEl.textContent !== size) {
+      sizeEl.classList.remove('is-bump');
+      void sizeEl.offsetWidth;
+      sizeEl.classList.add('is-bump');
+    }
+    sizeEl.textContent = size;
+    const short = value > pool().length;
+    note.textContent = short ? `現在の条件に合う${pool().length}問を出題します。` : '';
+    const condition = start.querySelector('[data-condition]');
+    if (condition.dataset.base) condition.textContent = condition.dataset.base + (short ? `（全部で${pool().length}問）` : '');
   }
   function valid() {
     return input.validity.valid && Number.isSafeInteger(input.valueAsNumber);
@@ -351,6 +446,15 @@ function addQuestionCount(el, kind, pool, total, onExam, typeSummary = '') {
   };
 }
 
+// 選択中のボタンの下に敷く印を、選んだ位置まで滑らせる。
+function slideMark(box) {
+  const buttons = [...box.querySelectorAll('button:not([hidden])')];
+  const k = buttons.findIndex(b => b.getAttribute('aria-pressed') === 'true');
+  box.classList.toggle('has-mark', k >= 0);
+  box.style.setProperty('--n', buttons.length);
+  if (k >= 0) box.style.setProperty('--k', k);
+}
+
 export function addSinglePractice(el, questions, options, onExit, total, onExam, typeFilter) {
   addPracticeGroups(el, questions, options.kind, total, (pool, count) => {
     runQuiz(el, { ...options, practice: true, items: shuffle(pool).slice(0, count), onExit });
@@ -368,26 +472,26 @@ export function addPracticeGroups(el, questions, kind, total, start, onExam, typ
     要注意: questions.filter(q => flags[q.id] || wrong[q.id]),
   };
   const groupNames = ['収録問題', '新規問題', '要注意'];
-  const summaryCard = el.querySelector('.summary');
-  if (summaryCard) {
-    summaryCard.innerHTML = groupNames.map(name =>
-      `<div class="stat"><div class="num">${groups[name].length}</div><div class="lbl">${name}</div></div>`
-    ).join('');
-  }
   let activeGroup = Object.hasOwn(groups, el.dataset.practiceGroup) && groups[el.dataset.practiceGroup].length
     ? el.dataset.practiceGroup
     : '収録問題';
   el.dataset.practiceGroup = activeGroup;
 
   const groupBar = document.createElement('div');
-  groupBar.className = 'chips group-chips';
+  groupBar.className = 'group-cards slide-seg';
   groupBar.setAttribute('role', 'group');
-  groupBar.setAttribute('aria-label', '問題の分類');
-  groupBar.innerHTML = groupNames.map(name => {
+  groupBar.setAttribute('aria-labelledby', `groupLabel-${kind}`);
+  groupBar.innerHTML = '<i class="seg-mark" aria-hidden="true"></i>' + groupNames.map(name => {
     const count = groups[name].length;
-    return `<button type="button" class="chip group-chip" data-group="${name}" aria-pressed="${name === activeGroup}" ${count ? '' : 'disabled'}>${name}<span class="cn">${count}</span></button>`;
+    return `<button type="button" class="group-chip" data-group="${name}" aria-pressed="${name === activeGroup}" ${count ? '' : 'disabled'}>${name}<span class="cn">${count}<small>問</small></span></button>`;
   }).join('');
-  summaryCard?.after(groupBar);
+  const step = document.createElement('section');
+  step.className = 'start-step';
+  step.innerHTML = `<h2 class="step-label" id="groupLabel-${kind}">どの問題から出すか</h2>`;
+  step.append(groupBar);
+  el.querySelector('.summary')?.remove();
+  el.prepend(step);
+  slideMark(groupBar);
 
   const selectedTypeLabel = typeFilter
     ? (typeFilter.options.find(o => o.value === typeFilter.value)?.label ?? '')
@@ -429,16 +533,20 @@ export function addPracticeGroups(el, questions, kind, total, start, onExam, typ
       typeFilter.onChange(typeFilter.resetValue);
     } else {
       activeGroup = '収録問題';
-      groupBar.querySelectorAll('.group-chip').forEach(b =>
-        b.setAttribute('aria-pressed', String(b.dataset.group === activeGroup)));
+      showGroup();
       update();
     }
   };
+  function showGroup() {
+    groupBar.querySelectorAll('.group-chip').forEach(b =>
+      b.setAttribute('aria-pressed', String(b.dataset.group === activeGroup)));
+    slideMark(groupBar);
+  }
   button.after(clear);
 
   const update = () => {
     const typePart = selectedTypeLabel && selectedTypeLabel !== 'すべて' ? selectedTypeLabel : '';
-    button.querySelector('[data-condition]').textContent = [typePart, activeGroup].filter(Boolean).join('・');
+    button.querySelector('[data-condition]').dataset.base = [typePart, activeGroup].filter(Boolean).join('・');
     el.querySelector('.question-count input').dispatchEvent(new Event('input'));
     button.disabled = !pool().length;
     clear.hidden = !button.disabled;
@@ -449,8 +557,7 @@ export function addPracticeGroups(el, questions, kind, total, start, onExam, typ
       if (chip.disabled) return;
       activeGroup = chip.dataset.group;
       el.dataset.practiceGroup = activeGroup;
-      groupBar.querySelectorAll('.group-chip').forEach(b =>
-        b.setAttribute('aria-pressed', String(b.dataset.group === activeGroup)));
+      showGroup();
       update();
     };
   });
@@ -640,37 +747,142 @@ export function showResults(el, results, opts, leave, timer, skipped = 0) {
   const correct = results.filter(r => r.ok).length;
   const pct = results.length ? Math.round(correct / results.length * 100) : 0;
   const homeLabel = opts.homeLabel ?? (el.id === 'view-stats' ? '記録に戻る' : '演習の設定に戻る');
+  // まちがえた問題は、最初の1問を開いた状態で先に出す。開閉と解き直しの状態は、解説から戻っても保つ。
+  const missed = results.map((r, j) => (r.ok ? -1 : j)).filter(j => j >= 0);
+  const opened = new Set(missed.slice(0, 1));
+  const fixed = new Set();
+  const canRetry = opts.kind === 'p5';
+  // 続けて解くときは、設定画面に戻ってから同じ条件の「始める」を押したのと同じ動きにする。
+  // 条件に合う問題がなくなって分類が変わるときは、始めずに設定画面で止まる。
+  const again = !!opts.practice && results.length > 0;
+  function restart() {
+    const group = el.dataset.practiceGroup;
+    leave();
+    const start = el.querySelector('.cta.primary');
+    if (start && !start.disabled && el.dataset.practiceGroup === group) start.click();
+  }
+  const rowText = ({ q, set, n }) => (set ? summaryText(set, q, n) : summaryText?.(q) ?? q.id);
+  const rowTag = ({ q, set, n }) => (set ? `${title(set)} 設問${n}` : summaryTag?.(q));
+  // 写真描写の一覧用テキストは正解の文なので、まちがえた問題の見出しには出さない。
+  const missText = record => (opts.kind === 'p1' ? '写真に合う文を選ぶ問題' : rowText(record));
+  const missTitle = () => {
+    const rest = missed.length - fixed.size;
+    return rest ? `見返すのは ${rest}問` : 'まちがえた問題を全部解き直しました';
+  };
+
+  function missHtml(j) {
+    const record = results[j], { q, chosen } = record;
+    const line = (label, k, cls) => `<div class="${cls}"><dt>${label}</dt><dd><b>${LETTERS[k]}</b> ${esc(q.choices[k])}${choiceJaHtml(q, k)}</dd></div>`;
+    return `<li class="miss" data-miss="${j}">
+      <button type="button" class="miss-head" aria-expanded="${opened.has(j)}" aria-controls="miss-${j}">
+        <span class="${fixed.has(j) ? 'o' : 'x'}" data-mark aria-label="${fixed.has(j) ? '解き直して正解' : '不正解'}">${fixed.has(j) ? '○' : '×'}</span>
+        <span class="t"><small>第${j + 1}問　${esc(rowTag(record))}</small>${esc(missText(record))}</span><i class="chev" aria-hidden="true"></i>
+      </button>
+      <div class="miss-body" id="miss-${j}" ${opened.has(j) ? '' : 'hidden'}>
+        <div data-answer>
+          <dl class="miss-answer">${line('あなたの答え', chosen, 'ng')}${line('正解', q.answer, 'ok')}</dl>
+          ${answerReason(q.explanation_ja)}
+        </div>
+        <div data-retry hidden></div>
+        <div class="miss-actions">
+          ${canRetry ? '<button type="button" class="btn sm" data-act="retry">もう一度解く</button>' : ''}
+          <button type="button" class="btn sm" data-result="${j}">${bind ? 'もう一度聞く・解説を見る' : hasPassage(j) ? '本文と解説を見る' : '解説を全部見る'}</button>
+        </div>
+      </div></li>`;
+  }
+  function hasPassage(j) { return !!results[j].set; }
+
+  // その場での解き直し。成績や記録には入れない。
+  function retry(item, j) {
+    const { q } = results[j];
+    const answerBox = item.querySelector('[data-answer]');
+    const box = item.querySelector('[data-retry]');
+    const button = item.querySelector('[data-act="retry"]');
+    answerBox.hidden = true;
+    button.hidden = true;
+    box.hidden = false;
+    box.innerHTML = `<ul class="choices">${q.choices.map((c, k) => `<li><button type="button" class="choice" data-k="${k}">
+      <span class="key">${LETTERS[k]}</span><span class="ctext">${esc(c)}</span></button></li>`).join('')}</ul>
+      <p class="hint" role="status">ここでの答えは記録に入りません。</p>`;
+    const note = box.querySelector('[role="status"]');
+    box.querySelectorAll('.choice').forEach(choice => choice.onclick = () => {
+      if (Number(choice.dataset.k) !== q.answer) {
+        choice.classList.add('is-wrong');
+        choice.disabled = true;
+        note.textContent = 'ちがいます。残りから選んでみましょう。';
+        return;
+      }
+      choice.classList.add('is-correct');
+      box.querySelectorAll('.choice').forEach(x => { x.disabled = true; });
+      note.textContent = '正解です。';
+      fixed.add(j);
+      const mark = item.querySelector('[data-mark]');
+      mark.className = 'o is-fixed';
+      mark.textContent = '○';
+      mark.setAttribute('aria-label', '解き直して正解');
+      el.querySelector('#missTitle').textContent = missTitle();
+      answerBox.hidden = false;
+      const next = missed.find(m => m > j && !fixed.has(m)) ?? missed.find(m => !fixed.has(m));
+      if (next === undefined) return;
+      const go = document.createElement('button');
+      go.type = 'button';
+      go.className = 'btn sm primary';
+      go.textContent = `第${next + 1}問へ`;
+      go.onclick = () => {
+        toggleMiss(j, false);
+        toggleMiss(next, true);
+        const head = el.querySelector(`[data-miss="${next}"] .miss-head`);
+        head.focus({ preventScroll: true });
+        head.scrollIntoView({ block: 'center', behavior: smooth() });
+      };
+      item.querySelector('.miss-actions').prepend(go);
+    });
+  }
+  function toggleMiss(j, open) {
+    const item = el.querySelector(`[data-miss="${j}"]`);
+    if (open) opened.add(j); else opened.delete(j);
+    item.querySelector('.miss-head').setAttribute('aria-expanded', String(open));
+    item.querySelector('.miss-body').hidden = !open;
+  }
+
   function list(index) {
     stopSpeech();
     setSplitMode(false);
+    const rightRows = results.map((record, j) => (record.ok ? `<li><button data-result="${j}">
+          <span class="o" aria-label="正解">○</span>
+          <span class="t"><small>第${j + 1}問　${esc(rowTag(record))}</small>${esc(rowText(record))}</span><span aria-hidden="true">›</span>
+        </button></li>` : '')).join('');
     el.innerHTML = `
-      <button class="btn wide" id="qHome">${homeLabel}</button>
       <div class="score session-score">${results.length
         ? `<div class="big">${correct}<small> / ${results.length}</small></div>
         <p class="hint">正答率 ${pct}%${skipped ? `（スキップ ${skipped} 問を除く）` : ''}</p>
-        <p><b>今回の講評</b>　${correct === results.length ? '全問正解です。次は別の問題で確かめましょう。'
-          : `第${results.findIndex(r => !r.ok) + 1}問を見返して、自分の選択肢と正解の違いを解説で確認しましょう。`}</p>
+        ${missed.length ? '' : '<p>全問正解です。次は別の問題で確かめましょう。</p>'}
         ${timer?.summary(results.length) ?? ''}`
         : `<div class="big">採点なし</div><p class="hint">音声の再生失敗により ${skipped} 問をスキップしました。学習記録・誤答数には反映していません。</p>`}</div>
-      ${results.length ? `<h2 class="sec">解いた問題を見返す</h2>
-      <ul class="reslist session-list">${results.map(({ q, set, n, ok }, j) => {
-        const text = set ? summaryText(set, q, n) : summaryText?.(q) ?? q.id;
-        const tag = set ? `${title(set)} 設問${n}` : summaryTag?.(q);
-        return `<li><button data-result="${j}">
-          <span class="${ok ? 'o' : 'x'}" aria-label="${ok ? '正解' : '不正解'}">${ok ? '○' : '×'}</span>
-          <span class="t"><small>第${j + 1}問　${esc(tag)}</small>${esc(text)}</span><span aria-hidden="true">›</span>
-        </button></li>`;
-      }).join('')}</ul>` : ''}
+      ${missed.length ? `<h2 class="miss-title" id="missTitle" role="status">${missTitle()}</h2>
+      <ul class="reslist miss-list">${missed.map(missHtml).join('')}</ul>` : ''}
+      ${rightRows ? `<details class="right-fold" ${missed.length ? '' : 'open'}><summary>正解した ${correct}問</summary>
+      <ul class="reslist session-list">${rightRows}</ul></details>` : ''}
       <div class="feedback-inline" id="quizResultFeedback"></div>
-      <div class="actionbar"><div class="in"><button class="btn primary wide" id="qBack">${homeLabel}</button></div></div>`;
+      <div class="actionbar"><div class="in${again ? ' two' : ''}">
+        <button class="btn ${again ? '' : 'primary wide'}" id="qBack">${again ? '設定に戻る' : homeLabel}</button>
+        ${again ? '<button class="btn primary" id="qAgain">つづけて解く</button>' : ''}</div></div>`;
     el.querySelector('#quizResultFeedback').append(formLink('feedback'));
-    el.querySelector('#qHome').onclick = el.querySelector('#qBack').onclick = leave;
-    const rows = el.querySelectorAll('[data-result]');
-    rows.forEach((button, j) => button.onclick = () => detail(j));
+    el.querySelector('#qBack').onclick = leave;
+    if (again) el.querySelector('#qAgain').onclick = restart;
+    el.querySelectorAll('[data-result]').forEach(button => button.onclick = () => detail(Number(button.dataset.result)));
+    el.querySelectorAll('.miss').forEach(item => {
+      const j = Number(item.dataset.miss);
+      item.querySelector('.miss-head').onclick = () => toggleMiss(j, !opened.has(j));
+      item.querySelector('[data-act="retry"]')?.addEventListener('click', () => retry(item, j));
+    });
     if (index === undefined) window.scrollTo(0, 0);
     else {
-      rows[index].focus({ preventScroll: true });
-      rows[index].scrollIntoView({ block: 'center' });
+      if (results[index].ok) el.querySelector('.right-fold').open = true;
+      else toggleMiss(index, true);
+      const row = results[index].ok ? el.querySelector(`[data-result="${index}"]`) : el.querySelector(`[data-miss="${index}"] .miss-head`);
+      row.focus({ preventScroll: true });
+      row.scrollIntoView({ block: 'center' });
     }
   }
 

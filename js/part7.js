@@ -1,17 +1,18 @@
 import { addSetPractice } from './setquiz.js';
-import { esc } from './quiz.js';
+import { esc, linesHtml } from './quiz.js';
 import { bilingualPart7Html } from './bilingual.js';
 
 const FORMAT = { single: '1文書', double: '2文書', triple: '3文書' };
 
 const docHtml = (p, label) => `<div class="doc">
   <p class="dh">${label ? `<b>${esc(label)}</b>　` : ''}${esc(p.docType)}${p.title ? `：${esc(p.title)}` : ''}</p>
-  ${esc(p.text).split('\n').map(t => `<p>${t}</p>`).join('')}</div>`;
+  ${linesHtml(p.text)}</div>`;
 
 export const p7Options = {
   kind: 'p7',
   title: set => `${set.passages.map(p => p.docType).join('＋')}：${set.passages[0].title ?? ''}`,
   stimulus: set => set.passages.map((p, i) => docHtml(p, set.passages.length > 1 ? `文書${i + 1}` : '')).join('<hr class="docsep">'),
+  documents: set => set.passages.length > 1 ? set.passages.map(p => p.docType) : [],
   question: (q, set) => `<div class="qmeta"><span class="tag subj">${FORMAT[set.format] ?? '読解'}</span></div>
     <p class="qtext">${esc(q.question)}</p>`,
   extra: (q, set, n, showFull) => showFull && set.passages.some(p => p.translation_ja)
@@ -44,7 +45,7 @@ export function renderPart7(el, data) {
     }));
     el.innerHTML = `
       <div class="summary"></div>
-      <p class="hint" style="margin-top:12px">文書を読んで設問に答えます。文書は見出しを押すと閉じられます。</p>
+      <p class="hint" style="margin-top:12px">文書を読んで設問に答えます。「選択肢を開く」を押すと、A〜Dの文が出ます。</p>
       <button class="cta primary" id="p7Start"><b><span data-size></span>問を始める</b><span data-condition></span><i>→</i></button>`;
     addSetPractice(el, pool(), p7Options, home, qTotal, {
       options: typeOptions,

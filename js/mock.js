@@ -1,7 +1,7 @@
 import { load, save, update } from './storage.js';
 import { skeleton } from './intro.js';
 import { toast, smooth } from './motion.js';
-import { answerReason, answerTime, questionTools, esc } from './quiz.js';
+import { answerReason, answerTime, questionTools, readingHtml, readingLayout, shortChoices, esc } from './quiz.js';
 import { photoCreditHtml } from './credit.js';
 import { playSegments, sequenceSegments, dialogueSegments, speechSupported, stopSpeech, unlockAudio } from './speech.js';
 import { formLink } from './forms.js';
@@ -262,7 +262,7 @@ function loadMockAudio() {
 }
 loadMockAudio();
 
-function play({ group, q, part }) {
+function play({ group, q, part }, onStart) {
   if (!speechSupported) return Promise.resolve(false);
   unlockAudio();
   let segments;
@@ -280,7 +280,7 @@ function play({ group, q, part }) {
   if (Array.isArray(fixed?.files) && fixed.files.length === segments.length) {
     segments.forEach((seg, idx) => { seg.audio = { src: fixed.files[idx] }; });
   }
-  return playSegments(segments);
+  return playSegments(segments, { onStart });
 }
 
 function questionHTML(item, chosen, review = false) {
@@ -288,31 +288,41 @@ function questionHTML(item, chosen, review = false) {
   let media = '';
   if (part === 1) {
     media = `<figure class="photo"><img src="${esc(g.image)}" alt="出題写真"></figure>
-    ${photoCreditHtml(g.credit, { hideTitle: !review })}`;
+    ${review ? photoCreditHtml(g.credit) : ''}`;
   }
-  if (part <= 4) media += `${button('mockPlay', '▶ 音声を再生', 'wide')}<p class="hint" id="mockAudio" role="status"></p>`;
+  // Part 1 の解答中は、写真と A〜D が1画面に収まるよう、4つを横1列に並べる。
+  const blind = part === 1 && !review;
+  if (part <= 4) media += `${button('mockPlay', '▶ 音声を再生', 'wide')}<p class="hint" id="mockAudio" role="status"></p>${
+    blind ? '<p class="hint mock-reading" id="mockReading" aria-hidden="true"></p>' : ''}`;
+  const fit = part >= 6 && !review;
   if (part >= 6) {
-    let doc = esc(g.source);
+    let doc = fit ? g.source.split(/\n{2,}/).map(p => `<p>${esc(p)}</p>`).join('') : esc(g.source);
     if (part === 6) doc = doc.replace(/\[(\d+)\]/g, (_, k) => {
       const blank = g.questions[Number(k) - 1];
       return review ? `<mark class="fill">${esc(blank.choices[blank.answer].en)}</mark>`
         : `<span class="gap ${Number(k) === n ? 'cur' : ''}">${k}</span>`;
     });
-    media = `<details class="stim" open><summary>本文　設問 ${n} / ${g.questions.length}</summary>
+    media = fit ? readingHtml(`<div class="doc mock-text">${doc}</div>`,
+      `<span class="read-pos">${part === 6 ? '空所' : '設問'} <b>${n}</b> / ${g.questions.length}</span>`) : `<details class="stim" open><summary>本文　設問 ${n} / ${g.questions.length}</summary>
       <div class="doc mock-text">${doc}</div></details>`;
   }
   const prompt = part === 1 ? '写真を最もよく表す文を選んでください。'
     : part === 2 ? '最も適切な応答を選んでください。'
     : part === 6 ? `空所 [${n}] に入るものを選んでください。` : review && part === 5
       ? q.prompt.replace('-----', q.choices[q.answer].en) : q.prompt;
-  return `<div class="qcard"><div class="qmeta"><span class="tag subj">Part ${part}</span>${names[part]}</div>
-    ${media}<p class="qtext">${esc(prompt)}</p></div>
-    <ul class="choices">${q.choices.map((c, k) => {
+  // Part 6・7 の解答中は、練習と同じく本文を広くとり、選択肢の文は押したときに開く。
+  if (fit) return `<div class="read-fit${part === 6 ? ' has-pills' : ''}">${media}
+    <div class="qcard"><p class="qtext">${esc(prompt)}</p></div>
+    <ul class="choices${shortChoices(q.choices.map(c => c.en)) ? ' is-short' : ''}" id="readChoices">${q.choices.map((c, k) => `<li><button class="choice" data-k="${k}" aria-pressed="${chosen === k}">
+      <span class="key">${LETTERS[k]}</span><span class="ctext">${esc(c.en)}</span></button></li>`).join('')}</ul></div>`;
+  return `<div class="qcard${blind ? ' mock-photo-card' : ''}"><div class="qmeta"><span class="tag subj">Part ${part}</span>${names[part]}</div>
+    ${blind ? `<p class="qtext">${esc(prompt)}</p>${media}` : `${media}<p class="qtext">${esc(prompt)}</p>`}</div>
+    <ul class="choices${blind ? ' choices-blind choices-row' : ''}">${q.choices.map((c, k) => {
       const cls = review ? k === q.answer ? 'is-correct' : chosen === k ? 'is-wrong' : '' : '';
-      return `<li><button class="choice ${cls}" data-k="${k}" ${review ? 'disabled' : `aria-pressed="${chosen === k}"`}>
+      return `<li><button class="choice ${cls}" data-k="${k}" ${review ? 'disabled' : `aria-pressed="${chosen === k}"`}${blind ? ` aria-label="${LETTERS[k]}"` : ''}>
         <span class="key">${LETTERS[k]}</span><span class="ctext">${part <= 2 && !review ? '—' : esc(c.en)}
         ${review ? `<small>${esc(c.ja)}</small>` : ''}</span></button></li>`;
-    }).join('')}</ul>`;
+    }).join('')}</ul>${blind ? photoCreditHtml(g.credit, { hideTitle: true }) : ''}`;
 }
 
 function takeExam(el, items, state, home) {
@@ -423,10 +433,11 @@ function takeExam(el, items, state, home) {
   }
   function numbers() {
     const dialog = find('#mockNumbers');
-    dialog.innerHTML = `<h3>リーディング　<small id="mockDialogTime"></small></h3><p class="hint">✓ は解答済みです。</p>
+    dialog.innerHTML = `<h3>リーディング　<small id="mockDialogTime"></small></h3><p class="hint">灰色は解答済み、白は未解答（${state.answers.slice(reading).filter(x => x === null).length}問）です。</p>
       <div class="mock-grid">${items.slice(reading).map((_, k) => {
         const i = reading + k;
-        return `<button class="btn sm" data-jump="${i}" ${i === state.index ? 'aria-current="step"' : ''}>${i + 1}${state.answers[i] !== null ? '✓' : ''}</button>`;
+        const done = state.answers[i] !== null;
+        return `<button class="btn sm${done ? ' is-answered' : ''}" data-jump="${i}" aria-label="${i + 1}、${done ? '解答済み' : '未解答'}" ${i === state.index ? 'aria-current="step"' : ''}>${i + 1}</button>`;
       }).join('')}</div>
       ${button('mockSubmit', '終了して採点する', 'primary wide')}${button('closeNumbers', '問題に戻る', 'wide')}`;
     dialog.querySelectorAll('[data-jump]').forEach(b => b.onclick = () => {
@@ -438,6 +449,13 @@ function takeExam(el, items, state, home) {
     dialog.showModal();
     refresh();
   }
+  // Part 1：いま読まれている文の記号を、枠と文字で示す。
+  function showReading(k) {
+    const label = find('#mockReading');
+    if (!label) return;
+    label.textContent = k < 0 ? '' : `${LETTERS[k]} の文を読んでいます`;
+    el.querySelectorAll('.choices-row .choice').forEach((b, i) => b.classList.toggle('is-reading', i === k));
+  }
   function audioControls(item, failed = false) {
     const btn = find('#mockPlay');
     const used = state.played[item.key];
@@ -447,6 +465,7 @@ function takeExam(el, items, state, home) {
     find('#mockAudio').textContent = !speechSupported || failed
       ? '音声を確認できません。「次へ」でスキップできます。'
       : item.part >= 3 ? `音声は1回です。設問 ${item.n} / ${item.group.questions.length}` : '音声は1回です。';
+    if (!activeAudio) showReading(-1);
     btn.onclick = async () => {
       if (btn.disabled || !running) return;
       const request = { key: item.key };
@@ -455,7 +474,7 @@ function takeExam(el, items, state, home) {
       persist();
       audioControls(item);
       let ok = false;
-      try { ok = await play(item); } catch { /* 再試行を案内 */ }
+      try { ok = await play(item, k => { if (activeAudio === request) showReading(k); }); } catch { /* 再試行を案内 */ }
       if (activeAudio !== request) return;
       activeAudio = null;
       if (!ok) delete state.played[item.key];
@@ -463,8 +482,13 @@ function takeExam(el, items, state, home) {
       audioControls(items[state.index], !ok);
     };
   }
+  // 同じ文書の間は、読んでいた位置と選択肢の開閉を保つ。
+  let view = { key: null };
   function draw() {
     const i = state.index, item = items[i], listening = i < reading;
+    const before = find('.read-fit .stimbody');
+    if (before) view.scroll = before.scrollTop;
+    if (view.key !== item.key) view = { key: item.key, open: false, scroll: 0 };
     questionSince = performance.now();
     el.innerHTML = `<div class="qbar mock-bar">
       ${button('pauseMock', '一時停止', 'sm')}
@@ -476,7 +500,10 @@ function takeExam(el, items, state, home) {
         : actions(button('mockPrev', '前へ'), button('mockJump', '一覧'),
           button('mockNext', i === items.length - 1 ? '採点へ' : '次へ', 'primary'))}
       <dialog class="mock-dialog" id="mockNumbers"></dialog>`;
-    questionTools(el, 'p' + item.part, item.q.id, item.q.prompt || item.group.source, item.group.questions.length);
+    if (item.part >= 6) readingLayout(el, {
+      open: view.open, scroll: view.scroll, onToggle: on => { view.open = on; },
+    });
+    else questionTools(el, 'p' + item.part, item.q.id, item.q.prompt || item.group.source, item.group.questions.length);
     find('#pauseMock').onclick = pause;
     if (listening) audioControls(item);
     else {

@@ -1,20 +1,20 @@
 import { addSetPractice } from './setquiz.js';
-import { esc } from './quiz.js';
+import { esc, linesHtml } from './quiz.js';
 import { bilingualPart6Html } from './bilingual.js';
 
 
 // 本文の [1]〜[4] を、現在の空所（強調）・他の空所（番号だけ）・解答済み（正解の文）に置き換える
-const passageHtml = (set, ctx) => esc(set.passage).split('\n').map(p => `<p>${
-  p.replace(/\[(\d)\]/g, (_, d) => {
-    const n = +d;
-    if (ctx.filled[n]) return `<mark class="fill">${esc(ctx.filled[n])}</mark>`;
-    return `<span class="gap ${n === ctx.n ? 'cur' : ''}">${n}</span>`;
-  })}</p>`).join('');
+const passageHtml = (set, ctx) => linesHtml(set.passage, line => esc(line).replace(/\[(\d)\]/g, (_, d) => {
+  const n = +d;
+  if (ctx.filled[n]) return `<mark class="fill">${esc(ctx.filled[n])}</mark>`;
+  return `<span class="gap ${n === ctx.n ? 'cur' : ''}">${n}</span>`;
+}));
 
 export const p6Options = {
   kind: 'p6',
   title: set => `${set.docType}：${set.title}`,
-  stimulus: (set, ctx) => `<div class="doc">${passageHtml(set, ctx)}</div>`,
+  // 解答中は見出しの段を置かないので、題名を本文の先頭に入れる。
+  stimulus: (set, ctx) => `<div class="doc">${ctx.answered ? '' : `<p class="dh">${esc(set.docType)}：${esc(set.title)}</p>`}${passageHtml(set, ctx)}</div>`,
   question: (q, set, n) => `<div class="qmeta"><span class="tag subj">${esc(q.kind)}</span></div>
     <p class="qtext">空所 <b>${n}</b> に入る最も適切なものを選びましょう。</p>`,
   extra: (q, set, n, showFull) => showFull && set.translation_ja
@@ -45,7 +45,7 @@ export function renderPart6(el, data) {
     }));
     el.innerHTML = `
       <div class="summary"></div>
-      <p class="hint" style="margin-top:12px">文書の空所に入る語句・文を選びます。1文書に空所が4つあります。</p>
+      <p class="hint" style="margin-top:12px">文書の空所に入る語句・文を選びます。1文書に空所が4つあります。「選択肢を開く」を押すと、A〜Dの語句や文が出ます。</p>
       <button class="cta primary" id="p6Start"><b><span data-size></span>問を始める</b><span data-condition></span><i>→</i></button>`;
     addSetPractice(el, pool(), p6Options, home, qTotal, {
       options: typeOptions,
