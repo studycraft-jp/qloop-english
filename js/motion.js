@@ -34,7 +34,7 @@ export function toast(message, { action, onAction, duration = action ? 6000 : 30
   }, duration);
 }
 
-/* ---------- ダイアログ（ドロワー・単語の追加） ---------- */
+/* ---------- ダイアログ（単語の追加） ---------- */
 function openDialog(dialog) {
   dialog.classList.remove('closing');
   if (!dialog.open) dialog.showModal();
@@ -48,9 +48,9 @@ function closeDialog(dialog) {
     resolve();
   }, reduced() ? 0 : 200));
 }
-function bindDismiss(dialog) {
-  dialog.addEventListener('click', e => { if (e.target === dialog) closeDialog(dialog); });
-  dialog.addEventListener('cancel', e => { e.preventDefault(); closeDialog(dialog); });
+function bindDismiss(dialog, close = () => closeDialog(dialog)) {
+  dialog.addEventListener('click', e => { if (e.target === dialog) close(); });
+  dialog.addEventListener('cancel', e => { e.preventDefault(); close(); });
 }
 
 // 画面の切り替えは教材の読み込みを待つので、目的の要素が出てから押す。
@@ -85,6 +85,7 @@ const textScale = () => {
 const applyTextScale = () => document.documentElement.style.setProperty('--text-zoom', textScale());
 
 /* ---------- ドロワー ---------- */
+const DRAWER_CLOSE_MS = 320;
 function initDrawer() {
   const menu = make('button', { type: 'button', class: 'iconbtn menu-btn', id: 'menuBtn', 'aria-label': 'メニューを開く', 'aria-haspopup': 'dialog' },
     '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>');
@@ -92,6 +93,7 @@ function initDrawer() {
   const items = [['list', '単語一覧'], ['add', '単語の追加'], ['listen', '聞き流し'], ['mock', '模試'], ['stats', '学習記録']];
   const addWord = initAddWord();
   const drawer = make('dialog', { class: 'drawer', 'aria-label': 'メニュー' }, `
+    <div class="drawer-shade" aria-hidden="true"></div>
     <div class="drawer-panel">
       <div class="drawer-head"><b>メニュー</b><button type="button" class="iconbtn" data-close aria-label="メニューを閉じる">×</button></div>
       <nav>${items.map(([key, label]) => `<button type="button" class="drawer-item" data-go="${key}">${label}<i aria-hidden="true">›</i></button>`).join('')}</nav>
@@ -104,8 +106,51 @@ function initDrawer() {
       </div>
     </div>`);
   document.body.append(drawer);
-  bindDismiss(drawer);
   const q = selector => drawer.querySelector(selector);
+  const panel = q('.drawer-panel'), shade = q('.drawer-shade');
+
+  // 開閉は今ある位置から動かす。途中で閉じても、指を離しても、位置が飛ばない。
+  let closing = null, finish = null;
+  const rest = () => {
+    drawer.classList.remove('is-open', 'dragging');
+    drawer.style.removeProperty('--drawer-ms');
+    panel.style.transform = shade.style.opacity = '';
+  };
+  const openDrawer = () => {
+    if (drawer.open) return;
+    show();
+    drawer.showModal();
+    panel.getBoundingClientRect(); // 画面の外にある状態を確定させてから動かす。
+    drawer.classList.add('is-open');
+  };
+  const closeDrawer = (ms = DRAWER_CLOSE_MS) => {
+    if (!drawer.open) return Promise.resolve();
+    return closing ??= new Promise(resolve => {
+      const ended = e => { if (e.target === panel && e.propertyName === 'transform') finish(); };
+      // 動きが終わった知らせが来ないときの控え。
+      const timer = setTimeout(() => finish(), reduced() ? 0 : ms + 150);
+      finish = () => {
+        clearTimeout(timer);
+        panel.removeEventListener('transitionend', ended);
+        closing = finish = null;
+        if (drawer.open) drawer.close();
+        rest();
+        resolve();
+      };
+      panel.addEventListener('transitionend', ended);
+      drawer.style.setProperty('--drawer-ms', `${ms}ms`);
+      drawer.classList.remove('is-open', 'dragging');
+      panel.style.transform = shade.style.opacity = '';
+    });
+  };
+  bindDismiss(drawer, () => closeDrawer());
+  // Escを続けて押すと、ブラウザがすぐに閉じることがある。
+  drawer.addEventListener('close', () => {
+    if (drawer.open) return;
+    if (finish) finish();
+    else rest();
+  });
+
   const show = () => {
     const s = getSettings();
     q('#dwScale').value = textScale();
@@ -115,11 +160,12 @@ function initDrawer() {
     q('#dwAuto').checked = s.autoSpeak !== false;
     q('#dwTheme').textContent = $('themeBtn').title;
   };
-  menu.onclick = () => { show(); openDialog(drawer); };
-  q('[data-close]').onclick = () => closeDialog(drawer);
+  menu.onclick = openDrawer;
+  q('[data-close]').onclick = () => closeDrawer();
   drawer.querySelectorAll('[data-go]').forEach(button => {
     button.onclick = async () => {
-      await closeDialog(drawer);
+      if (closing) return;
+      await closeDrawer();
       if (button.dataset.go !== 'add') return go(button.dataset.go);
       addWord.querySelector('form').reset();
       openDialog(addWord);
@@ -142,27 +188,38 @@ function initDrawer() {
   q('#dwTheme').onclick = () => { $('themeBtn').click(); show(); };
 
   // 左へスワイプして閉じる（スライダー操作は除く）。
-  const panel = q('.drawer-panel');
-  let start = null, dx = 0;
-  panel.addEventListener('touchstart', e => {
-    start = e.touches.length === 1 && !e.target.closest('input') ? e.touches[0] : null;
-    dx = 0;
-  }, { passive: true });
-  panel.addEventListener('touchmove', e => {
-    if (!start) return;
-    const x = e.touches[0].clientX - start.clientX, y = e.touches[0].clientY - start.clientY;
-    if (!dx && Math.abs(y) >= Math.abs(x)) return;
-    dx = Math.min(0, x);
-    panel.style.transform = `translateX(${dx}px)`;
-  }, { passive: true });
+  let start = null, dx = 0, speed = 0, last = null;
   const end = () => {
     if (!start) return;
     start = null;
-    const close = dx < -60;
-    panel.style.transform = '';
-    if (close) closeDialog(drawer);
+    drawer.classList.remove('dragging');
+    if (dx < -60) {
+      // 残りの距離を、指の速さに近い時間で動かす。
+      const left = panel.offsetWidth + dx;
+      closeDrawer(Math.round(Math.min(DRAWER_CLOSE_MS, Math.max(160, speed < 0 ? 1.8 * left / -speed : DRAWER_CLOSE_MS))));
+    } else {
+      panel.style.transform = shade.style.opacity = '';
+    }
     dx = 0;
   };
+  panel.addEventListener('touchstart', e => {
+    end();
+    if (closing || e.touches.length !== 1 || e.target.closest('input')) return;
+    start = last = { x: e.touches[0].clientX, y: e.touches[0].clientY, t: e.timeStamp };
+    speed = 0;
+  }, { passive: true });
+  panel.addEventListener('touchmove', e => {
+    if (!start) return;
+    const { clientX, clientY } = e.touches[0];
+    const x = clientX - start.x, y = clientY - start.y;
+    if (!dx && Math.abs(y) >= Math.abs(x)) return;
+    dx = Math.max(-panel.offsetWidth, Math.min(0, x));
+    if (e.timeStamp > last.t) speed = (clientX - last.x) / (e.timeStamp - last.t);
+    last = { x: clientX, t: e.timeStamp };
+    drawer.classList.add('dragging');
+    panel.style.transform = `translateX(${dx}px)`;
+    shade.style.opacity = 1 + dx / panel.offsetWidth;
+  }, { passive: true });
   panel.addEventListener('touchend', end);
   panel.addEventListener('touchcancel', end);
 }
