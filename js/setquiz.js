@@ -1,7 +1,7 @@
 import { recordResult, recordHistory, getSolved, getSettings, saveLastChoice } from './storage.js';
 import { dateStr } from './srs.js';
 import { stopSpeech } from './speech.js';
-import { choiceBadgeHtml, choiceJaHtml, answerReason, answerTime, questionTools, passageLayout, readingLayout, bindQuizExit, createPracticeTimer, esc, shuffle, showResults, partialNotice, singlePartialNotice, addQuestionFlag, addPracticeGroups } from './quiz.js';
+import { choiceBadgeHtml, choiceJaHtml, answerReason, answerTime, questionTools, readingHtml, readingLayout, shortChoices, bindQuizExit, createPracticeTimer, esc, shuffle, showResults, partialNotice, singlePartialNotice, addQuestionFlag, addPracticeGroups } from './quiz.js';
 import { setSplitMode, scrollSourceToEvidence } from './bilingual.js';
 
 const LETTERS = 'ABCD';
@@ -66,8 +66,7 @@ export function runSetQuiz(el, opts) {
   }
 
   let groupIdx = 0, skipped = 0, stimOpen = true;
-  const reading = kind === 'p7';
-  const layoutPassage = passageLayout(kind);
+  const reading = kind === 'p6' || kind === 'p7';
   // 今回出さない既習の空所だけ事前に補う。再出題する設問の答えは伏せる。
   const solved = getSolved();
   const filled = {};
@@ -126,7 +125,7 @@ export function runSetQuiz(el, opts) {
       const allDrafted = drafts.every(d => d !== null);
       const pillLabel = (num, done) => `${qLabelPrefix}${num}、${done ? '解答済み' : '未解答'}`;
       const waiting = isLast && !allDrafted;
-      // Part 7 は本文を広くとるため、案内は「ほかに未解答があって採点できない」ときだけ出す。
+      // Part 6・7 は本文を広くとるため、案内は「ほかに未解答があって採点できない」ときだけ出す。
       const hintHidden = reading && !(isLast && drafts.some((d, k) => d === null && k !== qIdx));
       const stimHtml = stimulus(set, ctxOf(it, false));
 
@@ -153,17 +152,12 @@ export function runSetQuiz(el, opts) {
           <span class="cnt">全体 ${globalIdx + 1}/${items.length}（残り${rem}問）</span>
           <div class="prog"><span style="width:${(answeredBeforeSet + answeredCount) / items.length * 100}%"></span></div>
         </div>
-        ${reading ? `<div class="read-fit"><section class="stim" aria-label="本文">
-          <div class="read-head"></div>
-          <div class="read-body"><div class="stimbody">${stimHtml}</div></div>
-        </section>
-        <div class="read-row">` : `<details class="stim" ${stimOpen ? 'open' : ''}>
+        ${reading ? `<div class="read-fit${pillsHtml ? ' has-pills' : ''}">${readingHtml(stimHtml, pillsHtml)}` : `<details class="stim" ${stimOpen ? 'open' : ''}>
           <summary><span>${esc(title(set))}</span><small>${unitLabel} ${qIdx + 1}/${group.length}</small></summary>
           <div class="stimbody">${stimHtml}</div>
-        </details>`}
-        ${pillsHtml}${reading ? `<button type="button" class="btn sm read-toggle" aria-expanded="false" aria-controls="readChoices"></button></div>` : ''}
+        </details>${pillsHtml}`}
         <div class="qcard">${question(q, set, n)}</div>
-        <ul class="choices"${reading ? ' id="readChoices"' : ''}>${q.choices.map((c, k) => `<li><button class="choice" data-k="${k}" aria-pressed="${drafts[qIdx] === k}">
+        <ul class="choices${reading && shortChoices(q.choices) ? ' is-short' : ''}"${reading ? ' id="readChoices"' : ''}>${q.choices.map((c, k) => `<li><button class="choice" data-k="${k}" aria-pressed="${drafts[qIdx] === k}">
           <span class="key">${LETTERS[k]}</span><span class="ctext">${hidden ? '—' : esc(c)}</span></button></li>`).join('')}</ul>
         <p class="hint set-nav-hint" id="setNavHint" ${hintHidden ? 'hidden' : ''}>${group.length > 1
           ? (waiting ? 'すべての設問に答えると採点できます。上の番号や「前の設問」から戻れます。' : '灰色の番号は答えた設問です。正解かどうかは採点のあとに出ます。')
@@ -171,17 +165,16 @@ export function runSetQuiz(el, opts) {
         <div class="actionbar">${actionInner}</div>`;
 
       if (reading) readingLayout(el, {
-        documents: opts.documents?.(set) ?? [], count: group.length,
-        open: choicesOpen, onToggle: on => { choicesOpen = on; },
+        kind, documents: opts.documents?.(set) ?? [], count: group.length,
+        open: choicesOpen, scroll: passageScroll, onToggle: on => { choicesOpen = on; },
       });
       else {
         el.querySelector('.stim').addEventListener('toggle', e => { stimOpen = e.target.open; });
-        layoutPassage(el);
-      }
-      const stimBody = el.querySelector('.stimbody');
-      if (stimBody && passageScroll > 0) {
-        stimBody.scrollTop = passageScroll;
-        requestAnimationFrame(() => { stimBody.scrollTop = passageScroll; });
+        const stimBody = el.querySelector('.stimbody');
+        if (passageScroll > 0) {
+          stimBody.scrollTop = passageScroll;
+          requestAnimationFrame(() => { stimBody.scrollTop = passageScroll; });
+        }
       }
       if (!reading) questionTools(el, kind, it.id, q.question || set.passage, group.length);
       timer.start(el);

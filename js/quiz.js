@@ -221,10 +221,31 @@ export function passageLayout(kind) {
   };
 }
 
-// Part 7 の解答画面。残りの高さをすべて本文に使い、設問と A〜D は下に短く置く（css の .read-fit）。
+// From / To / Date のような「項目: 値」が続く行は、段落ごとの間をあけずにまとめる。
+const FIELD = /^[A-Z][^:]{0,24}: \S.{0,60}$/;
+export const linesHtml = (text, inline = esc) => {
+  const lines = text.split('\n');
+  const field = lines.map(t => FIELD.test(t));
+  return lines.map((t, i) => {
+    const joined = field[i] && (field[i - 1] || field[i + 1]);
+    return `<p${joined ? ` class="field${field[i + 1] ? '' : ' is-last'}"` : ''}>${inline(t)}</p>`;
+  }).join('');
+};
+
+// 語句だけの短い選択肢は、開いたときに2列で並べて本文の場所を残す。
+export const shortChoices = texts => texts.every(t => t.length <= 22 && t.split(' ').every(word => word.length <= 11));
+
+// Part 6・7 の解答画面の、本文と切り替えの段。続けて設問と選択肢（id は readChoices）を置く。
+export const readingHtml = (passage, position = '') => `<section class="stim" aria-label="本文">
+    <div class="read-head"></div>
+    <div class="read-body"><div class="stimbody">${passage}</div></div>
+  </section>
+  <div class="read-row">${position}<button type="button" class="btn sm read-toggle" aria-expanded="false" aria-controls="readChoices"></button></div>`;
+
+// Part 6・7 の解答画面。残りの高さをすべて本文に使い、設問と A〜D は下に短く置く（css の .read-fit）。
 // 選択肢の文は押したときだけ開く。本文は下側だけが縮むので、読んでいた行は動かない。
-// 文書が複数のときは、文書名を押すとその先頭へ移る。
-export function readingLayout(el, { documents = [], count = 1, open = false, onToggle } = {}) {
+// 文書が複数のときは、文書名を押すとその先頭へ移る。Part 6 は解いている空所が隠れるときだけ、そこまで本文を送る。
+export function readingLayout(el, { kind = 'p7', documents = [], count = 1, open = false, scroll = 0, onToggle } = {}) {
   const fit = el.querySelector('.read-fit');
   const head = fit.querySelector('.read-head');
   const body = fit.querySelector('.stimbody');
@@ -233,7 +254,7 @@ export function readingLayout(el, { documents = [], count = 1, open = false, onT
   head.innerHTML = documents.length ? `<div class="doc-tabs" role="group" aria-label="文書を切り替え">
       ${documents.map((name, k) => `<button type="button" class="doc-tab" data-doc="${k}"><b>${k + 1}</b> ${esc(name)}</button>`).join('')}
       <i class="doc-line" aria-hidden="true"></i></div>` : '';
-  body.querySelector('.dh')?.insertAdjacentHTML('beforeend',
+  if (kind === 'p7') body.querySelector('.dh')?.insertAdjacentHTML('beforeend',
     `<small class="read-pace">目安 ${Math.max(1, Math.round(PACE.p7 * count / 60))}分</small>`);
 
   const toggle = fit.querySelector('.read-toggle');
@@ -242,11 +263,27 @@ export function readingLayout(el, { documents = [], count = 1, open = false, onT
     toggle.setAttribute('aria-expanded', String(on));
     toggle.textContent = on ? '選択肢を閉じる' : '選択肢を開く';
   };
+  const gap = body.querySelector('.gap.cur');
+  const showGap = () => {
+    if (!gap || !gap.isConnected) return;
+    const box = body.getBoundingClientRect(), at = gap.getBoundingClientRect();
+    const scale = box.height / body.clientHeight || 1;
+    const top = (at.top - box.top) / scale, bottom = (at.bottom - box.top) / scale;
+    if (top >= 30 && bottom <= body.clientHeight - 36) return;
+    body.scrollTo({ top: Math.max(0, body.scrollTop + top - body.clientHeight * .4), behavior: smooth() });
+  };
   setOpen(open);
   toggle.onclick = () => {
     setOpen(!fit.classList.contains('is-open'));
     onToggle?.(fit.classList.contains('is-open'));
+    showGap();
   };
+  body.scrollTop = scroll;
+  requestAnimationFrame(() => {
+    if (!body.isConnected) return;
+    if (scroll) body.scrollTop = scroll;
+    showGap();
+  });
 
   const tabs = [...head.querySelectorAll('.doc-tab')];
   if (!tabs.length) return;

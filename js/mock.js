@@ -1,7 +1,7 @@
 import { load, save, update } from './storage.js';
 import { skeleton } from './intro.js';
 import { toast, smooth } from './motion.js';
-import { answerReason, answerTime, questionTools, esc } from './quiz.js';
+import { answerReason, answerTime, questionTools, readingHtml, readingLayout, shortChoices, esc } from './quiz.js';
 import { photoCreditHtml } from './credit.js';
 import { playSegments, sequenceSegments, dialogueSegments, speechSupported, stopSpeech, unlockAudio } from './speech.js';
 import { formLink } from './forms.js';
@@ -294,20 +294,27 @@ function questionHTML(item, chosen, review = false) {
   const blind = part === 1 && !review;
   if (part <= 4) media += `${button('mockPlay', '▶ 音声を再生', 'wide')}<p class="hint" id="mockAudio" role="status"></p>${
     blind ? '<p class="hint mock-reading" id="mockReading" aria-hidden="true"></p>' : ''}`;
+  const fit = part >= 6 && !review;
   if (part >= 6) {
-    let doc = esc(g.source);
+    let doc = fit ? g.source.split(/\n{2,}/).map(p => `<p>${esc(p)}</p>`).join('') : esc(g.source);
     if (part === 6) doc = doc.replace(/\[(\d+)\]/g, (_, k) => {
       const blank = g.questions[Number(k) - 1];
       return review ? `<mark class="fill">${esc(blank.choices[blank.answer].en)}</mark>`
         : `<span class="gap ${Number(k) === n ? 'cur' : ''}">${k}</span>`;
     });
-    media = `<details class="stim" open><summary>本文　設問 ${n} / ${g.questions.length}</summary>
+    media = fit ? readingHtml(`<div class="doc mock-text">${doc}</div>`,
+      `<span class="read-pos">${part === 6 ? '空所' : '設問'} <b>${n}</b> / ${g.questions.length}</span>`) : `<details class="stim" open><summary>本文　設問 ${n} / ${g.questions.length}</summary>
       <div class="doc mock-text">${doc}</div></details>`;
   }
   const prompt = part === 1 ? '写真を最もよく表す文を選んでください。'
     : part === 2 ? '最も適切な応答を選んでください。'
     : part === 6 ? `空所 [${n}] に入るものを選んでください。` : review && part === 5
       ? q.prompt.replace('-----', q.choices[q.answer].en) : q.prompt;
+  // Part 6・7 の解答中は、練習と同じく本文を広くとり、選択肢の文は押したときに開く。
+  if (fit) return `<div class="read-fit${part === 6 ? ' has-pills' : ''}">${media}
+    <div class="qcard"><p class="qtext">${esc(prompt)}</p></div>
+    <ul class="choices${shortChoices(q.choices.map(c => c.en)) ? ' is-short' : ''}" id="readChoices">${q.choices.map((c, k) => `<li><button class="choice" data-k="${k}" aria-pressed="${chosen === k}">
+      <span class="key">${LETTERS[k]}</span><span class="ctext">${esc(c.en)}</span></button></li>`).join('')}</ul></div>`;
   return `<div class="qcard${blind ? ' mock-photo-card' : ''}"><div class="qmeta"><span class="tag subj">Part ${part}</span>${names[part]}</div>
     ${blind ? `<p class="qtext">${esc(prompt)}</p>${media}` : `${media}<p class="qtext">${esc(prompt)}</p>`}</div>
     <ul class="choices${blind ? ' choices-blind choices-row' : ''}">${q.choices.map((c, k) => {
@@ -475,8 +482,13 @@ function takeExam(el, items, state, home) {
       audioControls(items[state.index], !ok);
     };
   }
+  // 同じ文書の間は、読んでいた位置と選択肢の開閉を保つ。
+  let view = { key: null };
   function draw() {
     const i = state.index, item = items[i], listening = i < reading;
+    const before = find('.read-fit .stimbody');
+    if (before) view.scroll = before.scrollTop;
+    if (view.key !== item.key) view = { key: item.key, open: false, scroll: 0 };
     questionSince = performance.now();
     el.innerHTML = `<div class="qbar mock-bar">
       ${button('pauseMock', '一時停止', 'sm')}
@@ -488,7 +500,10 @@ function takeExam(el, items, state, home) {
         : actions(button('mockPrev', '前へ'), button('mockJump', '一覧'),
           button('mockNext', i === items.length - 1 ? '採点へ' : '次へ', 'primary'))}
       <dialog class="mock-dialog" id="mockNumbers"></dialog>`;
-    questionTools(el, 'p' + item.part, item.q.id, item.q.prompt || item.group.source, item.group.questions.length);
+    if (item.part >= 6) readingLayout(el, {
+      open: view.open, scroll: view.scroll, onToggle: on => { view.open = on; },
+    });
+    else questionTools(el, 'p' + item.part, item.q.id, item.q.prompt || item.group.source, item.group.questions.length);
     find('#pauseMock').onclick = pause;
     if (listening) audioControls(item);
     else {

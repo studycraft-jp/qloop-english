@@ -2374,7 +2374,7 @@ body.inquiz .qbar+.qcard,body.inquiz .qbar+.stim,body.inquiz .mock-bar~.qcard{ma
 body.inquiz .actionbar{padding-block:8px max(9px,calc(env(safe-area-inset-bottom,0px) - 8px))}
 @media (max-width:370px){body.inquiz .qbar{padding-inline:12px}}
 
-/* Part 7：画面の残りをすべて本文に使う。選択肢の文は押したときだけ開く */
+/* Part 6・7：画面の残りをすべて本文に使う。選択肢の文は押したときだけ開く */
 .read-fit{display:flex;flex-direction:column;gap:6px;
   min-height:calc((100dvh - env(safe-area-inset-top,0px) - var(--offline-h,0px) - var(--quiz-header-height,47px) - var(--bar-clearance,110px) + 14px)/var(--text-zoom,1))}
 body.inquiz .app:has(.read-fit){padding-bottom:calc(var(--bar-clearance,110px) - 14px)}
@@ -2403,7 +2403,13 @@ body.inquiz .app:has(.read-fit){padding-bottom:calc(var(--bar-clearance,110px) -
 .read-fit:not(.is-open) .choice{display:flex;justify-content:center;padding:4px}
 .read-fit:not(.is-open) .ctext{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .read-fit.is-open .ctext{animation:fade-in .14s ease-out}
-@media (max-width:370px){.read-fit .stim{--edge:calc(12px/var(--text-zoom,1))}.btn.sm.read-toggle{width:112px;font-size:13px}}
+.read-fit.is-open:has(.gap.cur) .stim{flex-basis:120px}
+.read-fit.is-open .choices.is-short{grid-template-columns:repeat(2,minmax(0,1fr))}
+.read-fit.has-pills:has(.gap.cur) .qcard{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.read-pos{padding-left:4px;font-size:15px;font-weight:700}
+.read-pos b{font-size:18px}
+#view-mock .read-fit .doc{padding:0;line-height:1.85}
+@media (max-width:370px){.read-fit .pill-word{display:none}.read-fit.is-open .choices.is-short{grid-template-columns:minmax(0,1fr)}.read-fit .stim{--edge:calc(12px/var(--text-zoom,1))}.btn.sm.read-toggle{width:112px;font-size:13px}}
 
 /* 文書タブ */
 .doc-tabs{position:relative;flex:1;min-width:0;display:flex}

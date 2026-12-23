@@ -1,19 +1,8 @@
 import { addSetPractice } from './setquiz.js';
-import { esc } from './quiz.js';
+import { esc, linesHtml } from './quiz.js';
 import { bilingualPart7Html } from './bilingual.js';
 
 const FORMAT = { single: '1文書', double: '2文書', triple: '3文書' };
-
-// From / To / Date のような「項目: 値」が続く行は、段落ごとの間をあけずにまとめる。
-const FIELD = /^[A-Z][^:]{0,24}: \S.{0,60}$/;
-const linesHtml = text => {
-  const lines = text.split('\n');
-  const field = lines.map(t => FIELD.test(t));
-  return lines.map((t, i) => {
-    const joined = field[i] && (field[i - 1] || field[i + 1]);
-    return `<p${joined ? ` class="field${field[i + 1] ? '' : ' is-last'}"` : ''}>${esc(t)}</p>`;
-  }).join('');
-};
 
 const docHtml = (p, label) => `<div class="doc">
   <p class="dh">${label ? `<b>${esc(label)}</b>　` : ''}${esc(p.docType)}${p.title ? `：${esc(p.title)}` : ''}</p>
