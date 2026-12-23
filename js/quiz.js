@@ -221,27 +221,32 @@ export function passageLayout(kind) {
   };
 }
 
-// Part 7 の解答画面。四択を常に画面内に置き、残りの高さを本文に使う（css の .read-fit）。
+// Part 7 の解答画面。残りの高さをすべて本文に使い、設問と A〜D は下に短く置く（css の .read-fit）。
+// 選択肢の文は押したときだけ開く。本文は下側だけが縮むので、読んでいた行は動かない。
 // 文書が複数のときは、文書名を押すとその先頭へ移る。
-export function readingLayout(el, title, documents = []) {
+export function readingLayout(el, { documents = [], count = 1, open = false, onToggle } = {}) {
   const fit = el.querySelector('.read-fit');
   const head = fit.querySelector('.read-head');
   const body = fit.querySelector('.stimbody');
   body.tabIndex = 0;
-  head.innerHTML = `${documents.length ? `<div class="doc-tabs" role="group" aria-label="文書を切り替え">
+  head.hidden = !documents.length;
+  head.innerHTML = documents.length ? `<div class="doc-tabs" role="group" aria-label="文書を切り替え">
       ${documents.map((name, k) => `<button type="button" class="doc-tab" data-doc="${k}"><b>${k + 1}</b> ${esc(name)}</button>`).join('')}
-      <i class="doc-line" aria-hidden="true"></i></div>`
-    : `<span class="read-title">${esc(title)}</span>`}
-    <button type="button" class="btn sm read-wide" aria-pressed="false" aria-label="本文を広く"></button>`;
+      <i class="doc-line" aria-hidden="true"></i></div>` : '';
+  body.querySelector('.dh')?.insertAdjacentHTML('beforeend',
+    `<small class="read-pace">目安 ${Math.max(1, Math.round(PACE.p7 * count / 60))}分</small>`);
 
-  const wide = head.querySelector('.read-wide');
-  const setWide = on => {
-    fit.classList.toggle('is-wide', on);
-    wide.setAttribute('aria-pressed', String(on));
-    wide.innerHTML = on ? '選択肢<br>を読む' : '本文を<br>広く';
+  const toggle = fit.querySelector('.read-toggle');
+  const setOpen = on => {
+    fit.classList.toggle('is-open', on);
+    toggle.setAttribute('aria-expanded', String(on));
+    toggle.textContent = on ? '選択肢を閉じる' : '選択肢を開く';
   };
-  setWide(false);
-  wide.onclick = () => setWide(!fit.classList.contains('is-wide'));
+  setOpen(open);
+  toggle.onclick = () => {
+    setOpen(!fit.classList.contains('is-open'));
+    onToggle?.(fit.classList.contains('is-open'));
+  };
 
   const tabs = [...head.querySelectorAll('.doc-tab')];
   if (!tabs.length) return;

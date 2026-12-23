@@ -4,9 +4,20 @@ import { bilingualPart7Html } from './bilingual.js';
 
 const FORMAT = { single: '1文書', double: '2文書', triple: '3文書' };
 
+// From / To / Date のような「項目: 値」が続く行は、段落ごとの間をあけずにまとめる。
+const FIELD = /^[A-Z][^:]{0,24}: \S.{0,60}$/;
+const linesHtml = text => {
+  const lines = text.split('\n');
+  const field = lines.map(t => FIELD.test(t));
+  return lines.map((t, i) => {
+    const joined = field[i] && (field[i - 1] || field[i + 1]);
+    return `<p${joined ? ` class="field${field[i + 1] ? '' : ' is-last'}"` : ''}>${esc(t)}</p>`;
+  }).join('');
+};
+
 const docHtml = (p, label) => `<div class="doc">
   <p class="dh">${label ? `<b>${esc(label)}</b>　` : ''}${esc(p.docType)}${p.title ? `：${esc(p.title)}` : ''}</p>
-  ${esc(p.text).split('\n').map(t => `<p>${t}</p>`).join('')}</div>`;
+  ${linesHtml(p.text)}</div>`;
 
 export const p7Options = {
   kind: 'p7',
@@ -45,7 +56,7 @@ export function renderPart7(el, data) {
     }));
     el.innerHTML = `
       <div class="summary"></div>
-      <p class="hint" style="margin-top:12px">文書を読んで設問に答えます。「本文を広く」を押すと、選択肢が1列になって本文が広がります。</p>
+      <p class="hint" style="margin-top:12px">文書を読んで設問に答えます。「選択肢を開く」を押すと、A〜Dの文が出ます。</p>
       <button class="cta primary" id="p7Start"><b><span data-size></span>問を始める</b><span data-condition></span><i>→</i></button>`;
     addSetPractice(el, pool(), p7Options, home, qTotal, {
       options: typeOptions,

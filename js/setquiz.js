@@ -68,7 +68,6 @@ export function runSetQuiz(el, opts) {
   let groupIdx = 0, skipped = 0, stimOpen = true;
   const reading = kind === 'p7';
   const layoutPassage = passageLayout(kind);
-  let pillHintShown = false;
   // 今回出さない既習の空所だけ事前に補う。再出題する設問の答えは伏せる。
   const solved = getSolved();
   const filled = {};
@@ -105,6 +104,7 @@ export function runSetQuiz(el, opts) {
     const answeredBeforeSet = results.length;
     let qIdx = 0;
     let passageScroll = 0;
+    let choicesOpen = false;
     const playback = once ? {} : null;
     window.scrollTo(0, 0);
 
@@ -126,14 +126,15 @@ export function runSetQuiz(el, opts) {
       const allDrafted = drafts.every(d => d !== null);
       const pillLabel = (num, done) => `${qLabelPrefix}${num}、${done ? '解答済み' : '未解答'}`;
       const waiting = isLast && !allDrafted;
-      const explainPills = group.length > 1 && !pillHintShown;
+      // Part 7 は本文を広くとるため、案内は「ほかに未解答があって採点できない」ときだけ出す。
+      const hintHidden = reading && !(isLast && drafts.some((d, k) => d === null && k !== qIdx));
       const stimHtml = stimulus(set, ctxOf(it, false));
 
       const pillsHtml = group.length > 1 ? `
-        <div class="set-progress-pills" role="navigation" aria-label="このセットの設問">
+        <div class="set-progress-pills${group.length > 4 ? ' is-many' : ''}" role="navigation" aria-label="このセットの設問">
           ${group.map((gItem, k) => {
             const done = drafts[k] !== null;
-            return `<button type="button" class="set-pill${done ? ' is-answered' : ''}" data-qidx="${k}" aria-label="${pillLabel(gItem.n, done)}" ${k === qIdx ? 'aria-current="step"' : ''}>${qLabelPrefix}${gItem.n}</button>`;
+            return `<button type="button" class="set-pill${done ? ' is-answered' : ''}" data-qidx="${k}" aria-label="${pillLabel(gItem.n, done)}" ${k === qIdx ? 'aria-current="step"' : ''}><span class="pill-word">${qLabelPrefix}</span>${gItem.n}</button>`;
           }).join('')}
         </div>` : '';
 
@@ -155,21 +156,24 @@ export function runSetQuiz(el, opts) {
         ${reading ? `<div class="read-fit"><section class="stim" aria-label="本文">
           <div class="read-head"></div>
           <div class="read-body"><div class="stimbody">${stimHtml}</div></div>
-        </section>` : `<details class="stim" ${stimOpen ? 'open' : ''}>
+        </section>
+        <div class="read-row">` : `<details class="stim" ${stimOpen ? 'open' : ''}>
           <summary><span>${esc(title(set))}</span><small>${unitLabel} ${qIdx + 1}/${group.length}</small></summary>
           <div class="stimbody">${stimHtml}</div>
         </details>`}
-        ${pillsHtml}
+        ${pillsHtml}${reading ? `<button type="button" class="btn sm read-toggle" aria-expanded="false" aria-controls="readChoices"></button></div>` : ''}
         <div class="qcard">${question(q, set, n)}</div>
-        <ul class="choices">${q.choices.map((c, k) => `<li><button class="choice" data-k="${k}" aria-pressed="${drafts[qIdx] === k}">
+        <ul class="choices"${reading ? ' id="readChoices"' : ''}>${q.choices.map((c, k) => `<li><button class="choice" data-k="${k}" aria-pressed="${drafts[qIdx] === k}">
           <span class="key">${LETTERS[k]}</span><span class="ctext">${hidden ? '—' : esc(c)}</span></button></li>`).join('')}</ul>
-        <p class="hint set-nav-hint" id="setNavHint" ${reading && !waiting && !explainPills ? 'hidden' : ''}>${group.length > 1
+        <p class="hint set-nav-hint" id="setNavHint" ${hintHidden ? 'hidden' : ''}>${group.length > 1
           ? (waiting ? 'すべての設問に答えると採点できます。上の番号や「前の設問」から戻れます。' : '灰色の番号は答えた設問です。正解かどうかは採点のあとに出ます。')
           : '選択肢を選んで「採点する」を押してください。'}</p>${reading ? '</div>' : ''}
         <div class="actionbar">${actionInner}</div>`;
 
-      if (group.length > 1) pillHintShown = true;
-      if (reading) readingLayout(el, title(set), opts.documents?.(set) ?? []);
+      if (reading) readingLayout(el, {
+        documents: opts.documents?.(set) ?? [], count: group.length,
+        open: choicesOpen, onToggle: on => { choicesOpen = on; },
+      });
       else {
         el.querySelector('.stim').addEventListener('toggle', e => { stimOpen = e.target.open; });
         layoutPassage(el);
@@ -179,7 +183,7 @@ export function runSetQuiz(el, opts) {
         stimBody.scrollTop = passageScroll;
         requestAnimationFrame(() => { stimBody.scrollTop = passageScroll; });
       }
-      questionTools(el, kind, it.id, q.question || set.passage, group.length);
+      if (!reading) questionTools(el, kind, it.id, q.question || set.passage, group.length);
       timer.start(el);
       const onSkip = once ? null : () => {
         timer.stop();
