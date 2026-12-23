@@ -34,6 +34,44 @@ function unpack(exam, entry) {
   return items;
 }
 
+// 受け終えた模試のID。一覧に戻ったときに1回だけ、線をのばすのに使う。
+let justFinished = null;
+
+/* 横が回、縦が正答率。点は各回のいちばん新しい結果で、縦の列がそのまま回を選ぶボタンになる。 */
+function chartHTML(entries, latest, inProgress, label, percent) {
+  const width = 32 * entries.length, x = i => 32 * i + 16, y = p => 118 - .92 * p;
+  const taken = entries.map((_, i) => i).filter(i => latest(i));
+  const at = i => [x(i), y(percent(latest(i)))];
+  const lines = taken.slice(1).map((i, k) => `<path class="mock-line" pathLength="1" data-from="${taken[k]}" data-to="${i}" d="M${at(taken[k])}L${at(i)}"/>`).join('');
+  const dots = entries.map((_, i) => {
+    const h = latest(i);
+    if (!h) return `<circle class="mock-dot${inProgress(i) ? ' is-now' : ''}" cx="${x(i)}" cy="118" r="5"/>${inProgress(i) ? `<text class="is-now" x="${x(i)}" y="104">途中</text>` : ''}`;
+    const [cx, cy] = at(i);
+    return `<g data-point="${i}" style="transform-origin:${cx}px ${cy}px"><circle class="mock-dot is-done" cx="${cx}" cy="${cy}" r="6.5"/><text class="is-score" x="${cx}" y="${cy - 11}">${Number(h.correct)}</text></g>`;
+  }).join('');
+  // 目盛りの文字は、最後の回の点と重なるときは出さない。
+  const scale = [100, 50].map(p => `<path class="mock-scale" d="M0 ${y(p)}H${width}"/>${latest(entries.length - 1) ? '' : `<text class="is-scale" x="${width}" y="${y(p) - 5}">${p}%</text>`}`).join('');
+  return `<div class="mock-chart" role="radiogroup" aria-label="模試の回" style="--n:${entries.length}"><i class="mock-mark"></i>
+    <svg viewBox="0 0 ${width} 126" aria-hidden="true">${scale}${lines}${dots}</svg>
+    ${taken.length ? '' : '<p class="mock-empty">1回受けると、ここに点がつきます。<br>2回目から線でつながります。</p>'}
+    <div class="mock-rounds">${entries.map((entry, i) => {
+      const h = latest(i);
+      const state = inProgress(i) ? '途中' : h ? `正答 ${Number(h.correct)} / ${Number(h.total)}` : 'まだ';
+      return `<button type="button" role="radio" data-round="${i}" aria-checked="false" aria-label="${esc(label(entry))}、${state}">${i + 1}</button>`;
+    }).join('')}</div></div>`;
+}
+
+function growLine(chart, index) {
+  const run = (node, frames, options) => node?.animate?.(frames, { easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'backwards', ...options });
+  const draw = (selector, delay) => run(chart.querySelector(selector),
+    [{ strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDasharray: 1, strokeDashoffset: 0 }], { duration: 480, delay });
+  const before = !!chart.querySelector(`[data-to="${index}"]`);
+  draw(`[data-to="${index}"]`, 200);
+  run(chart.querySelector(`[data-point="${index}"]`),
+    [{ transform: 'scale(0)' }, { transform: 'scale(1.35)', offset: .7 }, { transform: 'none' }], { duration: 300, delay: before ? 620 : 200 });
+  draw(`[data-from="${index}"]`, before ? 820 : 400);
+}
+
 export async function renderMock(el) {
   const active = node => el.contains(node) && el.classList.contains('active');
   const find = selector => el.querySelector(selector);
@@ -61,96 +99,137 @@ export async function renderMock(el) {
   if (added.length || !seen.length) save('ui.mockSeen', entries.map(e => e.id));
   const history = load(HISTORY, []).filter(h => h && Number.isFinite(h.date));
   const progress = load(PROGRESS, {});
-  const shortLabel = (entry, index) => entry.short || entry.title.match(/^第\d+回/)?.[0] || `第${index + 1}回`;
+  const shortLabel = entry => entry.short || entry.title.match(/^第\d+回/)?.[0] || entry.title;
+  // 受験履歴は新しい順なので、最初に見つかるのがその回のいちばん新しい結果。
+  const latest = entry => history.find(h => h.exam === entry.id);
+  const percent = h => Math.max(0, Math.min(100, 100 * h.correct / h.total || 0));
+  // 途中の回 → 自分で選んだ、まだ受けていない回 → 次のまだの回 → 最後に選んだ回。
   const savedChoice = load('ui.mock', '');
-  const inProgressIndex = entries.findIndex(e => progress[e.id]);
-  const savedIndex = entries.findIndex(e => e.id === savedChoice);
-  let selectedIndex = inProgressIndex >= 0 ? inProgressIndex : savedIndex >= 0 ? savedIndex : 0;
+  const first = test => entries.findIndex(test);
+  let selected = [first(e => progress[e.id]), first(e => e.id === savedChoice && !latest(e)), first(e => !latest(e)),
+    first(e => e.id === savedChoice), 0].find(i => i >= 0);
+  let soundOk = false, restart = false;
+  // 受け終わって戻ってきたときだけ、その回まで線をのばす。
+  const grown = first(e => e.id === justFinished);
+  justFinished = null;
 
-  function cardHTML(entry, index) {
-    const saved = progress[entry.id];
-    return `<div class="qcard mock-intro">
-      <div class="qmeta"><span class="tag subj">Part 1〜7</span><span class="tag">${entry.questions}問・${entry.minutes}分</span></div>
-      <h2>${esc(entry.title)}</h2>
-      ${Array.isArray(entry.partCounts) ? `<p>リスニング（Part 1〜4）${entry.partCounts.slice(0, 4).reduce((a,b) => a+b, 0)}問 ／ リーディング（Part 5〜7）${entry.partCounts.slice(4).reduce((a,b) => a+b, 0)}問</p>
-      <details><summary>Part別の問題数</summary>${entry.partCounts.map((n,i) => `<p>Part ${i+1}　${n}問</p>`).join('')}</details>` : ''}
-      <p>リスニングから始め、全問終了後に採点します。通常の学習記録には影響しません。</p>
-      <p class="hint">音声は各問題・会話につき1回です。リーディングでは問題番号から移動できます。途中で離れても一時停止・再開できます。再受験は同じ問題が出題され、結果は正答数・パート別正答率と、参考スコア帯（目安・公式スコアではありません）で表示します。</p>
-      ${saved ? `<b>第${Number(saved.index) + 1}問から ・ 残り ${clock(saved.left)}</b>` : ''}
-      <button class="btn primary" data-open="${index}">${saved ? '続きから再開' : '受験前の確認へ'}</button>
-      ${saved ? `<button class="btn sm" data-new="${index}">最初からやり直す</button>` : ''}
-    </div>`;
-  }
-
+  const partText = entry => Array.isArray(entry.partCounts)
+    ? `<div class="mock-parts">${entry.partCounts.map((n, i) => `<span>P${i + 1}<b>${n}</b></span>`).join('')}</div>` : '';
   el.innerHTML = `
-    <div class="mock-seg mock-cards" role="tablist" aria-label="模試の回を選択">
-      ${entries.map((entry, index) => `<button type="button" class="segbtn mock-segbtn" role="tab" data-mock-idx="${index}" aria-selected="${index === selectedIndex}"><b>${esc(shortLabel(entry, index))}</b><small>${entry.questions}問・${entry.minutes}分</small>${progress[entry.id] ? '<span class="mock-progress-dot" aria-label="途中保存あり">途中</span>' : ''}</button>`).join('')}
-    </div>
-    <div id="mockPanel" role="tabpanel"></div>
-    <h2 class="sec">受験履歴</h2>
+    <section class="mock-step"><h2><b class="mock-no is-ok">1</b>回を選ぶ</h2>
+      ${chartHTML(entries, i => latest(entries[i]), i => progress[entries[i].id], shortLabel, percent)}
+      <div class="mock-now"><span id="mockNow" role="status"></span><button type="button" class="linkbtn" id="mockResult">結果を見る</button></div>
+    </section>
+    <section class="mock-step"><h2><b class="mock-no" id="soundNo">2</b>音を確かめる</h2>
+      <button type="button" class="mock-sound" id="soundCheck"><span class="mock-wave" aria-hidden="true">${'<i></i>'.repeat(7)}</span><span id="soundLabel"></span></button>
+      <p class="hint" id="soundNote" role="status"></p>
+    </section>
+    <section class="mock-step" aria-label="始める">
+      <button type="button" class="cta primary" id="mockStart"><b></b><span></span><i aria-hidden="true">›</i></button>
+      <button type="button" class="linkbtn mock-redo" id="mockRedo"></button>
+      <ul class="mock-facts">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg>音声は1回ずつ。前の問題には戻れません</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M10 2h4M12 9v4l3 2"/></svg>時間がきたら、自動で採点します</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>途中で止めても、続きからできます</li>
+      </ul>
+    </section>
+    <details class="practice-settings"><summary>くわしい決まり</summary>
+      <div id="mockParts"></div>
+      <ul class="mock-rules">
+        <li>リスニング（Part 1〜4）のあとに、リーディング（Part 5〜7）が続きます。</li>
+        <li>リーディングは、問題番号から移動できます。</li>
+        <li>未解答は不正解になります。</li>
+        <li>画面を離れると中断し、残り時間を保存します。再生中に中断すると、その音声は再生済みになります。</li>
+        <li>もう一度受けると、同じ問題が出ます。</li>
+        <li>結果は、正答数、パート別正答率、参考スコア帯（目安・公式スコアではありません）で表示します。</li>
+        <li>通常の学習記録には影響しません。</li>
+      </ul></details>
+    <details class="practice-settings"><summary>これまでの結果 <span>${history.length ? history.length + '件' : 'まだありません'}</span></summary>
     ${history.length ? history.map((h, index) =>
       `<button class="cta" data-history="${index}"><b>${esc(h.title)}　${Number(h.correct)} / ${Number(h.total)}</b>
         <span>${esc(stamp(h.date))}　所要時間 ${clock(h.elapsed)}</span><i>›</i></button>`).join('')
-      : '<p class="hint">上の模試の「受験前の確認へ」から始められます。終了後はここで結果を見返せます。</p>'}`;
+      : '<p class="hint">受け終わると、ここで結果を見返せます。</p>'}</details>`;
 
-  const tabs = [...el.querySelectorAll('.mock-segbtn')];
-  let ready = false;
-  const panel = find('#mockPanel');
-
-  const strip = find('.mock-cards');
-  const center = btn => btn.offsetLeft - (strip.clientWidth - btn.offsetWidth) / 2;
-  // ボタンやキーで選んだときの自動スクロール中は、途中のカードを選ばない。
-  let heading = false;
-  function selectMock(index, focusTab = false, scroll = true) {
-    selectedIndex = Math.max(0, Math.min(entries.length - 1, index));
-    const entry = entries[selectedIndex];
-    if (scroll) save('ui.mock', entry.id);
-    tabs.forEach((btn, i) => {
-      const current = i === selectedIndex;
-      btn.setAttribute('aria-selected', String(current));
-      btn.tabIndex = current ? 0 : -1;
+  const rounds = [...el.querySelectorAll('[data-round]')];
+  const chart = find('.mock-chart'), check = find('#soundCheck'), start = find('#mockStart'), redo = find('#mockRedo');
+  function paint() {
+    const entry = entries[selected], label = shortLabel(entry), saved = progress[entry.id], last = latest(entry);
+    const resume = saved && !restart;
+    chart.style.setProperty('--k', selected);
+    rounds.forEach((btn, i) => {
+      btn.setAttribute('aria-checked', String(i === selected));
+      btn.tabIndex = i === selected ? 0 : -1;
     });
-    const activeTab = tabs[selectedIndex];
-    if (scroll && activeTab) {
-      heading = ready && Math.abs(center(activeTab) - strip.scrollLeft) > 1;
-      strip.scrollTo({ left: center(activeTab), behavior: ready ? smooth() : 'auto' });
-    }
-    if (focusTab) activeTab?.focus({ preventScroll: true });
-    panel.innerHTML = cardHTML(entry, selectedIndex);
-    panel.querySelector('[data-open]').onclick = () => open(entry, progress[entry.id]);
-    panel.querySelector('[data-new]')?.addEventListener('click', () => open(entry, null, true));
+    find('#mockNow').textContent = `${label}：${saved ? `${Number(saved.index) + 1}問目で止めています`
+      : last ? `前回は 正答 ${Number(last.correct)} / ${Number(last.total)}` : 'まだ受けていません'}`;
+    find('#mockResult').hidden = !last;
+    find('#mockParts').innerHTML = partText(entry);
+    // 続きから始めるときは、音の確認を省ける。
+    const passed = soundOk || !!resume;
+    find('#soundNo').classList.toggle('is-ok', passed);
+    check.classList.toggle('is-ok', passed);
+    if (!check.disabled) find('#soundLabel').textContent = soundOk ? '確認済み。もう一度聞く' : resume ? '続きなので、省けます' : '押すと、短い英文が流れます';
+    start.disabled = !passed || !speechSupported && !resume;
+    start.querySelector('b').textContent = resume ? `${label}の続きから` : restart ? `${label}を最初から始める` : `${label}を始める`;
+    start.querySelector('span').textContent = resume ? `${Number(saved.index) + 1}問目から・残り ${clock(saved.left)}`
+      : start.disabled ? '先に、音を確かめてください' : `${entry.questions}問・${entry.minutes}分`;
+    redo.hidden = !saved;
+    redo.textContent = restart ? '続きからに戻す' : '最初からやり直す';
   }
-
-  tabs.forEach((btn, index) => {
-    btn.onclick = () => selectMock(index);
+  function choose(index, focus = false) {
+    selected = (index + entries.length) % entries.length;
+    restart = false;
+    save('ui.mock', entries[selected].id);
+    paint();
+    if (focus) rounds[selected].focus({ preventScroll: true });
+  }
+  rounds.forEach((btn, index) => {
+    btn.onclick = () => choose(index);
     btn.onkeydown = e => {
-      if (e.key === 'ArrowRight') { e.preventDefault(); selectMock((index + 1) % tabs.length, true); }
-      else if (e.key === 'ArrowLeft') { e.preventDefault(); selectMock((index - 1 + tabs.length) % tabs.length, true); }
-      else if (e.key === 'Home') { e.preventDefault(); selectMock(0, true); }
-      else if (e.key === 'End') { e.preventDefault(); selectMock(tabs.length - 1, true); }
+      const to = { ArrowRight: index + 1, ArrowLeft: index - 1, Home: 0, End: entries.length - 1 }[e.key];
+      if (to === undefined) return;
+      e.preventDefault();
+      choose(to, true);
     };
   });
-  selectMock(selectedIndex);
-  ready = true;
-  // 指の動きに合わせて、中央にいちばん近いカードをすぐ選ぶ（描画1回につき1回だけ調べる）。
-  let frame = 0, timer;
-  strip.addEventListener('scroll', () => {
-    frame ||= requestAnimationFrame(() => {
-      frame = 0;
-      if (heading || !active(strip)) return;
-      const at = strip.scrollLeft;
-      const distance = btn => Math.abs(center(btn) - at);
-      const best = tabs.reduce((a, btn, i) => (distance(btn) < distance(tabs[a]) ? i : a), 0);
-      if (best !== selectedIndex) selectMock(best, false, false);
-    });
-    // 保存はスクロールが落ち着いてから1回だけ。
-    clearTimeout(timer);
-    timer = setTimeout(() => {
-      heading = false;
-      if (active(strip)) save('ui.mock', entries[selectedIndex].id);
-    }, 150);
-  }, { passive: true });
-  strip.addEventListener('touchstart', () => { heading = false; }, { passive: true });
+  const note = (text, error = false) => {
+    find('#soundNote').textContent = text;
+    find('#soundNote').classList.toggle('audio-error', error);
+  };
+  if (speechSupported) note('イヤホンを使うときは、先につないでください。');
+  else {
+    check.disabled = true;
+    find('#soundLabel').textContent = '音声を使えません';
+    note('この環境では音声を使えません。音声対応のブラウザで開いてください。', true);
+  }
+  check.onclick = async () => {
+    unlockAudio();
+    el.addEventListener('view-leave', stopSpeech, { once: true });
+    const before = soundOk;
+    check.disabled = true;
+    check.classList.add('is-playing');
+    find('#soundLabel').textContent = '流れています';
+    const result = await playSegments(sequenceSegments(['This is a sound check.']), { alive: () => active(check) }).catch(() => false);
+    if (!active(check)) return;
+    soundOk = result === true;
+    check.disabled = false;
+    check.classList.remove('is-playing');
+    paint();
+    if (soundOk && !before) start.classList.add('is-woken');
+    note(soundOk ? '聞こえないときは、音量と消音を確認してください。'
+      : result === null ? '音声の再生が中断されました。もう一度お試しください。'
+      : '音声を再生できませんでした。端末の音量・消音モード・音声設定を確認して再度お試しください。', !soundOk);
+  };
+  redo.onclick = () => { restart = !restart; paint(); };
+  start.onclick = () => {
+    const entry = entries[selected], saved = progress[entry.id];
+    if (restart && !confirm('中断した回答を消して最初から始めますか？')) return;
+    stopSpeech();
+    open(entry, restart ? null : saved);
+  };
+  find('#mockResult').onclick = () => { stopSpeech(); open(entries[selected], latest(entries[selected])); };
+  paint();
+  if (grown >= 0 && smooth() !== 'auto') growLine(chart, grown);
 
   el.querySelectorAll('[data-history]').forEach(b => b.onclick = () => {
     const result = history[b.dataset.history];
@@ -159,6 +238,7 @@ export async function renderMock(el) {
       alert('この模試は現在の一覧にないため、結果を開けません。受験履歴は保存されています。');
       return;
     }
+    stopSpeech();
     open(entry, result);
   });
   function home() {
@@ -168,7 +248,7 @@ export async function renderMock(el) {
     window.scrollTo(0, 0);
     renderMock(el);
   }
-  async function open(entry, saved, restart = false) {
+  async function open(entry, saved) {
     const pending = loading();
     let exam, items;
     try {
@@ -195,57 +275,12 @@ export async function renderMock(el) {
       document.body.classList.add('inquiz');
       return showScore(el, items, saved, home);
     }
-    if (saved) {
-      document.body.classList.add('inquiz');
-      return takeExam(el, items, saved, home);
-    }
-    el.addEventListener('view-leave', stopSpeech, { once: true });
-    el.innerHTML = `<div class="qcard mock-intro">
-      <h2>${esc(entry.title)}</h2>
-      <b>${entry.minutes}分 ／ 全${items.length}問</b>
-      <p>リスニング ${items.filter(i => i.part <= 4).length}問 → リーディング ${items.filter(i => i.part >= 5).length}問</p>
-      <p>時間切れで自動採点します。未解答は不正解です。画面を離れると中断し、残り時間を保存します。</p>
-      <p>リスニングでは前の問題に戻れません。再生中に中断すると、その音声は再生済みになります。ヘッドホンを使う場合は、接続と音量を確認してください。</p>
-      ${button('soundCheck', '音声を確認する')}
-      <p class="hint" role="status"></p>
-      ${button('mockStart', '模試を始める', 'primary')}${button('mockCancel', '模試一覧に戻る')}
-    </div>`;
-    const check = find('#soundCheck');
-    const start = find('#mockStart');
-    const notice = find('[role=status]');
-    start.disabled = true;
-    check.disabled = !speechSupported;
-    notice.classList.toggle('audio-error', !speechSupported);
-    notice.textContent = speechSupported ? '音声を確認してから開始してください。' : 'この環境では音声を使えません。音声対応のブラウザで開いてください。';
-    check.onclick = async () => {
-      unlockAudio();
-      check.disabled = start.disabled = true;
-      notice.classList.remove('audio-error');
-      notice.textContent = '確認用の音声を再生しています。';
-      const result = await playSegments(sequenceSegments(['This is a sound check.']), { alive: () => active(check) }).catch(() => false);
-      if (!active(check)) return;
-      const ok = result === true;
-      check.disabled = false;
-      start.disabled = !ok;
-      check.textContent = ok ? '✓ 音声確認済み（再確認）' : '音声を再確認する';
-      notice.classList.toggle('audio-error', !ok);
-      notice.textContent = ok
-        ? '音声が聞こえたら模試を始めてください。'
-        : result === null
-          ? '音声の再生が中断されました。もう一度お試しください。'
-          : '音声を再生できませんでした。端末の音量・消音モード・音声設定を確認して再度お試しください。';
-    };
-    find('#mockCancel').onclick = () => { stopSpeech(); home(); };
-    find('#mockStart').onclick = () => {
-      if (restart && !confirm('中断した回答を消して最初から始めますか？')) return;
-      stopSpeech();
-      document.body.classList.add('inquiz');
-      takeExam(el, items, {
-        attempt: crypto.randomUUID(), exam: exam.id, title: entry.title, version: exam.version,
-        index: 0, left: exam.minutes * 60000, duration: exam.minutes * 60000,
-        answers: Array(items.length).fill(null), played: {}
-      }, home);
-    };
+    document.body.classList.add('inquiz');
+    takeExam(el, items, saved || {
+      attempt: crypto.randomUUID(), exam: exam.id, title: entry.title, version: exam.version,
+      index: 0, left: exam.minutes * 60000, duration: exam.minutes * 60000,
+      answers: Array(items.length).fill(null), played: {}
+    }, home);
   }
 }
 
@@ -406,6 +441,7 @@ function takeExam(el, items, state, home) {
       correct: items.filter(({ q }, i) => state.answers[i] === q.answer).length
     };
     delete result.played;
+    justFinished = state.exam;
     function archive() {
       if (!update(HISTORY, [], all => [result, ...all.filter(h => h?.attempt !== result.attempt)])) return false;
       return update(PROGRESS, {}, all => {

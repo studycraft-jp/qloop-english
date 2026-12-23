@@ -12,7 +12,7 @@
 | `toeic.settings` | アプリの設定（テーマ、1日の単語数、試験日 `examDate`、起点 `examStart`、目標スコア `targetScore` など） |
 | `toeic.ui.reading` | 最後に開いたリーディングのパート |
 | `toeic.ui.listening` | 最後に開いたリスニングのパート |
-| `toeic.ui.mock` | 最後に選んだ模試のID |
+| `toeic.ui.mock` | 最後に自分で選んだ模試のID（受け終えた回なら、次のまだの回を先に選ぶ） |
 | `toeic.solved` | 解いた問題のIDを `1` で記録 |
 | `toeic.qflag` | わからなかった問題のIDを `1` で記録。手動で外すまで保持 |
 | `toeic.known` | 覚えた単語のIDを `1` で記録（ここに載っていない単語は「あやしい」） |
