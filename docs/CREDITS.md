@@ -54,6 +54,10 @@ ph098 は「Allentown Project 042」。原典の説明に英語版からの初�
   - `img/mock/m07_p1_01.jpg`: `File:Head shaved by barber (Unsplash).jpg` / Phùng Hải pminhai / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Head_shaved_by_barber_(Unsplash).jpg)
   - `img/mock/m07_p1_02.jpg`: `File:Row of wooden boats (Unsplash).jpg` / David Cohen dcp / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Row_of_wooden_boats_(Unsplash).jpg)
   - `img/mock/m07_p1_03.jpg`: `File:White bench yellow tulips (Unsplash).jpg` / Dimitri Tyan dimitri_tyan / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:White_bench_yellow_tulips_(Unsplash).jpg)
+- **第8回ハーフ模試（[mock08.json](../data/mock08.json)）**
+  - `img/mock/m08_p1_01.jpg`: `File:Merida canoe (Unsplash).jpg` / Kenny Abella abellakenny2010 / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Merida_canoe_(Unsplash).jpg)
+  - `img/mock/m08_p1_02.jpg`: `File:Loaves of Bread (Unsplash).jpg` / Clark Young clark1 / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Loaves_of_Bread_(Unsplash).jpg)
+  - `img/mock/m08_p1_03.jpg`: `File:Red bicycle (Unsplash).jpg` / Dakota Corbin thedakotacorbin / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Red_bicycle_(Unsplash).jpg)
 
 ## 英語音声
 
