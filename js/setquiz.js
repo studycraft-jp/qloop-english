@@ -1,7 +1,7 @@
 import { recordResult, recordHistory, getSolved, getSettings, saveLastChoice } from './storage.js';
 import { dateStr } from './srs.js';
 import { stopSpeech } from './speech.js';
-import { choiceBadgeHtml, choiceJaHtml, answerReason, answerTime, questionTools, passageLayout, bindQuizExit, createPracticeTimer, esc, shuffle, showResults, partialNotice, singlePartialNotice, addQuestionFlag, addPracticeGroups } from './quiz.js';
+import { choiceBadgeHtml, choiceJaHtml, answerReason, answerTime, questionTools, passageLayout, readingLayout, bindQuizExit, createPracticeTimer, esc, shuffle, showResults, partialNotice, singlePartialNotice, addQuestionFlag, addPracticeGroups } from './quiz.js';
 import { setSplitMode, scrollSourceToEvidence } from './bilingual.js';
 
 const LETTERS = 'ABCD';
@@ -66,7 +66,9 @@ export function runSetQuiz(el, opts) {
   }
 
   let groupIdx = 0, skipped = 0, stimOpen = true;
+  const reading = kind === 'p7';
   const layoutPassage = passageLayout(kind);
+  let pillHintShown = false;
   // 今回出さない既習の空所だけ事前に補う。再出題する設問の答えは伏せる。
   const solved = getSolved();
   const filled = {};
@@ -122,12 +124,16 @@ export function runSetQuiz(el, opts) {
       const qLabelPrefix = kind === 'p6' ? '空所' : '設問';
       const isLast = qIdx === group.length - 1;
       const allDrafted = drafts.every(d => d !== null);
+      const pillLabel = (num, done) => `${qLabelPrefix}${num}、${done ? '解答済み' : '未解答'}`;
+      const waiting = isLast && !allDrafted;
+      const explainPills = group.length > 1 && !pillHintShown;
+      const stimHtml = stimulus(set, ctxOf(it, false));
 
       const pillsHtml = group.length > 1 ? `
         <div class="set-progress-pills" role="navigation" aria-label="このセットの設問">
           ${group.map((gItem, k) => {
             const done = drafts[k] !== null;
-            return `<button type="button" class="set-pill${done ? ' is-answered' : ''}" data-qidx="${k}" ${k === qIdx ? 'aria-current="step"' : ''}>${qLabelPrefix}${gItem.n}${done ? ' ✓' : ''}</button>`;
+            return `<button type="button" class="set-pill${done ? ' is-answered' : ''}" data-qidx="${k}" aria-label="${pillLabel(gItem.n, done)}" ${k === qIdx ? 'aria-current="step"' : ''}>${qLabelPrefix}${gItem.n}</button>`;
           }).join('')}
         </div>` : '';
 
@@ -146,21 +152,28 @@ export function runSetQuiz(el, opts) {
           <span class="cnt">全体 ${globalIdx + 1}/${items.length}（残り${rem}問）</span>
           <div class="prog"><span style="width:${(answeredBeforeSet + answeredCount) / items.length * 100}%"></span></div>
         </div>
-        <details class="stim" ${stimOpen ? 'open' : ''}>
+        ${reading ? `<div class="read-fit"><section class="stim" aria-label="本文">
+          <div class="read-head"></div>
+          <div class="read-body"><div class="stimbody">${stimHtml}</div></div>
+        </section>` : `<details class="stim" ${stimOpen ? 'open' : ''}>
           <summary><span>${esc(title(set))}</span><small>${unitLabel} ${qIdx + 1}/${group.length}</small></summary>
-          <div class="stimbody">${stimulus(set, ctxOf(it, false))}</div>
-        </details>
+          <div class="stimbody">${stimHtml}</div>
+        </details>`}
         ${pillsHtml}
         <div class="qcard">${question(q, set, n)}</div>
         <ul class="choices">${q.choices.map((c, k) => `<li><button class="choice" data-k="${k}" aria-pressed="${drafts[qIdx] === k}">
           <span class="key">${LETTERS[k]}</span><span class="ctext">${hidden ? '—' : esc(c)}</span></button></li>`).join('')}</ul>
-        <p class="hint set-nav-hint" id="setNavHint">${group.length > 1
-          ? (isLast && !allDrafted ? 'すべての設問に答えると採点できます。上の番号や「前の設問」から戻れます。' : '選択肢を選ぶと次へ進めます。採点は最後の設問の後に行います。')
-          : '選択肢を選んで「採点する」を押してください。'}</p>
+        <p class="hint set-nav-hint" id="setNavHint" ${reading && !waiting && !explainPills ? 'hidden' : ''}>${group.length > 1
+          ? (waiting ? 'すべての設問に答えると採点できます。上の番号や「前の設問」から戻れます。' : '灰色の番号は答えた設問です。正解かどうかは採点のあとに出ます。')
+          : '選択肢を選んで「採点する」を押してください。'}</p>${reading ? '</div>' : ''}
         <div class="actionbar">${actionInner}</div>`;
 
-      el.querySelector('.stim').addEventListener('toggle', e => { stimOpen = e.target.open; });
-      layoutPassage(el);
+      if (group.length > 1) pillHintShown = true;
+      if (reading) readingLayout(el, title(set), opts.documents?.(set) ?? []);
+      else {
+        el.querySelector('.stim').addEventListener('toggle', e => { stimOpen = e.target.open; });
+        layoutPassage(el);
+      }
       const stimBody = el.querySelector('.stimbody');
       if (stimBody && passageScroll > 0) {
         stimBody.scrollTop = passageScroll;
@@ -187,7 +200,7 @@ export function runSetQuiz(el, opts) {
         const pill = el.querySelector(`.set-pill[data-qidx="${qIdx}"]`);
         if (pill && drafts[qIdx] !== null) {
           pill.classList.add('is-answered');
-          pill.textContent = `${qLabelPrefix}${n} ✓`;
+          pill.setAttribute('aria-label', pillLabel(n, true));
         }
         if (isLast) {
           const ready = drafts.every(d => d !== null);
@@ -286,8 +299,8 @@ export function runSetQuiz(el, opts) {
               <span>このセットの結果</span>
               <b>${okCount} / ${setResults.length} 問正解</b>
             </div>
-            ${setResults.length > 1 ? `<div class="set-q-tabs" role="tablist" aria-label="設問を切り替え">
-              ${setResults.map((rec, k) => `<button type="button" class="set-q-tab ${rec.ok ? 'is-ok' : 'is-ng'}" role="tab" data-ridx="${k}" aria-selected="${k === activeIdx}">
+            ${setResults.length > 1 ? `<div class="set-q-tabs is-graded" role="tablist" aria-label="設問を切り替え">
+              ${setResults.map((rec, k) => `<button type="button" class="set-q-tab ${rec.ok ? 'is-ok' : 'is-ng'}" role="tab" data-ridx="${k}" aria-selected="${k === activeIdx}" style="--i:${k}">
                 ${qLabelPrefix}${rec.n} <span class="tab-mark">${rec.ok ? '○' : '×'}</span>
               </button>`).join('')}
             </div>` : ''}
