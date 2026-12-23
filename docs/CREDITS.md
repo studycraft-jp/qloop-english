@@ -28,7 +28,7 @@ ph098 は「Allentown Project 042」。原典の説明に英語版からの初�
 
 ### 模試専用 Part 1 写真（`img/mock/`）
 
-通常演習（`img/p1/`）とは重複しない Wikimedia Commons の CC0 写真を縮小（高さ約640px・幅960px）して採用し、各模試 JSON の `credit` に記録している。
+通常演習（`img/p1/`）とは重複しない Wikimedia Commons の CC0 写真を縮小（第2・3回は高さ約640px・幅960px、第4回以降は幅640px）して採用し、各模試 JSON の `credit` に記録している。
 
 - **第2回ハーフ模試（[mock02.json](../data/mock02.json)）**
   - `img/mock/m02_p1_01.jpg`: `File:Desks in an open office space (Unsplash).jpg` / Crew crew / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Desks_in_an_open_office_space_(Unsplash).jpg)
@@ -50,6 +50,10 @@ ph098 は「Allentown Project 042」。原典の説明に英語版からの初�
   - `img/mock/m06_p1_01.jpg`: `File:Coffee and coffee cake (Unsplash).jpg` / Stephanie McCabe stephaniemccabe / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coffee_and_coffee_cake_(Unsplash).jpg)
   - `img/mock/m06_p1_02.jpg`: `File:Passenger train crosses the river bridge (Unsplash).jpg` / Ezra Jeffrey emcomeau / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Passenger_train_crosses_the_river_bridge_(Unsplash).jpg)
   - `img/mock/m06_p1_03.jpg`: `File:Bike parked on corner of street (Unsplash).jpg` / wu yi takeshi2 / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bike_parked_on_corner_of_street_(Unsplash).jpg)
+- **第7回ハーフ模試（[mock07.json](../data/mock07.json)）**
+  - `img/mock/m07_p1_01.jpg`: `File:Head shaved by barber (Unsplash).jpg` / Phùng Hải pminhai / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Head_shaved_by_barber_(Unsplash).jpg)
+  - `img/mock/m07_p1_02.jpg`: `File:Row of wooden boats (Unsplash).jpg` / David Cohen dcp / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Row_of_wooden_boats_(Unsplash).jpg)
+  - `img/mock/m07_p1_03.jpg`: `File:White bench yellow tulips (Unsplash).jpg` / Dimitri Tyan dimitri_tyan / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:White_bench_yellow_tulips_(Unsplash).jpg)
 
 ## 英語音声
 
