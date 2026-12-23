@@ -53,11 +53,10 @@ function chartHTML(entries, latest, inProgress, label, percent) {
   const scale = [100, 50].map(p => `<path class="mock-scale" d="M0 ${y(p)}H${width}"/>${latest(entries.length - 1) ? '' : `<text class="is-scale" x="${width}" y="${y(p) - 5}">${p}%</text>`}`).join('');
   return `<div class="mock-chart" role="radiogroup" aria-label="模試の回" style="--n:${entries.length}"><i class="mock-mark"></i>
     <svg viewBox="0 0 ${width} 126" aria-hidden="true">${scale}${lines}${dots}</svg>
-    ${taken.length ? '' : '<p class="mock-empty">1回受けると、ここに点がつきます。<br>2回目から線でつながります。</p>'}
     <div class="mock-rounds">${entries.map((entry, i) => {
       const h = latest(i);
       const state = inProgress(i) ? '途中' : h ? `正答 ${Number(h.correct)} / ${Number(h.total)}` : 'まだ';
-      return `<button type="button" role="radio" data-round="${i}" aria-checked="false" aria-label="${esc(label(entry))}、${state}">${i + 1}</button>`;
+      return `<button type="button" role="radio" data-round="${i}" aria-checked="false" aria-label="${esc(label(entry))}、${state}"><span>${i + 1}</span></button>`;
     }).join('')}</div></div>`;
 }
 
@@ -151,6 +150,8 @@ export async function renderMock(el) {
       : '<p class="hint">受け終わると、ここで結果を見返せます。</p>'}</details>`;
 
   const rounds = [...el.querySelectorAll('[data-round]')];
+  // はじめての人には、どの回もまだなので、回ごとの状態を書かない。
+  find('.mock-now').hidden = !entries.some(e => latest(e) || progress[e.id]);
   const chart = find('.mock-chart'), check = find('#soundCheck'), start = find('#mockStart'), redo = find('#mockRedo');
   function paint() {
     const entry = entries[selected], label = shortLabel(entry), saved = progress[entry.id], last = latest(entry);
@@ -181,6 +182,8 @@ export async function renderMock(el) {
     restart = false;
     save('ui.mock', entries[selected].id);
     paint();
+    // 押した数字と、始めるボタンの回がつながって見えるように、ボタンの文字を1回はずませる。
+    if (smooth() !== 'auto') start.querySelector('b').animate?.([{ transform: 'translateY(-5px) scale(1.08)' }, { transform: 'none' }], { duration: 200, easing: 'ease-out' });
     if (focus) rounds[selected].focus({ preventScroll: true });
   }
   rounds.forEach((btn, index) => {
