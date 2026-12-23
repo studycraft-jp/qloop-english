@@ -62,16 +62,20 @@ ph098 は「Allentown Project 042」。原典の説明に英語版からの初�
   - `img/mock/m09_p1_01.jpg`: `File:Piano time (Unsplash).jpg` / Tadas Mikuckis tadasmikuckis / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Piano_time_(Unsplash).jpg)
   - `img/mock/m09_p1_02.jpg`: `File:A tent in the snow at Stevens Pass (Unsplash).jpg` / frigid frigid / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_tent_in_the_snow_at_Stevens_Pass_(Unsplash).jpg)
   - `img/mock/m09_p1_03.jpg`: `File:Antique sewing machine (Unsplash).jpg` / Annie Spratt anniespratt / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Antique_sewing_machine_(Unsplash).jpg)
+- **第10回ハーフ模試（[mock10.json](../data/mock10.json)）**
+  - `img/mock/m10_p1_01.jpg`: `File:Cooking Onions (Unsplash).jpg` / Fancy Crave fancycraveofficial / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cooking_Onions_(Unsplash).jpg)
+  - `img/mock/m10_p1_02.jpg`: `File:Tourist beach chairs at Rantum beach (Unsplash).jpg` / Michael Kleinjohann freshmademedia / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tourist_beach_chairs_at_Rantum_beach_(Unsplash).jpg)
+  - `img/mock/m10_p1_03.jpg`: `File:Spiral staircase (Unsplash).jpg` / chuttersnap chuttersnap / CC0 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spiral_staircase_(Unsplash).jpg)
 
 ## 英語音声
 
-2026年12月22日に、商用利用可能な以下の音声へ全7,617本（1.3倍速・-16 LUFS正規化）を再生成した。生成手順・モデルファイルのSHA-256ハッシュ・生成設定の詳細は [AUDIO.md](AUDIO.md) を参照。
+2026年12月22日に、商用利用可能な以下の音声へ全7,617本（1.3倍速・-16 LUFS正規化）を再生成した。その後に追加した第4〜10回模試の679本も同じ声・同じ設定で生成し、現在は8,296本。生成手順・モデルファイルのSHA-256ハッシュ・生成設定の詳細は [AUDIO.md](AUDIO.md) を参照。
 
 | 役割 | モデル・話者 | 本数 | ライセンス・根拠 |
 |---|---|---:|---|
-| 英語・女性1（単語・Part 1・2・3・4・模試） | [Piper TTS](https://github.com/rhasspy/piper) `en_US-ljspeech-medium` | 7,227 | 学習データ（LJ Speech）はパブリックドメイン（[MODEL_CARD 写し](licenses/en_US-ljspeech-medium-MODEL_CARD.txt)）、配布リポジトリはMIT。クレジット表記不要。 |
+| 英語・女性1（単語・Part 1・2・3・4・模試） | [Piper TTS](https://github.com/rhasspy/piper) `en_US-ljspeech-medium` | 7,822 | 学習データ（LJ Speech）はパブリックドメイン（[MODEL_CARD 写し](licenses/en_US-ljspeech-medium-MODEL_CARD.txt)）、配布リポジトリはMIT。クレジット表記不要。 |
 | 英語・女性2（Part 3・4） | Kokoro-82M（fp32）`af_heart` | 21 | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)）。 |
-| 英語・男性1（Part 3・4・模試） | Kokoro-82M（fp32）`am_puck` | 354 | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)）。 |
+| 英語・男性1（Part 3・4・模試） | Kokoro-82M（fp32）`am_puck` | 438 | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)）。 |
 | 英語・男性2（Part 3・4） | Kokoro-82M（fp32）`am_fenrir` | 15 | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)）。 |
 
 ※ 旧音声（lessac / amy / ryan / joe）は2026年12月22日の再生成により差し替え済み。

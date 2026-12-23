@@ -142,5 +142,21 @@
       8,
       27
     ]
+  },
+  {
+    "id": "mock10",
+    "title": "第10回 ハーフ模試",
+    "file": "mock10.json",
+    "questions": 100,
+    "minutes": 60,
+    "partCounts": [
+      3,
+      14,
+      18,
+      15,
+      15,
+      8,
+      27
+    ]
   }
 ]
