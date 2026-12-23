@@ -247,7 +247,7 @@ export const readingHtml = (passage, position = '') => `<section class="stim" ar
   <div class="read-row">${position}<button type="button" class="btn sm read-toggle" aria-expanded="false" aria-controls="readChoices"></button></div>`;
 
 // Part 6・7 の解答画面。残りの高さをすべて本文に使い、設問と A〜D は下に短く置く（css の .read-fit）。
-// 選択肢の文は押したときだけ開く。本文は下側だけが縮むので、読んでいた行は動かない。
+// 選択肢の文はボタンで開け閉めする（練習は開いて、模試は閉じて始める）。本文は下側だけが縮むので、読んでいた行は動かない。
 // 文書が複数のときは、文書名を押すとその先頭へ移る。Part 6 は解いている空所が隠れるときだけ、そこまで本文を送る。
 export function readingLayout(el, { kind = 'p7', documents = [], count = 1, open = false, scroll = 0, onToggle } = {}) {
   const fit = el.querySelector('.read-fit');

@@ -67,6 +67,8 @@ export function runSetQuiz(el, opts) {
 
   let groupIdx = 0, skipped = 0, stimOpen = true;
   const reading = kind === 'p6' || kind === 'p7';
+  // Part 6・7 の選択肢は開いて始める。閉じたら、次の設問や文書へ進んでも、この演習の間はそのままにする。
+  let choicesOpen = true;
   // 今回出さない既習の空所だけ事前に補う。再出題する設問の答えは伏せる。
   const solved = getSolved();
   const filled = {};
@@ -103,7 +105,6 @@ export function runSetQuiz(el, opts) {
     const answeredBeforeSet = results.length;
     let qIdx = 0;
     let passageScroll = 0;
-    let choicesOpen = false;
     const playback = once ? {} : null;
     window.scrollTo(0, 0);
 
