@@ -30,7 +30,6 @@ export function renderPart5(el, data) {
       count: g === 'すべて' ? all.length : all.filter(q => q.genre === g).length,
     }));
     el.innerHTML = `
-      <div class="summary"></div>
       <button class="cta primary" id="p5Start"><b><span data-size></span>問を始める</b><span data-condition></span><i>→</i></button>`;
     addSinglePractice(el, pool(), p5Options, home, all.length, undefined, {
       options: typeOptions,

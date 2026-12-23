@@ -1,6 +1,6 @@
 import { addSetPractice } from './setquiz.js';
 import { esc } from './quiz.js';
-import { speechSupported, bindPlayback, playRow, dialogueSegments, addSpeedPicker } from './speech.js';
+import { speechSupported, bindPlayback, playRow, dialogueSegments } from './speech.js';
 import { choicesTr, lines } from './trhtml.js';
 import { bilingualPart34Html } from './bilingual.js';
 
@@ -78,8 +78,6 @@ function makeRender(part, opts) {
         count: all.reduce((sum, s) => sum + (t === 'すべて' || s.topic === t ? s.questions.length : 0), 0),
       }));
       el.innerHTML = `
-        <div class="summary"></div>
-        <p class="hint" style="margin-top:12px">${part === 3 ? '2人の会話を聞いて、設問に答えます。男女で声が変わります（端末の声の種類によって聞こえ方は変わります）。' : '1人の話（案内・留守番電話など）を聞いて、設問に答えます。'}</p>
         <button class="cta primary" id="startBtn"><b><span data-size></span>問を始める</b><span data-condition></span><i>→</i></button>`;
       addSetPractice(el, pool(), opts, home, qTotal, {
         options: typeOptions,
@@ -87,7 +85,6 @@ function makeRender(part, opts) {
         resetValue: 'すべて',
         onChange: v => { topic = v; home(); },
       });
-      addSpeedPicker(el, '#startBtn');
     }
     home();
   };

@@ -44,8 +44,6 @@ export function renderPart6(el, data) {
       count: all.reduce((sum, s) => sum + (t === 'すべて' || s.docType === t ? s.questions.length : 0), 0),
     }));
     el.innerHTML = `
-      <div class="summary"></div>
-      <p class="hint" style="margin-top:12px">文書の空所に入る語句・文を選びます。1文書に空所が4つあります。「選択肢を開く」を押すと、A〜Dの語句や文が出ます。</p>
       <button class="cta primary" id="p6Start"><b><span data-size></span>問を始める</b><span data-condition></span><i>→</i></button>`;
     addSetPractice(el, pool(), p6Options, home, qTotal, {
       options: typeOptions,

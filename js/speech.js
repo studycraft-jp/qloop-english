@@ -316,15 +316,6 @@ export function bindSpeedControl(root, onChange) {
   });
 }
 
-// 速度は解く前に決める。開始画面の「始める」ボタンの前に置く。
-export function addSpeedPicker(el, startSelector) {
-  const box = document.createElement('div');
-  box.className = 'speed-picker';
-  box.innerHTML = speedControl(listeningSpeed(), '速度');
-  el.querySelector(startSelector).before(box);
-  bindSpeedControl(box, f => setSettings({ listeningSpeed: f }));
-}
-
 // リスニング問題の再生欄。中身は bindPlayback が作る。
 export const playRow = () => '<div class="playrow"></div>';
 

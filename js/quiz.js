@@ -1,8 +1,9 @@
 import { load, getSettings, setSettings, recordResult, recordHistory, getSolved, getQuestionFlags, setQuestionFlag, saveLastChoice } from './storage.js';
 import { dateStr } from './srs.js';
-import { stopSpeech } from './speech.js';
+import { stopSpeech, SPEEDS, speedLabel, normalizeSpeed } from './speech.js';
 import { setSplitMode, scrollSourceToEvidence } from './bilingual.js';
 import { smooth } from './motion.js';
+import { addDemo, markDemoSeen } from './demo.js';
 
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export function safeHttpsUrl(url) {
@@ -102,6 +103,9 @@ const EXAM = { p1: 6, ls: 25, p3: 39, p4: 30, p5: 30, p6: 16, p7: 54 };
 const DEFAULT_COUNT = { p1: 6, ls: 10, p3: 9, p4: 9, p5: 10, p6: 12, p7: 6 };
 
 const PACE = { p5: 20, p6: 30, p7: 60 };
+
+// 1問にかかる秒数の目安。リスニングは収録音声の長さの平均に、答える時間を足したもの。
+const SECONDS = { p1: 16, ls: 14, talk: 24, p3: 18, p4: 18, ...PACE };
 
 function addPracticeMode(el, kind) {
   const reading = !!PACE[kind];
@@ -335,24 +339,20 @@ export function bindQuizExit(el, results, timer, leave) {
   };
 }
 
-function addQuestionCount(el, kind, pool, total, onExam, typeSummary = '') {
+function addQuestionCount(el, kind, pool, total, onExam, typeSummary, onCount) {
   const exam = EXAM[kind];
   const saved = getSettings().questionCounts?.[kind];
   const count = Number.isSafeInteger(saved) && saved > 0 && saved <= total ? saved : DEFAULT_COUNT[kind];
   const start = el.querySelector('.cta.primary');
-  // 上から「どの問題から → 何問 → 始める」の順に並べる。
-  el.querySelector('.start-step').after(start);
   const part = kind === 'ls' ? 2 : kind.slice(1);
   const presets = [...new Set([5, DEFAULT_COUNT[kind], exam])].filter(n => n <= total).sort((a, b) => a - b);
-  start.insertAdjacentHTML('beforebegin', `
-    <section class="start-step">
-      <h2 class="step-label" id="countLabel-${kind}">1回の問題数</h2>
-      <div class="count-seg slide-seg" role="group" aria-labelledby="countLabel-${kind}">
+  el.querySelector('[data-fold="count"] > div').innerHTML = `
+      <div class="count-seg slide-seg" role="group" aria-label="1回の問題数">
         <i class="seg-mark" aria-hidden="true"></i>
-        ${presets.map(n => `<button class="count-seg-btn" type="button" data-count="${n}" aria-pressed="false">${n}問${n === exam ? '<small>本番と同じ</small>' : ''}</button>`).join('')}
+        ${presets.map(n => `<button class="count-seg-btn" type="button" data-count="${n}" aria-pressed="false">${n}問<small ${n === exam ? '' : `data-minutes="${n}"`}>${n === exam ? '本番と同じ' : ''}</small></button>`).join('')}
         <button class="count-seg-btn" type="button" data-custom aria-pressed="false" hidden></button>
-      </div>
-    </section>
+      </div>`;
+  start.insertAdjacentHTML('afterend', `
     <details class="practice-settings">
     <summary>出題設定　<span></span></summary>
     <div class="question-count">
@@ -383,9 +383,9 @@ function addQuestionCount(el, kind, pool, total, onExam, typeSummary = '') {
     const label = PACE[kind] ? 'タイマー' : '本番モード';
     const parts = [];
     if (typeSummary) parts.push(`種類：${typeSummary}`);
-    parts.push(valid() ? input.valueAsNumber + '問' : '要確認');
     parts.push(`${label}${toggle.checked ? 'ON' : 'OFF'}`);
     settings.querySelector('summary span').textContent = parts.join('・');
+    onCount(valid() ? input.valueAsNumber : null);
   }
   toggle.addEventListener('change', describe);
   describe();
@@ -399,8 +399,6 @@ function addQuestionCount(el, kind, pool, total, onExam, typeSummary = '') {
     sizeEl.textContent = size;
     const short = value > pool().length;
     note.textContent = short ? `現在の条件に合う${pool().length}問を出題します。` : '';
-    const condition = start.querySelector('[data-condition]');
-    if (condition.dataset.base) condition.textContent = condition.dataset.base + (short ? `（全部で${pool().length}問）` : '');
   }
   function valid() {
     return input.validity.valid && Number.isSafeInteger(input.valueAsNumber);
@@ -455,6 +453,46 @@ function slideMark(box) {
   if (k >= 0) box.style.setProperty('--k', k);
 }
 
+// 選んだ条件を1行にまとめたボタン。押した項目の選び方だけが、すぐ下に開く。
+function addPicks(el, listening) {
+  const items = [['group', 'どの問題'], ['count', '問題数'], ...(listening ? [['speed', '速度']] : [])];
+  const box = document.createElement('div');
+  box.className = 'picks';
+  box.innerHTML = `<div class="pick-row">${items.map(([key, label]) =>
+    `<button type="button" class="pick" data-pick="${key}" aria-expanded="false" aria-controls="pick-${key}"><small>${label}</small><span></span></button>`).join('')}</div>${
+    items.map(([key]) => `<div class="pick-fold" id="pick-${key}" data-fold="${key}"><div></div></div>`).join('')}`;
+  const buttons = box.querySelectorAll('.pick');
+  function open(key) {
+    // 種類や問題数を変えて画面を作り直しても、開いたままにする。
+    if (key) el.dataset.openPick = key; else delete el.dataset.openPick;
+    buttons.forEach(b => b.setAttribute('aria-expanded', String(b.dataset.pick === key)));
+    box.querySelectorAll('.pick-fold').forEach(f => f.classList.toggle('is-open', f.dataset.fold === key));
+  }
+  buttons.forEach(b => { b.onclick = () => open(b.dataset.pick === el.dataset.openPick ? '' : b.dataset.pick); });
+  open(el.dataset.openPick);
+  return {
+    box,
+    fold: key => box.querySelector(`[data-fold="${key}"] > div`),
+    show: (key, text) => { const value = box.querySelector(`[data-pick="${key}"] span`); if (value) value.textContent = text; },
+  };
+}
+
+// 速度は解く前に決める。次に開いたときも同じ速度になる。
+function addSpeedSeg(parent, onChange) {
+  const current = () => normalizeSpeed(getSettings().listeningSpeed);
+  parent.innerHTML = `<div class="count-seg slide-seg" role="group" aria-label="速度"><i class="seg-mark" aria-hidden="true"></i>${
+    SPEEDS.map(f => `<button type="button" class="count-seg-btn" data-speed="${f}">${speedLabel(f)}</button>`).join('')}</div>`;
+  const seg = parent.firstElementChild;
+  const show = () => {
+    seg.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(Number(b.dataset.speed) === current())));
+    slideMark(seg);
+  };
+  seg.querySelectorAll('button').forEach(b => {
+    b.onclick = () => { setSettings({ listeningSpeed: Number(b.dataset.speed) }); show(); onChange(); };
+  });
+  show();
+}
+
 export function addSinglePractice(el, questions, options, onExit, total, onExam, typeFilter) {
   addPracticeGroups(el, questions, options.kind, total, (pool, count) => {
     runQuiz(el, { ...options, practice: true, items: shuffle(pool).slice(0, count), onExit });
@@ -471,7 +509,8 @@ export function addPracticeGroups(el, questions, kind, total, start, onExam, typ
     新規問題: questions.filter(q => !solved[q.id]),
     要注意: questions.filter(q => flags[q.id] || wrong[q.id]),
   };
-  const groupNames = ['収録問題', '新規問題', '要注意'];
+  // 画面に出す言葉。左の名前は出題の条件として使っているので変えない。
+  const groupNames = { 収録問題: ['すべて', 'すべて'], 新規問題: ['まだの問題', 'まだ'], 要注意: ['見直す問題', '見直し'] };
   let activeGroup = Object.hasOwn(groups, el.dataset.practiceGroup) && groups[el.dataset.practiceGroup].length
     ? el.dataset.practiceGroup
     : '収録問題';
@@ -480,25 +519,41 @@ export function addPracticeGroups(el, questions, kind, total, start, onExam, typ
   const groupBar = document.createElement('div');
   groupBar.className = 'group-cards slide-seg';
   groupBar.setAttribute('role', 'group');
-  groupBar.setAttribute('aria-labelledby', `groupLabel-${kind}`);
-  groupBar.innerHTML = '<i class="seg-mark" aria-hidden="true"></i>' + groupNames.map(name => {
+  groupBar.setAttribute('aria-label', 'どの問題から出すか');
+  groupBar.innerHTML = '<i class="seg-mark" aria-hidden="true"></i>' + Object.keys(groupNames).map(name => {
     const count = groups[name].length;
-    return `<button type="button" class="group-chip" data-group="${name}" aria-pressed="${name === activeGroup}" ${count ? '' : 'disabled'}>${name}<span class="cn">${count}<small>問</small></span></button>`;
+    return `<button type="button" class="group-chip" data-group="${name}" aria-pressed="${name === activeGroup}" ${count ? '' : 'disabled'}>${groupNames[name][1]}<span class="cn">${count}<small>問</small></span></button>`;
   }).join('');
-  const step = document.createElement('section');
-  step.className = 'start-step';
-  step.innerHTML = `<h2 class="step-label" id="groupLabel-${kind}">どの問題から出すか</h2>`;
-  step.append(groupBar);
-  el.querySelector('.summary')?.remove();
-  el.prepend(step);
+
+  // 上から「お手本 → 選んだ条件の1行 → 始める → 出題設定」の順に並べる。
+  const button = el.querySelector('.cta.primary');
+  const picks = addPicks(el, !PACE[kind]);
+  el.prepend(picks.box, button);
+  picks.fold('group').append(groupBar);
+  const demo = typeFilter?.demo ?? kind;
+  addDemo(el, demo);
   slideMark(groupBar);
 
   const selectedTypeLabel = typeFilter
     ? (typeFilter.options.find(o => o.value === typeFilter.value)?.label ?? '')
     : '';
-  const button = el.querySelector('.cta.primary');
+  const typePart = typeFilter && typeFilter.value !== typeFilter.resetValue ? selectedTypeLabel : '';
   const pool = () => groups[activeGroup] ?? questions;
-  const begin = addQuestionCount(el, kind, pool, total, onExam, selectedTypeLabel);
+  let count = null;
+  function describe(value = count) {
+    count = value;
+    picks.show('group', groupNames[activeGroup][0]);
+    picks.show('count', count ? `${count}問` : '要確認');
+    const speed = normalizeSpeed(getSettings().listeningSpeed);
+    picks.show('speed', speedLabel(speed));
+    const minutes = n => `約${Math.max(1, Math.round(n * SECONDS[demo] / (PACE[kind] ? 1 : speed) / 60))}分`;
+    el.querySelectorAll('[data-minutes]').forEach(node => { node.textContent = minutes(Number(node.dataset.minutes)); });
+    const short = count > pool().length ? `（全部で${pool().length}問）` : '';
+    button.querySelector('[data-condition]').textContent =
+      [typePart, count && minutes(Math.min(count, pool().length)) + short].filter(Boolean).join('・');
+  }
+  const begin = addQuestionCount(el, kind, pool, total, onExam, selectedTypeLabel, describe);
+  if (picks.fold('speed')) addSpeedSeg(picks.fold('speed'), () => describe());
   const settings = el.querySelector('.practice-settings');
   settings.open = el.dataset.practiceSettingsOpen === 'true';
   settings.addEventListener('toggle', () => { el.dataset.practiceSettingsOpen = String(settings.open); });
@@ -545,8 +600,6 @@ export function addPracticeGroups(el, questions, kind, total, start, onExam, typ
   button.after(clear);
 
   const update = () => {
-    const typePart = selectedTypeLabel && selectedTypeLabel !== 'すべて' ? selectedTypeLabel : '';
-    button.querySelector('[data-condition]').dataset.base = [typePart, activeGroup].filter(Boolean).join('・');
     el.querySelector('.question-count input').dispatchEvent(new Event('input'));
     button.disabled = !pool().length;
     clear.hidden = !button.disabled;
@@ -562,7 +615,12 @@ export function addPracticeGroups(el, questions, kind, total, start, onExam, typ
     };
   });
   update();
-  button.onclick = () => { delete el.dataset.practiceSettingsOpen; begin(pool(), start); };
+  button.onclick = () => {
+    delete el.dataset.practiceSettingsOpen;
+    delete el.dataset.openPick;
+    markDemoSeen(demo);
+    begin(pool(), start);
+  };
 }
 
 // 4択の共通部品（Part 5・リスニングで共用）
