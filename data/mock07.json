@@ -802,8 +802,8 @@
     },
     {
       "part": 3,
-      "source": "Good morning. I booked a window table for the breakfast talk, but the sign says it's been moved to the terrace. / Yes, the speaker's film needs a darker room, so the main dining room is being set up for that and breakfast is outside. / Oh, I'm not dressed for the wind out there. Are there any heaters? / There's one at each end, and I also have some blankets. Let me bring you one while you look at the menu.",
-      "translation": "おはようございます。朝食講演会で窓側の席を予約したのですが、案内板にはテラスに移ったとあります。／はい、講師の映像には暗めの部屋が必要なので、メインダイニングをその準備に充て、朝食は屋外になりました。／あら、外の風に合う服装ではないんです。暖房はありますか。／両端に1台ずつありますし、ひざ掛けもございます。メニューをご覧の間に1枚お持ちします。",
+      "source": "Good morning. I booked a window table for the breakfast talk, but the sign says breakfast has been moved to the terrace. / Yes, the speaker's film needs a darker room, so the main dining room is being set up for that and breakfast is outside. / Oh, I'm not dressed for the wind out there. Are there any heaters? / There's one at each end, and I also have some blankets. Let me bring you one while you look at the menu.",
+      "translation": "おはようございます。朝食講演会で窓側の席を予約したのですが、案内板には朝食がテラスに移ったとあります。／はい、講師の映像には暗めの部屋が必要なので、メインダイニングをその準備に充て、朝食は屋外になりました。／あら、外の風に合う服装ではないんです。暖房はありますか。／両端に1台ずつありますし、ひざ掛けもございます。メニューをご覧の間に1枚お持ちします。",
       "questions": [
         {
           "id": "m07-030",
