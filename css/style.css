@@ -2264,7 +2264,9 @@ body.splashing .list-card.stagger>.word-row{animation-play-state:paused}
 .demo-bubble .demo-wave{height:26px}
 .demo-bubble .demo-wave i{width:4px}
 .demo-sentence{left:16px;right:16px;top:46px;margin:0;font-size:17px;line-height:1.9}
-.demo-sentence u{display:inline-block;width:96px;height:28px;vertical-align:-8px;border-bottom:3px solid var(--navy);line-height:26px;text-align:center;text-decoration:none}
+.demo-sentence u{display:inline-block;width:96px;height:28px;border-bottom:3px solid var(--navy);line-height:26px;text-align:center;text-decoration:none}
+/* 空のときも語が入ったあとも、同じ高さで文にそろえる */
+.demo-sentence u::before{content:"\200b"}
 .demo-page{left:14px;right:14px;top:38px;height:112px;padding:10px 12px;display:grid;gap:7px;align-content:start;border-radius:12px;background:var(--surface)}
 .demo-page div{display:flex;align-items:center;gap:6px}
 .demo-page i{display:block;height:7px;border-radius:4px;background:color-mix(in srgb,var(--ink-soft) 32%,transparent)}
