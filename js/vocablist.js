@@ -1,5 +1,5 @@
 import { speak, stopSpeech, speechSupported, playSegments, unlockAudio } from './speech.js';
-import { getKnownWords, setKnownWord, getMyWords, removeMyWord, restoreMyWord } from './storage.js';
+import { getKnownWords, setKnownWord, getMyWords, removeMyWord, removeMyWords, restoreMyWord } from './storage.js';
 import { toast } from './motion.js';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -67,6 +67,7 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
       <input class="vl-search" id="vlQ" value="${esc(q)}" type="search" placeholder="単語・意味で検索" autocomplete="off" autocapitalize="off" enterkeyhint="search">
       <button type="button" class="btn sm" id="vlClear" hidden>条件を解除</button>
       <div class="chips vl-chips" id="vlStatus">${STATUS.map(([k, l]) => `<button class="chip" data-s="${k}" aria-pressed="${k === status}">${l}${k !== 'all' ? `<span class="cn"></span>` : ''}</button>`).join('')}</div>
+      <button type="button" class="vl-delmine" id="vlDelMine" ${mine.length ? '' : 'hidden'}>追加した単語を削除</button>
       <details class="vl-filter" ${saved?.open ? 'open' : ''}>
       <summary>詳細な絞り込み <span id="vlSummary"></span></summary>
       <div class="chips vl-chips" id="vlTags"><button class="chip" data-t="" aria-pressed="${!tag}">全分野</button>${tags.map(([t, n]) => `<button class="chip" data-t="${esc(t)}" aria-pressed="${tag === t}">${esc(t)}<span class="cn">${n}</span></button>`).join('')}</div>
@@ -216,6 +217,7 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
   function refresh() {
     const y = window.scrollY, count = shown;
     mine = getMyWords();
+    el.querySelector('#vlDelMine').hidden = !mine.length;
     updateCounts();
     observer.disconnect();
     filtered = matches();
@@ -279,6 +281,65 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
     });
   }
 
+  // 追加した単語を選んでまとめて削除する。「削除」を押したあと、もう一度たしかめる。
+  let picker = null;
+  function openPicker() {
+    const words = getMyWords(), picked = new Set();
+    const dialog = picker = document.createElement('dialog');
+    dialog.className = 'sheet';
+    dialog.setAttribute('aria-label', '追加した単語を削除');
+    dialog.innerHTML = `<div class="sheet-panel">
+      <div class="vd-head"><b>追加した単語を削除</b><button type="button" class="vd-all" data-x="all"></button></div>
+      <ul class="vd-list">${words.map(w => `<li><label><input type="checkbox" value="${esc(w.id)}"><span><b>${esc(w.word)}</b><small>${esc(w.meaning)}</small></span></label></li>`).join('')}</ul>
+      <p class="vd-ask" role="alert" hidden></p>
+      <div class="sheet-actions"><button type="button" class="btn sm" data-x="cancel">キャンセル</button><button type="button" class="btn sm primary" data-x="del"></button></div>
+    </div>`;
+    const ask = dialog.querySelector('.vd-ask'), del = dialog.querySelector('[data-x="del"]');
+    let sure = false;
+    const sync = () => {
+      sure = false;
+      ask.hidden = true;
+      dialog.querySelector('.vd-all').textContent = picked.size === words.length ? '選択をやめる' : 'すべて選ぶ';
+      del.disabled = !picked.size;
+      del.textContent = picked.size ? `${picked.size}語を削除` : '削除';
+    };
+    dialog.onchange = e => { picked[e.target.checked ? 'add' : 'delete'](e.target.value); sync(); };
+    dialog.onclose = () => dialog.remove();
+    dialog.onclick = e => {
+      const x = e.target.closest('button')?.dataset.x;
+      if (e.target === dialog || x === 'cancel') return dialog.close();
+      if (x === 'all') {
+        const on = picked.size !== words.length;
+        dialog.querySelectorAll('input').forEach(i => { i.checked = on; picked[on ? 'add' : 'delete'](i.value); });
+        return sync();
+      }
+      if (x !== 'del') return;
+      if (!sure) {
+        sure = true;
+        ask.textContent = `${picked.size}語を削除しますか？`;
+        ask.hidden = false;
+        del.textContent = '削除する';
+        return;
+      }
+      const n = picked.size, undo = removeMyWords([...picked]);
+      dialog.close();
+      if (!undo) return alert('削除できませんでした。');
+      opened = null;
+      refresh();
+      toast(`${n}語を削除しました`, {
+        action: '元に戻す',
+        onAction: () => {
+          if (!undo()) return alert('元に戻せませんでした。');
+          window.dispatchEvent(new Event('mywords-changed'));
+        },
+      });
+    };
+    sync();
+    document.body.append(dialog);
+    dialog.showModal();
+  }
+  el.querySelector('#vlDelMine').onclick = openPicker;
+
   function onLeave() {
     remember();
     el.dataset.resumeList = JSON.stringify([normalizedInitial, initialRange, initialPriority]);
@@ -290,6 +351,7 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
     el.removeEventListener('view-leave', onLeave);
     window.removeEventListener('mywords-changed', refresh);
     clearTimeout(timer);
+    picker?.close();
     observer.disconnect();
     observer.takeRecords();
     viewObserver.disconnect();

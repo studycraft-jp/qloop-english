@@ -77,6 +77,17 @@ export function restoreMyWord({ word, index }) {
   return save('mywords', list);
 }
 
+// まとめて削除。戻り値は元に戻す関数（保存できなければ null）。
+export function removeMyWords(ids) {
+  const gone = new Set(ids), before = getMyWords();
+  if (!save('mywords', before.filter(w => !gone.has(w.id)))) return null;
+  return () => {
+    const now = getMyWords(), had = new Set(before.map(w => w.id));
+    return save('mywords', now.filter(w => !had.has(w.id))
+      .concat(before.filter(w => gone.has(w.id) || now.some(x => x.id === w.id))));
+  };
+}
+
 export const getInstallGuide = () => ({ dismissed: load('ui.installGuide', {}).dismissed === true });
 export const setInstallGuideDismissed = dismissed => save('ui.installGuide', { dismissed: dismissed === true });
 export const getLastChoices = () => load('ui.lastChoice', {});
