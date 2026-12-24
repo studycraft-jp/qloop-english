@@ -191,6 +191,8 @@ def build_jobs(sections: set[str]) -> list[dict]:
                 })
 
     if "part2" in sections:
+        # 選択肢を直した問題は、1問まるごと af_heart で作った
+        af_ids = set((ROOT / "scripts" / "part2_af_heart_ids.txt").read_text("utf-8").split())
         part2 = json.loads((DATA_DIR / "listening.json").read_text("utf-8"))
         for q in part2:
             qid = q["id"]
@@ -203,7 +205,7 @@ def build_jobs(sections: set[str]) -> list[dict]:
                     "section": "part2",
                     "id": f"{qid}_{idx}",
                     "rel_path": f"p2/{qid}_{idx}.mp3",
-                    "voice": "ljspeech",
+                    "voice": "af_heart" if qid in af_ids else "ljspeech",
                     "text": txt,
                     "sr": 22050,
                     "bitrate": "64k",

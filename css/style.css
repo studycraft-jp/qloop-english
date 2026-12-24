@@ -2343,7 +2343,7 @@ body.inquiz .app:has(.read-fit){padding-bottom:calc(var(--bar-clearance,110px) -
 .read-pace{margin-left:10px;font-size:12px;white-space:nowrap}
 .doc p.field{margin:0;line-height:1.6}
 .doc p.field.is-last{margin-bottom:8px}
-.read-row{display:flex;align-items:center;gap:8px;min-height:44px}
+.read-row{display:flex;align-items:center;gap:8px;min-height:44px;padding-top:4px}
 .read-fit .set-progress-pills{flex:1;min-width:0;margin:0;padding:0 3px;gap:6px}
 .set-progress-pills.is-many .pill-word{display:none}
 .read-fit .set-pill{max-width:72px;font-size:13px}
