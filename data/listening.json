@@ -27,7 +27,7 @@
   "choices": [
    "Sure, I'll email it this afternoon.",
    "No, the train was late.",
-   "It's a long schedule."
+   "It's a very long and complicated schedule."
   ],
   "readChoices": true,
   "answer": 0,
@@ -36,7 +36,7 @@
   "choices_ja": [
    "もちろん、今日の午後にメールで送ります。",
    "いいえ、電車が遅れました。",
-   "長いスケジュールです。"
+   "とても長くて複雑なスケジュールです。"
   ]
  },
  {
@@ -45,7 +45,7 @@
   "script": "Why was the meeting canceled?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "In the conference room.",
+   "In the large conference room on the fifth floor.",
    "Because the manager is out of town.",
    "Around ten o'clock."
   ],
@@ -54,7 +54,7 @@
   "explanation_ja": "Why(なぜ)には Because ~ で理由を答える。A は場所、C は時刻の答え。",
   "script_ja": "なぜ会議は中止になったのですか?",
   "choices_ja": [
-   "会議室でです。",
+   "5階の大会議室です。",
    "部長が出張で不在だからです。",
    "10時ごろです。"
   ]
@@ -154,7 +154,7 @@
   "script": "Where can I find the printer paper?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "Yes, I printed it yesterday.",
+   "Yes, I printed the whole report yesterday.",
    "On the shelf next to the copier.",
    "At two o'clock."
   ],
@@ -163,7 +163,7 @@
   "explanation_ja": "Where(どこ)への応答なので場所を答える B。",
   "script_ja": "コピー用紙はどこにありますか?",
   "choices_ja": [
-   "はい、昨日印刷しました。",
+   "はい、昨日報告書を全部印刷しました。",
    "コピー機の隣の棚にあります。",
    "2時です。"
   ]
@@ -216,7 +216,7 @@
   "choices": [
    "Two copies, please.",
    "No, I'll have it done by noon.",
-   "Yes, the budget is large."
+   "Yes, the marketing budget is very large this year."
   ],
   "readChoices": true,
   "answer": 1,
@@ -225,7 +225,7 @@
   "choices_ja": [
    "2部お願いします。",
    "ええ、お昼までに仕上げます。",
-   "はい、予算は大きいです。"
+   "はい、今年のマーケティング予算はとても大きいです。"
   ]
  },
  {
@@ -255,7 +255,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "Two hours long.",
-   "Yes, I'll be there.",
+   "Yes, I'll definitely be there with my team.",
    "Room 305, on the third floor."
   ],
   "readChoices": true,
@@ -264,7 +264,7 @@
   "script_ja": "研修はどの部屋ですか?",
   "choices_ja": [
    "2時間です。",
-   "はい、出席します。",
+   "はい、チームと一緒に必ず参加します。",
    "3階の305号室です。"
   ]
  },
@@ -452,7 +452,7 @@
   "script": "Who should I send the invoice to?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "It was sent yesterday.",
+   "It was sent out to all the customers yesterday.",
    "Please send it to Mr. Hall in accounting.",
    "I paid in cash."
   ],
@@ -461,7 +461,7 @@
   "explanation_ja": "Who(誰)に送るかを尋ねているので、人を答えている応答が正解。",
   "script_ja": "請求書は誰に送ればいいですか?",
   "choices_ja": [
-   "昨日送られました。",
+   "昨日、全顧客に送られました。",
    "経理のホールさんに送ってください。",
    "現金で支払いました。"
   ]
@@ -512,7 +512,7 @@
   "script": "Could you tell me where the nearest bank is?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "Yes, I have an account.",
+   "Yes, I've had an account there for many years.",
    "There's one across the street.",
    "Around noon."
   ],
@@ -521,7 +521,7 @@
   "explanation_ja": "where(どこ)を尋ねているので場所を答える。間接疑問文でも、尋ねている内容は場所。",
   "script_ja": "一番近い銀行がどこか教えていただけますか?",
   "choices_ja": [
-   "はい、口座を持っています。",
+   "はい、そこに何年も口座を持っています。",
    "通りの向かいにありますよ。",
    "正午ごろです。"
   ]
@@ -573,7 +573,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "In the top drawer.",
-   "Mr. Chen wrote it.",
+   "Mr. Chen wrote most of it by himself.",
    "By the end of this week."
   ],
   "readChoices": true,
@@ -582,7 +582,7 @@
   "script_ja": "四半期報告書の期限はいつですか?",
   "choices_ja": [
    "一番上の引き出しの中です。",
-   "チェンさんが書きました。",
+   "チェンさんがほとんど一人で書きました。",
    "今週末までです。"
   ]
  },
@@ -592,7 +592,7 @@
   "script": "Isn't the new manager from the Seattle office?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "It's a nice office.",
+   "It's a very nice office with a great view.",
    "No, I went by bus.",
    "Yes, she transferred last month."
   ],
@@ -601,7 +601,7 @@
   "explanation_ja": "否定疑問文への応答。「そうです、先月異動してきました」と肯定して補足している。",
   "script_ja": "新しい部長はシアトル支社の出身ではありませんか?",
   "choices_ja": [
-   "すてきなオフィスです。",
+   "眺めがとてもいい素敵なオフィスです。",
    "いいえ、バスで行きました。",
    "ええ、先月異動してきました。"
   ]
@@ -863,7 +863,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "Ms. Alvarez from the HR team.",
-   "Yes, it was very safe.",
+   "Yes, the whole building was very safe.",
    "At nine in the morning."
   ],
   "readChoices": true,
@@ -872,7 +872,7 @@
   "script_ja": "明日の安全研修は誰が担当しますか?",
   "choices_ja": [
    "人事チームのアルバレスさんです。",
-   "はい、とても安全でした。",
+   "はい、建物全体はとても安全でした。",
    "朝の9時です。"
   ]
  },
@@ -904,7 +904,7 @@
   "choices": [
    "By taxi, I think.",
    "Ask Daniel. He has the schedule.",
-   "Yes, the airplane was late."
+   "Yes, the airplane was more than an hour late."
   ],
   "readChoices": true,
   "answer": 1,
@@ -913,7 +913,7 @@
   "choices_ja": [
    "タクシーだと思います。",
    "ダニエルに聞いてください。彼がスケジュールを持っています。",
-   "はい、飛行機が遅れました。"
+   "はい、飛行機は1時間以上遅れました。"
   ]
  },
  {
@@ -943,7 +943,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "A proposal for the new store.",
-   "Yes, it's a good proposal.",
+   "It's a proposal for opening a new store downtown.",
    "Let me check the e-mail from Ms. Park."
   ],
   "readChoices": true,
@@ -952,7 +952,7 @@
   "script_ja": "企画書の提出期限はいつですか?",
   "choices_ja": [
    "新店舗の企画書です。",
-   "はい、いい企画書です。",
+   "中心街に新店舗を開く提案です。",
    "パクさんからのメールを確認させてください。"
   ]
  },
@@ -962,7 +962,7 @@
   "script": "What kind of laptop did you order?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "I'll go to the lab on Monday.",
+   "I'll be going to the research lab early on Monday morning.",
    "A lightweight one with a long battery life.",
    "The order form is on my desk."
   ],
@@ -971,7 +971,7 @@
   "explanation_ja": "どんな種類かを答えている。order や lap に似た語を使った誤答は内容が合わない。",
   "script_ja": "どんなノートパソコンを注文したのですか?",
   "choices_ja": [
-   "月曜日に研究所へ行きます。",
+   "月曜の朝早くに研究室へ行きます。",
    "軽くてバッテリーが長持ちするものです。",
    "注文書は私の机の上にあります。"
   ]
@@ -1002,7 +1002,7 @@
   "script": "What should I bring to the orientation?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "It starts in the main hall.",
+   "It starts at nine o'clock in the main hall on the first floor.",
    "The handout lists everything you need.",
    "I brought it yesterday."
   ],
@@ -1011,7 +1011,7 @@
   "explanation_ja": "「資料に書いてある」という間接的な応答。場所や過去の話は持ち物の答えではない。",
   "script_ja": "オリエンテーションには何を持っていけばいいですか?",
   "choices_ja": [
-   "メインホールで始まります。",
+   "9時に1階の大ホールで始まります。",
    "必要なものはすべて配布資料に載っています。",
    "昨日持ってきました。"
   ]
@@ -1023,7 +1023,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "It will take about three days.",
-   "Yes, we ship every day.",
+   "Yes, we ship orders to our customers every single day.",
    "A problem at the customs office."
   ],
   "readChoices": true,
@@ -1032,7 +1032,7 @@
   "script_ja": "出荷が遅れている原因は何ですか?",
   "choices_ja": [
    "3日ほどかかります。",
-   "はい、毎日出荷しています。",
+   "はい、毎日お客様に注文品を発送しています。",
    "税関での問題です。"
   ]
  },
@@ -1102,7 +1102,7 @@
   "script": "When is the sales team meeting?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "Yes, we met last week.",
+   "Yes, we met with the sales team late last week.",
    "In Conference Room A.",
    "Check the calendar. It's posted there."
   ],
@@ -1111,7 +1111,7 @@
   "explanation_ja": "「カレンダーを見て」という間接的な応答。Yes は不可で、場所は Where への答え。",
   "script_ja": "営業チームの会議はいつですか?",
   "choices_ja": [
-   "はい、先週会いました。",
+   "はい、先週の後半に営業チームと会いました。",
    "A会議室です。",
    "カレンダーを見てください。そこに掲示されています。"
   ]
@@ -1142,7 +1142,7 @@
   "script": "Where did you park this morning?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "Yes, the park is nice.",
+   "Yes, the park near the station is really nice.",
    "At about eight thirty.",
    "In the garage behind the library."
   ],
@@ -1151,7 +1151,7 @@
   "explanation_ja": "場所を答えている。時刻は When への答えで、Yes や park の別の意味は不可。",
   "script_ja": "今朝はどこに駐車しましたか?",
   "choices_ja": [
-   "はい、その公園はすてきです。",
+   "はい、駅の近くの公園は本当にいいです。",
    "8時30分ごろです。",
    "図書館の裏の駐車場です。"
   ]
@@ -1183,7 +1183,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "Around six o'clock.",
-   "It was a lovely farewell.",
+   "It was a really lovely farewell party last year.",
    "How about the restaurant across the street?"
   ],
   "readChoices": true,
@@ -1192,7 +1192,7 @@
   "script_ja": "送別会はどこで開きましょうか?",
   "choices_ja": [
    "6時ごろです。",
-   "すてきな送別会でした。",
+   "去年は本当に素敵な送別会でした。",
    "通りの向かいのレストランはどうですか?"
   ]
  },
@@ -1223,7 +1223,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "The technician is coming this afternoon.",
-   "I printed it twice.",
+   "I printed the whole document twice this morning.",
    "On the second floor."
   ],
   "readChoices": true,
@@ -1232,7 +1232,7 @@
   "script_ja": "なぜプリンターはまだ修理されていないのですか?",
   "choices_ja": [
    "今日の午後に技術者が来ます。",
-   "2回印刷しました。",
+   "今朝、書類全体を2回印刷しました。",
    "2階です。"
   ]
  },
@@ -1243,7 +1243,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "Yes, I parked there.",
-   "At the east entrance.",
+   "At the east entrance, next to the security desk.",
    "They're repainting the lines."
   ],
   "readChoices": true,
@@ -1252,7 +1252,7 @@
   "script_ja": "なぜ今日は駐車場が閉鎖されているのですか?",
   "choices_ja": [
    "はい、そこに駐車しました。",
-   "東口です。",
+   "東口の、警備デスクの隣です。",
    "ラインを引き直しているんです。"
   ]
  },
@@ -1263,7 +1263,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "He's the workshop leader.",
-   "It was really helpful.",
+   "It was really helpful for all of the new staff.",
    "My train was delayed by an accident."
   ],
   "readChoices": true,
@@ -1272,7 +1272,7 @@
   "script_ja": "なぜワークショップに遅れたのですか?",
   "choices_ja": [
    "彼はワークショップのリーダーです。",
-   "とても役に立ちました。",
+   "新人スタッフ全員にとても役立ちました。",
    "事故で電車が遅れたんです。"
   ]
  },
@@ -1304,7 +1304,7 @@
   "choices": [
    "You can book it on the intranet.",
    "For about two hours.",
-   "Yes, the room is free."
+   "Yes, that room is free of charge for members."
   ],
   "readChoices": true,
   "answer": 0,
@@ -1313,7 +1313,7 @@
   "choices_ja": [
    "イントラネットで予約できます。",
    "2時間ほどです。",
-   "はい、その部屋は空いています。"
+   "はい、その部屋は会員なら無料です。"
   ]
  },
  {
@@ -1322,7 +1322,7 @@
   "script": "How was your trip to Tokyo?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "I'm flying next Tuesday.",
+   "I'm flying there on business next Tuesday morning.",
    "Yes, it's a big city.",
    "Exhausting, but very productive."
   ],
@@ -1331,7 +1331,7 @@
   "explanation_ja": "旅行の感想を答えている。未来の予定や Yes は不可。",
   "script_ja": "東京への出張はどうでしたか?",
   "choices_ja": [
-   "来週の火曜日に飛びます。",
+   "来週火曜の朝に出張でそこへ飛びます。",
    "はい、大都市です。",
    "くたくたでしたが、とても実りがありました。"
   ]
@@ -1404,7 +1404,7 @@
   "choices": [
    "I'll get you an estimate by noon.",
    "It takes three hours.",
-   "They're in the garage."
+   "They're still waiting in the garage behind the shop."
   ],
   "readChoices": true,
   "answer": 0,
@@ -1413,7 +1413,7 @@
   "choices_ja": [
    "お昼までに見積もりをお出しします。",
    "3時間かかります。",
-   "ガレージにあります。"
+   "店の裏の車庫でまだ待っています。"
   ]
  },
  {
@@ -1484,7 +1484,7 @@
   "choices": [
    "It's a long list.",
    "Once a week, usually on Mondays.",
-   "Almost five hundred items."
+   "Almost five hundred items are stored in the back."
   ],
   "readChoices": true,
   "answer": 1,
@@ -1493,7 +1493,7 @@
   "choices_ja": [
    "長いリストです。",
    "週に1回、たいてい月曜日です。",
-   "500品目近くあります。"
+   "500点近くの品が奥に保管されています。"
   ]
  },
  {
@@ -1504,7 +1504,7 @@
   "choices": [
    "Yes, I train every day.",
    "Take the blue line from platform two.",
-   "The game starts at seven."
+   "The game starts at seven, so don't be late."
   ],
   "readChoices": true,
   "answer": 1,
@@ -1513,7 +1513,7 @@
   "choices_ja": [
    "はい、私は毎日トレーニングしています。",
    "2番線からブルーラインに乗ってください。",
-   "試合は7時に始まります。"
+   "試合は7時に始まるので、遅れないでください。"
   ]
  },
  {
@@ -1522,7 +1522,7 @@
   "script": "Which candidate did you interview this morning?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "In the small conference room.",
+   "In the small conference room next to reception.",
    "Around ten thirty.",
    "The one with the design experience."
   ],
@@ -1531,7 +1531,7 @@
   "explanation_ja": "どの候補者かを特定して答えている。時刻や場所は Which への答えではない。",
   "script_ja": "今朝はどの応募者の面接をしましたか?",
   "choices_ja": [
-   "小さい会議室でです。",
+   "受付の隣の小会議室です。",
    "10時30分ごろです。",
    "デザインの経験がある人です。"
   ]
@@ -1582,7 +1582,7 @@
   "script": "Whose turn is it to order the office supplies?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "Two boxes of pens.",
+   "Two boxes of pens and a pack of printer paper.",
    "I believe it's Ken's this month.",
    "Yes, I ordered it."
   ],
@@ -1591,7 +1591,7 @@
   "explanation_ja": "誰の番かを答えている。品物の数や Yes は不可。",
   "script_ja": "事務用品を注文するのは誰の番ですか?",
   "choices_ja": [
-   "ペンを2箱です。",
+   "ペン2箱とコピー用紙1束です。",
    "今月はケンの番だと思います。",
    "はい、私が注文しました。"
   ]
@@ -1644,7 +1644,7 @@
   "choices": [
    "Two pages, I think.",
    "By tomorrow morning, if I start now.",
-   "It's for a French client."
+   "It's for one of our most important French clients."
   ],
   "readChoices": true,
   "answer": 1,
@@ -1653,7 +1653,7 @@
   "choices_ja": [
    "2ページだと思います。",
    "今すぐ始めれば、明日の朝までに。",
-   "フランス人のクライアント向けです。"
+   "最も大事なフランスの顧客の一社向けです。"
   ]
  },
  {
@@ -1664,7 +1664,7 @@
   "choices": [
    "The morning meeting is at ten.",
    "Not yet, the truck is delayed.",
-   "I'll ship it tomorrow."
+   "I'll ship it out to the customer first thing tomorrow."
   ],
   "readChoices": true,
   "answer": 1,
@@ -1673,7 +1673,7 @@
   "choices_ja": [
    "朝の会議は10時です。",
    "まだです。トラックが遅れています。",
-   "明日発送します。"
+   "明日の朝一番にお客様へ発送します。"
   ]
  },
  {
@@ -1724,7 +1724,7 @@
   "choices": [
    "Yes, just press this button.",
    "I'll print it on Friday.",
-   "The copy shop is closed."
+   "The copy shop around the corner is closed today."
   ],
   "readChoices": true,
   "answer": 0,
@@ -1733,7 +1733,7 @@
   "choices_ja": [
    "はい、このボタンを押すだけです。",
    "金曜日に印刷します。",
-   "コピーショップは閉まっています。"
+   "角を曲がった所のコピー店は今日は休みです。"
   ]
  },
  {
@@ -1762,7 +1762,7 @@
   "script": "Don't you want to join us for dinner?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "Yes, the dinner was excellent.",
+   "Yes, the dinner we had last night was excellent.",
    "We joined last year.",
    "I'd love to, but I have to work late."
   ],
@@ -1771,7 +1771,7 @@
   "explanation_ja": "夕食の誘いを断る自然な応答。過去形の感想や過去の話は誘いへの返答にならない。",
   "script_ja": "私たちと一緒に夕食を食べませんか?",
   "choices_ja": [
-   "はい、夕食は最高でした。",
+   "はい、昨夜の夕食はとてもおいしかったです。",
    "私たちは去年入会しました。",
    "行きたいのですが、残業しなければならなくて。"
   ]
@@ -1803,7 +1803,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "The director's cut was longer.",
-   "Yes, we're meeting at noon.",
+   "Yes, we're meeting the whole team at noon today.",
    "Not yet. Could you introduce us?"
   ],
   "readChoices": true,
@@ -1812,7 +1812,7 @@
   "script_ja": "新しい部長にはまだお会いしていないのですか?",
   "choices_ja": [
    "ディレクターズカット版のほうが長かったです。",
-   "はい、正午に会います。",
+   "はい、今日の正午にチーム全員と会います。",
    "まだです。紹介していただけますか?"
   ]
  },
@@ -1943,7 +1943,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "After lunch works better for me.",
-   "We met last week.",
+   "We last met about a week ago at the main office.",
    "Yes, I would."
   ],
   "readChoices": true,
@@ -1952,7 +1952,7 @@
   "script_ja": "打ち合わせは午前中にしますか、それともお昼のあとにしますか?",
   "choices_ja": [
    "お昼のあとのほうが都合がいいです。",
-   "先週会いました。",
+   "前回は1週間ほど前に本社で会いました。",
    "はい、そうします。"
   ]
  },
@@ -2003,7 +2003,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "The market closes at six.",
-   "It's at two o'clock.",
+   "It starts at two o'clock in the second-floor meeting room.",
    "Mostly about sales figures."
   ],
   "readChoices": true,
@@ -2012,7 +2012,7 @@
   "script_ja": "あなたのプレゼンは営業についてですか、それともマーケティングについてですか?",
   "choices_ja": [
    "市場は6時に閉まります。",
-   "2時です。",
+   "2時に2階の会議室で始まります。",
    "主に売上の数字についてです。"
   ]
  },
@@ -2082,7 +2082,7 @@
   "script": "Can you cover my shift on Saturday?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "I'm covered by insurance.",
+   "I'm fully covered by the company's health insurance.",
    "Let me check my calendar first.",
    "The shifts are listed online."
   ],
@@ -2091,7 +2091,7 @@
   "explanation_ja": "勤務交代の依頼に、予定を確認すると保留する自然な応答。insurance の cover は意味が違うひっかけ。",
   "script_ja": "土曜日の私のシフトを代わってもらえますか。",
   "choices_ja": [
-   "私は保険に入っています。",
+   "会社の健康保険で全額カバーされています。",
    "まずカレンダーを確認させてください。",
    "シフトはオンラインに載っています。"
   ]
@@ -2104,7 +2104,7 @@
   "choices": [
    "I noticed him at noon.",
    "Sure, I'll send them in an hour.",
-   "The notes were very long."
+   "The notes from the last meeting were very long."
   ],
   "readChoices": true,
   "answer": 1,
@@ -2113,7 +2113,7 @@
   "choices_ja": [
    "正午に彼を見かけました。",
    "もちろん、1時間後に送ります。",
-   "そのメモはとても長かったです。"
+   "前回の会議のメモはとても長かったです。"
   ]
  },
  {
@@ -2142,7 +2142,7 @@
   "script": "How about reviewing the budget after lunch?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "A review was posted online.",
+   "A very positive review was posted online last week.",
    "The budget was approved.",
    "Sounds good. Let's meet at two."
   ],
@@ -2151,7 +2151,7 @@
   "explanation_ja": "提案を受け入れ、時間を決めている。budget や review の語を繰り返した他は、提案に答えていない。",
   "script_ja": "昼食後に予算を見直すのはどうですか。",
   "choices_ja": [
-   "レビューがオンラインに投稿されました。",
+   "先週、とても好意的なレビューがネットに投稿されました。",
    "予算は承認されました。",
    "いいですね。2時に集まりましょう。"
   ]
@@ -2184,7 +2184,7 @@
   "choices": [
    "The table is made of oak.",
    "Yes, please make it for six.",
-   "The client is from Tokyo."
+   "The client is visiting from our branch office in Tokyo."
   ],
   "readChoices": true,
   "answer": 1,
@@ -2193,7 +2193,7 @@
   "choices_ja": [
    "そのテーブルはオーク製です。",
    "はい、6名でお願いします。",
-   "その顧客は東京の出身です。"
+   "そのお客様は東京の支店から来ています。"
   ]
  },
  {
@@ -2262,7 +2262,7 @@
   "script": "May I borrow your stapler for a minute?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "The staple is too small.",
+   "The staples are too small for this kind of machine.",
    "I'm studying a minute.",
    "Of course, it's on my desk."
   ],
@@ -2271,7 +2271,7 @@
   "explanation_ja": "借りてよいかに快諾し場所を伝えている。他は stapler や minute から連想した無関係な内容。",
   "script_ja": "ちょっとホチキスをお借りしてもいいですか。",
   "choices_ja": [
-   "その針は小さすぎます。",
+   "この種類の機械には針が小さすぎます。",
    "私は1分間勉強しています。",
    "もちろん、私の机の上にあります。"
   ]
@@ -2302,7 +2302,7 @@
   "script": "Is it all right if I leave a little early today?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "He left early yesterday.",
+   "He left the office early yesterday afternoon.",
    "My watch is a little fast.",
    "Sure, just finish the report first."
   ],
@@ -2311,7 +2311,7 @@
   "explanation_ja": "早退の許可に条件付きで許している。別人の昨日の話や時計の話は許可に答えていない。",
   "script_ja": "今日は少し早く帰ってもいいですか。",
   "choices_ja": [
-   "彼は昨日早く帰りました。",
+   "彼は昨日の午後、早く退社しました。",
    "私の腕時計は少し進んでいます。",
    "いいですよ、先に報告書を終わらせてください。"
   ]
@@ -2322,7 +2322,7 @@
   "script": "Can I use this computer to check my email?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "I sent the email already.",
+   "I already sent that email to everyone this morning.",
    "Sorry, it's reserved for staff.",
    "The mail carrier is late."
   ],
@@ -2331,7 +2331,7 @@
   "explanation_ja": "使用許可を求められ、職員専用だと断っている。mail の連想語は許可の可否に答えていない。",
   "script_ja": "このパソコンでメールを確認してもいいですか。",
   "choices_ja": [
-   "もうメールは送りました。",
+   "そのメールは今朝もう全員に送りました。",
    "すみません、スタッフ専用です。",
    "郵便配達員が遅れています。"
   ]
@@ -2384,7 +2384,7 @@
   "choices": [
    "Yes, it's working hard.",
    "I'll call the technician.",
-   "The project is due soon."
+   "The new research project is due at the end of the month."
   ],
   "readChoices": true,
   "answer": 1,
@@ -2393,7 +2393,7 @@
   "choices_ja": [
    "ええ、一生懸命働いていますね。",
    "技術者に電話します。",
-   "プロジェクトの締め切りが近いです。"
+   "新しい研究プロジェクトは月末が期限です。"
   ]
  },
  {
@@ -2422,7 +2422,7 @@
   "script": "I'm afraid the flight has been delayed.",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "I'm not afraid of flying.",
+   "I'm not at all afraid of flying, even on long trips.",
    "How long will we have to wait?",
    "The fly is on the window."
   ],
@@ -2431,7 +2431,7 @@
   "explanation_ja": "遅延の知らせに待ち時間を尋ねている。afraid の繰り返しや fly は報告に答えていない。",
   "script_ja": "申し訳ありませんが、その便は遅れています。",
   "choices_ja": [
-   "私は飛ぶのが怖くありません。",
+   "長旅でも、飛行機は全く怖くありません。",
    "どのくらい待つことになりますか。",
    "ハエが窓にとまっています。"
   ]
@@ -2442,7 +2442,7 @@
   "script": "This invoice has the wrong address on it.",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "My address is on the card.",
+   "My new address is printed on the back of the card.",
    "I'll correct it and resend it.",
    "It's a wrong number."
   ],
@@ -2451,7 +2451,7 @@
   "explanation_ja": "誤りの指摘に修正して再送すると答えている。address や wrong の繰り返しは対応になっていない。",
   "script_ja": "この請求書は住所が間違っています。",
   "choices_ja": [
-   "私の住所はカードに書いてあります。",
+   "私の新しい住所は名刺の裏に印刷されています。",
    "訂正して再送します。",
    "それは間違い電話です。"
   ]
@@ -3462,7 +3462,7 @@
   "script_ja": "デルマー保険にお電話ありがとうございます。ただいま、担当者はすべて他のお客様に対応中です。保険金請求の状況を確認する場合は1を押してください。住所を変更する場合は2を押してください。その他のご用件は、そのままお待ちください。",
   "choices_ja": [
    "2を押す",
-   "そのままお待ちする",
+   "そのまま電話を切らずに待つ",
    "ウェブサイトを訪れる",
    "1を押す"
   ],
@@ -3550,7 +3550,7 @@
   ],
   "readChoices": false,
   "answer": 3,
-  "explanation_ja": "installed on Saturday evening instead とあり、今夜の予定が延期された。",
+  "explanation_ja": "We'll install it on Saturday evening instead とあり、今夜の予定が延期された。",
   "script_ja": "チェンさんへのメッセージです。ケストレル・ソフトウェアのブライアンです。今夜予定していたシステム更新は、技術的な問題のため延期になりました。代わりに、ネットワークの利用者が少ない土曜日の夕方にインストールします。変更をお詫びします。",
   "choices_ja": [
    "今夜",
@@ -4302,7 +4302,7 @@
   "script": "When are the auditors arriving from headquarters?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "In the main conference room.",
+   "In the main conference room on the third floor of the east wing.",
    "Their flight was canceled this morning.",
    "Yes, the audio sounds clear."
   ],
@@ -4311,7 +4311,7 @@
   "explanation_ja": "When に対し、便の欠航を伝えて予定どおり到着しないことを示す間接応答。場所の回答や、auditors と音が似た audio に加え Yes で答える選択肢は不適切。",
   "script_ja": "本社からの監査担当者はいつ到着しますか。",
   "choices_ja": [
-   "大会議室でです。",
+   "東棟3階の大会議室です。",
    "今朝、彼らの便が欠航になりました。",
    "はい、音声ははっきり聞こえます。"
   ]
@@ -4323,7 +4323,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "The store closes at eight.",
-   "About five hundred copies.",
+   "About five hundred copies were printed for the trade show.",
    "Ask Ms. Patel in the marketing department."
   ],
   "readChoices": true,
@@ -4332,7 +4332,7 @@
   "script_ja": "余った販促用パンフレットはどこに保管しましょうか。",
   "choices_ja": [
    "その店は8時に閉まります。",
-   "約500部です。",
+   "展示会用に約500部印刷されました。",
    "マーケティング部のパテルさんに聞いてください。"
   ]
  },
@@ -4362,7 +4362,7 @@
   "script": "Why did the assembly line stop running twenty minutes ago?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "No, I didn't stand in line.",
+   "No, I didn't stand in line for more than twenty minutes.",
    "A sensor on the conveyor belt needed resetting.",
    "For another twenty minutes."
   ],
@@ -4371,7 +4371,7 @@
   "explanation_ja": "Because を使わずに停止の原因を具体的に述べる応答。Why に No で答えつつ line（製造ライン／列）の別義を使った選択肢や、twenty minutes の繰り返しは不自然。",
   "script_ja": "なぜ20分前に組み立てラインが停止したのですか。",
   "choices_ja": [
-   "いいえ、列には並びませんでした。",
+   "いいえ、20分以上は並びませんでした。",
    "ベルトコンベヤーのセンサーをリセットする必要がありました。",
    "あと20分間です。"
   ]
@@ -4382,7 +4382,7 @@
   "script": "How did you manage to get seats for the sold-out keynote?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "Around three hundred attendees.",
+   "Around three hundred people are expected to attend this year.",
    "The key is in the top drawer.",
    "One of the organizers gave me a guest pass."
   ],
@@ -4391,7 +4391,7 @@
   "explanation_ja": "完売した基調講演の席をどうやって確保したかに対し、入手経緯を具体的に説明している。人数の回答や keynote から連想した key はひっかけ。",
   "script_ja": "完売した基調講演の席をどうやって確保できたのですか。",
   "choices_ja": [
-   "出席者は300人ほどです。",
+   "今年は約300人の参加が見込まれています。",
    "鍵は一番上の引き出しにあります。",
    "主催者の1人がゲスト用のパスをくれました。"
   ]
@@ -4423,7 +4423,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "Office supplies and toner cartridges.",
-   "It was delivered yesterday morning.",
+   "It was delivered to our front desk yesterday morning.",
    "I'm still comparing the three quotes."
   ],
   "readChoices": true,
@@ -4432,7 +4432,7 @@
   "script_ja": "どの取引先が一番早い納品スケジュールを提示してきましたか。",
   "choices_ja": [
    "事務用品とトナーカートリッジです。",
-   "昨日の朝に配達されました。",
+   "昨日の朝、受付に届けられました。",
    "まだ3社の見積もりを比較しているところです。"
   ]
  },
@@ -4444,7 +4444,7 @@
   "choices": [
    "About two meters long.",
    "Everything should be back online by midnight.",
-   "The server brought our menus."
+   "The server brought our menus and a pitcher of iced water."
   ],
   "readChoices": true,
   "answer": 1,
@@ -4453,7 +4453,7 @@
   "choices_ja": [
    "長さは約2メートルです。",
    "深夜0時までにはすべて復旧するはずです。",
-   "店員がメニューを持ってきました。"
+   "給仕の人がメニューと氷水の水差しを持ってきました。"
   ]
  },
  {
@@ -4483,7 +4483,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "Next to the loading dock.",
-   "She always wears a safety vest.",
+   "She always wears a bright safety vest when she works outside.",
    "We're preparing for tomorrow's seasonal sale."
   ],
   "readChoices": true,
@@ -4492,7 +4492,7 @@
   "script_ja": "なぜ倉庫の裏にあんなにたくさんの配送トラックが止まっているのですか。",
   "choices_ja": [
    "搬入口の隣です。",
-   "彼女はいつも安全ベストを着ています。",
+   "彼女は外で働くとき、いつも目立つ安全ベストを着ています。",
    "明日の季節セールに向けて準備しているからです。"
   ]
  },
@@ -4543,7 +4543,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "My phone is fully charged.",
-   "By air freight last Tuesday.",
+   "My phone should be fully charged in about half an hour.",
    "It depends on the weight of the package."
   ],
   "readChoices": true,
@@ -4552,7 +4552,7 @@
   "script_ja": "海外への速達便にはいくらの料金を設定していますか。",
   "choices_ja": [
    "私のスマートフォンは充電満タンです。",
-   "先週の火曜日に航空便でです。",
+   "私の電話はあと30分ほどで充電が終わるはずです。",
    "荷物の重さによって変わります。"
   ]
  },
@@ -4562,7 +4562,7 @@
   "script": "Who can authorize overtime hours for the weekend shift?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "He's a well-known author.",
+   "He's a well-known author of several books on time management.",
    "Only department heads have access to that system.",
    "Almost forty hours a week."
   ],
@@ -4571,7 +4571,7 @@
   "explanation_ja": "残業を承認できる人を、システムの権限を持つ役職（部門長のみ）で間接的に示している。authorize と音が似た author や hours の繰り返しはひっかけ。",
   "script_ja": "週末シフトの残業時間は誰が承認できますか。",
   "choices_ja": [
-   "彼は有名な作家です。",
+   "彼は時間管理の本を何冊も書いた有名な著者です。",
    "部門長だけがそのシステムにアクセスできます。",
    "週にほぼ40時間です。"
   ]
@@ -4602,7 +4602,7 @@
   "script": "The air conditioning in Training Room B feels way too cold.",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "Yes, the train was on time.",
+   "Yes, the train was exactly on time again this morning.",
    "The thermostat is right beside the whiteboard.",
    "I caught a cold last winter."
   ],
@@ -4611,7 +4611,7 @@
   "explanation_ja": "「部屋が寒すぎる」という訴えの裏にある意図を汲み取り、温度調節器の場所を教える応答。Training／train の音や cold（寒い／風邪）のひっかけに注意。",
   "script_ja": "研修室Bのエアコンはいくら何でも寒すぎます。",
   "choices_ja": [
-   "はい、電車は定刻どおりでした。",
+   "はい、今朝も電車は時間どおりでした。",
    "温度調節器ならホワイトボードのすぐ横にありますよ。",
    "昨年の冬に風邪をひきました。"
   ]
@@ -4623,7 +4623,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "Put the logs by the fireplace.",
-   "The main entrance is locked.",
+   "The main entrance is locked after seven o'clock in the evening.",
    "Everyone had to reset theirs after yesterday's update."
   ],
   "readChoices": true,
@@ -4632,7 +4632,7 @@
   "script_ja": "自分のパスワードで社員用ポータルにログインできないようです。",
   "choices_ja": [
    "丸太を暖炉のそばに置いてください。",
-   "正面玄関は施錠されています。",
+   "正面玄関は夜7時以降は施錠されます。",
    "昨日の更新の後、全員パスワードの再設定が必要になりましたよ。"
   ]
  },
@@ -4644,7 +4644,7 @@
   "choices": [
    "The rest are coming in a separate shipment tomorrow.",
    "Twelve inches wide.",
-   "I already tiled the bathroom."
+   "I already tiled the bathroom and the kitchen floor last month."
   ],
   "readChoices": true,
   "answer": 0,
@@ -4653,7 +4653,7 @@
   "choices_ja": [
    "残りは明日、別便で届くことになっています。",
    "幅12インチです。",
-   "浴室のタイル貼りはもう終えました。"
+   "浴室と台所の床は先月もうタイルを貼りました。"
   ]
  },
  {
@@ -4663,7 +4663,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "On the ground floor.",
-   "No, I haven't called him yet.",
+   "No, I haven't had a chance to call him back yet today.",
    "Then we'd better reschedule tomorrow morning's tour."
   ],
   "readChoices": true,
@@ -4672,7 +4672,7 @@
   "script_ja": "たった今アルバレスさんから電話があり、デンバー発の便が離陸見合わせになったそうです。",
   "choices_ja": [
    "1階にあります。",
-   "いいえ、まだ彼には電話していません。",
+   "いいえ、今日はまだ折り返し電話できていません。",
    "それなら明日の午前の見学は日程を変更したほうがいいですね。"
   ]
  },
@@ -4682,7 +4682,7 @@
   "script": "This microphone keeps cutting out whenever I move away from the podium.",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "We cut costs by five percent.",
+   "We managed to cut our operating costs by five percent last year.",
    "Here, try using this wireless lapel mic instead.",
    "She moved to Toronto in June."
   ],
@@ -4691,7 +4691,7 @@
   "explanation_ja": "マイクの音声が途切れる（cut out）というトラブルに代替マイクを差し出す応答。cut costs や move（引っ越す）は同じ動詞の別用法を使ったひっかけ。",
   "script_ja": "演台から離れるたびに、このマイクの音が途切れてしまいます。",
   "choices_ja": [
-   "経費を5パーセント削減しました。",
+   "昨年は運営費を5パーセント削減できました。",
    "ほら、代わりにこのワイヤレスのピンマイクを使ってみてください。",
    "彼女は6月にトロントへ引っ越しました。"
   ]
@@ -4722,7 +4722,7 @@
   "script": "Traffic on the Harbor Bridge is completely backed up this evening.",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "I backed up all my files.",
+   "I backed up all of my files to the external drive last night.",
    "Thanks, I'll take the tunnel home instead.",
    "Across the river from here."
   ],
@@ -4731,7 +4731,7 @@
   "explanation_ja": "橋が大渋滞している（backed up）という情報に対し、お礼を言って迂回路を選ぶ応答。データのバックアップは多義語の典型的なひっかけ。",
   "script_ja": "今夜はハーバーブリッジの交通が完全に渋滞していますよ。",
   "choices_ja": [
-   "ファイルはすべてバックアップしました。",
+   "昨夜、全ファイルを外付けドライブにバックアップしました。",
    "ありがとう、代わりにトンネルを通って帰ります。",
    "ここから川の向こう側です。"
   ]
@@ -4743,7 +4743,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "She drew a detailed sketch.",
-   "He expects to retire in three years.",
+   "He expects to retire from the company in about three years.",
    "Good thing we reserved the grand ballroom."
   ],
   "readChoices": true,
@@ -4752,7 +4752,7 @@
   "script_ja": "キム博士の退職記念レセプションには、予想よりはるかに多くの人が集まりましたね。",
   "choices_ja": [
    "彼女は詳細なスケッチを描きました。",
-   "彼は3年後に退職する予定です。",
+   "彼はあと3年ほどで退職する見込みです。",
    "大宴会場を予約しておいてよかったですね。"
   ]
  },
@@ -4802,7 +4802,7 @@
   "script": "Didn't the landlord promise to repaint the lobby this week?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "Yes, it's an oil painting.",
+   "Yes, it's a very large oil painting of the old harbor.",
    "At the reception desk.",
    "They postponed it because of the humid weather."
   ],
@@ -4811,7 +4811,7 @@
   "explanation_ja": "「今週ロビーを塗り直す約束ではなかったか」という否定疑問に対し、Yes/No を省いて延期された事情を説明している。painting やロビーからの連想語は誤り。",
   "script_ja": "ビルのオーナーは今週ロビーを塗り直すと約束していませんでしたか。",
   "choices_ja": [
-   "はい、油絵です。",
+   "はい、古い港を描いたとても大きな油絵です。",
    "受付デスクでです。",
    "湿気が多いため延期になりました。"
   ]
@@ -4863,7 +4863,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "Put the clean dishes on the rack.",
-   "It was a delicious lunch.",
+   "It was one of the most delicious lunches I've had all year.",
    "Good catch. At least two guests requested them."
   ],
   "readChoices": true,
@@ -4872,7 +4872,7 @@
   "script_ja": "金曜日の取引先との昼食会には、ベジタリアン用の料理も頼んでおくべきではありませんか。",
   "choices_ja": [
    "きれいなお皿をラックに置いてください。",
-   "おいしい昼食でした。",
+   "今年食べた中で指折りのおいしい昼食でした。",
    "よく気づきましたね。少なくとも2人の招待客が希望していました。"
   ]
  },
@@ -4902,7 +4902,7 @@
   "script": "Ms. Lindstrom used to manage the logistics division in Stockholm, didn't she?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "Yes, I'm used to cold winters.",
+   "Yes, I am quite used to the long, cold winters by now.",
    "Actually, she was in procurement before coming here.",
    "Divide it into equal parts."
   ],
@@ -4911,7 +4911,7 @@
   "explanation_ja": "相手の思い込み（物流部門にいた）を Actually でやんわり訂正する上級定番パターン。be used to（慣れている）の構文ひっかけや division／divide の派生語に注意。",
   "script_ja": "リンドストロームさんは以前、ストックホルムで物流部門を統括していましたよね。",
   "choices_ja": [
-   "はい、寒い冬には慣れています。",
+   "はい、長くて寒い冬にはもうすっかり慣れました。",
    "いえ、実はここへ来る前は調達部門にいました。",
    "均等に分けてください。"
   ]
@@ -4922,7 +4922,7 @@
   "script": "You haven't submitted the purchase order for the ergonomic chairs, have you?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "Please have a seat anywhere.",
+   "Please have a seat anywhere you like near the window.",
    "In alphabetical order.",
    "I sent it to finance right before lunch."
   ],
@@ -4931,7 +4931,7 @@
   "explanation_ja": "「まだ提出していないですよね」という否定の付加疑問に対し、Yes/No を使わずすでに送付済みだと事実だけを伝えて誤解を解いている。chairs からの連想や order の別義は誤り。",
   "script_ja": "人間工学チェアの発注書はまだ提出していませんよね。",
   "choices_ja": [
-   "どこでもお好きな席にお座りください。",
+   "窓の近くのお好きな席にお座りください。",
    "アルファベット順です。",
    "昼食の直前に経理部へ送りましたよ。"
   ]
@@ -4983,7 +4983,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "Don't mention it.",
-   "He spoke for forty minutes.",
+   "He spoke for about forty minutes without using any slides.",
    "Her assistant emailed us a list of equipment."
   ],
   "readChoices": true,
@@ -4992,7 +4992,7 @@
   "script_ja": "基調講演の登壇者にプロジェクター用の変換アダプターが必要か、誰か言っていましたか。",
   "choices_ja": [
    "どういたしまして。",
-   "彼は40分間話しました。",
+   "彼はスライドを使わずに40分ほど話しました。",
    "彼女のアシスタントが必要な機材のリストをメールで送ってきました。"
   ]
  },
@@ -5043,7 +5043,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "The store closes at nine.",
-   "Yes, we agreed on a restaurant.",
+   "Yes, we all agreed on the new restaurant near the office.",
    "They asked for one minor revision to clause four."
   ],
   "readChoices": true,
@@ -5052,7 +5052,7 @@
   "script_ja": "法務部は秘密保持契約書の確認を終えましたか。",
   "choices_ja": [
    "店が閉まるのは9時です。",
-   "はい、レストランをどこにするか合意しました。",
+   "はい、会社の近くの新しいレストランで全員一致しました。",
    "第4条に1か所だけ軽微な修正を求められました。"
   ]
  },
@@ -5103,7 +5103,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "Yes, that's a great demonstration.",
-   "A round-trip ticket to Boston.",
+   "A round-trip ticket to Boston usually costs about two hundred dollars.",
    "The client actually offered to visit our headquarters next week."
   ],
   "readChoices": true,
@@ -5112,7 +5112,7 @@
   "script_ja": "製品のデモはビデオ通話で行いますか、それともデトロイトへ出張しますか。",
   "choices_ja": [
    "はい、素晴らしい実演ですね。",
-   "ボストンへの往復チケットです。",
+   "ボストンへの往復券は通常約200ドルです。",
    "実は先方から、来週こちらの本社へ伺うと申し出がありました。"
   ]
  },
@@ -5162,7 +5162,7 @@
   "script": "Will you be presenting the quarterly forecast yourself, or is Hannah joining you?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "Sunny skies all weekend.",
+   "The forecast is calling for sunny skies all weekend long.",
    "A quarter past two.",
    "We're handling the first and second halves together."
   ],
@@ -5171,7 +5171,7 @@
   "explanation_ja": "1人で発表するかハンナも加わるかに対し、前半・後半を一緒に担当すると答えている。forecast（業績予測／天気予報）や quarterly／quarter のひっかけは誤り。",
   "script_ja": "四半期の業績予測はご自身で発表されますか、それともハンナさんも加わりますか。",
   "choices_ja": [
-   "週末はずっと晴天でしょう。",
+   "予報では週末はずっと晴れです。",
    "2時15分です。",
    "前半と後半を2人で分担して一緒に進めます。"
   ]
@@ -5242,7 +5242,7 @@
   "script": "Could someone cover the reception desk while I sign for the freight delivery?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "The magazine cover looks great.",
+   "The magazine cover with the new design looks really great.",
    "Sign at the bottom of page three.",
    "I have a client call in five minutes, sorry."
   ],
@@ -5251,7 +5251,7 @@
   "explanation_ja": "受付を代わってほしいという依頼に、5分後に電話があるという理由を添えて婉曲に断る応答。cover（代行する／表紙）や sign の文脈ズレはひっかけ。",
   "script_ja": "貨物便の受け取りサインをしてくる間、誰か受付デスクを代わってもらえませんか。",
   "choices_ja": [
-   "雑誌の表紙がとても素敵ですね。",
+   "新しいデザインの雑誌の表紙はとてもすてきです。",
    "3ページ目の下に署名してください。",
    "すみません、5分後に取引先との電話があるんです。"
   ]
@@ -5283,7 +5283,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "Press the green button twice.",
-   "No, it wasn't broadcast live.",
+   "No, the ceremony wasn't broadcast live on any local channel.",
    "If you can spare ten minutes, I'd really appreciate it."
   ],
   "readChoices": true,
@@ -5292,7 +5292,7 @@
   "script_ja": "プレスリリースが公開される前に、私が校正しましょうか。",
   "choices_ja": [
    "緑のボタンを2回押してください。",
-   "いいえ、生放送ではありませんでした。",
+   "いいえ、式典はどの地元局でも生中継されませんでした。",
    "10分ほどお時間をいただけるなら、本当に助かります。"
   ]
  },
@@ -5363,7 +5363,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "My sister gave it to me for my birthday.",
-   "I'll pack it tomorrow.",
+   "I'll pack it in my suitcase before I leave tomorrow morning.",
    "Around forty dollars."
   ],
   "readChoices": true,
@@ -5372,7 +5372,7 @@
   "script_ja": "そのリュックはどこで買いましたか。",
   "choices_ja": [
    "誕生日に姉がくれたんです。",
-   "明日、荷造りします。",
+   "明日の朝出る前にスーツケースに詰めます。",
    "40ドルくらいです。"
   ]
  },
@@ -5463,7 +5463,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "At the dock on Pier Street.",
-   "Please load them carefully.",
+   "Please load all of them very carefully onto the truck.",
    "It must have been the afternoon driver."
   ],
   "readChoices": true,
@@ -5472,7 +5472,7 @@
   "script_ja": "誰が荷積み場に荷物を置いていったのですか。",
   "choices_ja": [
    "ピア通りの埠頭でです。",
-   "丁寧に積んでください。",
+   "全部とても慎重にトラックに積んでください。",
    "午後の運転手だったはずです。"
   ]
  },
@@ -5523,7 +5523,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "Around fifty thousand dollars.",
-   "Yes, the budget is figured.",
+   "Yes, the budget is figured out to the last cent.",
    "By the end of the day, if possible."
   ],
   "readChoices": true,
@@ -5532,7 +5532,7 @@
   "script_ja": "予算の数字はいつ必要ですか。",
   "choices_ja": [
    "5万ドルくらいです。",
-   "はい、予算は計算されています。",
+   "はい、予算は1セント単位まで計算されています。",
    "できれば今日の終わりまでに。"
   ]
  },
@@ -5582,7 +5582,7 @@
   "script": "Why is the east entrance blocked off?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "It's the entrance on Main Street.",
+   "It's the main entrance that faces the train station on Main Street.",
    "Yes, the east wind is strong.",
    "Some workers are repairing the sidewalk."
   ],
@@ -5591,7 +5591,7 @@
   "explanation_ja": "理由を答える。入口の場所の説明や Yes は不適切。entrance / east の反復に注意。",
   "script_ja": "なぜ東口がふさがれているのですか。",
   "choices_ja": [
-   "メイン通りの入口です。",
+   "メイン通りの駅に面した正面入口です。",
    "はい、東の風が強いです。",
    "作業員が歩道を修理しています。"
   ]
@@ -5643,7 +5643,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "It was resumed after lunch.",
-   "I think the candidate is waiting outside.",
+   "I think the candidate is still waiting outside in the hallway.",
    "Impressive, but she lacks management experience."
   ],
   "readChoices": true,
@@ -5652,7 +5652,7 @@
   "script_ja": "その候補者の履歴書はどう思いましたか。",
   "choices_ja": [
    "昼食後に再開されました。",
-   "その候補者は外で待っていると思います。",
+   "候補者はまだ外の廊下で待っていると思います。",
    "印象的ですが、管理職の経験が足りません。"
   ]
  },
@@ -5682,7 +5682,7 @@
   "script": "How do you like your new apartment?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "Yes, I'll move next month.",
+   "Yes, I'll be moving out at the end of next month.",
    "It's smaller, but the location is perfect.",
    "Fifteen minutes by train."
   ],
@@ -5691,7 +5691,7 @@
   "explanation_ja": "感想を尋ねる How do you like ～? に感想で答える。",
   "script_ja": "新しいアパートはどうですか。",
   "choices_ja": [
-   "はい、来月引っ越します。",
+   "はい、来月末に引っ越します。",
    "狭いですが、立地は完璧です。",
    "電車で15分です。"
   ]
@@ -5702,7 +5702,7 @@
   "script": "How soon can the repairs be finished?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "It was repaired last year.",
+   "It was last repaired by the same company about a year ago.",
    "About three thousand dollars.",
    "By Wednesday, if the parts arrive."
   ],
@@ -5711,7 +5711,7 @@
   "explanation_ja": "完了時期を答える。過去の話や金額は不適切。",
   "script_ja": "修理はどれくらいで終わりますか。",
   "choices_ja": [
-   "昨年修理されました。",
+   "1年ほど前に同じ会社が修理したのが最後です。",
    "約3000ドルです。",
    "部品が届けば水曜日までに。"
   ]
@@ -5804,7 +5804,7 @@
   "choices": [
    "Yes, the contractor was late.",
    "Not yet, but I'll look at it tonight.",
-   "The review will be published online."
+   "The review will be published online early next month."
   ],
   "readChoices": true,
   "answer": 1,
@@ -5813,7 +5813,7 @@
   "choices_ja": [
    "はい、請負業者が遅れました。",
    "まだですが、今夜見てみます。",
-   "その批評はオンラインで公開されます。"
+   "そのレビューは来月初めにネットで公開されます。"
   ]
  },
  {
@@ -5823,7 +5823,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "I charged it to my account.",
-   "No, I haven't been to the bank.",
+   "No, I haven't had time to go to the bank this week yet.",
    "Sure, there's one in my desk drawer."
   ],
   "readChoices": true,
@@ -5832,7 +5832,7 @@
   "script_ja": "予備の充電器を貸してもらえますか。",
   "choices_ja": [
    "それは私の口座に請求しました。",
-   "いいえ、銀行には行っていません。",
+   "いいえ、今週はまだ銀行に行く時間がありません。",
    "ええ、私の机の引き出しに1つあります。"
   ]
  },
@@ -5942,7 +5942,7 @@
   "script": "Would you like some help carrying those boxes?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "They're in the storage room.",
+   "They're in the storage room at the end of the hallway.",
    "I'd like the red box.",
    "Thanks, they're heavier than they look."
   ],
@@ -5951,7 +5951,7 @@
   "explanation_ja": "申し出に感謝して受ける応答。boxes の反復に注意。",
   "script_ja": "その箱を運ぶのを手伝いましょうか。",
   "choices_ja": [
-   "保管室にあります。",
+   "廊下の突き当たりの倉庫にあります。",
    "私は赤い箱がほしいです。",
    "ありがとう、見た目より重いんです。"
   ]
@@ -5984,7 +5984,7 @@
   "choices": [
    "Because it's Italian.",
    "I had pasta yesterday—how about sandwiches?",
-   "At noon every day."
+   "The restaurant usually gets very busy around noon."
   ],
   "readChoices": true,
   "answer": 1,
@@ -5993,7 +5993,7 @@
   "choices_ja": [
    "イタリア料理だからです。",
    "昨日パスタを食べたので、サンドイッチはどうですか。",
-   "毎日正午にです。"
+   "その店はたいてい正午ごろとても混みます。"
   ]
  },
  {
@@ -6063,7 +6063,7 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "Yes, I'll log the hours.",
-   "The company was founded in 1990.",
+   "The company was founded by two engineers back in 1990.",
    "Have you tried resetting your password?"
   ],
   "readChoices": true,
@@ -6072,7 +6072,7 @@
   "script_ja": "会社のポータルにログインできません。",
   "choices_ja": [
    "はい、時間を記録します。",
-   "その会社は1990年に設立されました。",
+   "その会社は1990年に2人の技術者が設立しました。",
    "パスワードを再設定してみましたか。"
   ]
  },
@@ -6162,7 +6162,7 @@
   "script": "Should we take the train or drive to the client's office?",
   "question": "最も適切な応答を選びましょう。",
   "choices": [
-   "The client was pleased.",
+   "The client was very pleased with our latest proposal.",
    "Parking there is limited, so let's take the train.",
    "About two hours ago."
   ],
@@ -6171,7 +6171,7 @@
   "explanation_ja": "選択疑問文に理由を添えて一方を選ぶ。",
   "script_ja": "お客様のオフィスへは電車で行きますか、それとも車で行きますか。",
   "choices_ja": [
-   "お客様は満足されていました。",
+   "お客様は最新の提案にとても満足していました。",
    "そこは駐車場が少ないので、電車で行きましょう。",
    "約2時間前です。"
   ]
