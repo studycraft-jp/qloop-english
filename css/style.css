@@ -2329,7 +2329,7 @@ body.inquiz .qbar+.qcard,body.inquiz .qbar+.stim,body.inquiz .mock-bar~.qcard{ma
 body.inquiz .actionbar{padding-block:8px max(9px,calc(env(safe-area-inset-bottom,0px) - 8px))}
 @media (max-width:370px){body.inquiz .qbar{padding-inline:12px}}
 
-/* Part 6・7：画面の残りをすべて本文に使う。選択肢の文は押したときだけ開く */
+/* Part 6・7：画面の残りをすべて本文に使う。選択肢の文はボタンで開け閉めする */
 .read-fit{display:flex;flex-direction:column;gap:6px;
   min-height:calc((100dvh - env(safe-area-inset-top,0px) - var(--offline-h,0px) - var(--quiz-header-height,47px) - var(--bar-clearance,110px) + 14px)/var(--text-zoom,1))}
 body.inquiz .app:has(.read-fit){padding-bottom:calc(var(--bar-clearance,110px) - 14px)}
