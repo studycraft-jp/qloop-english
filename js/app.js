@@ -2,7 +2,8 @@ import { initUpdates } from './pwa.js';
 import { initMotion } from './motion.js';
 import { initAdFree } from './adfree.js';
 import { skeleton, hideSplash } from './intro.js';
-import { getSettings, setSettings, getInstallGuide, setInstallGuideDismissed } from './storage.js';
+import { initInAppNotice } from './inapp.js';
+import { load, getSettings, setSettings, getInstallGuide, setInstallGuideDismissed } from './storage.js';
 import { renderVocab } from './vocab.js';
 import { renderReading } from './reading.js';
 import { renderListeningTab } from './listeningtab.js';
@@ -124,10 +125,13 @@ function initInstallGuide() {
   title.textContent = 'ホーム画面への追加方法';
   document.getElementById(apple ? 'installGuideApple' : 'installGuideAndroid').hidden = false;
 
+  // はじめて来た人には出さず、1回学習してから出す（記録タブのボタンではいつでも開ける）
+  let asked = false;
   function renderGuide() {
     const { dismissed } = getInstallGuide();
-    guide.hidden = !canShow() || dismissed;
-    guide.parentElement.toggleAttribute('data-install-guide-dismissed', canShow() && dismissed);
+    const studied = Object.keys(load('log', {})).length > 0;
+    guide.hidden = !canShow() || dismissed || !(studied || asked);
+    guide.parentElement.toggleAttribute('data-install-guide-dismissed', canShow() && guide.hidden);
   }
 
   document.getElementById('dismissInstallGuide').onclick = event => {
@@ -145,16 +149,20 @@ function initInstallGuide() {
       alert('案内の設定を保存できませんでした。');
       return;
     }
+    asked = true;
     renderGuide();
     guide.open = true;
     title.focus();
     title.scrollIntoView({ block: 'center' });
   });
   standalone.addEventListener('change', renderGuide);
+  window.addEventListener('hashchange', renderGuide);
+  new MutationObserver(renderGuide).observe(document.body, { attributes: true, attributeFilter: ['class'] });
   renderGuide();
 }
 
 function init() {
+  initInAppNotice();
   initAdFree();
   applyTheme();
   initMotion();
