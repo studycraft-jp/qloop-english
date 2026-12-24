@@ -318,13 +318,17 @@ export function readingLayout(el, { kind = 'p7', documents = [], count = 1, open
   mark(0);
 }
 
-export function bindQuizExit(el, results, timer, leave) {
+export function bindQuizExit(el, results, timer, leave, hasDraft = () => false) {
   el.querySelector('#qExit').onclick = () => {
-    if (!results.length) return leave();
+    const draft = hasDraft();
+    if (!results.length && !draft) return leave();
+    const note = draft
+      ? `採点前の答えは消えます。${results.length ? '採点した分は保存済みです。' : ''}`
+      : '解答した分は保存済みです。';
     const dialog = document.createElement('dialog');
     dialog.className = 'timer-dialog exit-dialog';
     dialog.setAttribute('aria-labelledby', 'exitMessage');
-    dialog.innerHTML = `<p id="exitMessage">演習を終了しますか？<br><span class="exit-note">解答した分は保存済みです。途中からの再開はできないため、次回は新しい演習として始まります。</span></p>
+    dialog.innerHTML = `<p id="exitMessage">演習を終了しますか？<br><span class="exit-note">${note}途中からの再開はできないため、次回は新しい演習として始まります。</span></p>
       <form method="dialog">
         <button class="btn primary" value="continue">続ける</button>
         <button class="btn" value="exit">終了する</button>
@@ -661,7 +665,7 @@ export function runQuiz(el, opts) {
     questionTools(el, kind, q.id, q.sentence || q.script || q.question);
     timer.start(el);
     playback = once ? {} : null;
-    const onSkip = once ? null : () => { timer.stop(); skipped++; i++; show(); };
+    const onSkip = () => { timer.stop(); skipped++; i++; show(); };
     bind?.(el, q, playback, { onSkip, solving: true });
     bindQuizExit(el, results, timer, leave);
     const confirmBtn = el.querySelector('#qConfirm');

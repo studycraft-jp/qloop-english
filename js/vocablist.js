@@ -1,5 +1,5 @@
 import { speak, stopSpeech, speechSupported, playSegments, unlockAudio } from './speech.js';
-import { getKnownWords, setKnownWord, getMyWords, removeMyWord, removeMyWords, restoreMyWord } from './storage.js';
+import { getKnownWords, checkedTest, setKnownWord, getMyWords, removeMyWord, removeMyWords, restoreMyWord } from './storage.js';
 import { toast } from './motion.js';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -98,13 +98,17 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
 
     const counts = new Map();
     let knownN = 0, unsureN = 0;
+    const isChecked = checkedTest(known);
     for (const [i, word] of words.entries()) {
       if (!inSelection(word, i)) continue;
       if (known[word.id]) knownN++;
-      else unsureN++;
+      else if (isChecked(word.id)) unsureN++;
       for (const t of word.tags ?? []) counts.set(t, (counts.get(t) ?? 0) + 1);
     }
-    for (const word of myRows()) known[word.id] ? knownN++ : unsureN++;
+    for (const word of myRows()) {
+      if (known[word.id]) knownN++;
+      else if (isChecked(word.id)) unsureN++;
+    }
     el.querySelectorAll('#vlTags [data-t] .cn').forEach(node => {
       node.textContent = counts.get(node.parentElement.dataset.t) ?? 0;
     });
@@ -121,7 +125,7 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
   function matchesStatus(w) {
     if (status === 'all') return true;
     if (status === 'known') return !!known[w.id];
-    return !known[w.id];
+    return checkedTest(known)(w.id);
   }
 
   function matches() {
@@ -133,18 +137,20 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
   }
 
   const isMine = w => mine.includes(w);
+  const stateLabel = id => (known[id] ? '覚えた' : checkedTest(known)(id) ? 'チェック' : '未学習');
   function row(w) {
     const isKnown = !!known[w.id];
     const own = isMine(w);
+    const label = stateLabel(w.id);
     const pos = own ? '追加した単語' : w.pos;
     return `<li class="vl-row${own ? ' vl-own' : ''}" data-id="${esc(w.id)}">
       ${own ? `<button type="button" class="vl-del" aria-label="${esc(w.word)}を削除">削除</button>` : ''}
       <div class="vl-slide"><div class="vl-main"><div class="vl-entry">
         <b class="vl-w">${esc(w.word)}</b>
         <div class="vl-m${hide ? ' masked' : ''}">${esc(w.meaning)}</div>
-        <small class="hint vl-status-hint">${esc(pos)} · ${isKnown ? '覚えた' : 'チェック'}</small></div>
+        <small class="hint vl-status-hint">${esc(pos)} · ${label}</small></div>
         <div class="vl-marks">
-          <button type="button" class="vl-known vl-state" aria-pressed="${isKnown}" aria-label="${esc(w.word)}の状態を切り替え（現在：${isKnown ? '覚えた' : 'チェック'}）">${isKnown ? '覚えた' : 'チェック'}</button>
+          <button type="button" class="vl-known vl-state" aria-pressed="${isKnown}" aria-label="${esc(w.word)}の状態を切り替え（現在：${label}）">${label}</button>
           <span class="vl-chev" aria-hidden="true">›</span>
         </div>
       </div>
@@ -408,9 +414,10 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
       known = getKnownWords();
       const isKnown = !!known[w.id];
       button.setAttribute('aria-pressed', String(isKnown));
-      button.textContent = isKnown ? '覚えた' : 'チェック';
-      button.setAttribute('aria-label', `${w.word}の状態を切り替え（現在：${isKnown ? '覚えた' : 'チェック'}）`);
-      r.querySelector('.vl-status-hint').textContent = `${isMine(w) ? '追加した単語' : w.pos} · ${isKnown ? '覚えた' : 'チェック'}`;
+      const label = stateLabel(w.id);
+      button.textContent = label;
+      button.setAttribute('aria-label', `${w.word}の状態を切り替え（現在：${label}）`);
+      r.querySelector('.vl-status-hint').textContent = `${isMine(w) ? '追加した単語' : w.pos} · ${label}`;
       updateCounts();
       return;
     }
