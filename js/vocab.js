@@ -368,20 +368,29 @@ export function renderVocab(el, data, part) {
       if (ratio < 1) word.style.fontSize = `${Math.floor(parseFloat(getComputedStyle(word).fontSize) * ratio)}px`;
       word.style.overflowWrap = 'anywhere';
     }
-    const face = rest => `
-      <div class="qmeta"><span class="tag">${priorityLabel(w)}</span>${(w.tags ?? []).map(t => `<span class="tag subj">${esc(t)}</span>`).join('')}</div>
-      <div class="vword" lang="en">${esc(w.word)}</div>
-      ${rest}`;
     function deal() {
       w = queue[0];
       flipped = false;
       dealtAt = Date.now();
       card = document.createElement('div');
       card.className = 'vfc';
-      card.innerHTML = `<div class="vface" tabindex="-1">${face('<button class="vtap" type="button">タップで意味を見る</button>')}</div>`;
+      // 答えも最初から場所を取って隠しておく。タップしても英単語とボタンが動かないようにするため。
+      card.innerHTML = `<div class="vface closed" tabindex="-1">
+        <div class="qmeta"><span class="tag">${priorityLabel(w)}</span>${(w.tags ?? []).map(t => `<span class="tag subj">${esc(t)}</span>`).join('')}</div>
+        <div class="vword" lang="en">${esc(w.word)}</div>
+        <div class="vans">
+          <p class="vmean"><span class="tag">${esc(w.pos)}</span>${esc(w.meaning)}</p>
+          <div class="vmore">
+            <p class="vex" lang="en">${esc(w.example)}</p>
+            <p class="vex-ja">${esc(w.example_ja)}</p>
+          </div>
+          <button class="vtap" type="button">タップで意味を見る</button>
+        </div>
+      </div>`;
       card.querySelector('.vtap').onclick = flip;
       $('#vCardFeedback').hidden = true;
-      if (speakExBtn) speakExBtn.hidden = true;
+      // 例文のボタンは場所を変えないよう最初から並べ、意味を出すまでは押せない。
+      if (speakExBtn) { speakExBtn.hidden = !w.example; speakExBtn.disabled = true; }
       quiet();
     }
     // カードが画面に入ってから行う
@@ -396,16 +405,11 @@ export function renderVocab(el, data, part) {
       flipped = true;
       const front = card.firstElementChild;
       const focused = front.contains(document.activeElement);
-      front.innerHTML = face(`
-        <p class="vmean"><span class="tag">${esc(w.pos)}</span>${esc(w.meaning)}</p>
-        <div class="vmore">
-          <p class="vex" lang="en">${esc(w.example)}</p>
-          <p class="vex-ja">${esc(w.example_ja)}</p>
-        </div>`);
-      fitWord();
+      front.querySelector('.vtap').remove();
+      front.classList.remove('closed');
       if (focused) front.focus({ preventScroll: true });
       $('#vCardFeedback').hidden = false;
-      if (speakExBtn) speakExBtn.hidden = !w.example;
+      if (speakExBtn) speakExBtn.disabled = false;
     }
     // カードから見た、入れ先のボタンの位置
     function toTray(node, r) {

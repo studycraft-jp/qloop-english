@@ -2429,7 +2429,7 @@ body.inquiz .app:has(.vstudy)~#toastHost,body.inquiz .app:has(.vstudy) #toastHos
 .vtop .cnt{min-width:64px;font-size:15px;font-weight:700;text-align:right}
 .vways{display:flex;justify-content:space-between;font-size:13px;line-height:20px;color:var(--ink-soft)}
 .vdeck{position:relative;z-index:2;display:grid;min-height:300px;min-height:clamp(300px,calc(100svh - 300px),360px);margin:4px 0 12px}
-.vfc{grid-area:1/1;display:grid;grid-template-columns:minmax(0,1fr);align-content:center;min-width:0;padding:20px;border:1px solid var(--line);border-radius:22px;background:var(--surface);text-align:center;cursor:grab;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.vfc{grid-area:1/1;display:grid;grid-template-columns:minmax(0,1fr);align-content:start;min-width:0;padding:20px;padding-top:clamp(20px,calc(100svh - 620px),64px);border:1px solid var(--line);border-radius:22px;background:var(--surface);text-align:center;cursor:grab;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .vfc.tok{background:var(--ok-soft);border-color:var(--ok)}
 .vfc.tng{background:var(--ng-soft);border-color:var(--ng)}
 .vfc.fly{position:absolute;left:0;right:0;top:0;z-index:3;overflow:hidden;pointer-events:none}
@@ -2442,7 +2442,9 @@ body.inquiz .app:has(.vstudy)~#toastHost,body.inquiz .app:has(.vstudy) #toastHos
 .vmore{display:grid;gap:4px;margin-top:4px}
 .vface .vex{font-size:17px;line-height:1.6}
 .vface .vex-ja{font-size:14px;color:var(--ink-soft)}
-.vtap{justify-self:center;min-height:44px;padding:0 16px;border:0;border-radius:12px;background:none;color:var(--ink-soft);font-size:14px;font-weight:700;touch-action:pan-y}
+.vans{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.vface.closed .vans>:not(.vtap){visibility:hidden}
+.vtap{position:absolute;top:0;left:0;right:0;margin:0 auto;width:max-content;min-height:44px;padding:0 16px;border:0;border-radius:12px;background:none;color:var(--ink-soft);font-size:14px;font-weight:700;touch-action:pan-y}
 .vtrays{display:grid;grid-template-columns:minmax(0,1fr) 80px minmax(0,1fr);gap:8px}
 .vtray{display:grid;justify-items:center;align-content:space-between;height:92px;padding:6px 4px;border:2px solid;border-radius:16px;font-weight:800;line-height:1.2;overflow:hidden}
 .vtray.ng{background:var(--ng-soft);color:var(--ng)}
@@ -2457,6 +2459,7 @@ body.inquiz .app:has(.vstudy)~#toastHost,body.inquiz .app:has(.vstudy) #toastHos
 .vtray:active,.vundo:not(:disabled):active{transform:scale(.97)}
 .vsounds{display:flex;gap:8px;margin-top:8px}
 .vsounds .btn.btn:not(.primary){flex:1;min-width:0;min-height:50px;margin:0;padding:0 8px;border:1px solid var(--line);border-radius:12px;box-shadow:none;font-size:16px;font-weight:800}
+.vsounds .btn.btn:disabled{opacity:.45;cursor:default}
 .vstudy .play-status{margin:0;text-align:center}
 .vstudy .play-status:not(:empty){margin-top:8px}
 
