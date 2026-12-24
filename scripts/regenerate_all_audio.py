@@ -52,6 +52,8 @@ DEFAULT_TEMP_KOKORO = Path(os.environ.get("TEMP", "")) / "kokoro-models"
 DEFAULT_NEMO_URL = "http://127.0.0.1:50121"
 
 LETTERS = "ABCD"
+# 1人目が男性役の模試 Part 3（男声→女声の順で作る）
+MOCK_MALE_FIRST = {"m02-018", "m03-027", "m04-024", "m04-033", "m05-024", "m06-024"}
 ABBR = re.compile(r"\b(?:Mr|Mrs|Ms|Dr|St|Prof|a\.m|p\.m)\.$", re.IGNORECASE)
 SENT_SPLIT = re.compile(r'([.?!]["\')]?)\s+(?=[A-Z0-9"\'(])')
 
@@ -254,7 +256,8 @@ def build_jobs(sections: set[str]) -> list[dict]:
                         clips.insert(0, (g["source"], "ljspeech"))
                 elif part == 3:
                     parts = g["source"].split(" / ")
-                    clips = [(txt, "ljspeech" if i % 2 == 0 else "am_puck") for i, txt in enumerate(parts)]
+                    first, second = ("am_puck", "af_heart") if gid in MOCK_MALE_FIRST else ("ljspeech", "am_puck")
+                    clips = [(txt, first if i % 2 == 0 else second) for i, txt in enumerate(parts)]
                 else:
                     clips = [(g["source"], "ljspeech")]
                 for idx, (txt, v) in enumerate(clips):
