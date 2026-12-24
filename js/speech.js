@@ -92,6 +92,12 @@ async function getDecodedAudio(fullUrl) {
   return audioBufferCache.get(fullUrl);
 }
 
+// 収録音声の長さ（秒）。先に読み込んでもおくので、続けて流すときの途切れも減る。
+export async function clipSeconds(src) {
+  if (!src) return null;
+  try { return (await getDecodedAudio(new URL(src, location.href).href))?.duration ?? null; } catch { return null; }
+}
+
 function playAudioClip(src, start, end, { rate } = {}) {
   return new Promise(resolve => {
     if (!AudioCtx || !src) return resolve(false);

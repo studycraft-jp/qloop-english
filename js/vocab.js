@@ -2,6 +2,7 @@ import { load, applyCard, getSettings, setSettings, getKnownWords, getVocabSeen 
 import { dateStr } from './srs.js';
 import { stopSpeech, speechSupported, playSegments, unlockAudio } from './speech.js';
 import { streak } from './stats.js';
+import { finishHtml } from './finish.js';
 import { renderHomePlan } from './plan.js';
 import { renderVocabList, rangeOptions, inRange, priorityLabel, rangeLabel, BLOCK, priorityOptions } from './vocablist.js';
 import { renderVocabListen } from './vocabaudio.js';
@@ -63,6 +64,44 @@ export function renderVocab(el, data, part) {
 
   function leave() { stopSpeech(); document.body.classList.remove('inquiz'); start(); }
 
+  let extra = false; // 今日の分のあとに続けている回
+
+  function begin(list, isExtra = false) {
+    extra = isExtra;
+    queue = list.slice();
+    done = 0;
+    total = queue.length;
+    tally = { unsure: 0, know: 0 };
+    answered = [];
+    showCard();
+  }
+
+  // 今の学習設定。範囲と優先度は、今の単語データに合う値だけを使う。
+  function studySettings() {
+    const { newPerDay, vocabStart, vocabPriority } = getSettings();
+    return {
+      limit: Number.isInteger(newPerDay) && newPerDay >= 1 && newPerDay <= 100 ? newPerDay : 10,
+      range: Number.isInteger(vocabStart) && words[vocabStart] && vocabStart % BLOCK === 0 ? vocabStart : -1,
+      priority: [1, 2, 3].includes(vocabPriority) ? vocabPriority : 0,
+    };
+  }
+  const inSettings = ({ range, priority }) => words.filter((w, i) => inRange(i, range) && (!priority || (w.priority ?? 2) === priority));
+  // まだ見ていない順、最後に見た日が古い順
+  const oldestFirst = (list, vseen) => list.slice().sort((a, b) => {
+    const sa = vseen[a.id] ?? '', sb = vseen[b.id] ?? '';
+    return sa === sb ? 0 : sa < sb ? -1 : 1;
+  });
+
+  // 今日の分が終わったあとに続ける単語。1日の単語数と同じ数を、同じ選び方で出す。
+  // 今日見ていない単語がなくなったら、今日チェックに入れた単語をもう一度出す。
+  function moreWords() {
+    const settings = studySettings(), known = getKnownWords(), vseen = getVocabSeen(), today = dateStr();
+    const left = inSettings(settings).filter(w => !known[w.id]);
+    const fresh = left.filter(w => vseen[w.id] !== today);
+    const list = oldestFirst(fresh.length ? fresh : left, vseen).slice(0, settings.limit);
+    return { list, label: !list.length ? '' : fresh.length ? `あと${list.length}語続ける` : `今日のチェックをもう一度（${list.length}語）` };
+  }
+
   function start(expanded = false) {
     answered = [];
     document.body.classList.remove('inquiz');
@@ -76,36 +115,26 @@ export function renderVocab(el, data, part) {
     const unsureCount = words.length - knownCount;
     const knownPct = words.length ? (knownCount / words.length) * 100 : 0;
     const today = dateStr();
-    const { newPerDay, vocabStart, vocabPriority } = getSettings();
-    let limit = Number.isInteger(newPerDay) && newPerDay >= 1 && newPerDay <= 100 ? newPerDay : 10;
-    const range = Number.isInteger(vocabStart) && words[vocabStart] && vocabStart % BLOCK === 0 ? vocabStart : -1;
-    const priority = [1, 2, 3].includes(vocabPriority) ? vocabPriority : 0;
-    const selected = words.filter((w, i) => inRange(i, range) && (!priority || (w.priority ?? 2) === priority));
+    const { range, priority, ...saved } = studySettings();
+    let limit = saved.limit;
+    const selected = inSettings({ range, priority });
     const unsureSelected = selected.filter(w => !known[w.id]);
     const completed = words.filter(w => vseen[w.id] === today).length;
     const days = streak(load('log', {}), today);
     let q = [];
+    let more = null; // 今日の分が終わっているときに、続けて出す単語
 
     function buildTodayQueue(limitVal) {
       const room = Math.max(0, limitVal - completed);
       if (!room) return [];
-      const candidates = unsureSelected.filter(w => vseen[w.id] !== today);
-      candidates.sort((a, b) => {
-        const sa = vseen[a.id] ?? '';
-        const sb = vseen[b.id] ?? '';
-        if (!sa && !sb) return 0;
-        if (!sa) return -1;
-        if (!sb) return 1;
-        return sa.localeCompare(sb);
-      });
-      return candidates.slice(0, room);
+      return oldestFirst(unsureSelected.filter(w => vseen[w.id] !== today), vseen).slice(0, room);
     }
 
     el.innerHTML = `
       <section aria-label="今日の学習"><h2 class="sec">今日の学習</h2>
       <div id="vPlan" aria-live="polite"></div>
       <button class="btn primary daily-start" id="vStart">
-        ${completed ? '今日の学習を続ける' : '今日の学習を始める'}${icon('M4 12h16m-7-7 7 7-7 7')}</button>
+        <span id="vStartLabel"></span>${icon('M4 12h16m-7-7 7 7-7 7')}</button>
       </section>
       <div id="examPlan"></div>
       <div class="word-heading"><h2>単語帳</h2><span>覚えた ${knownCount.toLocaleString('ja-JP')} / ${words.length.toLocaleString('ja-JP')} 語</span></div>
@@ -169,8 +198,10 @@ export function renderVocab(el, data, part) {
       planEl.innerHTML = `
         ${progressRing(completed, q.length)}
         <div class="daily-breakdown">チェック ${unsureSelected.length.toLocaleString('ja-JP')} 語${days ? `　·　<span>連続 ${days} 日</span>` : ''}</div>
-        ${reachedLimit ? '<p class="hint">今日の目標数に達しました。1日の単語数は下の学習設定から増やせます。</p>' : ''}`;
-      launch.hidden = !q.length;
+        ${reachedLimit ? '<p class="hint plan-done">今日の分は終わりました。続きは好きなだけ学習できます。</p>' : ''}`;
+      more = reachedLimit ? moreWords() : null;
+      launch.hidden = false;
+      el.querySelector('#vStartLabel').textContent = more ? more.label : completed ? '今日の学習を続ける' : '今日の学習を始める';
     }
     function syncButtons() {
       const value = input.validity.valid ? input.valueAsNumber : limit;
@@ -229,7 +260,7 @@ export function renderVocab(el, data, part) {
       const open = !!el.querySelector('.study-settings')?.open;
       renderVocabListen(el, words, () => start(open), 'shuffle');
     });
-    launch.addEventListener('click', () => { queue = q.slice(); done = 0; total = q.length; tally = { unsure: 0, know: 0 }; answered = []; showCard(); });
+    launch.addEventListener('click', () => begin(more ? more.list : q, !!more));
   }
 
   // 学習中の画面。Q Loop Words と同じ並び：進み具合 → カード → 振り分けるボタン → 音声。
@@ -499,24 +530,23 @@ export function renderVocab(el, data, part) {
   }
 
   function finish() {
-    const days = streak(load('log', {}), dateStr());
-    el.innerHTML = `
-      <button class="btn sm" id="vUndo" ${answered.length ? '' : 'disabled'}>1つ戻す</button>
-      <div class="done-panel" role="status" aria-label="今日の分終わり！ ${total}語完了${days ? `、連続${days}日` : ''}">
-        <div class="done-ring" aria-hidden="true">
-          <svg viewBox="0 0 120 120">
-            <circle class="done-ring-circle" cx="60" cy="60" r="52"/>
-            <path class="done-ring-check" d="M38 62l15 15 30-32"/>
-          </svg>
-        </div>
-        <h2 class="done-title">今日の分終わり！</h2>
-        ${days ? `<div class="streak-stamp">連続 ${days} 日</div>` : ''}
-      </div>
-      <div class="feedback-inline" id="vDoneFeedback"></div>
-      <div class="actionbar"><div class="in"><button class="btn primary wide" id="vDone">戻る</button></div></div>`;
+    const today = dateStr(), vseen = getVocabSeen(), log = load('log', {});
+    const more = moreWords();
+    const count = words.filter(w => vseen[w.id] === today).length;
+    el.innerHTML = finishHtml({
+      count,
+      extra,
+      total,
+      tally,
+      days: streak(log, today),
+      more: more.label,
+      canUndo: answered.length > 0,
+      undoIcon,
+    });
     el.querySelector('#vDoneFeedback').append(formLink('feedback'));
     el.querySelector('#vUndo').onclick = () => { const r = undo(); if (r) showCard(r); };
     el.querySelector('#vDone').onclick = leave;
+    el.querySelector('#vMore')?.addEventListener('click', () => begin(moreWords().list, true));
   }
 
   if (part !== null && el.dataset.resumeList) {
