@@ -47,8 +47,18 @@ export const markSolved = id => setMark('solved', id, true);
 export const getQuestionFlags = () => readMarks('qflag');
 export const setQuestionFlag = (id, marked) => setMark('qflag', id, marked);
 export const getKnownWords = () => readMarks('known');
-export const setKnownWord = (id, marked) => setMark('known', id, marked);
+export function setKnownWord(id, marked) {
+  // 一度でも印を切り替えた単語は「チェック／覚えた」の対象にする。日付は入れない（今日の分に数えない）。
+  if (!(id in getVocabSeen()) && !update('vseen', {}, seen => ({ ...seen, [id]: '' }))) return false;
+  return setMark('known', id, marked);
+}
 export const getVocabSeen = () => load('vseen', {});
+// 「チェック」は、見たことがあって、まだ覚えていない単語。
+export function checkedTest(known = getKnownWords()) {
+  const seen = getVocabSeen();
+  const legacy = load('flag', {});
+  return id => !known[id] && (id in seen || id in legacy);
+}
 
 export function setWordMark(id, key, marked) {
   if (key === 'known') return setKnownWord(id, marked);
@@ -178,6 +188,8 @@ export function parseBackup(json) {
   if (!isRecord(dump) || Object.entries(dump).some(
     ([key, value]) => !key.startsWith(PREFIX) || typeof value !== 'string'
   )) throw new Error('Invalid backup');
+  // 学習記録が1つもないファイルは、読み込むと今の記録が消えるだけなので受け付けない。
+  if (![...LEARNING_KEYS, 'mywords'].some(key => Object.hasOwn(dump, PREFIX + key))) throw new Error('Empty backup');
   return dump;
 }
 

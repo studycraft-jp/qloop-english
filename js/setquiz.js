@@ -179,14 +179,14 @@ export function runSetQuiz(el, opts) {
       }
       if (!reading) questionTools(el, kind, it.id, q.question || set.passage, group.length);
       timer.start(el);
-      const onSkip = once ? null : () => {
+      const onSkip = () => {
         timer.stop();
         skipped += group.length;
         groupIdx++;
         showGroup();
       };
       bind?.(el, set, playback, { onSkip, solving: true });
-      bindQuizExit(el, results, timer, leave);
+      bindQuizExit(el, results, timer, leave, () => drafts.some(d => d !== null));
 
       const nextBtn = el.querySelector('#qNext');
       const hintEl = el.querySelector('#setNavHint');

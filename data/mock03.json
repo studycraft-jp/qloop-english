@@ -1663,8 +1663,8 @@
               "ja": "あるいは"
             },
             {
-              "en": "alternate",
-              "ja": "交互の（通常 a/an と意味が異なる）"
+              "en": "alternating",
+              "ja": "交互の"
             },
             {
               "en": "alternation",
@@ -2290,8 +2290,8 @@
     },
     {
       "part": 7,
-      "source": "CANALWORKS COWORKING — MONTHLY PLANS\n\n- Flex Desk ($140/month): Open seating weekdays 8:00 A.M.–7:00 P.M.; 2 hours of meeting room credit/month\n- Dedicated Desk ($260/month): Reserved desk with lockable cabinet, 24/7 keycard access, 6 hours of meeting room credit/month\n- Private Studio ($620/month): Enclosed office for up to 3 people, 24/7 access, 12 hours of meeting room credit/month\n\nExtra meeting room hours: $25/hour.\nNew-member promotion: Sign a 6-month commitment on any plan and receive 10% off the monthly plan rate (add-on fees excluded).\n\n--- Email ---\nTo: membership@canalworks.example\nFrom: r.okafor@harborline.example\nDate: September 2\nSubject: Switching Plans & Extra Room Time\n\nHello CanalWorks team,\n\nI'm currently on the Flex Desk plan, but my consulting work now involves evening calls with clients in Europe, so I need 24/7 access and a lockable drawer for confidential binders. I'd like to upgrade to a Dedicated Desk starting October 1 and lock in the six-month commitment discount.\n\nFor October only, I will also need 8 total hours of meeting room time for workshops. Could you confirm what my October bill will be?\n\nBest regards,\nRemi Okafor",
-      "translation": "キャナルワークス・コワーキング — 月額プラン\n\n・フレックスデスク（月140ドル）：平日8:00〜19:00の自由席、会議室利用枠 月2時間\n・専用デスク（月260ドル）：鍵付きキャビネット付き固定席、24時間365日キーカード入室、会議室利用枠 月6時間\n・プライベートスタジオ（月620ドル）：最大3名用の個室、24時間入室、会議室利用枠 月12時間\n\n会議室の超過利用：1時間25ドル。\n新規・契約特典：いずれのプランでも6か月契約を結ぶと月額プラン料金が10%引き（追加利用料は対象外）。\n\n--- メール ---\n宛先：membership@canalworks.example\n差出人：r.okafor@harborline.example\n日付：9月2日\n件名：プラン変更と会議室追加利用について\n\nキャナルワークスご担当者様\n\n現在フレックスデスクプランを利用していますが、欧州の顧客との夜間通話が増えたため、24時間入室と機密バインダー用の鍵付き収納が必要になりました。10月1日から専用デスクへアップグレードし、6か月契約の割引を適用したいです。\n\n10月限定で、ワークショップのため会議室を合計8時間使う予定です。10月の請求額を確認していただけますか。\n\nよろしくお願いいたします。\nレミ・オカフォー",
+      "source": "CANALWORKS COWORKING — MONTHLY PLANS\n\n- Flex Desk ($140/month): Open seating weekdays 8:00 A.M.–7:00 P.M.; 2 hours of meeting room credit/month\n- Dedicated Desk ($260/month): Reserved desk with lockable cabinet, 24/7 keycard access, 6 hours of meeting room credit/month\n- Private Studio ($620/month): Enclosed office for up to 3 people, 24/7 access, 12 hours of meeting room credit/month\n\nExtra meeting room hours: $25/hour.\nCommitment promotion: Sign a 6-month commitment on any plan and receive 10% off the monthly plan rate (add-on fees excluded).\n\n--- Email ---\nTo: membership@canalworks.example\nFrom: r.okafor@harborline.example\nDate: September 2\nSubject: Switching Plans & Extra Room Time\n\nHello CanalWorks team,\n\nI'm currently on the Flex Desk plan, but my consulting work now involves evening calls with clients in Europe, so I need 24/7 access and a lockable drawer for confidential binders. I'd like to upgrade to a Dedicated Desk starting October 1 and lock in the six-month commitment discount.\n\nFor October only, I will also need 8 total hours of meeting room time for workshops. Could you confirm what my October bill will be?\n\nBest regards,\nRemi Okafor",
+      "translation": "キャナルワークス・コワーキング — 月額プラン\n\n・フレックスデスク（月140ドル）：平日8:00〜19:00の自由席、会議室利用枠 月2時間\n・専用デスク（月260ドル）：鍵付きキャビネット付き固定席、24時間365日キーカード入室、会議室利用枠 月6時間\n・プライベートスタジオ（月620ドル）：最大3名用の個室、24時間入室、会議室利用枠 月12時間\n\n会議室の超過利用：1時間25ドル。\n長期契約特典：いずれのプランでも6か月契約を結ぶと月額プラン料金が10%引き（追加利用料は対象外）。\n\n--- メール ---\n宛先：membership@canalworks.example\n差出人：r.okafor@harborline.example\n日付：9月2日\n件名：プラン変更と会議室追加利用について\n\nキャナルワークスご担当者様\n\n現在フレックスデスクプランを利用していますが、欧州の顧客との夜間通話が増えたため、24時間入室と機密バインダー用の鍵付き収納が必要になりました。10月1日から専用デスクへアップグレードし、6か月契約の割引を適用したいです。\n\n10月限定で、ワークショップのため会議室を合計8時間使う予定です。10月の請求額を確認していただけますか。\n\nよろしくお願いいたします。\nレミ・オカフォー",
       "questions": [
         {
           "id": "m03-086",

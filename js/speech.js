@@ -64,6 +64,7 @@ let cancelPending = null;
 const AudioCtx = window.AudioContext || window.webkitAudioContext;
 let audioCtx = null;
 const audioBufferCache = new Map();
+const LOAD_TIMEOUT = 10000;
 
 export function unlockAudio() {
   if (!AudioCtx) return;
@@ -83,9 +84,17 @@ async function ensureAudioCtx() {
 async function getDecodedAudio(fullUrl) {
   if (!await ensureAudioCtx()) return null;
   if (!audioBufferCache.has(fullUrl)) {
-    const promise = fetch(fullUrl, { cache: 'no-cache' })
+    // 電波が弱いと応答が返らないことがあるので、期限を過ぎたら失敗にする。
+    const abort = new AbortController();
+    let timer;
+    const limit = new Promise((_, reject) => {
+      timer = setTimeout(() => { abort.abort(); reject(new Error('timeout')); }, LOAD_TIMEOUT);
+    });
+    const load = fetch(fullUrl, { cache: 'no-cache', signal: abort.signal })
       .then(res => (res.ok ? res.arrayBuffer() : Promise.reject(new Error('fetch failed'))))
-      .then(buf => audioCtx.decodeAudioData(buf))
+      .then(buf => audioCtx.decodeAudioData(buf));
+    const promise = Promise.race([load, limit])
+      .finally(() => clearTimeout(timer))
       .catch(err => { audioBufferCache.delete(fullUrl); throw err; });
     audioBufferCache.set(fullUrl, promise);
   }
@@ -390,7 +399,7 @@ export function bindPlayback(root, getSegments, state, { onSkip, solving = false
       : progress.failed ? '▶ 再試行' : state?.used ? '再生済み' : progress.finished ? '▶ もう一度' : '▶ 再生';
     if (loopBtn) loopBtn.textContent = active === 'loop' ? '■ 停止' : 'くり返し再生';
     playBtn.disabled = !!state?.used || active === 'loop';
-    skipBtn.hidden = !progress.failed || !!state || !onSkip;
+    skipBtn.hidden = !progress.failed || !onSkip;
     if (repeatBtn) repeatBtn.hidden = !!state;
     if (state && panel) panel.hidden = true;
     status.classList.toggle('audio-error', !!progress.failed);

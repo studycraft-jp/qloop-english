@@ -1,4 +1,4 @@
-import { load, applyCard, getSettings, setSettings, getKnownWords, getVocabSeen } from './storage.js';
+import { load, applyCard, getSettings, setSettings, getKnownWords, getVocabSeen, checkedTest } from './storage.js';
 import { dateStr } from './srs.js';
 import { stopSpeech, speechSupported, playSegments, unlockAudio } from './speech.js';
 import { streak } from './stats.js';
@@ -112,7 +112,9 @@ export function renderVocab(el, data, part) {
     const known = getKnownWords();
     const vseen = getVocabSeen();
     const knownCount = words.filter(w => known[w.id]).length;
-    const unsureCount = words.length - knownCount;
+    const unknownCount = words.length - knownCount;
+    const isChecked = checkedTest(known);
+    const unsureCount = words.filter(w => isChecked(w.id)).length;
     const knownPct = words.length ? (knownCount / words.length) * 100 : 0;
     const today = dateStr();
     const { range, priority, ...saved } = studySettings();
@@ -172,7 +174,7 @@ export function renderVocab(el, data, part) {
     const buttons = el.querySelectorAll('[data-step]');
     function refreshPlan() {
       q = buildTodayQueue(limit);
-      const allDone = unsureCount === 0;
+      const allDone = unknownCount === 0;
       const condDone = !allDone && unsureSelected.length === 0;
       const planEl = el.querySelector('#vPlan');
       if (allDone) {
@@ -197,7 +199,7 @@ export function renderVocab(el, data, part) {
       const reachedLimit = !q.length && unsureSelected.length > 0;
       planEl.innerHTML = `
         ${progressRing(completed, q.length)}
-        <div class="daily-breakdown">チェック ${unsureSelected.length.toLocaleString('ja-JP')} 語${days ? `　·　<span>連続 ${days} 日</span>` : ''}</div>
+        <div class="daily-breakdown">残り ${unsureSelected.length.toLocaleString('ja-JP')} 語${days ? `　·　<span>連続 ${days} 日</span>` : ''}</div>
         ${reachedLimit ? '<p class="hint plan-done">今日の分は終わりました。続きは好きなだけ学習できます。</p>' : ''}`;
       more = reachedLimit ? moreWords() : null;
       launch.hidden = false;

@@ -1,6 +1,6 @@
 // 単語の聞き流し：「英語 → 間 → 日本語」を続けて再生する。画面は Q Loop Words の聞き流しと同じ並び。
 // 間隔反復と日別ログには書き込まない。「チェック」「覚えた」を押したときだけ、その単語の状態を変える。
-import { getKnownWords, setKnownWord, getSettings, setSettings } from './storage.js';
+import { getKnownWords, checkedTest, setKnownWord, getSettings, setSettings } from './storage.js';
 import { playSegments, stopSpeech, speechSupported, unlockAudio, clipSeconds } from './speech.js';
 import { BLOCK, rangeLabel, priorityOptions, priorityLabel } from './vocablist.js';
 import { put, move, still } from './motion.js';
@@ -99,12 +99,13 @@ export function renderVocabListen(el, words, onBack, initialOrder) {
 
   function pick() {
     known = getKnownWords();
+    const isChecked = checkedTest(known);
     const selected = words.filter((w, i) =>
       (prefs.range === -1 || (i >= prefs.range && i < prefs.range + BLOCK)) &&
       (!prefs.priority || (w.priority ?? 2) === prefs.priority) &&
       (prefs.target === 'all' ? true
         : prefs.target === 'known' ? !!known[w.id]
-          : !known[w.id]));
+          : isChecked(w.id)));
     return prefs.order === 'shuffle' ? shuffled(selected) : selected;
   }
 
@@ -229,7 +230,8 @@ export function renderVocabListen(el, words, onBack, initialOrder) {
     else keepAwake(false);
   }
 
-  const stateTag = w => (known[w.id] ? '<span class="tag lok">覚えた</span>' : '<span class="tag lng">チェック</span>');
+  const stateTag = w => (known[w.id] ? '<span class="tag lok">覚えた</span>'
+    : checkedTest(known)(w.id) ? '<span class="tag lng">チェック</span>' : '<span class="tag">未学習</span>');
 
   function drawRows() {
     const from = page * PAGE, pages = Math.ceil(list.length / PAGE);
