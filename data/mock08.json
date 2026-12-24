@@ -349,7 +349,7 @@
       "questions": [
         {
           "id": "m08-013",
-          "explanation": "検査員の発言を尋ねる質問に、報告書がまだ届いていないと答えています。",
+          "explanation": "検査員の発言を尋ねる質問に、まだ報告書を見ていないと答えています。",
           "choices": [
             {
               "en": "Red, green, and yellow wires.",

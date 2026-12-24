@@ -1590,7 +1590,7 @@
    },
    {
     "s": 0,
-    "text": "We could run two showings, one at six and one at eight thirty."
+    "text": "We could run three showings, at five, seven, and nine."
    },
    {
     "s": 1,
@@ -1601,7 +1601,7 @@
     "text": "And I'll email the volunteers so they know the new schedule."
    }
   ],
-  "translation_ja": "男性：屋外の映画の夜は土曜だけど、予報は大雨なんだ。／女性：代わりに学校の体育館は使えない？／男性：6時までバレーボールの大会で予約されているよ。／女性：公民館は？80席しかないけど、200人ほど来る予定よね。／男性：2回上映にすればいい。6時と8時30分に。／女性：それでいいわ。今夜チラシを直す。／男性：僕はボランティアにメールして新しい予定を伝えるよ。",
+  "translation_ja": "男性：屋外の映画の夜は土曜だけど、予報は大雨なんだ。／女性：代わりに学校の体育館は使えない？／男性：6時までバレーボールの大会で予約されているよ。／女性：公民館は？80席しかないけど、200人ほど来る予定よね。／男性：3回上映にすればいい。5時、7時、9時に。／女性：それでいいわ。今夜チラシを直す。／男性：僕はボランティアにメールして新しい予定を伝えるよ。",
   "questions": [
    {
     "question": "What problem are the speakers discussing?",
@@ -1817,7 +1817,7 @@
     "text": "Noted. Please send us the final guest count by Wednesday, and we'll email you a menu."
    }
   ],
-  "translation_ja": "男性：こんにちは。今週金曜の夜、退職祝いの夕食で12名のテーブルを予約したいです。／女性：かしこまりました。7時にメインダイニング、または7時30分にガーデンルームがご用意できます。／男性：ガーデンルームは暖房がありますか。／女性：小さなランプだけです、申し訳ありません。川の眺めはすてきですが。／男性：お客さんを凍えさせたくないので、メインダイニングにします。／女性：承知しました。食事制限のある方はいらっしゃいますか。／男性：2人はベジタリアンで、1人は貝類が食べられません。／女性：承りました。水曜までに最終人数をお知らせください。メニューをメールでお送りします。",
+  "translation_ja": "男性：こんにちは。今週金曜の夜、退職祝いの夕食で12名のテーブルを予約したいです。／女性：かしこまりました。7時にメインダイニング、または7時30分にガーデンルームがご用意できます。／男性：ガーデンルームは暖房がありますか。／女性：小さなランプだけです、申し訳ありません。川の眺めはすてきですが。／男性：お客さんを凍えさせたくないので、メインダイニングにします。／女性：承知しました。食事制限のある方はいらっしゃいますか。／男性：2人はベジタリアンで、1人は甲殻類や貝類が食べられません。／女性：承りました。水曜までに最終人数をお知らせください。メニューをメールでお送りします。",
   "questions": [
    {
     "question": "What event is the man planning?",
@@ -4302,14 +4302,14 @@
   "lines": [
    {
     "s": 0,
-    "text": "Hello, this is Tom Reyes calling from Larkspur Dental Clinic for Ms. Imura. I'm calling about your cleaning appointment this Thursday at ten thirty a.m. Unfortunately, our hygienist, Dr. Patel, has a scheduling conflict that morning, so we would like to move your visit to two fifteen in the afternoon of the same day."
+    "text": "Hello, this is Tom Reyes calling from Larkspur Dental Clinic for Ms. Imura. I'm calling about your cleaning appointment this Thursday at ten thirty a.m. Unfortunately, our dentist, Dr. Patel, has a scheduling conflict that morning, so we would like to move your visit to two fifteen in the afternoon of the same day."
    },
    {
     "s": 0,
     "text": "If that time doesn't work for you, please call us back at five five five, oh one four two before noon tomorrow, and we will find another day. Otherwise, there is no need to reply. We look forward to seeing you. Thank you."
    }
   ],
-  "translation_ja": "もしもし、ラークスパー歯科クリニックのトム・レイエスです。イムラ様にお電話しています。今週木曜日の午前10時30分のクリーニングのご予約の件です。あいにく、歯科衛生士のパテル先生がその朝は予定が重なってしまったため、同じ日の午後2時15分にご来院を変更させていただきたいと存じます。\nその時間がご都合に合わない場合は、明日の正午までに555-0142までお電話ください。別の日を探します。そうでなければ、ご返信は不要です。お会いできるのを楽しみにしております。よろしくお願いいたします。",
+  "translation_ja": "もしもし、ラークスパー歯科クリニックのトム・レイエスです。イムラ様にお電話しています。今週木曜日の午前10時30分のクリーニングのご予約の件です。あいにく、歯科医のパテル先生がその朝は予定が重なってしまったため、同じ日の午後2時15分にご来院を変更させていただきたいと存じます。\nその時間がご都合に合わない場合は、明日の正午までに555-0142までお電話ください。別の日を探します。そうでなければ、ご返信は不要です。お会いできるのを楽しみにしております。よろしくお願いいたします。",
   "questions": [
    {
     "question": "Why is the speaker calling?",
@@ -4974,7 +4974,7 @@
    {
     "question": "What is implied about loan advisors?",
     "choices": [
-     "They will contact callers within a day.",
+     "They will contact callers within one business day.",
      "They work only on weekends.",
      "They are available at any hour.",
      "They answer calls immediately."
@@ -4983,7 +4983,7 @@
     "explanation_ja": "loan advisors will return calls within one business day と述べている。",
     "question_ja": "融資アドバイザーについて何が示唆されていますか。",
     "choices_ja": [
-     "1日以内に電話をかけてきた人に連絡する。",
+     "1営業日以内に電話をかけてきた人に連絡する。",
      "週末のみ勤務している。",
      "いつでも対応できる。",
      "電話にすぐ応答する。"
@@ -5245,7 +5245,7 @@
     "text": "Before joining Kellmore University, Dr. Soto was a city planner in Port Alden, where she led a project that turned an abandoned warehouse district into a public market. She will speak for thirty minutes, and then she has kindly agreed to answer your questions. Please silence your phones, and join me in welcoming Dr. Maria Soto."
    }
   ],
-  "translation_ja": "こんにちは、沿岸都市フォーラムの最終セッションへようこそ。小さな港町が地域経済を立て直す方法を15年間研究してこられたマリア・ソト博士をご紹介できることを光栄に思います。最近の著書『ワーキング・ウォーターフロント』は12の町での聞き取りに基づいています。ケルモア大学に着任される前、ソト博士はポート・オールデンの都市計画担当者として、廃れた倉庫街を公共市場に変えるプロジェクトを率いました。講演は30分間で、その後ご質問にも快く答えてくださいます。携帯電話の電源を切って、マリア・ソト博士を拍手でお迎えください。",
+  "translation_ja": "こんにちは、沿岸都市フォーラムの最終セッションへようこそ。小さな港町が地域経済を立て直す方法を15年間研究してこられたマリア・ソト博士をご紹介できることを光栄に思います。最近の著書『ワーキング・ウォーターフロント』は12の町での聞き取りに基づいています。ケルモア大学に着任される前、ソト博士はポート・オールデンの都市計画担当者として、廃れた倉庫街を公共市場に変えるプロジェクトを率いました。講演は30分間で、その後ご質問にも快く答えてくださいます。携帯電話の音が鳴らないようにして、マリア・ソト博士を拍手でお迎えください。",
   "questions": [
    {
     "question": "What is the purpose of the talk?",
@@ -6209,7 +6209,7 @@
     "text": "Book before March first, and children under twelve travel at no cost. Rooms with an ocean view are limited, so reserve yours soon. To see our schedule and prices, visit our Web site, or call five five five, oh one eight eight. Calypso Bay Cruises, where every day begins with a view."
    }
   ],
-  "translation_ja": "カリプソ・ベイ・クルーズが、マーロウ諸島を巡る7日間の船旅シー・ラーク号をご紹介します。受賞歴のあるシェフが作る新鮮な海の幸、屋外デッキでの夜のコンサート、静かな漁村でのガイド付き散策をお楽しみください。3月1日までにご予約いただくと、12歳未満のお子様は無料でご乗船いただけます。海の見える客室は数に限りがありますので、お早めにご予約ください。日程と料金はウェブサイトでご覧いただくか、555-0188までお電話ください。カリプソ・ベイ・クルーズ、毎日が絶景で始まります。",
+  "translation_ja": "カリプソ・ベイ・クルーズが、マーロウ諸島を巡る7日間の船旅シー・ラーク号をご紹介します。受賞歴のあるシェフが作る新鮮な海の幸、屋外デッキでの夜のコンサート、静かな漁村でのガイド付き散策をお楽しみください。3月1日より前にご予約いただくと、12歳未満のお子様は無料でご乗船いただけます。海の見える客室は数に限りがありますので、お早めにご予約ください。日程と料金はウェブサイトでご覧いただくか、555-0188までお電話ください。カリプソ・ベイ・クルーズ、毎日が絶景で始まります。",
   "questions": [
    {
     "question": "What is being advertised?",
@@ -6518,10 +6518,10 @@
    },
    {
     "s": 0,
-    "text": "Also, paper forms will no longer be accepted. All requests must be submitted through the online expense system, which you can reach from the company intranet. If you have not used it yet, the finance team will hold short training sessions in the second floor meeting room this Thursday. Please sign up with Ms. Alvarez by the end of the week."
+    "text": "Also, paper forms will no longer be accepted. All requests must be submitted through the online expense system, which you can reach from the company intranet. If you have not used it yet, the finance team will hold short training sessions in the second floor meeting room this Thursday. Please sign up with Ms. Alvarez by Wednesday."
    }
   ],
-  "translation_ja": "皆さん、おはようございます。来月初めから変わる経費の承認手続きについてお知らせします。その日以降、五万円以上の経費は、払い戻される前に部長の承認を受けなければなりません。これまでは直属の上司の署名で足りていたので、購入を計画する際はこの新しい手順を念頭に置いてください。\nまた、紙の用紙はもう受け付けられません。すべての申請は、社内イントラネットから利用できるオンライン経費システムを通じて提出する必要があります。まだ使ったことがない方のために、経理チームが今週木曜日に2階の会議室で短い研修を行います。今週末までにアルバレスさんに申し込んでください。",
+  "translation_ja": "皆さん、おはようございます。来月初めから変わる経費の承認手続きについてお知らせします。その日以降、五万円以上の経費は、払い戻される前に部長の承認を受けなければなりません。これまでは直属の上司の署名で足りていたので、購入を計画する際はこの新しい手順を念頭に置いてください。\nまた、紙の用紙はもう受け付けられません。すべての申請は、社内イントラネットから利用できるオンライン経費システムを通じて提出する必要があります。まだ使ったことがない方のために、経理チームが今週木曜日に2階の会議室で短い研修を行います。水曜日までにアルバレスさんに申し込んでください。",
   "questions": [
    {
     "question": "What is the announcement mainly about?",
@@ -6599,7 +6599,7 @@
     "text": "Please come to the reception desk in our main office building, and ask for me when you arrive. Kindly bring a copy of your resume and a portfolio of your recent work. The interview should take about forty five minutes. If that time is not convenient, please call me back at five five five, oh one four two, before Friday, and we will find another slot. We look forward to meeting you."
    }
   ],
-  "translation_ja": "もしもし、タナカさんへのメッセージです。ハーバーライト・デザインで採用担当をしているダニエル・ブルックスです。グラフィックデザイナー職にご応募いただきありがとうございます。来週火曜日の午後2時に面接にお越しいただきたいと思います。\n本社ビルの受付までお越しになり、到着したら私をお呼びください。履歴書のコピーと、最近の作品集をご持参ください。面接は約45分の予定です。この日時が都合悪い場合は、金曜日までに555-0142へお電話ください。別の枠を探します。お会いできるのを楽しみにしています。",
+  "translation_ja": "もしもし、タナカさんへのメッセージです。ハーバーライト・デザインで採用担当をしているダニエル・ブルックスです。グラフィックデザイナー職にご応募いただきありがとうございます。来週火曜日の午後2時に面接にお越しいただきたいと思います。\n本社ビルの受付までお越しになり、到着したら私をお呼びください。履歴書のコピーと、最近の作品集をご持参ください。面接は約45分の予定です。この日時が都合悪い場合は、金曜日より前に555-0142へお電話ください。別の枠を探します。お会いできるのを楽しみにしています。",
   "questions": [
    {
     "question": "Why is the speaker calling?",
@@ -6650,7 +6650,7 @@
     "question_ja": "都合が悪い場合、話し手はタナカさんに何をするよう求めていますか。",
     "choices_ja": [
      "受付係に新しい日程をメールする",
-     "金曜日までに自分に電話で連絡する",
+     "金曜日より前に自分に電話で連絡する",
      "同僚に代わりに日程変更を頼む",
      "予約なしで事務所に来る"
     ]
@@ -7616,7 +7616,7 @@
    },
    {
     "s": 1,
-    "text": "Let me check the stockroom. It looks like we sold the last one yesterday. A new shipment is due on Friday."
+    "text": "Let me check the stockroom. It looks like we sold the last one yesterday. A new shipment is due next Friday."
    },
    {
     "s": 0,
@@ -7639,7 +7639,7 @@
     "text": "Please. I'd like to compare it with mine."
    }
   ],
-  "translation_ja": "女性：こんにちは、月曜にこのスタンドミキサーをここで買ったのですが、ボウルがぐらついて、モーターからゴリゴリという音がします。／男性：申し訳ありません。レシートはお持ちですか？／女性：はい、これです。返金をお願いしたいのですが、同じ機種があれば交換でも構いません。／男性：在庫を確認します。昨日最後の1台が売れたようです。新しい入荷は金曜の予定です。／女性：そんなに待てません。今週末、友人のパーティー用にお菓子を焼くので。／男性：それでしたら返金をおすすめします。5営業日以内にクレジットカードへ戻ります。／女性：わかりました。他のブランドで似たミキサーはありますか？／男性：はい、デルマーの機種が6番通路にあります。ご案内しましょうか？／女性：お願いします。自分のものと比べたいので。",
+  "translation_ja": "女性：こんにちは、月曜にこのスタンドミキサーをここで買ったのですが、ボウルがぐらついて、モーターからゴリゴリという音がします。／男性：申し訳ありません。レシートはお持ちですか？／女性：はい、これです。返金をお願いしたいのですが、同じ機種があれば交換でも構いません。／男性：在庫を確認します。昨日最後の1台が売れたようです。新しい入荷は来週の金曜の予定です。／女性：そんなに待てません。今週末、友人のパーティー用にお菓子を焼くので。／男性：それでしたら返金をおすすめします。5営業日以内にクレジットカードへ戻ります。／女性：わかりました。他のブランドで似たミキサーはありますか？／男性：はい、デルマーの機種が6番通路にあります。ご案内しましょうか？／女性：お願いします。自分のものと比べたいので。",
   "questions": [
    {
     "question": "What problem does the woman report?",
@@ -7668,7 +7668,7 @@
      "She has lost the warranty card."
     ],
     "answer": 1,
-    "explanation_ja": "同じ機種は売り切れで金曜入荷だが、週末のパーティーに間に合わないので待てないと言っている。",
+    "explanation_ja": "同じ機種は売り切れで来週金曜入荷だが、週末のパーティーに間に合わないので待てないと言っている。",
     "question_ja": "女性が返金を選ぶのはなぜですか。",
     "choices_ja": [
      "同じモデルが今は値上がりしている",
@@ -7682,7 +7682,7 @@
     "choices": [
      "Call the manager for approval",
      "Print a warranty form",
-     "Order a replacement for Friday",
+     "Order a replacement for next Friday",
      "Take the woman to aisle six"
     ],
     "answer": 3,
@@ -7691,7 +7691,7 @@
     "choices_ja": [
      "承認を得るために店長を呼ぶ",
      "保証書を印刷する",
-     "金曜日に間に合うよう交換品を注文する",
+     "来週の金曜日に届く交換品を注文する",
      "女性を6番通路に案内する"
     ]
    }
@@ -7969,7 +7969,7 @@
     "text": "Yes, please. I'll pick it up around six."
    }
   ],
-  "translation_ja": "女性：フロントのリタです。どのようなご用件でしょうか。／男性：もしもし、508号室です。チェックアウトは11時ですが、今夜8時まで飛行機が出ません。遅いチェックアウトは可能ですか？／女性：確認します。1時までは無料で、5時までは40ドルで延長できます。／男性：1時では足りません。3時に電話会議があり、静かな場所が必要なんです。／女性：それでしたら5時のほうがよいですね。あるいは2階のビジネスラウンジをご利用いただけます。宿泊客は一日中無料です。／男性：それは知りませんでした。1時までの延長にして、ラウンジを使います。／女性：承知しました。口座に記載しておきます。その後、お荷物をお預かりしましょうか？／男性：はい、お願いします。6時ごろ取りに来ます。",
+  "translation_ja": "女性：フロントのリタです。どのようなご用件でしょうか。／男性：もしもし、508号室です。チェックアウトは11時ですが、今夜8時まで飛行機が出ません。遅いチェックアウトは可能ですか？／女性：確認します。1時までは無料で、5時までは40ドルで延長できます。／男性：1時では足りません。3時に電話会議があり、静かな場所が必要なんです。／女性：それでしたら5時のほうがよいですね。あるいは2階のビジネスラウンジをご利用いただけます。宿泊客は一日中無料です。／男性：それは知りませんでした。1時までの延長にして、ラウンジを使います。／女性：承知しました。お客様の宿泊記録に記載しておきます。その後、お荷物をお預かりしましょうか？／男性：はい、お願いします。6時ごろ取りに来ます。",
   "questions": [
    {
     "question": "Why is the man calling?",
@@ -8731,7 +8731,7 @@
     "text": "Great. I'll email you the choices on Tuesday. The reservation is under Carter."
    }
   ],
-  "translation_ja": "男性：お電話ありがとうございます、ハーベスト・テーブルです。ご用件をどうぞ。／女性：木曜の7時に12名分の席を予約したいんです。同僚の送別会なんです。／男性：確認いたします。その時間は本館のお部屋は満席ですが、14名様までの個室がございます。／女性：いいですね。追加料金はありますか。／男性：室料が50ドルかかりますが、最低注文額はございません。／女性：構いません。それと、お客様のひとりが貝類アレルギーなんです。厨房で対応してもらえますか。／男性：もちろんです。2日前までに全員のメニューのご希望をお送りいただければ、シェフがそれに合わせて計画します。／女性：よかった。火曜日にメールで選択肢をお送りします。予約はカーターの名前でお願いします。",
+  "translation_ja": "男性：お電話ありがとうございます、ハーベスト・テーブルです。ご用件をどうぞ。／女性：木曜の7時に12名分の席を予約したいんです。同僚の送別会なんです。／男性：確認いたします。その時間は本館のお部屋は満席ですが、14名様までの個室がございます。／女性：いいですね。追加料金はありますか。／男性：室料が50ドルかかりますが、最低注文額はございません。／女性：構いません。それと、お客様のひとりが甲殻類・貝類アレルギーなんです。厨房で対応してもらえますか。／男性：もちろんです。2日前までに全員のメニューのご希望をお送りいただければ、シェフがそれに合わせて計画します。／女性：よかった。火曜日にメールで選択肢をお送りします。予約はカーターの名前でお願いします。",
   "questions": [
    {
     "question": "Why is the woman calling?",
@@ -9167,7 +9167,7 @@
     "text": "Yes, please. Just send the quote to my email."
    }
   ],
-  "translation_ja": "男性1：おはようございます。4階用のデスクをお届けに来ました。どこに置きましょうか。／女性：あら、木曜日までは来ないと思っていました。デイブ、このこと知っていた？／男性2：うん、昨日お店から電話があって、配送が前倒しになったんだ。伝え忘れていたよ。／女性：それはいいんですが、エレベーターが正午まで点検中なんです。／男性1：それでは荷物をロビーで降ろして、正午過ぎに運び上げます。デスクが12台、キャビネットが12台です。／女性：そうしてください。デイブ、空き箱用に倉庫のスペースを空けてくれる？／男性2：了解。組み立ても必要ですか。／男性1：組み立てサービスは別料金ですが、よければ明日で予約できます。／女性：ええ、お願いします。見積もりをメールで送ってください。",
+  "translation_ja": "男性1：おはようございます。4階用のデスクをお届けに来ました。どこに置きましょうか。／女性：あら、木曜日までは来ないと思っていました。デイブ、このこと知っていた？／男性2：うん、昨日お店から電話があって、配送が前倒しになったんだ。伝え忘れていたよ。／女性：それはいいんですが、エレベーターが正午まで点検中なんです。／男性1：それでは荷物をロビーで降ろして、正午過ぎに運び上げます。デスクが12台、キャビネットが12台です。／女性：そうしてください。デイブ、空き箱用に倉庫のスペースを空けてくれる？／男性2：了解。何か私たちで組み立てる必要はありますか。／男性1：組み立てサービスは別料金ですが、よければ明日で予約できます。／女性：ええ、お願いします。見積もりをメールで送ってください。",
   "questions": [
    {
     "question": "What is the conversation mainly about?",
@@ -9704,7 +9704,7 @@
   "translation_ja": "女性1：皆さん、お集まりいただきありがとうございます。来月から、古いキーカードを新しいセキュリティバッジに替えます。／男性：カードとは仕組みが違うのですか。／女性1：はい。各バッジには写真が付いていて、部署に必要なエリアだけが開きます。／女性2：では、研究室に入るには別の許可が必要ということですね。／女性1：その通りです、ハンナ。上司がイントラネットのフォームで申請します。／男性：バッジはいつもらえますか。／女性1：写真撮影は今週の水曜と木曜にロビーで行います。バッジは翌週の月曜に用意できます。／女性2：私のチームに必ず伝えておきます。",
   "questions": [
    {
-    "question": "What is the main topic of the talk?",
+    "question": "What is the main topic of the conversation?",
     "choices": [
      "A new type of security badge",
      "An upgrade of the lobby doors",
@@ -9713,7 +9713,7 @@
     ],
     "answer": 0,
     "explanation_ja": "冒頭で古いキーカードを新しいセキュリティバッジに替えると説明している。",
-    "question_ja": "この話の主な話題は何ですか。",
+    "question_ja": "この会話の主な話題は何ですか。",
     "choices_ja": [
      "新しい種類のセキュリティバッジ",
      "ロビーのドアの改良",
@@ -10751,7 +10751,7 @@
     "text": "Officials ask everyone to move their cars away from low streets and to keep a flashlight ready, since power outages are likely. The Sunday morning farmers' market has already been cancelled. We will bring you another update at eleven."
    }
   ],
-  "translation_ja": "こんばんは、レイクショア天気予報です。強力な嵐が土曜日の午後に地域へ到達し、最大風速60マイルの風と大雨をもたらします。川の近くにお住まいの方は、土曜日の夜までに洪水が起こると予想してください。嵐は日曜日の早朝に弱まる見込みですが、水が引くまで通行止めの道路が残る可能性があります。当局は、低い場所にある通りから車を移動させ、停電の可能性が高いので懐中電灯を用意しておくよう呼びかけています。日曜朝のファーマーズマーケットはすでに中止です。次の最新情報は11時にお伝えします。",
+  "translation_ja": "こんばんは、レイクショア天気予報です。強力な嵐が土曜日の午後に地域へ到達し、最大時速60マイルの風と大雨をもたらします。川の近くにお住まいの方は、土曜日の夜までに洪水が起こると予想してください。嵐は日曜日の早朝に弱まる見込みですが、水が引くまで通行止めの道路が残る可能性があります。当局は、低い場所にある通りから車を移動させ、停電の可能性が高いので懐中電灯を用意しておくよう呼びかけています。日曜朝のファーマーズマーケットはすでに中止です。次の最新情報は11時にお伝えします。",
   "questions": [
    {
     "question": "What is the report mainly about?",
@@ -11571,7 +11571,7 @@
     "text": "Stop by our front desk any day before Sunday, or visit pulsefitness dot com to join online. Mention this ad, and bring a friend along for a free day pass."
    }
   ],
-  "translation_ja": "春までにもっと強い体になりませんか？シダー通りで一番フレンドリーなジム、パルス・フィットネスへようこそ！今週限り、新規会員の皆様は入会金が無料になり、60ドルお得です。ヨガ、スピン、ボクシングなど、毎週40以上のクラスからお選びいただけます。さらに、最初の1か月は、トレーナーが追加料金なしであなた専用のプランを作成します。日曜日までの毎日、受付にお越しいただくか、pulsefitnessドットコムからオンラインでご入会ください。この広告を伝えていただければ、お友達を連れてきて無料のデイパスをご利用いただけます。",
+  "translation_ja": "春までにもっと強い体になりませんか？シダー通りで一番フレンドリーなジム、パルス・フィットネスへようこそ！今週限り、新規会員の皆様は入会金が無料になり、60ドルお得です。ヨガ、スピン、ボクシングなど、毎週40以上のクラスからお選びいただけます。さらに、最初の1か月は、トレーナーが追加料金なしであなた専用のプランを作成します。日曜日より前（土曜日まで）に受付にお越しいただくか、pulsefitnessドットコムからオンラインでご入会ください。この広告を伝えていただければ、お友達を連れてきて無料のデイパスをご利用いただけます。",
   "questions": [
    {
     "question": "What is being advertised?",
@@ -11896,10 +11896,10 @@
    },
    {
     "s": 0,
-    "text": "I know this is short notice, so I'm sorry about that. If Thursday is a problem, just let me know, and I'll find another day. You can reach me at five five five, oh one four two."
+    "text": "I know this is short notice, so I'm sorry about that. If Thursday is a problem, just let me know, and I'll find another day. You can reach me at 555-0142."
    }
   ],
-  "translation_ja": "もしもし、アシュフォード・パッケージングのケビン・ドイルです。サトウさんにお電話しました。申し訳ありませんが、水曜日の会議の日程を変更していただけないかお願いしたいのです。当社の工場長がその朝、仕入れ先の現場に行かなければならず、10時に参加できません。代わりに木曜日に会うことは可能でしょうか。午後1時以降でしたらいつでも大丈夫です。引き続きそちらの事務所に伺い、改訂した見積もりを持参します。急なお願いで申し訳ありません。木曜日が難しければお知らせください、別の日を探します。連絡先は five five five, oh one four two です。",
+  "translation_ja": "もしもし、アシュフォード・パッケージングのケビン・ドイルです。サトウさんにお電話しました。申し訳ありませんが、水曜日の会議の日程を変更していただけないかお願いしたいのです。当社の工場長がその朝、仕入れ先の現場に行かなければならず、10時に参加できません。代わりに木曜日に会うことは可能でしょうか。午後1時以降でしたらいつでも大丈夫です。引き続きそちらの事務所に伺い、改訂した見積もりを持参します。急なお願いで申し訳ありません。木曜日が難しければお知らせください、別の日を探します。連絡先は 555-0142 です。",
   "questions": [
    {
     "question": "Why is the speaker calling?",
@@ -12277,7 +12277,7 @@
     "explanation_ja": "Crestline's stock rose six percent in early trading とある。",
     "question_ja": "報道はクレストライン社の株について何と述べていますか。",
     "choices_ja": [
-     "早朝の取引で上昇した。",
+     "取引開始直後に上昇した。",
      "新しい名前になる。",
      "割引価格で売られた。",
      "ニュースの後に下落した。"
