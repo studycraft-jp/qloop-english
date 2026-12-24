@@ -240,11 +240,12 @@ export const linesHtml = (text, inline = esc) => {
 export const shortChoices = texts => texts.every(t => t.length <= 22 && t.split(' ').every(word => word.length <= 11));
 
 // Part 6・7 の解答画面の、本文と切り替えの段。続けて設問と選択肢（id は readChoices）を置く。
-export const readingHtml = (passage, position = '') => `<section class="stim" aria-label="本文">
+// 番号と開閉のボタンは本文の上に置く。選択肢が1列と2列で高さを変えても、場所が動かない。
+export const readingHtml = (passage, position = '') => `<div class="read-row">${position}<button type="button" class="btn sm read-toggle" aria-expanded="false" aria-controls="readChoices"></button></div>
+  <section class="stim" aria-label="本文">
     <div class="read-head"></div>
     <div class="read-body"><div class="stimbody">${passage}</div></div>
-  </section>
-  <div class="read-row">${position}<button type="button" class="btn sm read-toggle" aria-expanded="false" aria-controls="readChoices"></button></div>`;
+  </section>`;
 
 // Part 6・7 の解答画面。残りの高さをすべて本文に使い、設問と A〜D は下に短く置く（css の .read-fit）。
 // 選択肢の文は押したときだけ開く。本文は下側だけが縮むので、読んでいた行は動かない。
@@ -653,7 +654,7 @@ export function runQuiz(el, opts) {
         <div class="prog"><span style="width:${i / items.length * 100}%"></span></div>
       </div>
       <div class="qcard">${question(q)}</div>
-      <ul class="choices${hidden && kind === 'p1' ? ' choices-blind' : ''}">${q.choices.map((c, k) => `<li><button class="choice" data-k="${k}" aria-pressed="false">
+      <ul class="choices${hidden && kind === 'p1' ? ' choices-blind' : ''}${kind === 'p5' ? ' is-inline' : ''}">${q.choices.map((c, k) => `<li><button class="choice" data-k="${k}" aria-pressed="false">
         <span class="key">${LETTERS[k]}</span><span class="ctext">${hidden ? '—' : esc(c)}</span></button></li>`).join('')}</ul>
       <div id="qFb"></div>
       <div class="actionbar"><div class="in"><span class="hint" id="answerHint">選択肢を選んで「解答する」を押してください。</span><button class="btn primary wide" id="qConfirm" hidden>解答する</button><button class="btn primary wide" id="qNext" hidden></button></div></div>`;

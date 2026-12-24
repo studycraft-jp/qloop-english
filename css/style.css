@@ -826,6 +826,14 @@ input[role="switch"]:checked::before { left: 21px; background: var(--accent-ink)
 .choice-badge.ok { background: var(--ok); color: #fff; }
 .choice-badge.ng { background: var(--ng); color: #fff; }
 .blank.filled { border-bottom: 2px solid var(--ok); color: var(--ok); font-weight: 700; padding: 0 6px; }
+/* Part 5：空所の幅を、答える前からいちばん長い選択肢に合わせる。答えても英文が折り返し直さない。 */
+.blank[data-sizer]{padding:0 6px;text-align:center}
+.blank[data-sizer]::before{content:attr(data-sizer);display:block;height:0;overflow:hidden;visibility:hidden;white-space:pre;font-weight:700}
+/* Part 5：答えた後の訳と「正解」の札は語の横に置き、選択肢の位置を動かさない。 */
+.choices.is-inline .choice{grid-template-columns:28px minmax(0,1fr) auto}
+.choices.is-inline .choice .ctext{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px}
+.choices.is-inline .choice .ctext small{margin:0}
+.choices.is-inline .choice .choice-badge{grid-column:3;justify-self:end;margin:0;max-width:8em;white-space:normal;text-align:center}
 .set-exp-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-bottom: 4px; }
 .set-exp-head h3 { font-size: 15px; }
 .set-exp-ans { font-size: 13px; color: var(--ink-soft); font-weight:700; }
@@ -2021,6 +2029,10 @@ mark.fill.is-active-blank {
 /* 分割解説の下（右）ペインをコンパクトに整える */
 .split-explain .qcard { padding: 12px 14px; gap: 6px; }
 .split-explain .qtext { font-size: 16px; line-height: 1.65; }
+/* Part 3・4 を解く画面：設問はいつも2行分を取り、次の設問で選択肢が上下しないようにする。
+   その分、音声の欄と重なる「Part 3」などの札は出さず、字を選択肢と同じ大きさにする。 */
+.stim~.qcard .qtext.is-steady,#view-mock .qtext.is-steady{font-size:17px;line-height:1.5;min-height:3em}
+.stim~.qcard:has(.is-steady) .qmeta{display:none}
 .split-explain .choices { margin-top: 10px; gap: 6px; }
 .split-explain .choice { min-height: 46px; padding: 8px 10px; }
 .split-explain .choice .ctext { font-size: 15px; }
@@ -2322,7 +2334,7 @@ body.inquiz .actionbar{padding-block:8px max(9px,calc(env(safe-area-inset-bottom
   min-height:calc((100dvh - env(safe-area-inset-top,0px) - var(--offline-h,0px) - var(--quiz-header-height,47px) - var(--bar-clearance,110px) + 14px)/var(--text-zoom,1))}
 body.inquiz .app:has(.read-fit){padding-bottom:calc(var(--bar-clearance,110px) - 14px)}
 .read-fit>*{flex:none;margin:0}
-.read-fit .stim{--edge:calc(16px/var(--text-zoom,1));flex:1 0 170px;display:flex;flex-direction:column;overflow:hidden;margin:0 calc(-1*var(--edge));border-width:0 0 2px;border-radius:0;box-shadow:none}
+.read-fit .stim{--edge:calc(16px/var(--text-zoom,1));flex:1 0 170px;display:flex;flex-direction:column;overflow:hidden;margin:0 calc(-1*var(--edge));border-width:1px 0 2px;border-radius:0;box-shadow:none}
 .read-head{flex:none;min-height:44px;padding:0 8px;border-bottom:1px solid var(--line)}
 .read-body{position:relative;flex:1;min-height:0}
 .read-body .stimbody{position:absolute;inset:0;padding:8px var(--edge) 12px;overflow-y:auto;overscroll-behavior:contain;grid-auto-rows:max-content}

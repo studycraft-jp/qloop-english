@@ -354,7 +354,7 @@ function questionHTML(item, chosen, review = false) {
     <ul class="choices${shortChoices(q.choices.map(c => c.en)) ? ' is-short' : ''}" id="readChoices">${q.choices.map((c, k) => `<li><button class="choice" data-k="${k}" aria-pressed="${chosen === k}">
       <span class="key">${LETTERS[k]}</span><span class="ctext">${esc(c.en)}</span></button></li>`).join('')}</ul></div>`;
   return `<div class="qcard${blind ? ' mock-photo-card' : ''}"><div class="qmeta"><span class="tag subj">Part ${part}</span>${names[part]}</div>
-    ${blind ? `<p class="qtext">${esc(prompt)}</p>${media}` : `${media}<p class="qtext">${esc(prompt)}</p>`}</div>
+    ${blind ? `<p class="qtext">${esc(prompt)}</p>${media}` : `${media}<p class="qtext${!review && (part === 3 || part === 4) ? ' is-steady' : ''}">${esc(prompt)}</p>`}</div>
     <ul class="choices${blind ? ' choices-blind choices-row' : ''}">${q.choices.map((c, k) => {
       const cls = review ? k === q.answer ? 'is-correct' : chosen === k ? 'is-wrong' : '' : '';
       return `<li><button class="choice ${cls}" data-k="${k}" ${review ? 'disabled' : `aria-pressed="${chosen === k}"`}${blind ? ` aria-label="${LETTERS[k]}"` : ''}>
