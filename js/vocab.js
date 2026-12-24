@@ -7,6 +7,7 @@ import { renderVocabList, rangeOptions, inRange, priorityLabel, rangeLabel, BLOC
 import { renderVocabListen } from './vocabaudio.js';
 import { formLink } from './forms.js';
 import { staggerOnce } from './intro.js';
+import { refocusSelect } from './motion.js';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -213,7 +214,7 @@ export function renderVocab(el, data, part) {
       el.querySelector('#' + id).onchange = event => {
         saveSetting(key, Number(event.target.value));
         start(true);
-        el.querySelector('#' + id).focus({ preventScroll: true });
+        refocusSelect(el.querySelector('#' + id));
       };
     }
     el.querySelector('#vUnsure').onclick = () => renderVocabList(el, words, start, 'unsure');

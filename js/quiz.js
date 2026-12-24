@@ -2,7 +2,7 @@ import { load, getSettings, setSettings, recordResult, recordHistory, getSolved,
 import { dateStr } from './srs.js';
 import { stopSpeech, SPEEDS, speedLabel, normalizeSpeed } from './speech.js';
 import { setSplitMode, scrollSourceToEvidence } from './bilingual.js';
-import { smooth } from './motion.js';
+import { smooth, refocusSelect } from './motion.js';
 import { addDemo, markDemoSeen } from './demo.js';
 
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -574,7 +574,7 @@ export function addPracticeGroups(el, questions, kind, total, start, onExam, typ
     };
     if (el.dataset.practiceFocus === 'type') {
       delete el.dataset.practiceFocus;
-      typeSelect.focus({ preventScroll: true });
+      refocusSelect(typeSelect);
     }
   }
 

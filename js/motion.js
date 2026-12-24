@@ -6,6 +6,12 @@ const $ = id => document.getElementById(id);
 const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 export const smooth = () => (reduced() ? 'auto' : 'smooth');
 
+// 画面を作り直したあと、キーボードで続けて選べるように選択欄へ戻す。
+// iPhone・iPad では選択欄に戻すと一覧がもう一度開くので、指で操作する端末では戻さない。
+export function refocusSelect(select) {
+  if (!window.matchMedia('(pointer: coarse)').matches) select.focus({ preventScroll: true });
+}
+
 function make(tag, attrs = {}, html = '') {
   const node = document.createElement(tag);
   for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
