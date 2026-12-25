@@ -4,13 +4,25 @@ const LEARNING_KEYS = ['srs', 'flag', 'log', 'wrong', 'genre', 'solved', 'qflag'
 const HISTORY_MAX = 1000;
 const isRecord = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 
+// 細工や破損のあるバックアップから読み込んだ値で画面がくずれないように、形の合わない項目だけを捨てる。
+const isCount = value => Number.isFinite(value) && value >= 0;
+const isPair = value => Array.isArray(value) && value.length === 2 && value.every(isCount);
+const pick = (object, ok) => Object.fromEntries(Object.entries(object).filter(([key, value]) => ok(value, key)));
+const NUMBER_SETTINGS = ['rate', 'newPerDay', 'textScale', 'listeningSpeed', 'part2Gap'];
+const CLEAN = {
+  settings: value => pick(value, (v, k) => !NUMBER_SETTINGS.includes(k) || Number.isFinite(v)),
+  log: value => Object.fromEntries(Object.entries(value).filter(([, day]) => isRecord(day))
+    .map(([date, day]) => [date, pick(day, v => isCount(v) || isPair(v))])),
+  genre: value => pick(value, isPair),
+};
+
 export function load(key, fallback) {
   try {
     const raw = localStorage.getItem(PREFIX + key);
     if (raw === null) return fallback;
     const value = JSON.parse(raw);
     if (Array.isArray(fallback)) return Array.isArray(value) ? value : fallback;
-    if (isRecord(fallback)) return isRecord(value) ? value : fallback;
+    if (isRecord(fallback)) return isRecord(value) ? CLEAN[key]?.(value) ?? value : fallback;
     if (value === null || Array.isArray(value)) return fallback;
     return fallback == null || typeof value === typeof fallback ? value : fallback;
   } catch { return fallback; }
