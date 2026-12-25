@@ -49,6 +49,14 @@ export function addSetPractice(el, sets, options, onExit, total, typeFilter) {
   }, undefined, typeFilter);
 }
 
+// 作り直した画面に、前の設問の再生欄（再生中の状態ごと）を戻す。
+function keepPlayer(el, player) {
+  el.querySelector('.playrow').replaceWith(player);
+  // 戻すと棒の動きが最初からになるので、経過した分だけ進める
+  const cell = player.querySelector('.play-track .is-now');
+  if (cell) cell.firstElementChild.style.animationDelay = `${(Number(cell.dataset.at) - performance.now()) / 1000}s`;
+}
+
 // セット問題（1つの文書／音声に複数の設問）の共通部品。Part 3・4・6・7 で使う。
 // 途中では選択肢を選ぶだけにし、全設問に答えたあとまとめて採点・対訳つき上下（大画面では左右）分割解説を表示する。
 export function runSetQuiz(el, opts) {
@@ -106,6 +114,8 @@ export function runSetQuiz(el, opts) {
     let qIdx = 0;
     let passageScroll = 0;
     const playback = once ? {} : null;
+    // 練習では、同じ音声の設問を移っても再生欄を作り直さず、再生を続ける
+    let playerReady = false;
     window.scrollTo(0, 0);
 
     function saveScroll() {
@@ -129,6 +139,8 @@ export function runSetQuiz(el, opts) {
       // Part 6・7 は本文を広くとるため、案内は「ほかに未解答があって採点できない」ときだけ出す。
       const hintHidden = reading && !(isLast && drafts.some((d, k) => d === null && k !== qIdx));
       const stimHtml = stimulus(set, ctxOf(it, false));
+      // この組で作ったものだけを残す（直前の組の解説画面の再生欄は使わない）
+      const keptPlayer = playerReady && !playback ? el.querySelector('.playrow') : null;
 
       const pillsHtml = group.length > 1 ? `
         <div class="set-progress-pills${group.length > 4 ? ' is-many' : ''}" role="navigation" aria-label="このセットの設問">
@@ -185,7 +197,9 @@ export function runSetQuiz(el, opts) {
         groupIdx++;
         showGroup();
       };
-      bind?.(el, set, playback, { onSkip, solving: true });
+      if (keptPlayer) keepPlayer(el, keptPlayer);
+      else bind?.(el, set, playback, { onSkip, solving: true });
+      playerReady = !!bind;
       bindQuizExit(el, results, timer, leave, () => drafts.some(d => d !== null));
 
       const nextBtn = el.querySelector('#qNext');
