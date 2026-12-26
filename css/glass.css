@@ -142,3 +142,19 @@ html.glass .tabbar.sliding .tab.over{transform:none!important}}
 .drawer-panel nav>.drawer-item .row-icon-box{width:40px;height:40px;border-radius:13px}
 .drawer-panel nav>.drawer-item.over{background:var(--accent-soft);transform:scale(1.04)}
 @media (prefers-reduced-motion:reduce){.drawer-panel nav>.drawer-item.over{transform:none}}
+
+/* リーディング・リスニング・模試：すりガラスの帯とカード、指でなぞって選ぶ */
+html.glass .seg{background:var(--fb-bg);border:1px solid var(--fb-line);border-radius:99px;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+html.glass .segbtn{border-radius:99px}
+.picks,.mock-box,.mock-facts{margin:0 0 12px;padding:8px 12px;background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:0 6px 20px rgba(0,0,0,.06)}
+html.glass .picks,html.glass .mock-box,html.glass .mock-facts{background:var(--fb-bg);border-color:var(--fb-line)}
+.pick-label{margin:6px 0 2px;font-size:13px;font-weight:700;color:var(--ink-soft)}
+.picks .slide-seg{margin:0 0 8px}
+.cta.primary+.demo,.cta.primary+part2-sound-check{margin-top:12px}
+.mock-box{margin-top:12px;padding:4px 12px 12px}
+.mock-facts{margin-top:0;padding:12px}
+.seg>.segbtn,.slide-seg>button,.mock-rounds>button{touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.seg>.segbtn,.slide-seg>button{transition:transform .12s}
+.seg>.segbtn.over,.slide-seg>button.over{transform:scale(1.07);outline:2px solid var(--navy);outline-offset:-2px}
+.mock-rounds>button.over span{outline:3px solid var(--navy);outline-offset:1px}
+@media (prefers-reduced-motion:reduce){.seg>.segbtn.over,.slide-seg>button.over{transform:none}}

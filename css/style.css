@@ -2279,15 +2279,6 @@ body.splashing .list-card.stagger>.word-row{animation-play-state:paused}
 .demo-answers .is-lit{border-color:var(--navy)}
 .demo-answers .is-right{border-color:var(--ok);background:var(--ok-soft)}
 .demo-finger{left:0;top:0;z-index:1;width:32px;height:32px;border:3px solid #fff;border-radius:50%;background:rgb(22 40 58/.3);opacity:0}
-.pick-row{display:flex;gap:8px;margin:0 0 6px}
-.pick{flex:1 1 auto;min-width:0;min-height:56px;padding:4px 6px;border:2px solid var(--warm-line);border-radius:14px;background:var(--surface);color:var(--ink);font-size:16px;font-weight:800;line-height:1.35;white-space:nowrap;font-variant-numeric:tabular-nums}
-.pick small{display:block;font-size:13px;font-weight:700;color:var(--ink-soft)}
-.pick[aria-expanded="true"]{border-color:var(--navy)}
-.pick-fold{display:grid;grid-template-rows:0fr;transition:grid-template-rows .2s ease-out}
-.pick-fold>div{min-width:0;overflow:hidden;visibility:hidden}
-.pick-fold.is-open{grid-template-rows:1fr}
-.pick-fold.is-open>div{visibility:visible}
-.pick-fold .slide-seg{margin:4px 0 8px}
 @media (max-width:370px){.demo-caption{font-size:14px}.demo-again span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.demo-answers span{font-size:13px}}
 .slide-seg{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:0;padding:4px;margin:0;background:var(--surface);border:2px solid var(--warm-line);border-radius:14px}
 .count-seg.slide-seg{grid-template-columns:none}

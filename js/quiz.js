@@ -458,28 +458,14 @@ function slideMark(box) {
   if (k >= 0) box.style.setProperty('--k', k);
 }
 
-// 選んだ条件を1行にまとめたボタン。押した項目の選び方だけが、すぐ下に開く。
+// 出題の条件を1枚のガラスのカードにまとめて、いつも開いたまま並べる。
 function addPicks(el, listening) {
   const items = [['group', 'どの問題'], ['count', '問題数'], ...(listening ? [['speed', '速度']] : [])];
   const box = document.createElement('div');
   box.className = 'picks';
-  box.innerHTML = `<div class="pick-row">${items.map(([key, label]) =>
-    `<button type="button" class="pick" data-pick="${key}" aria-expanded="false" aria-controls="pick-${key}"><small>${label}</small><span></span></button>`).join('')}</div>${
-    items.map(([key]) => `<div class="pick-fold" id="pick-${key}" data-fold="${key}"><div></div></div>`).join('')}`;
-  const buttons = box.querySelectorAll('.pick');
-  function open(key) {
-    // 種類や問題数を変えて画面を作り直しても、開いたままにする。
-    if (key) el.dataset.openPick = key; else delete el.dataset.openPick;
-    buttons.forEach(b => b.setAttribute('aria-expanded', String(b.dataset.pick === key)));
-    box.querySelectorAll('.pick-fold').forEach(f => f.classList.toggle('is-open', f.dataset.fold === key));
-  }
-  buttons.forEach(b => { b.onclick = () => open(b.dataset.pick === el.dataset.openPick ? '' : b.dataset.pick); });
-  open(el.dataset.openPick);
-  return {
-    box,
-    fold: key => box.querySelector(`[data-fold="${key}"] > div`),
-    show: (key, text) => { const value = box.querySelector(`[data-pick="${key}"] span`); if (value) value.textContent = text; },
-  };
+  box.innerHTML = items.map(([key, label]) =>
+    `<div data-fold="${key}"><p class="pick-label">${label}</p><div></div></div>`).join('');
+  return { box, fold: key => box.querySelector(`[data-fold="${key}"] > div`) };
 }
 
 // 速度は解く前に決める。次に開いたときも同じ速度になる。
@@ -530,13 +516,14 @@ export function addPracticeGroups(el, questions, kind, total, start, onExam, typ
     return `<button type="button" class="group-chip" data-group="${name}" aria-pressed="${name === activeGroup}" ${count ? '' : 'disabled'}>${groupNames[name][1]}<span class="cn">${count}<small>問</small></span></button>`;
   }).join('');
 
-  // 上から「お手本 → 選んだ条件の1行 → 始める → 出題設定」の順に並べる。
+  // 上から「始める → お手本 → 出題の条件 → 出題設定」の順に並べる。
   const button = el.querySelector('.cta.primary');
   const picks = addPicks(el, !PACE[kind]);
-  el.prepend(picks.box, button);
+  el.prepend(picks.box);
   picks.fold('group').append(groupBar);
   const demo = typeFilter?.demo ?? kind;
   addDemo(el, demo);
+  el.prepend(button);
   slideMark(groupBar);
 
   const selectedTypeLabel = typeFilter
@@ -547,10 +534,7 @@ export function addPracticeGroups(el, questions, kind, total, start, onExam, typ
   let count = null;
   function describe(value = count) {
     count = value;
-    picks.show('group', groupNames[activeGroup][0]);
-    picks.show('count', count ? `${count}問` : '要確認');
     const speed = normalizeSpeed(getSettings().listeningSpeed);
-    picks.show('speed', speedLabel(speed));
     const minutes = n => `約${Math.max(1, Math.round(n * SECONDS[demo] / (PACE[kind] ? 1 : speed) / 60))}分`;
     el.querySelectorAll('[data-minutes]').forEach(node => { node.textContent = minutes(Number(node.dataset.minutes)); });
     const short = count > pool().length ? `（全部で${pool().length}問）` : '';
@@ -560,6 +544,7 @@ export function addPracticeGroups(el, questions, kind, total, start, onExam, typ
   const begin = addQuestionCount(el, kind, pool, total, onExam, selectedTypeLabel, describe);
   if (picks.fold('speed')) addSpeedSeg(picks.fold('speed'), () => describe());
   const settings = el.querySelector('.practice-settings');
+  picks.box.after(settings);
   settings.open = el.dataset.practiceSettingsOpen === 'true';
   settings.addEventListener('toggle', () => { el.dataset.practiceSettingsOpen = String(settings.open); });
 
@@ -622,7 +607,6 @@ export function addPracticeGroups(el, questions, kind, total, start, onExam, typ
   update();
   button.onclick = () => {
     delete el.dataset.practiceSettingsOpen;
-    delete el.dataset.openPick;
     markDemoSeen(demo);
     begin(pool(), start);
   };

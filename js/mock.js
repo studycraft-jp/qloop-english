@@ -119,6 +119,7 @@ export async function renderMock(el) {
       ${chartHTML(entries, i => latest(entries[i]), i => progress[entries[i].id], shortLabel, percent)}
       <div class="mock-now"><span id="mockNow" role="status"></span><button type="button" class="linkbtn" id="mockResult">結果を見る</button></div>
     </section>
+    <div class="mock-box">
     <section class="mock-step"><h2><b class="mock-no" id="soundNo">2</b>音を確かめる</h2>
       <button type="button" class="mock-sound" id="soundCheck"><span class="mock-wave" aria-hidden="true">${'<i></i>'.repeat(7)}</span><span id="soundLabel"></span></button>
       <p class="hint" id="soundNote" role="status"></p>
@@ -126,12 +127,14 @@ export async function renderMock(el) {
     <section class="mock-step" aria-label="始める">
       <button type="button" class="cta primary" id="mockStart"><b></b><span></span><i aria-hidden="true">›</i></button>
       <button type="button" class="linkbtn mock-redo" id="mockRedo"></button>
+    </section></div>
+    <div>
       <ul class="mock-facts">
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg>音声は1回ずつ。前の問題には戻れません</li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M10 2h4M12 9v4l3 2"/></svg>時間がきたら、自動で採点します</li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>途中で止めても、続きからできます</li>
       </ul>
-    </section>
+    </div>
     <details class="practice-settings"><summary>くわしい決まり</summary>
       <div id="mockParts"></div>
       <ul class="mock-rules">
