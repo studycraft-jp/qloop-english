@@ -215,3 +215,13 @@ html.glass input[type="date"]{-webkit-appearance:none;appearance:none}
 html.glass input[type="range"]{accent-color:var(--navy)}
 html.glass .chips>.chip{border-color:transparent;background:var(--surface-2)}
 html.glass .chips>.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--paper)}
+
+/* 問題数の「自分で」：選んだ時だけ下に出る1本の欄 */
+html.glass .count-custom{display:flex;align-items:center;justify-content:center;gap:4px;margin-top:8px;padding:4px;border-radius:999px;background:var(--surface-2)}
+html.glass .count-custom[hidden]{display:none}
+html.glass .count-custom .pk-step{order:1;flex:none;width:48px;height:44px;border-radius:999px;background:var(--surface)}
+html.glass .count-custom input[type="number"]{order:2;margin-left:auto;width:3.4em;min-height:44px;padding:0;background:transparent;text-align:right;font-size:22px;font-weight:800;appearance:textfield}
+html.glass .count-custom input::-webkit-inner-spin-button{appearance:none}
+html.glass .count-custom input[aria-invalid="true"]{color:var(--ng)}
+html.glass .count-custom span{order:3;margin-right:auto;font-weight:800}
+html.glass .count-custom .pk-step:last-of-type{order:4}

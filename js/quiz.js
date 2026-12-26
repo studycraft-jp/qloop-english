@@ -355,33 +355,33 @@ function addQuestionCount(el, kind, pool, total, onExam, typeSummary, onCount) {
       <div class="count-seg slide-seg" role="group" aria-label="1回の問題数">
         <i class="seg-mark" aria-hidden="true"></i>
         ${presets.map(n => `<button class="count-seg-btn" type="button" data-count="${n}" aria-pressed="false">${n}問<small ${n === exam ? '' : `data-minutes="${n}"`}>${n === exam ? '本番と同じ' : ''}</small></button>`).join('')}
-        <button class="count-seg-btn" type="button" data-custom aria-pressed="false" hidden></button>
-      </div>`;
+        <button class="count-seg-btn" type="button" data-custom aria-pressed="false">自分で</button>
+      </div>
+      <div class="count-custom" hidden>
+        <input id="count-${kind}" type="number" min="1" max="${total}" aria-label="自分で決める問題数" aria-describedby="countNote-${kind}" required inputmode="numeric" value="${count}"><span aria-hidden="true">問</span>
+      </div>
+      <p id="countNote-${kind}" class="hint count-note" role="status"></p>`;
   start.insertAdjacentHTML('afterend', `
     <details class="practice-settings">
     <summary>出題設定　<span></span></summary>
-    <div class="question-count">
-      <label for="count-${kind}">問題数を自分で決める</label>
-      <div><input id="count-${kind}" type="number" min="1" max="${total}" aria-describedby="countNote-${kind}" required inputmode="numeric" value="${count}"> 問</div>
-    </div>
-    <p id="countNote-${kind}" class="hint count-note" role="status"></p>
     <p class="hint">本番の目安　Part ${part} は ${exam}問${kind === 'ls' ? '（応答問題）' : ''} ／ ${part <= 4 ? 'リスニング' : 'リーディング'}全体で100問</p></details>`);
-  const input = el.querySelector('.question-count input');
+  const input = el.querySelector('.count-custom input');
   const note = el.querySelector('.count-note');
   const settings = el.querySelector('.practice-settings');
   const seg = el.querySelector('.count-seg');
   const segBtns = seg.querySelectorAll('.count-seg-btn');
   const customBtn = seg.querySelector('[data-custom]');
+  const customRow = el.querySelector('.count-custom');
+  // 「自分で」を開いている間は、打った数が用意した数と同じでも選択を移さない。
+  let customOpen = !presets.includes(count);
   const sizeEl = start.querySelector('[data-size]');
   const toggle = addPracticeMode(el, kind);
   function syncCountSeg() {
     const val = valid() ? input.valueAsNumber : NaN;
-    // 自分で決めた数も、選ばれていることが分かるように並べて出す。
-    const custom = !Number.isNaN(val) && !presets.includes(val);
-    customBtn.hidden = !custom;
-    if (custom) { customBtn.dataset.count = val; customBtn.textContent = `${val}問`; }
-    else delete customBtn.dataset.count;
-    segBtns.forEach(btn => btn.setAttribute('aria-pressed', String(val === Number(btn.dataset.count))));
+    const custom = customOpen && !Number.isNaN(val);
+    customRow.hidden = !customOpen;
+    customBtn.innerHTML = custom ? `${val}問<small>自分で</small>` : '自分で';
+    segBtns.forEach(btn => btn.setAttribute('aria-pressed', String(btn === customBtn ? customOpen : !customOpen && val === Number(btn.dataset.count))));
     slideMark(seg);
   }
   function describe() {
@@ -433,9 +433,12 @@ function addQuestionCount(el, kind, pool, total, onExam, typeSummary, onCount) {
   input.oninput = validate;
   // 先に blur しても不正な入力を残し、直後の開始操作でも必ず検査する。
   input.onblur = commit;
+  input.onchange = commit;
   input.onkeydown = event => { if (event.key === 'Enter' && commit()) input.blur(); };
   segBtns.forEach(btn => {
     btn.onclick = () => {
+      customOpen = btn === customBtn;
+      if (customOpen) { validate(); return; }
       const targetCount = Number(btn.dataset.count);
       input.value = targetCount;
       if (commit() && targetCount === exam) onExam?.();
@@ -444,7 +447,7 @@ function addQuestionCount(el, kind, pool, total, onExam, typeSummary, onCount) {
   syncCountSeg();
   preview(count);
   return (pool, start) => {
-    if (!commit()) { settings.open = true; input.focus(); return; }
+    if (!commit()) { customOpen = true; syncCountSeg(); input.focus(); return; }
     start(pool, input.valueAsNumber);
   };
 }
@@ -557,7 +560,7 @@ export function addPracticeGroups(el, questions, kind, total, start, onExam, typ
       `<option value="${esc(o.value)}" ${o.value === typeFilter.value ? 'selected' : ''}>${esc(o.label)}（${o.count}）</option>`
     ).join('');
     typeLabelEl.append('種類', typeSelect);
-    settings.querySelector('.question-count').before(typeLabelEl);
+    settings.querySelector('summary').after(typeLabelEl);
     typeSelect.onchange = () => {
       el.dataset.practiceFocus = 'type';
       typeFilter.onChange(typeSelect.value);
@@ -590,7 +593,7 @@ export function addPracticeGroups(el, questions, kind, total, start, onExam, typ
   button.after(clear);
 
   const update = () => {
-    el.querySelector('.question-count input').dispatchEvent(new Event('input'));
+    el.querySelector('.count-custom input').dispatchEvent(new Event('input'));
     button.disabled = !pool().length;
     clear.hidden = !button.disabled;
     if (button.disabled) el.querySelector('.count-note').textContent = 'この条件に合う問題がありません。';
