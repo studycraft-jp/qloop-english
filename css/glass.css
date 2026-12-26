@@ -186,3 +186,4 @@ html.glass body:not(.inquiz) #view-stats .review-list .cta{display:flex;flex-dir
 html.glass body:not(.inquiz) #view-stats .review-list .cta i{display:none}
 html.glass body:not(.inquiz) #view-stats .review-list .cta:disabled{opacity:.5}
 html.glass body:not(.inquiz) #view-stats .review-list .cta span:not([class]){color:var(--ink-soft);font-size:12px}
+html.glass body:not(.inquiz) #view-stats .review-list h3{background:none;border:0}
