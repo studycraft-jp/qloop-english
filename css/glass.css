@@ -160,11 +160,11 @@ html.glass .picks,html.glass .mock-box,html.glass .mock-facts{background:var(--f
 @media (prefers-reduced-motion:reduce){.seg>.segbtn.over,.slide-seg>button.over{transform:none}}
 
 /* リーディング・リスニング：生成りでそろえる（白いカードと温かい灰色） */
-:is(#view-reading,#view-listening) .demo{margin:14px 0;background:var(--surface);border:1px solid var(--line)}
-:is(#view-reading,#view-listening) :is(.demo-page,.demo-bubble){background:var(--surface-2)}
-html.glass :is(#view-reading,#view-listening) :is(.seg,.picks){background:var(--surface);border:1px solid var(--line);box-shadow:none}
-html.glass :is(#view-reading,#view-listening) .seg{padding:5px;border-radius:99px}
-:is(#view-reading,#view-listening) .segbtn:not([aria-selected=true]){background:transparent}
-:is(#view-reading,#view-listening) .picks{border-radius:20px}
-:is(#view-reading,#view-listening) .picks .slide-seg{border:0;background:var(--surface-2)}
-:is(#view-reading,#view-listening) .practice-settings{border:0}
+:is(#view-part5,#view-listening) .demo{margin:14px 0;background:var(--surface);border:1px solid var(--line)}
+:is(#view-part5,#view-listening) :is(.demo-page,.demo-bubble){background:var(--surface-2)}
+html.glass :is(#view-part5,#view-listening) :is(.seg,.picks){background:var(--surface);border:1px solid var(--line);box-shadow:none}
+html.glass :is(#view-part5,#view-listening) .seg{padding:5px;border-radius:99px}
+:is(#view-part5,#view-listening) .segbtn:not([aria-selected=true]){background:transparent}
+:is(#view-part5,#view-listening) .picks{border-radius:20px}
+:is(#view-part5,#view-listening) .picks .slide-seg{border:0;background:var(--surface-2)}
+:is(#view-part5,#view-listening) .practice-settings{border:0}
