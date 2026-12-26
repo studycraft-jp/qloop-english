@@ -52,7 +52,7 @@
 // 単語帳のタイル、左メニュー、Partの切り替え、出題の条件、模試の回を指でなぞって選ぶ（横になぞり始めた時だけ。縦は今までどおりスクロール。
 // 左メニューは右向きに始めた時だけで、左向きは今までどおり閉じる）
 (function () {
-  var ITEMS = '.word-tiles > .word-row, .drawer-panel nav > .drawer-item, .seg > .segbtn, .slide-seg > button, .mock-rounds > button';
+  var ITEMS = '.word-tiles > .word-row, .drawer-panel nav > .drawer-item, .seg > .segbtn, .slide-seg > button, .mock-rounds > button, .chips > .chip, .seg > button[aria-pressed], .lseg > button';
   var id = null, x0 = 0, y0 = 0, box = null, over = null, sliding = false, dragged = 0;
   function mark(t) { if (t === over) return; if (over) over.classList.remove('over'); over = t; if (t) t.classList.add('over'); }
   function tileAt(x, y) {
