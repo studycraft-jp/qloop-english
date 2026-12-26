@@ -168,3 +168,21 @@ html.glass :is(#view-part5,#view-listening) .seg{padding:5px;border-radius:99px}
 :is(#view-part5,#view-listening) .picks{border-radius:20px}
 :is(#view-part5,#view-listening) .picks .slide-seg{border:0;background:var(--surface-2)}
 :is(#view-part5,#view-listening) .practice-settings{border:0}
+
+/* 記録：B タイル（生成りに白いカード、数字と復習はタイル） */
+html.glass body:not(.inquiz) #view-stats .sec{margin:22px 4px 8px;font-size:14px;color:var(--ink-soft)}
+html.glass body:not(.inquiz) #view-stats :is(.summary,.list-card,.panel,.rows,.exam-banner,.stats-group){background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:none}
+html.glass body:not(.inquiz) #view-stats .stats-group{margin:12px 0;padding:0 14px}
+html.glass body:not(.inquiz) #view-stats .stats-group .panel{border:0;padding:0 0 14px}
+html.glass body:not(.inquiz) #view-stats .exam-banner{padding:12px 14px}
+html.glass body:not(.inquiz) #view-stats :is(.bar-track,.rows .bar){background:var(--surface-2)}
+html.glass body:not(.inquiz) #view-stats .bar-track{border-radius:8px;overflow:hidden}
+html.glass body:not(.inquiz) #view-stats .col{border-radius:8px}
+html.glass body:not(.inquiz) #view-stats .summary{background:none;border:0;padding:0;gap:8px;overflow:visible}
+html.glass body:not(.inquiz) #view-stats .summary .stat{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px 4px}
+html.glass body:not(.inquiz) #view-stats .review-list{background:none;border:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;overflow:visible}
+html.glass body:not(.inquiz) #view-stats .review-list :is(h3,p){grid-column:1/-1;margin:8px 4px 0;padding:0}
+html.glass body:not(.inquiz) #view-stats .review-list .cta{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:0;padding:14px;min-height:104px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:none;text-align:left}
+html.glass body:not(.inquiz) #view-stats .review-list .cta i{display:none}
+html.glass body:not(.inquiz) #view-stats .review-list .cta:disabled{opacity:.5}
+html.glass body:not(.inquiz) #view-stats .review-list .cta span:not([class]){color:var(--ink-soft);font-size:12px}
