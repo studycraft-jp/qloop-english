@@ -49,13 +49,15 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
 
-// 単語帳のタイルを指でなぞって選ぶ（横になぞり始めた時だけ。縦は今までどおりスクロール）
+// 単語帳のタイルと左メニューを指でなぞって選ぶ（横になぞり始めた時だけ。縦は今までどおりスクロール。
+// 左メニューは右向きに始めた時だけで、左向きは今までどおり閉じる）
 (function () {
+  var ITEMS = '.word-tiles > .word-row, .drawer-panel nav > .drawer-item';
   var id = null, x0 = 0, y0 = 0, box = null, over = null, sliding = false, dragged = 0;
   function mark(t) { if (t === over) return; if (over) over.classList.remove('over'); over = t; if (t) t.classList.add('over'); }
   function tileAt(x, y) {
     var found = null;
-    [].forEach.call(box.querySelectorAll('.word-row'), function (t) {
+    [].forEach.call(box.querySelectorAll(':scope > button'), function (t) {
       var r = t.getBoundingClientRect();
       if (x >= r.left - 5 && x <= r.right + 5 && y >= r.top - 5 && y <= r.bottom + 5) found = t;
     });
@@ -64,12 +66,14 @@
   function end(go) {
     var t = over, slid = sliding;
     id = null; sliding = false; mark(null);
+    var panel = box && box.closest('.drawer-panel');
+    if (panel) panel.classList.remove('picking');
     if (!slid) return;
     dragged = Date.now();
     if (go && t) t.click();
   }
   document.addEventListener('pointerdown', function (e) {
-    var t = e.target.closest && e.target.closest('.word-tiles > .word-row');
+    var t = e.target.closest && e.target.closest(ITEMS);
     if (!t || id !== null || !e.isPrimary || e.button !== 0) return;
     id = e.pointerId; x0 = e.clientX; y0 = e.clientY; box = t.parentNode;
   });
@@ -78,6 +82,11 @@
     if (!sliding) {
       var dx = Math.abs(e.clientX - x0), dy = Math.abs(e.clientY - y0);
       if (dx < 10 || dx <= dy) return;
+      var panel = box.closest('.drawer-panel');
+      if (panel) {
+        if (e.clientX < x0) { id = null; return; }
+        panel.classList.add('picking');
+      }
       sliding = true;
     }
     mark(tileAt(e.clientX, e.clientY));

@@ -143,13 +143,15 @@ function initDrawer() {
   const menu = make('button', { type: 'button', class: 'iconbtn menu-btn', id: 'menuBtn', 'aria-label': 'メニューを開く', 'aria-haspopup': 'dialog' },
     '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>');
   document.querySelector('.app-brand').prepend(menu);
-  const items = [['list', '単語一覧'], ['add', '単語の追加'], ['listen', '聞き流し'], ['mock', '模試'], ['stats', '学習記録']];
+  const items = [['list', '単語一覧', 'navy', 'M5 4h14v16H5zM8 9h8M8 13h5'], ['add', '単語の追加', 'green', 'M12 5v14M5 12h14'],
+    ['listen', '聞き流し', 'green', 'M4 17v-5a8 8 0 0 1 16 0v5M4 14h3v6H4zM17 14h3v6h-3z'], ['mock', '模試', 'yellow', 'M12 8v5l3 2M12 4a9 9 0 1 0 .1 0'],
+    ['stats', '学習記録', 'red', 'M5 20v-9M12 20V4M19 20v-6']];
   const addWord = initAddWord();
   const drawer = make('dialog', { class: 'drawer', 'aria-label': 'メニュー' }, `
     <div class="drawer-shade" aria-hidden="true"></div>
     <div class="drawer-panel">
       <div class="drawer-head"><b>メニュー</b><button type="button" class="iconbtn" data-close aria-label="メニューを閉じる">×</button></div>
-      <nav>${items.map(([key, label]) => `<button type="button" class="drawer-item" data-go="${key}">${label}<i aria-hidden="true">›</i></button>`).join('')}</nav>
+      <nav>${items.map(([key, label, tone, path]) => `<button type="button" class="drawer-item" data-go="${key}"><span class="row-icon-box tone-${tone}" aria-hidden="true"><svg class="word-icon" viewBox="0 0 24 24"><path d="${path}"/></svg></span><b>${label}</b><i aria-hidden="true">›</i></button>`).join('')}</nav>
       <div class="drawer-settings">
         <h2>設定</h2>
         <label>文字サイズ <b id="dwScaleV"></b><input id="dwScale" type="range" min="0.9" max="1.3" step="0.05"></label>
@@ -263,6 +265,8 @@ function initDrawer() {
   }, { passive: true });
   panel.addEventListener('touchmove', e => {
     if (!start) return;
+    // 項目をなぞって選んでいる間は、閉じる操作にしない。
+    if (panel.classList.contains('picking')) { start = null; dx = 0; drawer.classList.remove('dragging'); panel.style.transform = shade.style.opacity = ''; return; }
     const { clientX, clientY } = e.touches[0];
     const x = clientX - start.x, y = clientY - start.y;
     if (!dx && Math.abs(y) >= Math.abs(x)) return;

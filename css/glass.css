@@ -134,3 +134,12 @@ html.glass .tabbar.sliding .tab.over{transform:none!important}}
 .word-tiles>.word-row{touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .word-tiles>.word-row.over{border-color:var(--navy);background:var(--accent-soft);transform:scale(1.06)}
 @media (prefers-reduced-motion:reduce){.word-tiles>.word-row.over{transform:none}}
+
+/* 左メニュー：すりガラスとアイコン付きの一覧 */
+.drawer-panel nav{padding:4px 10px;border:1px solid var(--line);border-radius:22px;background:color-mix(in srgb,var(--surface) 72%,transparent);box-shadow:0 6px 20px rgb(0 0 0/.06)}
+.drawer-panel nav>.drawer-item{gap:12px;justify-content:flex-start;min-height:60px;border-radius:14px;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.drawer-panel nav>.drawer-item:last-child{border-bottom:0}
+.drawer-panel nav>.drawer-item b{flex:1}
+.drawer-panel nav>.drawer-item .row-icon-box{width:40px;height:40px;border-radius:13px}
+.drawer-panel nav>.drawer-item.over{background:var(--accent-soft);transform:scale(1.04)}
+@media (prefers-reduced-motion:reduce){.drawer-panel nav>.drawer-item.over{transform:none}}
