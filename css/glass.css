@@ -158,3 +158,13 @@ html.glass .picks,html.glass .mock-box,html.glass .mock-facts{background:var(--f
 .seg>.segbtn.over,.slide-seg>button.over{transform:scale(1.07);outline:2px solid var(--navy);outline-offset:-2px}
 .mock-rounds>button.over span{outline:3px solid var(--navy);outline-offset:1px}
 @media (prefers-reduced-motion:reduce){.seg>.segbtn.over,.slide-seg>button.over{transform:none}}
+
+/* リーディング・リスニング：生成りでそろえる（白いカードと温かい灰色） */
+:is(#view-reading,#view-listening) .demo{margin:14px 0;background:var(--surface);border:1px solid var(--line)}
+:is(#view-reading,#view-listening) :is(.demo-page,.demo-bubble){background:var(--surface-2)}
+html.glass :is(#view-reading,#view-listening) :is(.seg,.picks){background:var(--surface);border:1px solid var(--line);box-shadow:none}
+html.glass :is(#view-reading,#view-listening) .seg{padding:5px;border-radius:99px}
+:is(#view-reading,#view-listening) .segbtn:not([aria-selected=true]){background:transparent}
+:is(#view-reading,#view-listening) .picks{border-radius:20px}
+:is(#view-reading,#view-listening) .picks .slide-seg{border:0;background:var(--surface-2)}
+:is(#view-reading,#view-listening) .practice-settings{border:0}
