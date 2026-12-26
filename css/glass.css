@@ -118,3 +118,16 @@ html .tabbar .in{position:relative;z-index:1}
 html.glass .tabbar.sliding .tab{background:transparent}
 html.glass .tabbar.sliding .tab.over{color:var(--navy);transform:scale(1.12)!important}@media (prefers-reduced-motion:reduce){html .tabbar .slidepill{transition:none}
 html.glass .tabbar.sliding .tab.over{transform:none!important}}
+
+/* 単語帳：上3つ・下2つのタイル */
+.list-card.word-tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;padding:0;background:none;border:0;box-shadow:none;overflow:visible;backdrop-filter:none;-webkit-backdrop-filter:none}
+.word-tiles>.word-row{grid-column:span 2;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;min-width:0;min-height:112px;padding:12px 4px;text-align:center;border:1px solid var(--line);border-radius:22px;background:color-mix(in srgb,var(--surface) 72%,transparent);box-shadow:0 6px 20px rgb(0 0 0/.06);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.word-tiles>.word-row:nth-child(n+4){grid-column:span 3}
+.word-tiles>.word-row+.word-row,.word-tiles>.word-row:first-child{border-top:1px solid var(--line)}
+.word-tiles>.word-row b{max-width:100%;font-size:13px}
+.word-tiles>.word-row>span:not(.row-icon-box){margin:0;max-width:100%}
+.word-tiles>.word-row:nth-child(-n+3)>span:not(.row-icon-box){order:1;font-size:17px;font-weight:800;color:var(--ink)}
+.word-tiles>.word-row:nth-child(-n+3)>b{order:2;font-size:12px;font-weight:700;color:var(--ink-soft)}
+.word-tiles>.word-row>.word-icon:last-child{display:none}
+.word-tiles>.word-row:active{background:var(--accent-soft)}
+.word-tiles~.study-settings.list-card{border:1px solid var(--line);border-radius:22px;padding:0 14px;margin-top:4px;background:color-mix(in srgb,var(--surface) 72%,transparent)}
