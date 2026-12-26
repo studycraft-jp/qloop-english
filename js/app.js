@@ -1,4 +1,5 @@
 import { initUpdates } from './pwa.js';
+import './install-button.js';
 import { initMotion } from './motion.js';
 import { initAdFree } from './adfree.js';
 import { skeleton, hideSplash } from './intro.js';
