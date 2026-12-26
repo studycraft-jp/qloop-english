@@ -377,10 +377,12 @@ export function renderVocabListen(el, words, onBack, initialOrder) {
       const onStart = async k => {
         if (token !== session) return;
         if (k === 1) { told = true; tell(); }
-        const steps = example ? [0, 30, 60, 100] : [0, 40, 100];
-        const sec = await seconds(k);
+        // 線は1語ぶんを止めずに1本で伸ばす。区切りごとに、残りの時間に合わせ直すだけ
+        const rest = await Promise.all(segments.map((s, i) => (i < k ? 0 : seconds(i).then(sec => sec + s.gap / 1000))));
         if (token !== session) return;
-        timeLine(steps[k], steps[k + 1], sec + segments[k].gap / 1000);
+        const bar = $('#laTime');
+        const at = k && bar?.parentElement.clientWidth ? bar.offsetWidth / bar.parentElement.clientWidth * 100 : 0;
+        timeLine(at, 100, rest.reduce((a, b) => a + b, 0));
         if (k === 1) { clipSeconds(next?.en); clipSeconds(next?.ja); }
       };
       const result = await playSegments(segments, {
