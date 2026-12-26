@@ -1,7 +1,7 @@
 // 単語の聞き流し：「英語 → 間 → 日本語」を続けて再生する。画面は Q Loop Words の聞き流しと同じ並び。
 // 間隔反復と日別ログには書き込まない。「チェック」「覚えた」を押したときだけ、その単語の状態を変える。
 import { getKnownWords, checkedTest, setKnownWord, getSettings, setSettings } from './storage.js';
-import { playSegments, stopSpeech, speechSupported, unlockAudio, clipSeconds } from './speech.js';
+import { playSegments, stopSpeech, speechSupported, unlockAudio, unlockSpeech, clipSeconds } from './speech.js';
 import { BLOCK, rangeLabel, priorityOptions, priorityLabel } from './vocablist.js';
 import { put, move, still } from './motion.js';
 
@@ -349,6 +349,7 @@ export function renderVocabListen(el, words, onBack, initialOrder) {
   async function play() {
     if (!list.length || !speechSupported) return;
     unlockAudio();
+    unlockSpeech();
     playing = true;
     const token = ++session;
     keepAwake(true);
@@ -366,7 +367,7 @@ export function renderVocabListen(el, words, onBack, initialOrder) {
         { text: w.word, gap: gap * 1000 },
         { text: forJapanese(w.meaning), lang: 'ja-JP', gap: example ? 600 : 1200 },
       ];
-      if (example) segments.push({ text: w.example, gap: 1200 });
+      if (example) segments.push({ text: w.example, gap: 1200, optional: true });
       ['en', 'ja', 'ex'].forEach((k, i) => { if (segments[i] && fixed?.[k]) segments[i].audio = { src: fixed[k] }; });
       const next = vocabAudio[list[index + 1]?.id];
       // 線の長さの目安。収録音声の長さがわからないときは、文字の数から見積もる

@@ -66,6 +66,19 @@ let audioCtx = null;
 const audioBufferCache = new Map();
 const LOAD_TIMEOUT = 10000;
 
+// iOSは、タップの中で一度読み上げておかないと、あとから（タップなしで）声を出せないことがある。
+// 収録音声のあとに端末の読み上げを使う画面は、再生ボタンのタップから呼ぶ。
+let speechPrimed = false;
+export function unlockSpeech() {
+  if (!synth || speechPrimed) return;
+  try {
+    const u = new SpeechSynthesisUtterance(' ');
+    u.volume = 0;
+    synth.speak(u);
+    speechPrimed = true;
+  } catch { /* 使えない端末はそのまま */ }
+}
+
 export function unlockAudio() {
   if (!AudioCtx) return;
   if (!audioCtx) audioCtx = new AudioCtx();
@@ -213,7 +226,7 @@ export function scaledRate(factor) {
   return Math.min(2, Math.max(0.5, Math.round(r * 100) / 100));
 }
 
-// segments: [{ text, lang?, voice?, pitch?, gap? }]
+// segments: [{ text, lang?, voice?, pitch?, gap?, optional? }]  optional の文は読めなくても先へ進む
 // rate は数値か関数（関数なら文ごとに読み直すので、再生中の速度変更が次の文から効く）。
 // from〜to を読み、loop なら止めるまで繰り返す。
 // 戻り値: true=最後まで再生、false=再生できなかった、null=途中で止めた
@@ -246,7 +259,7 @@ export async function playSegments(segments, { rate, from = 0, to = segments.len
           ok = await speak(s.text, { rate: r, lang: s.lang, voice: s.voice, pitch: s.pitch });
           if (token !== sequence) return null;
         }
-        if (!ok) return false;
+        if (!ok && !s.optional) return false;
         await wait(s.gap ?? 500);
       }
       if (loop) await wait(700);
