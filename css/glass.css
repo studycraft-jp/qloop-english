@@ -187,3 +187,7 @@ html.glass body:not(.inquiz) #view-stats .review-list .cta i{display:none}
 html.glass body:not(.inquiz) #view-stats .review-list .cta:disabled{opacity:.5}
 html.glass body:not(.inquiz) #view-stats .review-list .cta span:not([class]){color:var(--ink-soft);font-size:12px}
 html.glass body:not(.inquiz) #view-stats .review-list h3{background:none;border:0}
+
+/* リーディング・リスニング：大きい枠なし、Part欄はベージュの土台 */
+html.glass :is(#view-part5,#view-listening) .picks{background:none;border:0;padding:0;box-shadow:none;border-radius:0}
+html.glass :is(#view-part5,#view-listening) .seg{background:var(--surface-2);border-color:transparent}
