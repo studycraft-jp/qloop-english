@@ -1,6 +1,6 @@
 // アプリ本体(js/css/html)を変更して公開したら、VERSION を上げること。
 // data/*.json だけ変えた場合は上げなくてよい（開くたびに裏で更新される）。
-const VERSION = 'v101';
+const VERSION = 'v127';
 const APP_CACHE_PREFIX = 'toeic-';
 const SHELL_PREFIX = `${APP_CACHE_PREFIX}shell-`;
 const SHELL = `${SHELL_PREFIX}${VERSION}`;
@@ -8,11 +8,11 @@ const DATA = `${APP_CACHE_PREFIX}data`;
 const IMG = `${APP_CACHE_PREFIX}img`;
 const FILES = [
   './', 'index.html', 'privacy.html', 'terms.html', 'credits.html', 'manifest.webmanifest',
-  'css/style.css',
+  'css/style.css', 'css/glass.css', 'js/glass.js', 'js/slide.js', 'icons/glass-1.svg', 'icons/glass-2.svg', 'icons/glass-3.svg', 'icons/glass-4.svg', 'icons/glass-5.svg', 'icons/glass-6.svg', 'icons/glass-7.svg', 'icons/glass-8.svg', 'icons/glass-9.svg',
   'fonts/LINESeedJP-Bold.woff2', 'fonts/LINESeedJP-ExtraBold.woff2',
-  'js/forms.js', 'js/app.js', 'js/adfree.js', 'js/legal-theme.js', 'js/pwa.js', 'js/plan.js', 'js/mock.js', 'js/storage.js', 'js/speech.js', 'js/srs.js', 'js/quiz.js', 'js/credit.js', 'js/credits.js', 'js/bilingual.js',
+  'js/forms.js', 'js/inapp.js', 'js/app.js', 'js/adfree.js', 'js/legal-theme.js', 'js/pwa.js', 'js/plan.js', 'js/mock.js', 'js/storage.js', 'js/speech.js', 'js/srs.js', 'js/quiz.js', 'js/demo.js', 'js/credit.js', 'js/credits.js', 'js/bilingual.js',
   'js/segview.js', 'js/setquiz.js', 'js/part6.js', 'js/part7.js', 'js/part34.js', 'js/part1.js', 'js/vocablist.js', 'js/trhtml.js', 'js/reading.js', 'js/listeningtab.js', 'js/motion.js', 'js/intro.js',
-  'js/vocab.js', 'js/vocabaudio.js', 'js/part5.js', 'js/listening.js', 'js/stats.js',
+  'js/vocab.js', 'js/finish.js', 'js/vocabaudio.js', 'js/part5.js', 'js/listening.js', 'js/stats.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-512-maskable.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/favicon-16.png', 'icons/q-loop.svg',
   'img/ogp.png',
 ];

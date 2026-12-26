@@ -1090,7 +1090,7 @@
     "ja": "~を横切って"
    }
   ],
-  "explanation_ja": "オレンジのジャケットの男性が、スーツケースを引いて横断歩道を渡っている。1は正解。2は乳母車、3は自転車、4はベンチに座っているという点が写真と異なる。",
+  "explanation_ja": "誤答は、ベビーカーを押している・自転車に乗っている・ベンチに座っている、のいずれも写真と異なる。",
   "credit": {
    "title": "File:Man crossing street in Manhattan.jpg",
    "artist": "GuardianKC",
@@ -1130,7 +1130,7 @@
     "ja": "道路"
    }
   ],
-  "explanation_ja": "女性が道路上でスクーターに乗って走っている。1が正解。2は自転車を押している、3は止まっている、4は修理しているという点が誤り。",
+  "explanation_ja": "女性が道路上でスクーターに乗って走っている。誤答は、自転車を押している・スクーターを修理している・止めたスクーターのそばで待っている、のいずれも写真と異なる。",
   "credit": {
    "title": "File:Woman riding NIU electric bicycle at Dongzhimen (20200813164922).jpg",
    "artist": "N509FZ",
@@ -1170,7 +1170,7 @@
     "ja": "乗客"
    }
   ],
-  "explanation_ja": "ホームで人々が電車に乗り込んでいる。1が正解。2は切符を買っている、3はバス、4は電車を修理しているという点が誤り。",
+  "explanation_ja": "ホームで人々が電車に乗り込んでいる。誤答は、電車を修理している・バスに乗り込んでいる・切符を買っている、のいずれも写真と異なる。",
   "credit": {
    "title": "File:A woman boarding 01 0866 at Tian'anmen West Station (20210829185351).jpg",
    "artist": "N509FZ",
@@ -1250,7 +1250,7 @@
     "ja": "乗る"
    }
   ],
-  "explanation_ja": "リュックを背負った人がエスカレーターに乗っている。1が正解。2ははしご、3はカウンターで待つ、4は道路を渡るという点が誤り。",
+  "explanation_ja": "リュックを背負った人がエスカレーターに乗っている。誤答は、カウンターで待っている・道路を渡っている・はしごを登っている、のいずれも写真と異なる。",
   "credit": {
    "title": "File:On Escalator in THSR Hsinchu Station.jpg",
    "artist": "Tbatb",
@@ -1290,7 +1290,7 @@
     "ja": "信号"
    }
   ],
-  "explanation_ja": "女性が交差点を自転車で横切っている。1が正解。2は犬の散歩、3はカートを押している、4はバス停で待っているという点が誤り。",
+  "explanation_ja": "女性が交差点を自転車で横切っている。誤答は、カートを押している・犬を散歩させている・バス停で待っている、のいずれも写真と異なる。",
   "credit": {
    "title": "File:Woman cycling in Quebec City.jpg",
    "artist": "Wilfredo Rodríguez (Wilfredor)",
@@ -1326,11 +1326,11 @@
     "ja": "ショッピングカート"
    },
    {
-    "en": "in front of",
-    "ja": "~の前に"
+    "en": "behind",
+    "ja": "~の後ろに"
    }
   ],
-  "explanation_ja": "トランクを開けた車の前にショッピングカートがあり、男性が荷物を積んでいる。1が正解。2は自転車、3は窓を洗っている、4はスーツケースが写っていない。",
+  "explanation_ja": "トランクを開けた車の後ろにショッピングカートがあり、男性が荷物を積んでいる。誤答のスーツケース・自転車・窓を洗う男性は写っていない。",
   "credit": {
    "title": "File:Man loading the shopping into the trunk of his car.jpg",
    "artist": "Polycart",
@@ -1340,14 +1340,14 @@
   "choices": [
    "There is a suitcase on the ground beside a car.",
    "There is a bicycle leaning against a car.",
-   "There is a shopping cart in front of a car.",
+   "There is a shopping cart behind a car.",
    "There is a man washing the windows of a car."
   ],
   "answer": 2,
   "choices_ja": [
    "車のそばの地面にスーツケースがある。",
    "車に自転車が立てかけられている。",
-   "車の前にショッピングカートがある。",
+   "車の後ろにショッピングカートがある。",
    "男性が車の窓を洗っている。"
   ]
  },
@@ -1370,7 +1370,7 @@
     "ja": "雪"
    }
   ],
-  "explanation_ja": "雪の積もった道のバス停で人々がバスを待っている。1が正解。2はタクシー乗り場、3はフェリー、4は雪かきをしているという点が誤り。",
+  "explanation_ja": "雪の積もった道のバス停に人々が並び、バスが来ている。誤答は、雪かきをしている・フェリーに乗り込んでいる・タクシー乗り場で待っている、のいずれも写真と異なる。",
   "credit": {
    "title": "File:Passengers boarding MBTA route 70 bus at Waltham January 2026.jpg",
    "artist": "4300streetcar",
@@ -1450,7 +1450,7 @@
     "ja": "歩行者"
    }
   ],
-  "explanation_ja": "街の交差点で人々が横断歩道を渡っている。1が正解。2は電車を待っている、3は自転車に乗っている、4は列に並んでいるという点が誤り。",
+  "explanation_ja": "街の交差点で人々が横断歩道を渡っている。誤答は、カフェの外で列に並んでいる・運河沿いを自転車で走っている・ホームで電車を待っている、のいずれも写真と異なる。",
   "credit": {
    "title": "File:2023 Amsterdam poto - Woman are walking the pedestrian crossing over the city road Stadhouderskade in early Spring sunlight; free download photo in high resolutions by Fons Heijnbroek , street photography in The Netherlands, CCO.jpg",
    "artist": "Fons Heijnsbroek",
@@ -1478,15 +1478,15 @@
   "image": "img/p1/ph041.jpg",
   "words": [
    {
-    "en": "unload",
-    "ja": "荷を降ろす"
+    "en": "handle",
+    "ja": "扱う"
    },
    {
     "en": "container",
     "ja": "コンテナ"
    }
   ],
-  "explanation_ja": "作業員たちがトラックから資材（網状の建材）を降ろしている。背景にはコンテナが積まれている。正解は unloading。他は荷車を押す女性、コンテナの塗装、バスへの乗車で、いずれも写っていない。",
+  "explanation_ja": "作業員たちがトラックのそばで資材（網状の建材）を扱っている。背景にはコンテナが積まれている。他は荷車を押す女性、コンテナの塗装、バスへの乗車で、いずれも写っていない。",
   "credit": {
    "title": "File:Workers load onto a truck, Hesco barrier bags.jpg",
    "artist": "AMISOM Public Information",
@@ -1494,14 +1494,14 @@
    "url": "https://commons.wikimedia.org/wiki/File:Workers_load_onto_a_truck,_Hesco_barrier_bags.jpg"
   },
   "choices": [
-   "Some workers are unloading materials from a truck.",
+   "Some workers are handling materials near a truck.",
    "Workers are painting the side of a red container.",
    "A woman is pushing a cart past the containers.",
    "Some people are boarding a bus near the containers."
   ],
   "answer": 0,
   "choices_ja": [
-   "作業員数人がトラックから資材を降ろしている。",
+   "作業員数人がトラックのそばで資材を扱っている。",
    "作業員たちが赤いコンテナの側面を塗装している。",
    "女性がコンテナの脇をカートを押して通り過ぎている。",
    "人々がコンテナの近くでバスに乗り込んでいる。"
@@ -2690,7 +2690,7 @@
   "answer": 1,
   "choices_ja": [
    "シャツがラックに掛かっている。",
-   "瓶が店の棚に並べられている。",
+   "ボトルが店の棚に並べられている。",
    "一番上の棚に果物がある。",
    "作業員が棚に商品を補充している。"
   ]
@@ -2926,7 +2926,7 @@
     "ja": "狭い"
    }
   ],
-  "explanation_ja": "通りを、大勢の人が歩いている。誤答の、店内で支払う客・自転車の集団・舗装工事は、写っていない。",
+  "explanation_ja": "通りに沿って、大勢の人が列に並んでいる。誤答の、店内で支払う客・自転車の集団・舗装工事は、写っていない。",
   "credit": {
    "title": "File:People waiting in line @ Harajuku (9439699385).jpg",
    "artist": "Guilhem Vellut from Annecy, France",
@@ -2937,14 +2937,14 @@
    "Customers are paying at a cashier inside a shop.",
    "Some workers are repairing the pavement.",
    "A group of cyclists is riding down the road.",
-   "Many people are walking along a street."
+   "Many people are standing in line along a street."
   ],
   "answer": 3,
   "choices_ja": [
    "客が店内のレジで支払いをしている。",
    "作業員数人が舗装を修理している。",
    "自転車に乗る一団が道を走っている。",
-   "大勢の人が通りを歩いている。"
+   "大勢の人が通りに沿って列に並んでいる。"
   ]
  },
  {
@@ -3250,7 +3250,7 @@
     "ja": "待つ"
    }
   ],
-  "explanation_ja": "駅のホールで、数人が電車の前で待っている。後ろに電車が停まっている。誤答は、トンネルを出る電車・券売機での切符購入・トラックへの荷物の積み込みで、どれも写っていない。",
+  "explanation_ja": "駅のホームで、数人が電車の前で待っている。後ろに電車が停まっている。誤答は、トンネルを出る電車・券売機での切符購入・トラックへの荷物の積み込みで、どれも写っていない。",
   "credit": {
    "title": "File:Commuters wait on Platforms 8&9 Roma Street Rail Station Brisbane P1290401.jpg",
    "artist": "John Robert McPherson",
@@ -3430,7 +3430,7 @@
     "ja": "フォークリフト"
    }
   ],
-  "explanation_ja": "ヘルメットと作業服の男性がフォークリフトの運転席に座り、操作しています。誤答は手作業で荷下ろしする、自転車に乗る、コンテナを塗装するで、写真と食い違います。",
+  "explanation_ja": "帽子と作業服の男性がフォークリフトの運転席に座り、操作しています。誤答は手作業で荷下ろしする、自転車に乗る、コンテナを塗装するで、写真と食い違います。",
   "credit": {
    "title": "File:Italian local national employee with U S Army for 36 years witness to huge mission growth in support of USAREUR-AF (6479943).jpg",
    "artist": "U.S. Army USASC by Cameron Porter",

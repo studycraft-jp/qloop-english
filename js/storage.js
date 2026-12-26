@@ -4,13 +4,25 @@ const LEARNING_KEYS = ['srs', 'flag', 'log', 'wrong', 'genre', 'solved', 'qflag'
 const HISTORY_MAX = 1000;
 const isRecord = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 
+// 細工や破損のあるバックアップから読み込んだ値で画面がくずれないように、形の合わない項目だけを捨てる。
+const isCount = value => Number.isFinite(value) && value >= 0;
+const isPair = value => Array.isArray(value) && value.length === 2 && value.every(isCount);
+const pick = (object, ok) => Object.fromEntries(Object.entries(object).filter(([key, value]) => ok(value, key)));
+const NUMBER_SETTINGS = ['rate', 'newPerDay', 'textScale', 'listeningSpeed', 'part2Gap'];
+const CLEAN = {
+  settings: value => pick(value, (v, k) => !NUMBER_SETTINGS.includes(k) || Number.isFinite(v)),
+  log: value => Object.fromEntries(Object.entries(value).filter(([, day]) => isRecord(day))
+    .map(([date, day]) => [date, pick(day, v => isCount(v) || isPair(v))])),
+  genre: value => pick(value, isPair),
+};
+
 export function load(key, fallback) {
   try {
     const raw = localStorage.getItem(PREFIX + key);
     if (raw === null) return fallback;
     const value = JSON.parse(raw);
     if (Array.isArray(fallback)) return Array.isArray(value) ? value : fallback;
-    if (isRecord(fallback)) return isRecord(value) ? value : fallback;
+    if (isRecord(fallback)) return isRecord(value) ? CLEAN[key]?.(value) ?? value : fallback;
     if (value === null || Array.isArray(value)) return fallback;
     return fallback == null || typeof value === typeof fallback ? value : fallback;
   } catch { return fallback; }
@@ -47,8 +59,18 @@ export const markSolved = id => setMark('solved', id, true);
 export const getQuestionFlags = () => readMarks('qflag');
 export const setQuestionFlag = (id, marked) => setMark('qflag', id, marked);
 export const getKnownWords = () => readMarks('known');
-export const setKnownWord = (id, marked) => setMark('known', id, marked);
+export function setKnownWord(id, marked) {
+  // 一度でも印を切り替えた単語は「チェック／覚えた」の対象にする。日付は入れない（今日の分に数えない）。
+  if (!(id in getVocabSeen()) && !update('vseen', {}, seen => ({ ...seen, [id]: '' }))) return false;
+  return setMark('known', id, marked);
+}
 export const getVocabSeen = () => load('vseen', {});
+// 「チェック」は、見たことがあって、まだ覚えていない単語。
+export function checkedTest(known = getKnownWords()) {
+  const seen = getVocabSeen();
+  const legacy = load('flag', {});
+  return id => !known[id] && (id in seen || id in legacy);
+}
 
 export function setWordMark(id, key, marked) {
   if (key === 'known') return setKnownWord(id, marked);
@@ -75,6 +97,17 @@ export function restoreMyWord({ word, index }) {
   if (list.some(w => w.id === word.id)) return true;
   list.splice(index, 0, word);
   return save('mywords', list);
+}
+
+// まとめて削除。戻り値は元に戻す関数（保存できなければ null）。
+export function removeMyWords(ids) {
+  const gone = new Set(ids), before = getMyWords();
+  if (!save('mywords', before.filter(w => !gone.has(w.id)))) return null;
+  return () => {
+    const now = getMyWords(), had = new Set(before.map(w => w.id));
+    return save('mywords', now.filter(w => !had.has(w.id))
+      .concat(before.filter(w => gone.has(w.id) || now.some(x => x.id === w.id))));
+  };
 }
 
 export const getInstallGuide = () => ({ dismissed: load('ui.installGuide', {}).dismissed === true });
@@ -167,6 +200,8 @@ export function parseBackup(json) {
   if (!isRecord(dump) || Object.entries(dump).some(
     ([key, value]) => !key.startsWith(PREFIX) || typeof value !== 'string'
   )) throw new Error('Invalid backup');
+  // 学習記録が1つもないファイルは、読み込むと今の記録が消えるだけなので受け付けない。
+  if (![...LEARNING_KEYS, 'mywords'].some(key => Object.hasOwn(dump, PREFIX + key))) throw new Error('Empty backup');
   return dump;
 }
 

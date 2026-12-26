@@ -64,6 +64,20 @@ let cancelPending = null;
 const AudioCtx = window.AudioContext || window.webkitAudioContext;
 let audioCtx = null;
 const audioBufferCache = new Map();
+const LOAD_TIMEOUT = 10000;
+
+// iOSは、タップの中で一度読み上げておかないと、あとから（タップなしで）声を出せないことがある。
+// 収録音声のあとに端末の読み上げを使う画面は、再生ボタンのタップから呼ぶ。
+let speechPrimed = false;
+export function unlockSpeech() {
+  if (!synth || speechPrimed) return;
+  try {
+    const u = new SpeechSynthesisUtterance(' ');
+    u.volume = 0;
+    synth.speak(u);
+    speechPrimed = true;
+  } catch { /* 使えない端末はそのまま */ }
+}
 
 export function unlockAudio() {
   if (!AudioCtx) return;
@@ -83,13 +97,27 @@ async function ensureAudioCtx() {
 async function getDecodedAudio(fullUrl) {
   if (!await ensureAudioCtx()) return null;
   if (!audioBufferCache.has(fullUrl)) {
-    const promise = fetch(fullUrl, { cache: 'no-cache' })
+    // 電波が弱いと応答が返らないことがあるので、期限を過ぎたら失敗にする。
+    const abort = new AbortController();
+    let timer;
+    const limit = new Promise((_, reject) => {
+      timer = setTimeout(() => { abort.abort(); reject(new Error('timeout')); }, LOAD_TIMEOUT);
+    });
+    const load = fetch(fullUrl, { cache: 'no-cache', signal: abort.signal })
       .then(res => (res.ok ? res.arrayBuffer() : Promise.reject(new Error('fetch failed'))))
-      .then(buf => audioCtx.decodeAudioData(buf))
+      .then(buf => audioCtx.decodeAudioData(buf));
+    const promise = Promise.race([load, limit])
+      .finally(() => clearTimeout(timer))
       .catch(err => { audioBufferCache.delete(fullUrl); throw err; });
     audioBufferCache.set(fullUrl, promise);
   }
   return audioBufferCache.get(fullUrl);
+}
+
+// 収録音声の長さ（秒）。先に読み込んでもおくので、続けて流すときの途切れも減る。
+export async function clipSeconds(src) {
+  if (!src) return null;
+  try { return (await getDecodedAudio(new URL(src, location.href).href))?.duration ?? null; } catch { return null; }
 }
 
 function playAudioClip(src, start, end, { rate } = {}) {
@@ -198,7 +226,7 @@ export function scaledRate(factor) {
   return Math.min(2, Math.max(0.5, Math.round(r * 100) / 100));
 }
 
-// segments: [{ text, lang?, voice?, pitch?, gap? }]
+// segments: [{ text, lang?, voice?, pitch?, gap?, optional? }]  optional の文は読めなくても先へ進む
 // rate は数値か関数（関数なら文ごとに読み直すので、再生中の速度変更が次の文から効く）。
 // from〜to を読み、loop なら止めるまで繰り返す。
 // 戻り値: true=最後まで再生、false=再生できなかった、null=途中で止めた
@@ -231,7 +259,7 @@ export async function playSegments(segments, { rate, from = 0, to = segments.len
           ok = await speak(s.text, { rate: r, lang: s.lang, voice: s.voice, pitch: s.pitch });
           if (token !== sequence) return null;
         }
-        if (!ok) return false;
+        if (!ok && !s.optional) return false;
         await wait(s.gap ?? 500);
       }
       if (loop) await wait(700);
@@ -316,25 +344,28 @@ export function bindSpeedControl(root, onChange) {
   });
 }
 
-// 速度は解く前に決める。開始画面の「始める」ボタンの前に置く。
-export function addSpeedPicker(el, startSelector) {
-  const box = document.createElement('div');
-  box.className = 'speed-picker';
-  box.innerHTML = speedControl(listeningSpeed(), '速度');
-  el.querySelector(startSelector).before(box);
-  bindSpeedControl(box, f => setSettings({ listeningSpeed: f }));
-}
-
 // リスニング問題の再生欄。中身は bindPlayback が作る。
 export const playRow = () => '<div class="playrow"></div>';
 
 const listeningSpeed = () => normalizeSpeed(getSettings().listeningSpeed);
+
+// 再生位置の棒。会話の1人の発言などを1区切りにし、その長さに合わせて幅を変える。
+// 選択肢を読む音声（(A)(B)…）は、長さが手がかりにならないよう同じ幅にする。
+const isChoiceLabel = label => /^\([A-D]\)$/.test(label ?? '');
+const trackHtml = segments => {
+  const even = segments.some(s => isChoiceLabel(s.label));
+  return `<div class="play-track" aria-hidden="true">${segments.map(s =>
+    `<span style="flex-grow:${even ? 1 : Math.max(12, s.text.length)}"><i></i></span>`).join('')}</div>`;
+};
+// 1区切りのおおよその秒数。次に移るまでの目安に使うだけなので、少し長めに見積もる。
+const roughSeconds = (segment, rate) => Math.max(1.2, segment.text.length / 13 / (rate || 1));
 
 // getSegments() は [{ text, label, voice?, pitch?, gap? }] を返す。
 // state は問題または会話ごとに共有する（本番モードの1回再生）。復習・見返しでは渡さない。
 export function bindPlayback(root, getSegments, state, { onSkip, solving = false } = {}) {
   const row = root.querySelector('.playrow');
   const segments = getSegments();
+  const choices = segments.some(s => isChoiceLabel(s.label));
   const options = segments.map((s, k) => `<option value="${k}">${s.label ?? k + 1}</option>`).join('');
   row.innerHTML = `
     <div class="play-main">
@@ -349,7 +380,13 @@ export function bindPlayback(root, getSegments, state, { onSkip, solving = false
       <button type="button" class="btn sm" data-act="loop">くり返し再生</button>
       <p class="hint">選んだ区間を、止めるまでくり返します。</p>
     </div>`}
+    ${trackHtml(segments)}
+    <div class="play-pos"><span data-pos aria-hidden="true"></span>
+      <button type="button" class="btn sm" data-act="back" hidden>1つもどる</button></div>
     <span class="hint play-status" role="status"></span>`;
+  const backBtn = row.querySelector('[data-act="back"]');
+  const posText = row.querySelector('[data-pos]');
+  const cells = [...row.querySelectorAll('.play-track span')];
   const playBtn = row.querySelector('[data-act="play"]');
   const skipBtn = row.querySelector('[data-act="skip"]');
   const repeatBtn = row.querySelector('[data-act="repeat"]');
@@ -375,13 +412,41 @@ export function bindPlayback(root, getSegments, state, { onSkip, solving = false
       : progress.failed ? '▶ 再試行' : state?.used ? '再生済み' : progress.finished ? '▶ もう一度' : '▶ 再生';
     if (loopBtn) loopBtn.textContent = active === 'loop' ? '■ 停止' : 'くり返し再生';
     playBtn.disabled = !!state?.used || active === 'loop';
-    skipBtn.hidden = !progress.failed || !!state || !onSkip;
+    skipBtn.hidden = !progress.failed || !onSkip;
     if (repeatBtn) repeatBtn.hidden = !!state;
     if (state && panel) panel.hidden = true;
     status.classList.toggle('audio-error', !!progress.failed);
     if (progress.failed) status.textContent = '音声を再生できませんでした。端末の音声設定を確認して再試行するか、採点せずスキップできます。';
-    else if (active) status.textContent = `${active === 'loop' ? '区間リピート中' : '再生中'}（${progress.index + 1} / ${segments.length}）`;
+    else if (active) status.textContent = active === 'loop' ? '区間リピート中' : '';
     else status.textContent = state ? (state.used ? '本番モードの再生は1回です。' : '本番モードでは1回だけ再生できます。') : '';
+    paintTrack(active);
+  }
+  // いまどこかを、棒と文字の両方で示す。止めたときは、止めた所に印を残す。
+  function paintTrack(active) {
+    const k = progress.index ?? -1;
+    const done = progress.finished && !active;
+    cells.forEach((cell, i) => {
+      const now = !!active && i === k;
+      cell.classList.toggle('is-done', done || (k >= 0 && i < k));
+      cell.classList.toggle('is-here', !done && !active && i === k);
+      if (cell.classList.contains('is-now') === now && (!now || cell.dataset.at === String(progress.at))) return;
+      cell.classList.remove('is-now');
+      if (!now) return;
+      cell.dataset.at = String(progress.at);
+      const fill = cell.firstElementChild;
+      fill.style.animationDuration = `${roughSeconds(segments[i], rate())}s`;
+      fill.style.animationDelay = `${(progress.at - performance.now()) / 1000}s`;
+      void fill.offsetWidth;
+      cell.classList.add('is-now');
+    });
+    const label = segments[k]?.label ?? '';
+    posText.textContent = done ? '最後まで再生しました'
+      : k < 0 ? (choices ? '' : `全${segments.length}区切り`)
+      : isChoiceLabel(label) ? `${label[1]} の文${active ? 'を再生中' : 'で停止'}`
+      : choices ? `${label}${active ? 'を再生中' : 'で停止'}`
+      : `${k + 1} / ${segments.length} ${active ? 'を再生中' : 'で停止'}`;
+    backBtn.hidden = !!state;
+    backBtn.disabled = k < 0 || active === 'loop' || (k === 0 && !active && !done);
   }
   onPlayingChange = render;
 
@@ -389,11 +454,13 @@ export function bindPlayback(root, getSegments, state, { onSkip, solving = false
     const current = ++generation;
     mode = nextMode;
     progress.failed = false;
+    progress.finished = false;
     progress.index = opts.from ?? 0;
+    progress.at = performance.now();
     if (state) state.used = true;
     const result = await playSegments(segments, {
       rate, alive: () => viewActive() && (!!state || row.isConnected), ...opts,
-      onStart(k) { progress.index = k; (state?.render ?? render)(); }
+      onStart(k) { progress.index = k; progress.at = performance.now(); (state?.render ?? render)(); }
     }).catch(() => false);
     if (current !== generation) return;
     progress.failed = result === false;
@@ -406,6 +473,13 @@ export function bindPlayback(root, getSegments, state, { onSkip, solving = false
     if (mode === 'play') return stopSpeech();
     return run('play', {});
   }
+  // 聞き取れなかったら1つ前から聞き直す。最後まで聞いたあとは、最後の区切りをもう一度。
+  function back() {
+    if (state) return;
+    const k = progress.index ?? 0;
+    const from = progress.finished && !isPlaying() ? segments.length - 1 : Math.max(0, k - 1);
+    return run('play', { from });
+  }
   function loop() {
     if (mode === 'loop') return stopSpeech();
     let a = Number(from.value), b = Number(to.value);
@@ -414,6 +488,7 @@ export function bindPlayback(root, getSegments, state, { onSkip, solving = false
   }
   if (state) state.render = render;
   playBtn.onclick = start;
+  backBtn.onclick = back;
   skipBtn.onclick = () => { stopSpeech(); onSkip?.(); };
   if (loopBtn) loopBtn.onclick = loop;
   if (repeatBtn) repeatBtn.onclick = () => {

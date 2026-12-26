@@ -1,6 +1,6 @@
 import { esc, addSinglePractice } from './quiz.js';
 import { photoCreditHtml } from './credit.js';
-import { speechSupported, bindPlayback, playRow, sequenceSegments, addSpeedPicker } from './speech.js';
+import { speechSupported, bindPlayback, playRow, sequenceSegments } from './speech.js';
 import { choicesTr } from './trhtml.js';
 
 const KINDS = { すべて: null, 人物: 'people', '物・場所': 'scene' };
@@ -92,8 +92,6 @@ export function renderPart1(el, data) {
       count: v ? all.filter(q => q.kind === v).length : all.length,
     }));
     el.innerHTML = `
-      <div class="summary"></div>
-      <p class="hint" style="margin-top:12px">写真を見て、読み上げられる4つの文から正しいものを選びます。文は解答後に表示されます。</p>
       <button class="cta primary" id="p1Start"><b><span data-size></span>問を始める</b><span data-condition></span><i>→</i></button>`;
     addSinglePractice(el, pool(), p1Options, home, all.length, undefined, {
       options: typeOptions,
@@ -101,7 +99,6 @@ export function renderPart1(el, data) {
       resetValue: 'すべて',
       onChange: v => { kindLabel = v; home(); },
     });
-    addSpeedPicker(el, '#p1Start');
   }
   home();
 }

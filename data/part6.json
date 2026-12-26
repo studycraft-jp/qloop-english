@@ -1363,7 +1363,7 @@
           "植えること（動名詞・現在分詞）",
           "植えられた（過去受動態）",
           "植えること・ために（to不定詞）",
-          "植えられた（過去・過去分詞）"
+          "植えた／植えられた（過去形・過去分詞）"
         ]
       },
       {
@@ -1698,7 +1698,7 @@
     "docType": "広告",
     "title": "海辺のシーフード店の宣伝",
     "passage": "Taste the Coast at Salt & Pine!\nSalt & Pine, Marlow Bay's favorite seafood restaurant, is now offering a three-course dinner for just $28. Every dish is prepared with fish that is caught locally each morning. [1] The dining room overlooks the harbor, and many guests enjoy watching the boats at sunset. Our chef, Marco Lin, changes the menu every month, so there is always something new to try. Reserve a table [2] calling 555-0143 or visiting our website. Guests who dine with us on weekdays will [3] a free dessert. We look forward to [4] you this season!",
-    "translation_ja": "ソルト＆パインで海辺の味を！\nマーロウ湾で人気のシーフードレストラン、ソルト＆パインでは、3品のディナーをわずか28ドルでご提供中です。どの料理も、毎朝地元で獲れた魚を使っています。ダイニングルームは港を見渡せ、夕日に染まる船を眺めて楽しむお客様も多くいます。そのため、食材はいつも新鮮です。シェフのマルコ・リンは毎月メニューを替えるので、いつも新しい味をお楽しみいただけます。555-0143へのお電話か当店ウェブサイトでご予約ください。平日にご来店のお客様には、デザートを無料で差し上げます。今シーズンのご来店をお待ちしております。",
+    "translation_ja": "ソルト＆パインで海辺の味を！\nマーロウ湾で人気のシーフードレストラン、ソルト＆パインでは、3品のディナーをわずか28ドルでご提供中です。どの料理も、毎朝地元で獲れた魚を使っています。そのため、食材はいつも新鮮です。ダイニングルームは港を見渡せ、夕日に染まる船を眺めて楽しむお客様も多くいます。シェフのマルコ・リンは毎月メニューを替えるので、いつも新しい味をお楽しみいただけます。555-0143へのお電話か当店ウェブサイトでご予約ください。平日にご来店のお客様には、デザートを無料で差し上げます。今シーズンのご来店をお待ちしております。",
     "questions": [
       {
         "kind": "文挿入",

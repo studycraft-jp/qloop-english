@@ -1295,13 +1295,13 @@
     {
       "part": 4,
       "source": "Good morning, everyone, and thank you for coming to Pinehurst Pediatric Clinic's monthly staff huddle. I'm glad to share that our new automated text-reminder system reduced missed checkup appointments by nearly a third last month, freeing up more same-day slots for urgent visits. Next Monday, we will also begin offering extended evening hours until seven-thirty on Tuesdays and Thursdays to help working parents avoid taking time off during the afternoon. Please check the revised rotation chart posted in the nurses' lounge before Friday so we can finalize any shift swaps with plenty of notice.",
-      "translation": "皆さんおはようございます、パインハースト小児科クリニックの月例スタッフミーティングへお集まりいただきありがとうございます。新しく導入した自動テキストリマインダーにより、先月の健診キャンセルが約3分の1減少し、急患用の当日枠をより多く確保できたことを嬉しくご報告します。来週月曜日からは、働く保護者が午後に仕事を休まずに済むよう、火曜と木曜の診療時間を午後7時30分まで延長して開始します。十分な余裕をもってシフト交換を確定できるよう、金曜日までに看護師控室に掲示された改訂ローテーション表をご確認ください。",
+      "translation": "皆さんおはようございます、パインハースト小児科クリニックの月例スタッフミーティングへお集まりいただきありがとうございます。新しく導入した自動テキストリマインダーにより、先月の健診の受診忘れ（無断欠席）が約3分の1減少し、急患用の当日枠をより多く確保できたことを嬉しくご報告します。来週月曜日からは、働く保護者が午後に仕事を休まずに済むよう、火曜と木曜の診療時間を午後7時30分まで延長して開始します。十分な余裕をもってシフト交換を確定できるよう、金曜日までに看護師控室に掲示された改訂ローテーション表をご確認ください。",
       "questions": [
         {
           "id": "m06-048",
           "prompt": "What positive effect did the text-reminder system have last month?",
           "translation": "自動テキストリマインダーは先月どのような良い効果をもたらしましたか。",
-          "explanation": "健診の無断・直前キャンセルが約3分の1減り、急患用の当日枠を増やせました。",
+          "explanation": "健診の受診忘れ（無断欠席）が約3分の1減り、急患用の当日枠を増やせました。",
           "choices": [
             {
               "en": "It shortened average waiting-room times by half.",
@@ -1309,7 +1309,7 @@
             },
             {
               "en": "It cut missed checkup appointments by almost a third.",
-              "ja": "健診のキャンセルを約3分の1減らした。"
+              "ja": "健診の受診忘れ（無断欠席）を約3分の1減らした。"
             },
             {
               "en": "It lowered monthly telephone billing costs.",
@@ -2127,7 +2127,7 @@
     {
       "part": 7,
       "source": "TEXT MESSAGE CHAIN — SILVERLEAF BOOKBINDERS\n\n[9:18 A.M.] Dana: Morning Leo, are the gold-foil embossing plates ready for the Harborview Hotel menu covers? We promised to ship 120 menus by 3:00 P.M. today.\n[9:21 A.M.] Leo: Just pulled them from the engraver—they look razor sharp! One small snag: we only have 95 navy leatherette covers cut to size on the table.\n[9:23 A.M.] Dana: Can you cut 25 more from the reserve roll in Storage Rack B? I'll pre-heat the foil press so we can stamp all 120 in a single run.\n[9:26 A.M.] Leo: Already pulling the reserve roll down now. I'll have the extra 25 covers trimmed and stacked by your press by 10:15.",
-      "translation": "テキストメッセージ履歴 — シルバーリーフ製本所\n\n[09:18] ダナ：おはようレオ、ハーバービュー・ホテルのメニュー表紙用の金箔型押し版は準備できましたか。今日15時までに120冊発送する約束です。\n[09:21] レオ：今ちょうど彫刻機から取り出しました、切れ味抜群の仕上がりです！1点だけ小さな問題があり、裁断済みの紺色合皮表紙がテーブル上に95枚しかありません。\n[09:23] ダナ：保管ラックBの予備ロールからあと25枚裁断できますか。120枚まとめて箔押しできるよう、私の方で箔押し機を予熱しておきます。\n[09:26] レオ：もう予備ロールを下ろしています。追加25枚の表紙を裁断して、10時15分までにあなたのプレス機の横に積んでおきますね。",
+      "translation": "テキストメッセージ履歴 — シルバーリーフ製本所\n\n[09:18] ダナ：おはようレオ、ハーバービュー・ホテルのメニュー表紙用の金箔型押し版は準備できましたか。今日15時までに120冊発送する約束です。\n[09:21] レオ：今ちょうど彫刻機から取り出しました、輪郭がとてもくっきり仕上がっています！1点だけ小さな問題があり、裁断済みの紺色合皮表紙がテーブル上に95枚しかありません。\n[09:23] ダナ：保管ラックBの予備ロールからあと25枚裁断できますか。120枚まとめて箔押しできるよう、私の方で箔押し機を予熱しておきます。\n[09:26] レオ：もう予備ロールを下ろしています。追加25枚の表紙を裁断して、10時15分までにあなたのプレス機の横に積んでおきますね。",
       "questions": [
         {
           "id": "m06-080",
@@ -2290,8 +2290,8 @@
     },
     {
       "part": 7,
-      "source": "MEADOWVIEW KITCHEN — CORPORATE BREAKFAST PACKAGES\n\n- Express Continental ($11/person): Fresh pastries, seasonal fruit bowl, brewed coffee & hot tea\n- Executive Hot Buffet ($18/person): Scrambled eggs, roasted potatoes, turkey or veggie sausage, pastries, fruit, coffee & juice\n- Wellness Boxed Breakfast ($15/person): Individual Greek yogurt parfait, whole-grain muffin, sliced apple, cold-pressed juice\n\nMinimum order: 15 guests. Delivery & setup fee: $35 flat within downtown (waived on orders over $400 before tax).\nDietary labels and compostable utensils are included at no extra cost. Order changes accepted up to 24 hours before event start.\n\n--- Email ---\nTo: catering@meadowviewkitchen.example\nFrom: p.gomez@northstarlaw.example\nDate: April 7\nSubject: Breakfast Order for April 11 Partner Retreat\n\nHello Meadowview Team,\n\nWe would like to place a breakfast order for our quarterly partner retreat on Friday, April 11, with setup requested by 7:45 A.M. at our downtown office (310 Cedar Avenue, 12th Floor). We will have 24 attendees in total, and we'd like the Executive Hot Buffet with sausage split evenly between turkey and veggie options.\n\nAlso, two partners have nut allergies, so please make sure the pastry tray is completely nut-free and clearly labeled. Could you send an order confirmation showing our total cost before tax?\n\nThank you,\nPatricia Gomez",
-      "translation": "メドウビュー・キッチン — 法人向け朝食ケータリングプラン\n\n・エクスプレス・コンチネンタル（1名11ドル）：焼きたてペストリー、季節のフルーツボウル、淹れたてコーヒー＆紅茶\n・エグゼクティブ・ホットビュッフェ（1名18ドル）：スクランブルエッグ、ローストポテト、七面鳥または野菜ソーセージ、ペストリー、フルーツ、コーヒー＆ジュース\n・ウェルネス・ボックス朝食（1名15ドル）：個別ギリシャヨーグルトパフェ、全粒粉マフィン、カットリンゴ、コールドプレスジュース\n\n最低注文人数：15名様。中心街の配達・設営費：一律35ドル（税抜400ドル以上のご注文で無料）。\nアレルギー・食事表示ラベルおよび堆肥化可能カトラリーは無料同梱。注文変更は開始24時間前まで受付。\n\n--- メール ---\n宛先：catering@meadowviewkitchen.example\n差出人：p.gomez@northstarlaw.example\n日付：4月7日\n件名：4月11日パートナー合宿の朝食注文について\n\nメドウビューご担当者様\n\n4月11日（金）に開催する四半期パートナー合宿の朝食を注文したくご連絡いたしました（中心街オフィス・シーダー通り310番地12階へ午前7時45分までの設営希望）。参加者は合計24名で、エグゼクティブ・ホットビュッフェを希望し、ソーセージは七面鳥と野菜を半々にしてください。\n\nまた、パートナー2名にナッツアレルギーがありますので、ペストリートレイは完全にナッツ不使用とし分かりやすく表示をお願いします。税抜合計金額を記載した注文確認書をお送りいただけますでしょうか。\n\nよろしくお願いいたします。\nパトリシア・ゴメス",
+      "source": "MEADOWVIEW KITCHEN — CORPORATE BREAKFAST PACKAGES\n\n- Express Continental ($11/person): Fresh pastries, seasonal fruit bowl, brewed coffee & hot tea\n- Executive Hot Buffet ($18/person): Scrambled eggs, roasted potatoes, turkey or veggie sausage, pastries, fruit, coffee & juice\n- Wellness Boxed Breakfast ($15/person): Individual Greek yogurt parfait, whole-grain muffin, sliced apple, cold-pressed juice\n\nMinimum order: 15 guests. Delivery & setup fee: $35 flat within downtown (waived on orders over $400 before tax).\nDietary labels and compostable utensils are included at no extra cost. Order changes accepted up to 24 hours before the requested setup time.\n\n--- Email ---\nTo: catering@meadowviewkitchen.example\nFrom: p.gomez@northstarlaw.example\nDate: April 7\nSubject: Breakfast Order for April 11 Partner Retreat\n\nHello Meadowview Team,\n\nWe would like to place a breakfast order for our quarterly partner retreat on Friday, April 11, with setup requested by 7:45 A.M. at our downtown office (310 Cedar Avenue, 12th Floor). We will have 24 attendees in total, and we'd like the Executive Hot Buffet with sausage split evenly between turkey and veggie options.\n\nAlso, two partners have nut allergies, so please make sure the pastry tray is completely nut-free and clearly labeled. Could you send an order confirmation showing our total cost before tax?\n\nThank you,\nPatricia Gomez",
+      "translation": "メドウビュー・キッチン — 法人向け朝食ケータリングプラン\n\n・エクスプレス・コンチネンタル（1名11ドル）：焼きたてペストリー、季節のフルーツボウル、淹れたてコーヒー＆紅茶\n・エグゼクティブ・ホットビュッフェ（1名18ドル）：スクランブルエッグ、ローストポテト、七面鳥または野菜ソーセージ、ペストリー、フルーツ、コーヒー＆ジュース\n・ウェルネス・ボックス朝食（1名15ドル）：個別ギリシャヨーグルトパフェ、全粒粉マフィン、カットリンゴ、コールドプレスジュース\n\n最低注文人数：15名様。中心街の配達・設営費：一律35ドル（税抜400ドル以上のご注文で無料）。\nアレルギー・食事表示ラベルおよび堆肥化可能カトラリーは無料同梱。注文変更は設営希望時刻の24時間前まで受付。\n\n--- メール ---\n宛先：catering@meadowviewkitchen.example\n差出人：p.gomez@northstarlaw.example\n日付：4月7日\n件名：4月11日パートナー合宿の朝食注文について\n\nメドウビューご担当者様\n\n4月11日（金）に開催する四半期パートナー合宿の朝食を注文したくご連絡いたしました（中心街オフィス・シーダー通り310番地12階へ午前7時45分までの設営希望）。参加者は合計24名で、エグゼクティブ・ホットビュッフェを希望し、ソーセージは七面鳥と野菜を半々にしてください。\n\nまた、パートナー2名にナッツアレルギーがありますので、ペストリートレイは完全にナッツ不使用とし分かりやすく表示をお願いします。税抜合計金額を記載した注文確認書をお送りいただけますでしょうか。\n\nよろしくお願いいたします。\nパトリシア・ゴメス",
       "questions": [
         {
           "id": "m06-086",
@@ -2372,7 +2372,7 @@
           "id": "m06-089",
           "prompt": "By when must Ms. Gomez submit any changes to her headcount?",
           "translation": "ゴメスさんが人数変更を連絡する必要がある期限はいつまでですか。",
-          "explanation": "注文変更は開始24時間前まで受付。設営希望が4月11日午前7時45分なので、4月10日午前7時45分までです。",
+          "explanation": "注文変更は設営希望時刻の24時間前まで受付。設営希望が4月11日午前7時45分なので、4月10日午前7時45分までです。",
           "choices": [
             {
               "en": "April 8 at 7:45 A.M.",
@@ -2555,7 +2555,7 @@
     {
       "part": 7,
       "source": "ALDERGROVE COMMERCE TOWER — SHARED AMENITY SCHEDULE\n\n- Fitness Studio (3rd Floor): Mon–Fri 6:00 A.M.–8:30 P.M. | Free for tenant badge holders\n- Rooftop Lounge (14th Floor): Mon–Fri 8:00 A.M.–7:00 P.M. | Private evening bookings available after 7:00 P.M.\n- Conference Center (4th Floor, Rooms 4A–4C): Mon–Fri 7:30 A.M.–6:30 P.M. | Book via tenant portal up to 30 days ahead\n- Ground-Floor Mail & Freight Room: Mon–Fri 8:00 A.M.–5:30 P.M. | Signature required for pallets over 25 kg\n\n--- Tenant Notice ---\nTo: All Aldergrove Commerce Tower Tenants\nFrom: Property Management\nDate: October 2\nSubject: Temporary Amenity Adjustments — Week of October 6\n\nDear Tenants,\n\nNext week, certified electricians will install backup generator transfer switches across several common floors. Please note two temporary schedule changes:\n\nFirst, the 4th-floor Conference Center (Rooms 4A–4C) will be closed all day Tuesday, October 7. Tenants who already reserved a 4th-floor room for October 7 have been reassigned automatically to the 14th-floor Rooftop Lounge, which will be reserved exclusively for those meetings from 8:00 A.M. to 5:00 P.M. that day.\n\nSecond, the Ground-Floor Mail & Freight Room will close early at 3:30 P.M. on Thursday, October 9, so crews can inspect the loading-dock breaker panel. The 3rd-floor Fitness Studio will operate on its regular schedule all week without interruption.",
-      "translation": "アルダーグローブ・コマースタワー — 共用施設利用案内\n\n・フィットネススタジオ（3階）：月〜金 6:00〜20:30｜テナント社員証保持者は無料\n・屋上ラウンジ（14階）：月〜金 8:00〜19:00｜19時以降は貸切夜間予約可\n・カンファレンスセンター（4階 4A〜4C室）：月〜金 7:30〜18:30｜テナントポータルから30日前まで予約可\n・1階郵便・貨物室：月〜金 8:00〜17:30｜25キロ超のパレットは署名必須\n\n--- テナント向けお知らせ ---\n宛先：アルダーグローブ・コマースタワー 全テナント各位\n差出人：ビル管理事務所\n日付：10月2日\n件名：10月6日の週の共用施設一時変更について\n\nテナントの皆さま\n\n来週、認定電気工事士が複数の共用フロアで非常用発電機の切替スイッチを設置します。以下の2点の一時的なスケジュール変更にご注意ください。\n\n1点目に、4階カンファレンスセンター（4A〜4C室）は10月7日（火）終日閉鎖となります。10月7日に4階会議室をすでに予約済みのテナント様は、14階屋上ラウンジへ自動的に振り替えられており、当日は午前8時から午後5時までそれら会議専用となります。\n\n2点目に、荷積み場のブレーカー盤点検のため、1階郵便・貨物室は10月9日（木）午後3時30分に早閉めいたします。3階フィットネススタジオは今週を通じて通常どおり中断なく営業いたします。",
+      "translation": "アルダーグローブ・コマースタワー — 共用施設利用案内\n\n・フィットネススタジオ（3階）：月〜金 6:00〜20:30｜テナント社員証保持者は無料\n・屋上ラウンジ（14階）：月〜金 8:00〜19:00｜19時以降は貸切夜間予約可\n・カンファレンスセンター（4階 4A〜4C室）：月〜金 7:30〜18:30｜テナントポータルから30日前まで予約可\n・1階郵便・貨物室：月〜金 8:00〜17:30｜25キロ超のパレットは署名必須\n\n--- テナント向けお知らせ ---\n宛先：アルダーグローブ・コマースタワー 全テナント各位\n差出人：ビル管理事務所\n日付：10月2日\n件名：10月6日の週の共用施設一時変更について\n\nテナントの皆さま\n\n来週、認定電気工事士が複数の共用フロアで非常用発電機の切替スイッチを設置します。以下の2点の一時的なスケジュール変更にご注意ください。\n\n1点目に、4階カンファレンスセンター（4A〜4C室）は10月7日（火）終日閉鎖となります。10月7日に4階会議室をすでに予約済みのテナント様は、14階屋上ラウンジへ自動的に振り替えられており、当日は午前8時から午後5時までそれら会議専用となります。\n\n2点目に、荷積み場のブレーカー盤点検のため、1階郵便・貨物室は10月9日（木）午後3時30分に早閉めいたします。3階フィットネススタジオはその週を通じて通常どおり中断なく営業いたします。",
       "questions": [
         {
           "id": "m06-096",
@@ -2636,7 +2636,7 @@
           "id": "m06-099",
           "prompt": "Which shared amenity will NOT experience any schedule changes during the week of October 6?",
           "translation": "10月6日の週にスケジュール変更の影響を一切受けない共用施設はどれですか。",
-          "explanation": "3階フィットネススタジオは今週を通じて通常どおり中断なく営業すると明記されています。",
+          "explanation": "3階フィットネススタジオはその週を通じて通常どおり中断なく営業すると明記されています。",
           "choices": [
             {
               "en": "The 3rd-floor Fitness Studio",

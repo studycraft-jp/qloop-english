@@ -85,7 +85,7 @@
     "sentence": "The company plans to ------- its product line next spring.",
     "choices": [
       "expand",
-      "examine",
+      "exceed",
       "expire",
       "express"
     ],
@@ -94,7 +94,7 @@
     "translation_ja": "同社は、来春に製品ラインを拡大する計画です。",
     "choices_ja": [
       "拡大する",
-      "調査する",
+      "超える",
       "期限が切れる",
       "表現する"
     ]
@@ -110,7 +110,7 @@
       "himself"
     ],
     "answer": 3,
-    "explanation_ja": "主語と目的語が同じ人物の強調・再帰用法で himself。「自分自身で」の意味。",
+    "explanation_ja": "主語 Mr. Lee を強調する himself（強調用法）。「自分自身で」の意味で、なくても文は成り立つ。",
     "translation_ja": "リーさんは、顧客に送る前に自ら提案書を確認しました。",
     "choices_ja": [
       "彼は（主格）",
@@ -627,7 +627,7 @@
       "on",
       "in",
       "at",
-      "for"
+      "to"
     ],
     "answer": 0,
     "explanation_ja": "特定の日付の前には on。in は月・年、at は時刻に使う。",
@@ -636,7 +636,7 @@
       "〜に（日付・曜日）",
       "〜に（月・年）",
       "〜に（特定の時刻）",
-      "〜の予定で（対象・予定）"
+      "〜へ・〜まで（到達点）"
     ]
   },
   {
@@ -885,7 +885,7 @@
     "sentence": "The manager introduced ------- to the new clients.",
     "choices": [
       "he",
-      "him",
+      "they",
       "himself",
       "his"
     ],
@@ -894,7 +894,7 @@
     "translation_ja": "部長は、新しい顧客に自己紹介をしました。",
     "choices_ja": [
       "彼は（主格）",
-      "彼を・彼に（目的格）",
+      "彼らは（主格・複数）",
       "彼自身（再帰代名詞）",
       "彼の／彼のもの（所有格・所有代名詞）"
     ]
@@ -3362,7 +3362,7 @@
   {
     "id": "p169",
     "genre": "動詞の形",
-    "sentence": "The manager insisted that every expense report ------- submitted to the finance office by noon.",
+    "sentence": "The manager requested that every expense report ------- submitted to the finance office by noon.",
     "choices": [
       "was",
       "be",
@@ -3370,7 +3370,7 @@
       "is"
     ],
     "answer": 1,
-    "explanation_ja": "insist that 節（要求・主張）では動詞は原形（仮定法現在）なので be submitted。",
+    "explanation_ja": "request that 節（要求・提案）では動詞は原形（仮定法現在）なので be submitted。",
     "translation_ja": "マネージャーは、すべての経費報告書を正午までに経理部に提出するよう強く求めました。",
     "choices_ja": [
       "〜だった（直説法過去）",
@@ -4451,7 +4451,7 @@
     ],
     "answer": 3,
     "explanation_ja": "either A or B の形なので or が正解。and, nor, but は either と対応しない。",
-    "translation_ja": "参加者は金曜日までに、オンラインまたは電話のどちらかで登録できます。",
+    "translation_ja": "参加者は金曜日より前に、オンラインまたは電話のどちらかで登録できます。",
     "choices_ja": [
       "しかし",
       "〜と",
@@ -5084,7 +5084,7 @@
     "genre": "代名詞",
     "sentence": "The report does not include ------- information about the company's overseas sales.",
     "choices": [
-      "some",
+      "many",
       "each",
       "any",
       "both"
@@ -5093,7 +5093,7 @@
     "explanation_ja": "否定文で「少しも〜ない」の意味になるのは any。each や both は不可算名詞 information に使えない。",
     "translation_ja": "その報告書には、会社の海外売上に関する情報は一切含まれていません。",
     "choices_ja": [
-      "いくつかの（肯定文用）",
+      "多くの（可算名詞用）",
       "それぞれの",
       "いかなる〜も（否定文用）",
       "両方の"

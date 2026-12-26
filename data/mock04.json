@@ -193,7 +193,7 @@
       "questions": [
         {
           "id": "m04-007",
-          "explanation": "転送依頼に対し、少し席を外すが10分以内に送ると承諾しています。",
+          "explanation": "転送依頼に対し、席に戻り次第送ると承諾しています。",
           "choices": [
             {
               "en": "Sure, I'll send it over as soon as I'm back at my desk.",

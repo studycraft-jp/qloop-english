@@ -2,6 +2,7 @@ import { initUpdates } from './pwa.js';
 import { initMotion } from './motion.js';
 import { initAdFree } from './adfree.js';
 import { skeleton, hideSplash } from './intro.js';
+import { initInAppNotice, inAppName } from './inapp.js';
 import { getSettings, setSettings, getInstallGuide, setInstallGuideDismissed } from './storage.js';
 import { renderVocab } from './vocab.js';
 import { renderReading } from './reading.js';
@@ -115,7 +116,8 @@ function initInstallGuide() {
   const apple = /iPhone|iPad/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
   const androidChrome = /Android/i.test(ua) && /Chrome\//i.test(ua)
     && !/EdgA\/|OPR\/|SamsungBrowser\/|\bwv\b/i.test(ua);
-  if (!apple && !androidChrome) return;
+  // アプリ内ブラウザからはホーム画面に追加できないので、先に「Safariで開く」を案内する
+  if ((!apple && !androidChrome) || inAppName(ua)) return;
 
   const guide = document.getElementById('installGuide');
   const title = document.getElementById('installGuideTitle');
@@ -155,6 +157,7 @@ function initInstallGuide() {
 }
 
 function init() {
+  initInAppNotice();
   initAdFree();
   applyTheme();
   initMotion();

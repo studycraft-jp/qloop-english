@@ -593,7 +593,7 @@
   "pos": "動",
   "meaning": "実演する、示す",
   "example": "The sales rep will demonstrate how the machine works.",
-  "example_ja": "営業担当者がその機械の使い方を実演する。",
+  "example_ja": "営業担当者がその機械の仕組みを実演する。",
   "priority": 2,
   "tags": [
    "営業・販促"
@@ -1478,7 +1478,7 @@
  {
   "id": "v124",
   "word": "part-time",
-  "pos": "形",
+  "pos": "形・副",
   "meaning": "非常勤の、パートタイムの",
   "example": "She works part-time while studying at night school.",
   "example_ja": "彼女は夜間学校に通いながらパートタイムで働いている。",
@@ -3711,7 +3711,7 @@
   "id": "v310",
   "word": "endorse",
   "pos": "動",
-  "meaning": "推奨する、宣伝に起用される",
+  "meaning": "推奨する、（有名人が商品を）宣伝する",
   "example": "A famous athlete agreed to endorse our new running shoes.",
   "example_ja": "有名選手が当社の新しいランニングシューズの宣伝に同意した。",
   "priority": 3,
@@ -4577,7 +4577,7 @@
   "pos": "名",
   "meaning": "露出",
   "example": "The trade show gave our startup valuable exposure.",
-  "example_ja": "その展示会は当社の新興企業に貴重な露出機会を与えた。",
+  "example_ja": "その展示会は新興企業である当社に貴重な露出の機会を与えてくれた。",
   "priority": 2,
   "tags": [
    "営業・販促"
@@ -5992,8 +5992,8 @@
   "word": "file",
   "pos": "動",
   "meaning": "整理保管する、提出する",
-  "example": "She filed all the receipts in alphabetical order by date.",
-  "example_ja": "彼女は領収書をアルファベット順に整理した。",
+  "example": "She filed all the receipts in order by date.",
+  "example_ja": "彼女はすべての領収書を日付順に整理した。",
   "priority": 1,
   "tags": [
    "オフィス・IT"
@@ -6065,7 +6065,7 @@
   "pos": "名",
   "meaning": "添付ファイル",
   "example": "The attachment contains the updated sales figures for this quarter.",
-  "example_ja": "添付ファイルには最新の売上数値が入っている。",
+  "example_ja": "添付ファイルには今四半期の最新の売上数値が入っている。",
   "priority": 1,
   "tags": [
    "オフィス・IT"
@@ -6305,7 +6305,7 @@
   "pos": "熟",
   "meaning": "電話を切る",
   "example": "Please hang up and dial the number again.",
-  "example_ja": "私が問題を説明する前に電話を切った。",
+  "example_ja": "いったん電話を切って、もう一度おかけ直しください。",
   "priority": 2,
   "tags": [
    "オフィス・IT"
@@ -6509,7 +6509,7 @@
   "pos": "名",
   "meaning": "認証",
   "example": "Two-step authentication adds another layer of protection to your account.",
-  "example_ja": "二段階認証は保護の層をもう一つ加える。",
+  "example_ja": "二段階認証はアカウントの保護をさらに一段強化する。",
   "priority": 3,
   "tags": [
    "オフィス・IT"
@@ -6713,7 +6713,7 @@
   "pos": "名",
   "meaning": "修正プログラム",
   "example": "A security patch will be installed on all computers tonight.",
-  "example_ja": "今夜セキュリティ修正プログラムが導入される。",
+  "example_ja": "今夜、すべてのコンピューターにセキュリティ修正プログラムが導入される。",
   "priority": 2,
   "tags": [
    "オフィス・IT"
@@ -7277,7 +7277,7 @@
   "pos": "名",
   "meaning": "プラットホーム",
   "example": "The express train to Kyoto leaves from platform nine.",
-  "example_ja": "京都行きの快速は9番ホームから出る。",
+  "example_ja": "京都行きの急行は9番ホームから出る。",
   "priority": 1,
   "tags": [
    "旅行・出張"
@@ -10071,7 +10071,7 @@
   "id": "v840",
   "word": "tenant improvement",
   "pos": "熟",
-  "meaning": "入居者負担の内装工事",
+  "meaning": "入居者（テナント）向けの内装工事",
   "example": "The landlord offered an allowance for tenant improvement work.",
   "example_ja": "家主は内装工事のための手当を提示した。",
   "priority": 3,
@@ -11525,7 +11525,7 @@
   "pos": "動",
   "meaning": "控える、差し控える",
   "example": "Passengers are asked to refrain from using phones during boarding.",
-  "example_ja": "乗客は搭乗中の携帯電話の使用をお控えください。",
+  "example_ja": "乗客の皆さまは、搭乗の際の携帯電話の使用をお控えください。",
   "priority": 3,
   "tags": [
    "日常生活"
@@ -11717,7 +11717,7 @@
   "pos": "動",
   "meaning": "配備する、展開する",
   "example": "The company will deploy a technician to your office tomorrow morning.",
-  "example_ja": "会社は明日の午前中に技術者をそちらの事務所へ配置します。",
+  "example_ja": "会社は明日の午前中に技術者をそちらの事務所へ派遣します。",
   "priority": 3,
   "tags": [
    "ビジネス"
@@ -13757,7 +13757,7 @@
   "pos": "熟",
   "meaning": "～に精通している",
   "example": "Applicants should be familiar with the latest accounting software.",
-  "example_ja": "応募者は会計ソフトに精通している必要があります。",
+  "example_ja": "応募者は最新の会計ソフトに精通している必要があります。",
   "priority": 1,
   "tags": [
    "人事"
@@ -14129,7 +14129,7 @@
   "pos": "熟",
   "meaning": "割引価格で",
   "example": "Members can buy concert tickets at a discount online.",
-  "example_ja": "会員は割引価格でチケットを購入できます。",
+  "example_ja": "会員はオンラインでコンサートのチケットを割引価格で購入できます。",
   "priority": 1,
   "tags": [
    "営業・販促"
@@ -16658,7 +16658,7 @@
  {
   "id": "v1389",
   "word": "moreover",
-  "pos": "接",
+  "pos": "副",
   "meaning": "さらに、そのうえ",
   "example": "Moreover, the supplier offers free delivery.",
   "example_ja": "そのうえ、その業者は無料配送を行っている。",
@@ -16670,7 +16670,7 @@
  {
   "id": "v1390",
   "word": "therefore",
-  "pos": "接",
+  "pos": "副",
   "meaning": "したがって",
   "example": "The road is closed; therefore, please use the north gate.",
   "example_ja": "道路が閉鎖されているので、北門をご利用ください。",
@@ -16682,7 +16682,7 @@
  {
   "id": "v1391",
   "word": "whereby",
-  "pos": "接",
+  "pos": "副",
   "meaning": "それによって、〜する（方法）",
   "example": "The company introduced a system whereby staff can work remotely.",
   "example_ja": "会社は職員が在宅勤務できる制度を導入した。",
@@ -16934,7 +16934,7 @@
  {
   "id": "v1412",
   "word": "besides",
-  "pos": "接",
+  "pos": "副・前",
   "meaning": "そのうえ、〜のほかに",
   "example": "Besides, the cost of shipping is included in the price.",
   "example_ja": "そのうえ、送料は価格に含まれている。",
@@ -19241,7 +19241,7 @@
   "pos": "名",
   "meaning": "保護者、後見人",
   "example": "A parent or guardian must sign the permission form.",
-  "example_ja": "保護者または後見人が同意書に署名しなければならない。",
+  "example_ja": "親または保護者が同意書に署名しなければならない。",
   "priority": 3,
   "tags": [
    "日常生活"
@@ -24962,7 +24962,7 @@
  {
   "id": "v2081",
   "word": "despite",
-  "pos": "接",
+  "pos": "前",
   "meaning": "〜にもかかわらず",
   "example": "Despite heavy rain, the outdoor event started on schedule.",
   "example_ja": "大雨にもかかわらず、屋外イベントは予定通り始まった。",
@@ -25202,7 +25202,7 @@
  {
   "id": "v2101",
   "word": "throughout",
-  "pos": "接",
+  "pos": "前",
   "meaning": "〜の間ずっと、〜中に",
   "example": "The store offers free shipping throughout the month of May.",
   "example_ja": "その店は5月の間ずっと送料無料を提供する。",
@@ -25430,7 +25430,7 @@
  {
   "id": "v2120",
   "word": "within",
-  "pos": "接",
+  "pos": "前",
   "meaning": "〜以内に、〜の中で",
   "example": "Please submit your expense report within five business days.",
   "example_ja": "経費報告書は5営業日以内に提出してください。",
@@ -25694,7 +25694,7 @@
  {
   "id": "v2142",
   "word": "upon",
-  "pos": "接",
+  "pos": "前",
   "meaning": "〜するとすぐに、〜の際に",
   "example": "Upon arrival, guests should check in at the front desk.",
   "example_ja": "到着したら、宿泊客はフロントでチェックインしてください。",
@@ -26138,7 +26138,7 @@
  {
   "id": "v2179",
   "word": "notwithstanding",
-  "pos": "接",
+  "pos": "前",
   "meaning": "〜にもかかわらず",
   "example": "Notwithstanding the delay, the project will finish by June.",
   "example_ja": "遅れにもかかわらず、計画は6月までに終わる。",
@@ -26354,7 +26354,7 @@
  {
   "id": "v2197",
   "word": "beyond",
-  "pos": "接",
+  "pos": "前",
   "meaning": "〜を超えて、〜の向こうに",
   "example": "The repair costs were beyond what the department had expected.",
   "example_ja": "修理費は部署が予想していた額を超えていた。",
@@ -26618,7 +26618,7 @@
  {
   "id": "v2219",
   "word": "among",
-  "pos": "接",
+  "pos": "前",
   "meaning": "〜の間で、〜の中で",
   "example": "The new policy was popular among the sales staff.",
   "example_ja": "新しい方針は営業職の間で人気があった。",
@@ -26858,7 +26858,7 @@
  {
   "id": "v2239",
   "word": "amid",
-  "pos": "接",
+  "pos": "前",
   "meaning": "〜のさなかに",
   "example": "The company launched the product amid growing competition.",
   "example_ja": "会社は競争が激化するなかでその製品を発売した。",
@@ -27122,7 +27122,7 @@
  {
   "id": "v2261",
   "word": "regarding",
-  "pos": "接",
+  "pos": "前",
   "meaning": "〜に関して",
   "example": "I am writing regarding the invoice you sent last week.",
   "example_ja": "先週送っていただいた請求書に関してご連絡します。",
@@ -27410,7 +27410,7 @@
  {
   "id": "v2285",
   "word": "concerning",
-  "pos": "接",
+  "pos": "前",
   "meaning": "〜に関して",
   "example": "Please direct any questions concerning payment to the accounting office.",
   "example_ja": "支払いに関するご質問は経理部へお願いします。",
@@ -28154,7 +28154,7 @@
  {
   "id": "v2347",
   "word": "until",
-  "pos": "接",
+  "pos": "前・接",
   "meaning": "〜まで",
   "example": "The exhibit will remain open until the end of the month.",
   "example_ja": "その展示は月末まで開催される。",
@@ -28601,7 +28601,7 @@
   "pos": "動",
   "meaning": "披露する、紹介する",
   "example": "The trade fair will showcase the latest kitchen appliances.",
-  "example_ja": "その見本市では最新の台所用品が紹介される。",
+  "example_ja": "その見本市では最新の調理家電が紹介される。",
   "priority": 2,
   "tags": [
    "営業・販促"
@@ -30280,7 +30280,7 @@
   "word": "typhoon",
   "pos": "名",
   "meaning": "台風",
-  "example": "The ferry service was suspended because a typhoon is approaching the coast.",
+  "example": "The ferry service was suspended because a typhoon was approaching the coast.",
   "example_ja": "台風が沿岸に接近しているため、フェリーの運航は停止された。",
   "priority": 2,
   "tags": [
@@ -34369,10 +34369,10 @@
  },
  {
   "id": "v2865",
-  "word": "earning",
+  "word": "earnings",
   "pos": "名",
   "meaning": "収益、所得",
-  "example": "Her earning from freelance work covers most of her rent.",
+  "example": "Her earnings from freelance work cover most of her rent.",
   "example_ja": "フリーランスの仕事による収入で、彼女の家賃の大半がまかなえる。",
   "priority": 2,
   "tags": [
@@ -34660,8 +34660,8 @@
   "word": "rather than",
   "pos": "熟",
   "meaning": "〜ではなくむしろ",
-  "example": "Many customers prefer email rather than phone support.",
-  "example_ja": "多くの客は電話ではなくメールでの対応を好む。",
+  "example": "Many customers choose email rather than phone support.",
+  "example_ja": "多くの客は電話ではなくメールでの対応を選ぶ。",
   "priority": 2,
   "tags": [
    "営業・販促"
@@ -35860,8 +35860,8 @@
   "word": "champion",
   "pos": "名",
   "meaning": "優勝者、擁護者",
-  "example": "The team's champion will be announced at the closing ceremony.",
-  "example_ja": "チームの優勝者は閉会式で発表される。",
+  "example": "The tournament's champion will be announced at the closing ceremony.",
+  "example_ja": "大会の優勝者は閉会式で発表される。",
   "priority": 2,
   "tags": [
    "日常生活"
@@ -36041,7 +36041,7 @@
   "pos": "名",
   "meaning": "木材、材木",
   "example": "Timber from sustainable forests is used for all our furniture.",
-  "example_ja": "当社の家具には、持続可能な森林の木材をすべて使っている。",
+  "example_ja": "当社のすべての家具に、持続可能な森林の木材を使っている。",
   "priority": 2,
   "tags": [
    "製造・物流"
@@ -38909,7 +38909,7 @@
   "pos": "動",
   "meaning": "狭める、縮まる",
   "example": "The airline narrowed the list of candidates to three.",
-  "example_ja": "その航空会社は候補を3社に絞った。",
+  "example_ja": "その航空会社は候補を3つに絞った。",
   "priority": 2,
   "tags": [
    "ビジネス"
@@ -39794,7 +39794,7 @@
  {
   "id": "v3317",
   "word": "downtown",
-  "pos": "名",
+  "pos": "副",
   "meaning": "中心街",
   "example": "Many offices have moved downtown to be closer to clients.",
   "example_ja": "多くの事務所が、顧客に近づくため中心街に移った。",
@@ -40456,8 +40456,8 @@
   "word": "carpool",
   "pos": "名",
   "meaning": "相乗り通勤",
-  "example": "The company encourages a carpool to reduce parking congestion.",
-  "example_ja": "会社は駐車場の混雑を減らすため、車の相乗りを奨励している。",
+  "example": "The company encourages employees to join a carpool to reduce parking congestion.",
+  "example_ja": "会社は駐車場の混雑を減らすため、従業員に相乗り通勤への参加を奨励している。",
   "priority": 2,
   "tags": [
    "施設・環境"
@@ -43839,7 +43839,7 @@
   "id": "v3654",
   "word": "sell-off",
   "pos": "名",
-  "meaning": "大量売却、売り込み",
+  "meaning": "大量売却、売り浴びせ",
   "example": "A sudden sell-off in technology shares dragged the index lower.",
   "example_ja": "ハイテク株の突然の売りが、株価指数を押し下げた。",
   "priority": 2,
@@ -46085,7 +46085,7 @@
   "pos": "副",
   "meaning": "2回、2倍",
   "example": "The printer was serviced twice during the past year.",
-  "example_ja": "そのプリンターは昨年2回整備された。",
+  "example_ja": "そのプリンターはこの1年間に2回整備された。",
   "priority": 2,
   "tags": [
    "オフィス・IT"
@@ -46361,7 +46361,7 @@
   "pos": "動",
   "meaning": "記録する、録音する",
   "example": "The assistant recorded the meeting so absent members could listen later.",
-  "example_ja": "欠席した出席者が後で聞けるよう、助手は会議を録音した。",
+  "example_ja": "欠席したメンバーが後で聞けるよう、助手は会議を録音した。",
   "priority": 2,
   "tags": [
    "オフィス・IT"
@@ -46493,7 +46493,7 @@
   "pos": "名",
   "meaning": "地下室",
   "example": "The archive is stored in the basement of the main building.",
-  "example_ja": "資料庫は本館の地下に保管されている。",
+  "example_ja": "保管資料は本館の地下に置かれている。",
   "priority": 2,
   "tags": [
    "施設・環境"
@@ -47054,7 +47054,7 @@
  {
   "id": "v3922",
   "word": "standby",
-  "pos": "名",
+  "pos": "副",
   "meaning": "キャンセル待ち",
   "example": "He flew standby after missing his original flight.",
   "example_ja": "彼は元の便に乗り遅れ、空席待ちで飛んだ。",
@@ -50186,7 +50186,7 @@
  {
   "id": "v4183",
   "word": "fined",
-  "pos": "形",
+  "pos": "動",
   "meaning": "罰金を科された",
   "example": "The company was fined for dumping waste into the river.",
   "example_ja": "その会社は川に廃棄物を捨てたとして罰金を科された。",
@@ -51016,7 +51016,7 @@
   "word": "receivables",
   "pos": "名",
   "meaning": "売掛金",
-  "example": "Accounts receivables rose because clients paid more slowly this year.",
+  "example": "Receivables rose because clients paid more slowly this year.",
   "example_ja": "今年は顧客の支払いが遅く、売掛金が増えた。",
   "priority": 2,
   "tags": [
@@ -51077,7 +51077,7 @@
   "pos": "名",
   "meaning": "コレステロール",
   "example": "High cholesterol is a common concern for people over fifty.",
-  "example_ja": "高コレステロールは50歳以上の人に共通の懸念事項だ。",
+  "example_ja": "高コレステロールは50歳を超える人によくある心配事だ。",
   "priority": 2,
   "tags": [
    "日常生活"
@@ -51113,7 +51113,7 @@
   "pos": "動",
   "meaning": "空ける、退く",
   "example": "The former manager vacated her office at the end of the week.",
-  "example_ja": "前任の課長は週末に自分の執務室を空けた。",
+  "example_ja": "前任の課長はその週の終わりに自分の執務室を空けた。",
   "priority": 2,
   "tags": [
    "人事"
@@ -55696,7 +55696,7 @@
   "word": "mandated",
   "pos": "形",
   "meaning": "義務づけられた",
-  "example": "The government mandated safety inspections must be completed each year.",
+  "example": "The government-mandated safety inspections must be completed each year.",
   "example_ja": "政府が義務づけた安全検査は毎年実施しなければならない。",
   "priority": 2,
   "tags": [

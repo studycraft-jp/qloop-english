@@ -1,6 +1,6 @@
 import { choicesTr } from './trhtml.js';
 import { esc, addSinglePractice } from './quiz.js';
-import { speechSupported, bindPlayback, playRow, splitSentences, speak, scaledRate, englishVoices, playSegments, stopSpeech, unlockAudio, addSpeedPicker } from './speech.js';
+import { speechSupported, bindPlayback, playRow, splitSentences, speak, scaledRate, englishVoices, playSegments, stopSpeech, unlockAudio } from './speech.js';
 import { getSettings, setSettings } from './storage.js';
 import { bilingualPart2Html } from './bilingual.js';
 
@@ -243,9 +243,6 @@ export function renderListening(el, data) {
       count: v ? all.filter(q => q.type === v).length : all.length,
     }));
     el.innerHTML = `
-      <div class="summary"></div>
-      ${typeLabel === TALK_LABEL ? '<p class="hint">会話・説明文を聞き、1問ずつ答えます。</p>' : ''}
-      <p class="hint" style="margin-top:12px">音声を聞いて答えます。画面に英文は出ません。</p>
       <part2-sound-check></part2-sound-check>
       <button class="cta primary" id="lsStart"><b><span data-size></span>問を始める</b><span data-condition></span><i>→</i></button>`;
     addSinglePractice(
@@ -259,10 +256,10 @@ export function renderListening(el, data) {
         options: typeOptions,
         value: typeLabel,
         resetValue: '応答',
+        demo: typeLabel === TALK_LABEL ? 'talk' : 'ls',
         onChange: v => { typeLabel = v; home(); },
       }
     );
-    addSpeedPicker(el, '#lsStart');
   }
 
   home();
