@@ -131,3 +131,6 @@ html.glass .tabbar.sliding .tab.over{transform:none!important}}
 .word-tiles>.word-row>.word-icon:last-child{display:none}
 .word-tiles>.word-row:active{background:var(--accent-soft)}
 .word-tiles~.study-settings.list-card{border:1px solid var(--line);border-radius:22px;padding:0 14px;margin-top:4px;background:color-mix(in srgb,var(--surface) 72%,transparent)}
+.word-tiles>.word-row{touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.word-tiles>.word-row.over{border-color:var(--navy);background:var(--accent-soft);transform:scale(1.06)}
+@media (prefers-reduced-motion:reduce){.word-tiles>.word-row.over{transform:none}}
