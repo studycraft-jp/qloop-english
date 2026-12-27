@@ -97,7 +97,7 @@ html.glass body.gl-listen .gl-art{width:clamp(92px,calc(100svh - 640px),160px);h
 html.glass:root body.gl-listen{background-repeat:no-repeat}
 
 /* English の本体に合わせる分 */
-html.glass .app{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}
+html.glass :where(body:not(.inquiz, .in-split-review)) .app{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}
 html.glass body.gl-listen .app{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 16px)}
 html.glass body.gl-listen #title,html.glass body.gl-listen .offline-info,html.glass body.gl-listen .vocab-intro{display:none}
 html.glass .lbtns:not(.lmarks) .btn svg{display:none}
