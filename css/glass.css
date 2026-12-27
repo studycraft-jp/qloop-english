@@ -113,11 +113,13 @@ html.glass body.gl-listen #laRows li+li{border-top:1px solid var(--line)}
 
 /* 下のメニューをなぞって切り替える */
 html .tabbar{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-html .tabbar .slidepill{position:absolute;top:0;left:0;z-index:0;border-radius:999px;background:var(--fb-pick,rgba(127,127,127,.2));pointer-events:none;transform-origin:center;transition:transform .16s ease,width .16s ease}
+html .tabbar .slidepill{position:absolute;top:0;left:0;z-index:0;border-radius:999px;background:var(--fb-pick,rgba(127,127,127,.2));pointer-events:none}
+/* 丸は指にそのまま付ける（transition があると動かすたびにやり直しになり、遅れて見える）。最初に触れたボタンの押し込み表示も出さない */
+html .tabbar.sliding .tab{box-shadow:none;filter:none}
+html.glass .tabbar.sliding .tab:active:not(.over){transform:none!important}
 html .tabbar .in{position:relative;z-index:1}
 html.glass .tabbar.sliding .tab{background:transparent}
-html.glass .tabbar.sliding .tab.over{color:var(--navy);transform:scale(1.12)!important}@media (prefers-reduced-motion:reduce){html .tabbar .slidepill{transition:none}
-html.glass .tabbar.sliding .tab.over{transform:none!important}}
+html.glass .tabbar.sliding .tab.over{color:var(--navy);transform:scale(1.12)!important}@media (prefers-reduced-motion:reduce){html.glass .tabbar.sliding .tab.over{transform:none!important}}
 
 /* 単語帳：上3つ・下2つのタイル */
 .list-card.word-tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;padding:0;background:none;border:0;box-shadow:none;overflow:visible;backdrop-filter:none;-webkit-backdrop-filter:none}
