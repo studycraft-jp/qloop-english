@@ -450,7 +450,7 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
       <div class="wd-box"><div class="lab">意味</div><div class="wd-mean">${esc(w.meaning)}</div></div>
       ${w.example ? `<div class="wd-box"><div class="lab">例文</div><div>${esc(w.example).replace(hit, '<mark>$1</mark>')}</div><div class="hint">${esc(w.example_ja ?? '')}</div></div>` : ''}
       <div class="seg wd-seg" role="group" aria-label="状態">${seg('k', '覚えた')}${seg('c', 'チェック')}</div>
-      <button type="button" class="btn wide" data-close>閉じる</button></div>`;
+      <button type="button" class="btn primary wide" data-close>閉じる</button></div>`;
     d.onclick = e => {
       if (e.target === d || e.target.closest('[data-close]')) return d.close();
       if (e.target.closest('[data-say]')) return say(w);
