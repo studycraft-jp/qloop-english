@@ -279,14 +279,13 @@ export function renderVocab(el, data, part) {
           <span class="cnt" id="vCount"></span>
         </div>
         <div class="vways" aria-hidden="true"><span>← チェック</span><span>覚えた →</span></div>
-        <div class="vdeck" id="vDeck"></div>
+        <div class="vdeckwrap"><div class="vdeck" id="vDeck"></div>${speechSupported ? '<button class="vear" id="vSpeak" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a6 6 0 0 1 0 8"/></svg></button>' : ''}</div>
         <div class="vtrays">
-          <button class="vtray ng" type="button" data-r="unsure"><b>0</b><i class="vedges"></i><span>⚑ チェック</span></button>
+          <button class="vtray ng" type="button" data-r="unsure"><b>0</b><i class="vedges"></i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4h12l-3 4 3 4H6"/></svg><span>チェック</span></button>
           <button class="vundo" id="vUndo" type="button">${undoIcon}1つ戻す</button>
-          <button class="vtray ok" type="button" data-r="know"><b>0</b><i class="vedges"></i><span>覚えた</span></button>
+          <button class="vtray ok" type="button" data-r="know"><b>0</b><i class="vedges"></i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>覚えた</span></button>
         </div>
         ${speechSupported ? `<div class="vsounds">
-          <button class="btn" id="vSpeak" type="button" aria-pressed="false"></button>
           <button class="btn" id="vSpeakEx" type="button" aria-pressed="false" hidden></button>
         </div>` : ''}
         <p class="hint play-status" id="vAudioStatus" role="status"></p>
@@ -313,7 +312,9 @@ export function renderVocab(el, data, part) {
     let activeBtn = null;
     function idle(btn, text = `🔊 ${labels.get(btn)}`) {
       if (!btn) return;
-      btn.textContent = text;
+      // カード内の丸ボタンは絵だけなので、名前は読み上げ用に持たせる
+      if (btn === speakBtn) btn.setAttribute('aria-label', labels.get(btn));
+      else btn.textContent = text;
       btn.setAttribute('aria-pressed', 'false');
     }
     function quiet() {
@@ -333,7 +334,8 @@ export function renderVocab(el, data, part) {
       if (again) return;
       const gen = audioGen;
       activeBtn = btn;
-      btn.textContent = '■ 停止';
+      if (btn === speakBtn) btn.setAttribute('aria-label', '停止');
+      else btn.textContent = '■ 停止';
       btn.setAttribute('aria-pressed', 'true');
       unlockAudio();
       const ok = await playSegments([segment(text, src)], { alive: () => gen === audioGen && el.isConnected }).catch(() => false);

@@ -280,3 +280,17 @@ html.glass .gauge .big{position:absolute;left:0;right:0;bottom:0;text-align:cent
 html.glass .g-chips{display:flex;gap:8px;justify-content:center}
 html.glass .g-chips span{border-radius:99px;padding:2px 12px;font-size:13px;font-weight:800}
 html.glass .g-chips .ok{background:var(--ok-soft);color:var(--ok)}html.glass .g-chips .ng{background:var(--ng-soft);color:var(--ng)}
+
+/* 単語カード：Words と同じ形（下の3つをすりガラス1本に、聞き直しはカード内の丸ボタン） */
+.vdeckwrap{position:relative}
+.vdeckwrap .vfc{padding-bottom:80px}
+html.glass .vear{position:absolute;right:14px;bottom:26px;z-index:5;width:54px;height:54px;min-height:0;padding:0;border-radius:50%;border:0;background:var(--ink);color:var(--surface);display:grid;place-items:center}
+html.glass .vear[aria-pressed="true"]{background:var(--navy)}
+.vear svg,.vtrays .vtray svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+html.glass .vtrays{grid-template-columns:repeat(3,1fr);gap:4px;padding:6px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--surface) 70%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 8px 24px rgba(0,0,0,.12)}
+html.glass .vtrays :is(.vtray,.vundo){position:relative;height:66px;min-width:0;border:0;border-radius:999px;background:none;padding:6px;display:grid;place-content:center;justify-items:center;gap:2px}
+html.glass .vtrays :is(.vtray,.vundo):active{background:color-mix(in srgb,currentColor 14%,transparent)}
+html.glass .vtrays .vtray span,html.glass .vtrays .vundo{font-size:13px}
+html.glass .vtrays .vtray b{position:absolute;top:5px;left:calc(50% + 10px);min-width:22px;padding:0 6px;border-radius:999px;font-size:13px;line-height:20px;background:color-mix(in srgb,currentColor 14%,var(--surface))}
+html.glass .vtrays .vedges{display:none}
+@media (prefers-reduced-transparency:reduce){html.glass .vtrays{background:var(--surface);-webkit-backdrop-filter:none;backdrop-filter:none}}
