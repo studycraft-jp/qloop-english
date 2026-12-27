@@ -1,3 +1,4 @@
+import { ask } from './sheet.js';
 import { load, save, update } from './storage.js';
 import { skeleton } from './intro.js';
 import { toast, smooth } from './motion.js';
@@ -227,9 +228,9 @@ export async function renderMock(el) {
       : '音声を再生できませんでした。端末の音量・消音モード・音声設定を確認して再度お試しください。', !soundOk);
   };
   redo.onclick = () => { restart = !restart; paint(); };
-  start.onclick = () => {
+  start.onclick = async () => {
     const entry = entries[selected], saved = progress[entry.id];
-    if (restart && !confirm('中断した回答を消して最初から始めますか？')) return;
+    if (restart && !(await ask({ title: '中断した回答を消して最初から始めますか？', ok: '消して始める' }))) return;
     stopSpeech();
     open(entry, restart ? null : saved);
   };

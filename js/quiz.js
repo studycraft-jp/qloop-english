@@ -904,8 +904,10 @@ export function showResults(el, results, opts, leave, timer, skipped = 0) {
         </button></li>` : '')).join('');
     el.innerHTML = `
       <div class="score session-score">${results.length
-        ? `<div class="big">${correct}<small> / ${results.length}</small></div>
+        ? `<div class="gauge"><svg viewBox="0 0 200 110" aria-hidden="true" fill="none" stroke-width="18" stroke-linecap="round"><path class="g-back" d="M20 100a80 80 0 0 1 160 0"/>${pct ? `<path class="g-fill" d="M20 100a80 80 0 0 1 160 0" pathLength="100" stroke-dasharray="${pct} 100"/>` : ''}</svg><div class="big">${correct}<small> / ${results.length}</small></div></div>
+        <div class="g-chips"><span class="ok">○ 正解 ${correct}</span><span class="ng">× 不正解 ${missed.length}</span></div>
         <p class="hint">正答率 ${pct}%${skipped ? `（スキップ ${skipped} 問を除く）` : ''}</p>
+        ${missed.length ? `<button type="button" class="btn primary wide" id="qMissed">間違えた${missed.length}問を${canRetry ? 'もう一度' : '見直す'}</button>` : ''}
         ${missed.length ? '' : '<p>全問正解です。次は別の問題で確かめましょう。</p>'}
         ${timer?.summary(results.length) ?? ''}`
         : `<div class="big">採点なし</div><p class="hint">音声の再生失敗により ${skipped} 問をスキップしました。学習記録・誤答数には反映していません。</p>`}</div>
@@ -918,6 +920,15 @@ export function showResults(el, results, opts, leave, timer, skipped = 0) {
         <button class="btn ${again ? '' : 'primary wide'}" id="qBack">${again ? '設定に戻る' : homeLabel}</button>
         ${again ? '<button class="btn primary" id="qAgain">つづけて解く</button>' : ''}</div></div>`;
     el.querySelector('#quizResultFeedback').append(formLink('feedback'));
+    el.querySelector('#qMissed')?.addEventListener('click', () => {
+      const j = missed.find(m => !fixed.has(m)) ?? missed[0];
+      toggleMiss(j, true);
+      const item = el.querySelector(`[data-miss="${j}"]`);
+      const retryButton = item.querySelector('[data-act="retry"]:not([hidden])');
+      if (retryButton) retryButton.click();
+      item.querySelector('.miss-head').focus({ preventScroll: true });
+      item.scrollIntoView({ block: 'start', behavior: smooth() });
+    });
     el.querySelector('#qBack').onclick = leave;
     if (again) el.querySelector('#qAgain').onclick = restart;
     el.querySelectorAll('[data-result]').forEach(button => button.onclick = () => detail(Number(button.dataset.result)));

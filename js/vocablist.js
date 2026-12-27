@@ -1,6 +1,7 @@
 import { speak, stopSpeech, speechSupported, playSegments, unlockAudio } from './speech.js';
 import { getKnownWords, checkedTest, setKnownWord, getMyWords, removeMyWord, removeMyWords, restoreMyWord } from './storage.js';
 import { toast } from './motion.js';
+import { ask, nil } from './sheet.js';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -150,11 +151,11 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
         <div class="vl-m${hide ? ' masked' : ''}">${esc(w.meaning)}</div>
         <small class="hint vl-status-hint">${esc(pos)} · ${label}</small></div>
         <div class="vl-marks">
-          <button type="button" class="vl-known vl-state" aria-pressed="${isKnown}" aria-label="${esc(w.word)}の状態を切り替え（現在：${label}）">${label}</button>
-          <span class="vl-chev" aria-hidden="true">›</span>
+          <button type="button" class="tog k" data-mark="k" aria-pressed="${isKnown}" aria-label="${esc(w.word)}を覚えた">✓</button>
+          <button type="button" class="tog c" data-mark="c" aria-pressed="${label === 'チェック'}" aria-label="${esc(w.word)}をチェック">⚑</button>
         </div>
       </div>
-      <div class="vl-ex" hidden><span class="tag">${own ? '追加' : priorityLabel(w)}</span><p>${esc(w.example)}</p><p class="hint">${esc(w.example_ja)}</p></div></div>
+      </div>
     </li>`;
   }
 
@@ -173,6 +174,17 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
     el.querySelector('#vlSummary').textContent = [rangeLabel(words.length, range), PRIORITY[priority], tag, hide ? '意味を隠す' : ''].filter(Boolean).join(' · ');
   }
 
+  function showEmpty() {
+    const search = q.trim() || tag || range !== -1 || priority;
+    const [title, text, button] = !search && status === 'unsure' ? ['チェックした単語はゼロ', '分からない単語はここに集まるよ', '単語を学習する']
+      : !search && status === 'known' ? ['覚えた単語はまだゼロ', '覚えた単語はここに集まるよ', '単語を学習する']
+        : ['条件に合う単語がありません', '条件を変えてみてね', '条件を解除'];
+    list.innerHTML = `<li class="empty">${nil(title, text, `<button type="button" class="btn" data-empty>${button}</button>`)}</li>`;
+    list.querySelector('[data-empty]').onclick = e => {
+      e.stopPropagation();
+      el.querySelector(button === '条件を解除' ? '#vlClear' : '#vlBack').click();
+    };
+  }
   function reset(restore = false) {
     observer.disconnect();
     observer.takeRecords();
@@ -193,7 +205,7 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
       }
       if (shown < filtered.length) observer.observe(sentinel);
     } else {
-      list.innerHTML = '<li class="empty">条件に合う単語がありません。</li>';
+      showEmpty();
     }
     const targetScroll = restore ? saved.scroll : 0;
     window.scrollTo(0, targetScroll);
@@ -231,7 +243,7 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
     list.replaceChildren();
     el.querySelector('#vlCount').textContent = `${filtered.length.toLocaleString('ja-JP')} 語`;
     el.querySelector('#vlClear').hidden = !!filtered.length;
-    if (!filtered.length) { list.innerHTML = '<li class="empty">条件に合う単語がありません。</li>'; return; }
+    if (!filtered.length) { showEmpty(); return; }
     do appendPage(); while (shown < Math.min(filtered.length, count));
     if (shown < filtered.length) observer.observe(sentinel);
     window.scrollTo(0, y);
@@ -297,21 +309,17 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
     dialog.innerHTML = `<div class="sheet-panel">
       <div class="vd-head"><b>追加した単語を削除</b><button type="button" class="vd-all" data-x="all"></button></div>
       <ul class="vd-list">${words.map(w => `<li><label><input type="checkbox" value="${esc(w.id)}"><span><b>${esc(w.word)}</b><small>${esc(w.meaning)}</small></span></label></li>`).join('')}</ul>
-      <p class="vd-ask" role="alert" hidden></p>
       <div class="sheet-actions"><button type="button" class="btn sm" data-x="cancel">キャンセル</button><button type="button" class="btn sm primary" data-x="del"></button></div>
     </div>`;
-    const ask = dialog.querySelector('.vd-ask'), del = dialog.querySelector('[data-x="del"]');
-    let sure = false;
+    const del = dialog.querySelector('[data-x="del"]');
     const sync = () => {
-      sure = false;
-      ask.hidden = true;
       dialog.querySelector('.vd-all').textContent = picked.size === words.length ? '選択をやめる' : 'すべて選ぶ';
       del.disabled = !picked.size;
       del.textContent = picked.size ? `${picked.size}語を削除` : '削除';
     };
     dialog.onchange = e => { picked[e.target.checked ? 'add' : 'delete'](e.target.value); sync(); };
     dialog.onclose = () => dialog.remove();
-    dialog.onclick = e => {
+    dialog.onclick = async e => {
       const x = e.target.closest('button')?.dataset.x;
       if (e.target === dialog || x === 'cancel') return dialog.close();
       if (x === 'all') {
@@ -320,13 +328,7 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
         return sync();
       }
       if (x !== 'del') return;
-      if (!sure) {
-        sure = true;
-        ask.textContent = `${picked.size}語を削除しますか？`;
-        ask.hidden = false;
-        del.textContent = '削除する';
-        return;
-      }
+      if (!(await ask({ title: `${picked.size}語を削除しますか？` }))) return;
       const n = picked.size, undo = removeMyWords([...picked]);
       dialog.close();
       if (!undo) return alert('削除できませんでした。');
@@ -358,6 +360,7 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
     window.removeEventListener('mywords-changed', refresh);
     clearTimeout(timer);
     picker?.close();
+    detail?.close();
     observer.disconnect();
     observer.takeRecords();
     viewObserver.disconnect();
@@ -406,32 +409,60 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
     if (e.target.closest('.vl-del')) return remove(r.dataset.id);
     if (opened) return close();
     const w = mine.find(x => x.id === r.dataset.id) ?? words.find(x => x.id === r.dataset.id); if (!w) return;
-    const button = e.target.closest('.vl-state');
-    if (button) {
-      const nextKnown = button.getAttribute('aria-pressed') !== 'true';
-      if (!setKnownWord(w.id, nextKnown)) alert('状態を保存できませんでした。');
-      // 絞り込み結果を維持し、押した行の状態と件数だけ即時更新する。
-      known = getKnownWords();
-      const isKnown = !!known[w.id];
-      button.setAttribute('aria-pressed', String(isKnown));
-      const label = stateLabel(w.id);
-      button.textContent = label;
-      button.setAttribute('aria-label', `${w.word}の状態を切り替え（現在：${label}）`);
-      r.querySelector('.vl-status-hint').textContent = `${isMine(w) ? '追加した単語' : w.pos} · ${label}`;
-      updateCounts();
-      return;
-    }
+    const button = e.target.closest('[data-mark]');
+    if (button) return mark(w, r, button.dataset.mark === 'k' ? button.getAttribute('aria-pressed') !== 'true' : false);
     const meaning = r.querySelector('.vl-m');
-    if (hide && meaning.classList.contains('masked')) { meaning.classList.remove('masked'); }
-    else r.querySelector('.vl-ex').hidden = !r.querySelector('.vl-ex').hidden;
-    if (speechSupported) {
-      const enSrc = vocabAudio[w.id]?.en;
-      if (enSrc) {
-        unlockAudio();
-        playSegments([{ text: w.word, audio: { src: enSrc }, gap: 0 }]);
-      } else speak(w.word);
-    }
+    if (hide && meaning.classList.contains('masked')) { meaning.classList.remove('masked'); say(w); return; }
+    openWord(w, r);
+    say(w);
   };
+  // 覚えた／チェックを保存して、行の表示と件数だけ直す（絞り込み結果はそのまま）。
+  function mark(w, r, nextKnown) {
+    if (!setKnownWord(w.id, nextKnown)) alert('状態を保存できませんでした。');
+    known = getKnownWords();
+    const label = stateLabel(w.id);
+    r.querySelector('[data-mark="k"]').setAttribute('aria-pressed', String(!!known[w.id]));
+    r.querySelector('[data-mark="c"]').setAttribute('aria-pressed', String(label === 'チェック'));
+    r.querySelector('.vl-status-hint').textContent = `${isMine(w) ? '追加した単語' : w.pos} · ${label}`;
+    updateCounts();
+  }
+  function say(w) {
+    if (!speechSupported) return;
+    const enSrc = vocabAudio[w.id]?.en;
+    if (enSrc) {
+      unlockAudio();
+      playSegments([{ text: w.word, audio: { src: enSrc }, gap: 0 }]);
+    } else speak(w.word);
+  }
+  // 単語の詳細（下から出る）
+  let detail = null;
+  function openWord(w, r) {
+    const d = detail = document.createElement('dialog');
+    d.className = 'sheet bsheet';
+    d.setAttribute('aria-label', `${w.word}の詳細`);
+    const hit = new RegExp('\\b(' + esc(w.word).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\w*)', 'i');
+    const label = stateLabel(w.id);
+    const seg = (v, t) => `<button type="button" data-to="${v}" aria-pressed="${label === t}">${t}</button>`;
+    d.innerHTML = `<div class="sheet-panel wd"><i class="grab" aria-hidden="true"></i>
+      <h2 class="wd-word">${esc(w.word)}</h2>
+      <p class="hint">${esc(isMine(w) ? '追加した単語' : `${w.pos} · ${priorityLabel(w)}`)}</p>
+      ${speechSupported ? '<button type="button" class="btn wd-say" data-say>♪ 聞く</button>' : ''}
+      <div class="wd-box"><div class="lab">意味</div><div class="wd-mean">${esc(w.meaning)}</div></div>
+      ${w.example ? `<div class="wd-box"><div class="lab">例文</div><div>${esc(w.example).replace(hit, '<mark>$1</mark>')}</div><div class="hint">${esc(w.example_ja ?? '')}</div></div>` : ''}
+      <div class="seg wd-seg" role="group" aria-label="状態">${seg('k', '覚えた')}${seg('c', 'チェック')}</div>
+      <button type="button" class="btn wide" data-close>閉じる</button></div>`;
+    d.onclick = e => {
+      if (e.target === d || e.target.closest('[data-close]')) return d.close();
+      if (e.target.closest('[data-say]')) return say(w);
+      const to = e.target.closest('[data-to]');
+      if (!to) return;
+      mark(w, r, to.dataset.to === 'k');
+      d.querySelectorAll('[data-to]').forEach(b => b.setAttribute('aria-pressed', String(b === to)));
+    };
+    d.onclose = () => d.remove();
+    document.body.append(d);
+    d.showModal();
+  }
   updateCounts();
   reset(!!saved);
 }

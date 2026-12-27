@@ -1,3 +1,4 @@
+import { ask, nil } from './sheet.js';
 import { formLink } from './forms.js';
 import { load, getSettings, setSettings, exportBackup, parseBackup, restoreBackup, resetLearning, getQuestionFlags, getLastChoices, getHistory } from './storage.js';
 import { dateStr, addDays } from './srs.js';
@@ -72,7 +73,7 @@ function showQuestions(el, data, query = null, limit = 50) {
       <input class="vl-search" type="search" aria-label="問題のキーワード" placeholder="キーワード・問題ID" value="${esc(query)}">
       <button class="btn" type="submit">検索</button>${keyword && !items.length ? '<button class="btn sm" type="button" id="clearQuery">条件を解除</button>' : ''}</form>` : ''}
     ${!searching || keyword ? `<p class="hint" role="status">${items.length} 問</p>` : ''}
-    ${!items.length && (!searching || keyword) ? '<p class="empty">該当する問題はありません。</p>' : ''}
+    ${!items.length && (!searching || keyword) ? `<div class="empty">${nil('該当する問題はありません')}</div>` : ''}
     ${(searching ? items.slice(0, limit) : items).map(({ options, set, q, n, id }, index) => {
       const part = options.kind === 'ls' ? 2 : Number(options.kind.slice(1));
       const label = set ? options.title(set) : options.summaryTag?.(q);
@@ -229,7 +230,7 @@ function showHistory(el, data, state = {}) {
       </div>
     </div>
     <p class="hint" role="status">${filtered.length} 件表示（最新1,000件まで自動保存）</p>
-    ${shown.length ? groupedHtml.join('') : '<p class="empty">該当する履歴はありません。</p>'}
+    ${shown.length ? groupedHtml.join('') : `<div class="empty">${nil('該当する履歴はありません')}</div>`}
     ${filtered.length > limit ? '<button type="button" class="btn wide" id="histMore">さらに表示</button>' : ''}`;
 
   el.querySelector('#histBack').onclick = () => renderStats(el, data);
@@ -595,16 +596,16 @@ export function renderStats(el, data) {
     try {
       const json = await file.text();
       parseBackup(json);
-      if (!confirm('今の記録を上書きして読み込みます。よろしいですか？')) return;
+      if (!(await ask({ title: '今の記録を上書きして読み込みますか？', ok: '上書きして読み込む' }))) return;
       restoreBackup(json);
       location.reload();
     } catch { alert('読み込めませんでした。バックアップファイルを確認してください。'); }
     finally { input.value = ''; }
   };
 
-  el.querySelector('#resetLearning').onclick = () => {
-    if (!confirm('先にバックアップを書き出すことをおすすめします。リセットの確認に進みますか？')) return;
-    if (!confirm('学習記録（単語・問題の履歴、復習リスト、模試の記録）をすべて消します。テーマ・読み上げ速度・試験日などの設定と表示状態は残ります。よろしいですか？')) return;
+  el.querySelector('#resetLearning').onclick = async () => {
+    if (!(await ask({ title: 'リセットの確認に進みますか？', text: '先にバックアップを書き出すことをおすすめします。', ok: '進む' }))) return;
+    if (!(await ask({ title: '学習記録をすべて消しますか？', text: '単語・問題の履歴、復習リスト、模試の記録が消えます。テーマ・読み上げ速度・試験日などの設定と表示状態は残ります。', ok: 'すべて消す' }))) return;
     if (resetLearning()) location.reload();
     else alert('学習記録をリセットできませんでした。');
   };

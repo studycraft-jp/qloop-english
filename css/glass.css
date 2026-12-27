@@ -236,3 +236,45 @@ html.glass .count-custom .pk-step:last-of-type{order:4}
 html.glass body:not(.inquiz) .app-brand{position:sticky;top:max(0px,calc(var(--offline-h,0px) - env(safe-area-inset-top,0px)));z-index:7;margin-top:-6px;padding-top:calc(env(safe-area-inset-top,0px) + 6px);background:var(--paper);box-shadow:-16px 0 0 var(--paper),16px 0 0 var(--paper)}
 /* 単語一覧の見出しは、その帯の下に止める */
 html.glass body:not(.inquiz) .app:has(.view.active .vl-top) .vl-top{top:calc(max(env(safe-area-inset-top,0px),var(--offline-h,0px)) + 58px)}
+
+/* 何もない時：虫めがねの絵と一言 */
+html.glass .nil{display:grid;justify-items:center;gap:8px;padding:22px 12px;text-align:center}
+html.glass .nil-art{display:block;max-width:100%}
+html.glass .nil b{font-size:19px;color:var(--ink)}
+html.glass .nil p{margin:0;font-size:14px;color:var(--ink-soft)}
+html.glass .nil .btn{margin-top:6px;background:var(--navy);border-color:var(--navy);color:var(--paper);padding-inline:22px}
+html.glass .empty:has(.nil){background:none;border:0;box-shadow:none;padding:0}
+/* 下から出る共通の見た目 */
+html.glass .grab{display:block;width:42px;height:5px;border-radius:9px;background:var(--line);margin:0 auto 4px}
+html.glass .wd-word{font-size:32px;font-weight:800;line-height:1.25;overflow-wrap:anywhere;margin:0}
+html.glass .wd-box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 12px;text-align:left;display:grid;gap:2px}
+html.glass .wd-box .lab{font-size:12px;color:var(--ink-soft)}
+html.glass .wd-mean{font-size:21px}
+html.glass .wd-box mark{background:var(--navy-soft);color:inherit;font-weight:800}
+html.glass .wd-say{justify-self:center;border-radius:99px;padding:6px 20px}
+html.glass .warnic{justify-self:center;width:48px;height:48px;border-radius:50%;background:var(--ng-soft);color:var(--ng);display:grid;place-items:center;font-size:26px;font-weight:900;margin:0 auto}
+html.glass .ask-t{font-size:19px;font-weight:800;text-align:center;line-height:1.5;margin:0}
+html.glass .ask-x{font-size:14px;color:var(--ink-soft);text-align:center;margin:0}
+html.glass .btn.btnd{background:var(--ng);border-color:var(--ng);color:var(--paper)}
+/* 単語の行：右に覚えた・チェックのボタン */
+html.glass .tog{flex:none;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);display:grid;place-items:center;font-size:18px;font-weight:900;padding:0}
+html.glass .tog.k[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:var(--paper)}
+html.glass .tog.c[aria-pressed=true]{background:var(--ng);border-color:var(--ng);color:var(--paper)}
+
+html.glass dialog.bsheet[open]{place-items:end center;padding:0 8px 8px}
+html.glass .bsheet .sheet-panel{max-width:520px;border-radius:26px;gap:10px;text-align:center;background:var(--paper);padding-top:10px}
+html.glass .wd-seg{display:flex}html.glass .wd-seg button{flex:1;min-height:44px}
+/* 単語一覧：1語ずつの枠 */
+html.glass .vl-row{padding:0;margin-bottom:8px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface)}
+html.glass .vl-slide{padding:8px 10px 8px 14px;background:var(--surface)}
+html.glass .vl-own .vl-slide{background:var(--surface)}
+html.glass .vl-marks{gap:6px}
+html.glass .vl-list>.empty{list-style:none}
+/* 結果：半円のメーター */
+html.glass .gauge{position:relative;width:220px;max-width:100%}
+html.glass .gauge svg{display:block;width:100%}
+html.glass .gauge .g-back{stroke:var(--surface-2)}html.glass .gauge .g-fill{stroke:var(--navy)}
+html.glass .gauge .big{position:absolute;left:0;right:0;bottom:0;text-align:center}
+html.glass .g-chips{display:flex;gap:8px;justify-content:center}
+html.glass .g-chips span{border-radius:99px;padding:2px 12px;font-size:13px;font-weight:800}
+html.glass .g-chips .ok{background:var(--ok-soft);color:var(--ok)}html.glass .g-chips .ng{background:var(--ng-soft);color:var(--ng)}
