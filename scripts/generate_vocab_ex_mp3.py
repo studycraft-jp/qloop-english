@@ -39,6 +39,8 @@ import wave
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
+from speech_text import speech_text
+
 SPEED = 1.3
 TARGET_SR = 22050
 BITRATE = "48k"
@@ -238,7 +240,7 @@ def main(argv: list[str]) -> None:
 
     for w in targets:
         wid = w["id"]
-        text = str(w["example"]).strip()
+        text = speech_text(str(w["example"]).strip())
         out_mp3 = OUT_DIR / f"{wid}.mp3"
         rel_path = f"audio/ex/{wid}.mp3"
         if not args.force and out_mp3.exists() and out_mp3.stat().st_size > 0:

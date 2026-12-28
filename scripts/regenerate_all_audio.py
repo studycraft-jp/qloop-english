@@ -1,9 +1,9 @@
-"""Regenerate all 12,617 Q Loop English audio clips with commercial-safe voices at 1.3x speed.
+"""Regenerate all 13,296 Q Loop English audio clips with commercial-safe voices at 1.3x speed.
 
 Voices:
-  - English female #1 (was lessac, 7,227 clips): Piper `en_US-ljspeech-medium` (length_scale=1/1.3)
+  - English female #1 (was lessac, 7,819 clips): Piper `en_US-ljspeech-medium` (length_scale=1/1.3)
   - English female #2 (was amy, 21 clips):       Kokoro `af_heart` (fp32, speed=1.3)
-  - English male   #1 (was ryan, 354 clips):     Kokoro `am_puck` (fp32, speed=1.3)
+  - English male   #1 (was ryan, 441 clips):     Kokoro `am_puck` (fp32, speed=1.3)
   - English male   #2 (was joe, 15 clips):       Kokoro `am_fenrir` (fp32, speed=1.3)
   - Japanese vocab    (was No.7, 5,000 clips):   VOICEVOX Nemo 女声6 style_id=10006 (speedScale=1.3)
 
@@ -41,6 +41,8 @@ from pathlib import Path
 import imageio_ffmpeg
 import soundfile as sf
 
+from speech_text import speech_text
+
 SPEED = 1.3
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -56,16 +58,12 @@ LETTERS = "ABCD"
 MOCK_MALE_FIRST = {"m02-018", "m03-027", "m04-024", "m04-033", "m05-024", "m06-024", "m06-021", "m06-033"}
 # 話し手が男性の模試 Part 4
 MOCK_MALE_TALK = {"m07-048", "m08-048", "m09-039"}
-# ljspeech の代わりに af_heart で作り直したもの（内容を直した問題）
-AF_HEART_VOCAB = {"v2865"}
-AF_HEART_PART1 = {"ph037", "ph041", "ph081"}
-AF_HEART_PART34 = {"t430"}
 ABBR = re.compile(r"\b(?:Mr|Mrs|Ms|Dr|St|Prof|a\.m|p\.m)\.$", re.IGNORECASE)
 SENT_SPLIT = re.compile(r'([.?!]["\')]?)\s+(?=[A-Z0-9"\'(])')
 
 EXPECTED_COUNTS = {
-    "ljspeech": 7452,
-    "af_heart": 388,
+    "ljspeech": 7819,
+    "af_heart": 21,
     "am_puck": 441,
     "am_fenrir": 15,
     "nemo_female6": 5000,
@@ -160,7 +158,7 @@ def build_jobs(sections: set[str]) -> list[dict]:
                     "section": "vocab_en",
                     "id": wid,
                     "rel_path": f"en/{wid}.mp3",
-                    "voice": "af_heart" if wid in AF_HEART_VOCAB else "ljspeech",
+                    "voice": "ljspeech",
                     "text": w["word"],
                     "sr": 22050,
                     "bitrate": "48k",
@@ -190,15 +188,13 @@ def build_jobs(sections: set[str]) -> list[dict]:
                     "section": "part1",
                     "id": f"{qid}_{idx}",
                     "rel_path": f"p1/{qid}_{idx}.mp3",
-                    "voice": "af_heart" if qid in AF_HEART_PART1 else "ljspeech",
+                    "voice": "ljspeech",
                     "text": f"{LETTERS[idx]}. {choice}",
                     "sr": 22050,
                     "bitrate": "64k",
                 })
 
     if "part2" in sections:
-        # 選択肢を直した問題は、1問まるごと af_heart で作った
-        af_ids = set((ROOT / "scripts" / "part2_af_heart_ids.txt").read_text("utf-8").split())
         part2 = json.loads((DATA_DIR / "listening.json").read_text("utf-8"))
         for q in part2:
             qid = q["id"]
@@ -211,7 +207,7 @@ def build_jobs(sections: set[str]) -> list[dict]:
                     "section": "part2",
                     "id": f"{qid}_{idx}",
                     "rel_path": f"p2/{qid}_{idx}.mp3",
-                    "voice": "af_heart" if qid in af_ids else "ljspeech",
+                    "voice": "ljspeech",
                     "text": txt,
                     "sr": 22050,
                     "bitrate": "64k",
@@ -233,8 +229,6 @@ def build_jobs(sections: set[str]) -> list[dict]:
                 counts[g] += 1
             if not sp_voices:
                 sp_voices = ["ljspeech"]
-            if sid in AF_HEART_PART34:
-                sp_voices = ["af_heart" if v == "ljspeech" else v for v in sp_voices]
             for idx, ln in enumerate(s["lines"]):
                 v = sp_voices[ln["s"]] if 0 <= ln["s"] < len(sp_voices) else sp_voices[0]
                 jobs.append({
@@ -266,7 +260,7 @@ def build_jobs(sections: set[str]) -> list[dict]:
                         clips.insert(0, (g["source"], "ljspeech"))
                 elif part == 3:
                     parts = g["source"].split(" / ")
-                    first, second = ("am_puck", "af_heart") if gid in MOCK_MALE_FIRST else ("ljspeech", "am_puck")
+                    first, second = ("am_puck", "ljspeech") if gid in MOCK_MALE_FIRST else ("ljspeech", "am_puck")
                     clips = [(txt, first if i % 2 == 0 else second) for i, txt in enumerate(parts)]
                 else:
                     clips = [(g["source"], "am_puck" if gid in MOCK_MALE_TALK else "ljspeech")]
@@ -280,6 +274,10 @@ def build_jobs(sections: set[str]) -> list[dict]:
                         "sr": 22050 if v == "ljspeech" else 24000,
                         "bitrate": "64k",
                     })
+
+    for job in jobs:
+        if job["section"] != "vocab_ja":
+            job["text"] = speech_text(job["text"])
 
     return jobs
 
@@ -419,7 +417,7 @@ def main(argv: list[str]) -> None:
             for k in EXPECTED_COUNTS
             if voice_counts.get(k, 0) != EXPECTED_COUNTS[k]
         }
-        print("Expected count check:", "EXACT MATCH (12,617)" if not diffs else f"MISMATCH: {diffs}")
+        print("Expected count check:", "EXACT MATCH (13,296)" if not diffs else f"MISMATCH: {diffs}")
     if empty_texts:
         print("ERROR: Empty texts found:", [j["id"] for j in empty_texts[:10]])
         sys.exit(1)

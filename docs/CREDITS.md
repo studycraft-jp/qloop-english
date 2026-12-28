@@ -73,9 +73,9 @@ ph098 は「Allentown Project 042」。原典の説明に英語版からの初�
 
 | 役割 | モデル・話者 | 本数 | ライセンス・根拠 |
 |---|---|---:|---|
-| 英語・女性1（単語・Part 1・2・3・4・模試） | [Piper TTS](https://github.com/rhasspy/piper) `en_US-ljspeech-medium` | 7,822 | 学習データ（LJ Speech）はパブリックドメイン（[MODEL_CARD 写し](licenses/en_US-ljspeech-medium-MODEL_CARD.txt)）、配布リポジトリはMIT。クレジット表記不要。 |
+| 英語・女性1（単語・Part 1・2・3・4・模試） | [Piper TTS](https://github.com/rhasspy/piper) `en_US-ljspeech-medium` | 7,819 | 学習データ（LJ Speech）はパブリックドメイン（[MODEL_CARD 写し](licenses/en_US-ljspeech-medium-MODEL_CARD.txt)）、配布リポジトリはMIT。クレジット表記不要。 |
 | 英語・女性2（Part 3・4） | Kokoro-82M（fp32）`af_heart` | 21 | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)）。 |
-| 英語・男性1（Part 3・4・模試） | Kokoro-82M（fp32）`am_puck` | 438 | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)）。 |
+| 英語・男性1（Part 3・4・模試） | Kokoro-82M（fp32）`am_puck` | 441 | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)）。 |
 | 英語・男性2（Part 3・4） | Kokoro-82M（fp32）`am_fenrir` | 15 | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)）。 |
 
 ※ 旧音声（lessac / amy / ryan / joe）は2026年12月22日の再生成により差し替え済み。
