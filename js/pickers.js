@@ -109,11 +109,13 @@
       b.addEventListener('click', function () { move(d); });
       return b;
     };
-    input.before(make('−', '1つ減らす', -1));
-    input.after(make('＋', '1つ増やす', 1));
-    // 欄の名前を押した時に「−」が押されないようにする
-    var label = input.closest('label');
-    if (label) label.addEventListener('click', function (e) { if (!e.target.closest('button,input')) { e.preventDefault(); input.focus(); } });
+    if (!input.closest('.stepper')) { // 元から −＋ がある欄には足さない
+      input.before(make('−', '1つ減らす', -1));
+      input.after(make('＋', '1つ増やす', 1));
+      // 欄の名前を押した時に「−」が押されないようにする
+      var label = input.closest('label');
+      if (label) label.addEventListener('click', function (e) { if (!e.target.closest('button,input')) { e.preventDefault(); input.focus(); } });
+    }
     var x = null;
     input.addEventListener('pointerdown', function (e) { x = e.clientX; });
     input.addEventListener('pointermove', function (e) {
