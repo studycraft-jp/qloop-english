@@ -54,7 +54,7 @@ export function questionTools(el, kind, id, prompt, count = 1) {
   tools.className = 'question-tools';
   if (kind === 'p7') {
     const pace = document.createElement('small');
-    pace.textContent = '目安 ' + PACE.p7 + '秒／問' + (count > 1 ? '（この資料は約' + Math.round(PACE.p7 * count / 60) + '分）' : '');
+    pace.textContent = '目安 ' + PACE.p7 + '秒／設問' + (count > 1 ? '（この資料は約' + Math.round(PACE.p7 * count / 60) + '分）' : '');
     tools.append(pace);
   }
   if (tools.childElementCount && !el.querySelector('.question-tools')) el.querySelector('.choices').after(tools);
@@ -106,8 +106,12 @@ export function addQuestionFlag(el, id) {
 }
 
 // TOEIC L&R 公開テストの設問数（IIBC「テストの形式と構成」）。
-const EXAM = { p1: 6, ls: 25, p3: 39, p4: 30, p5: 30, p6: 16, p7: 54 };
-const DEFAULT_COUNT = { p1: 6, ls: 10, p3: 9, p4: 9, p5: 10, p6: 12, p7: 6 };
+const EXAM = { p1: 6, ls: 25, p3: 13, p4: 10, p5: 30, p6: 4, p7: 15 };
+const DEFAULT_COUNT = { p1: 6, ls: 10, p3: 3, p4: 3, p5: 10, p6: 3, p7: 2 };
+
+// Part 3・4・6・7 は、会話や文書の1セット（設問つき）を1問と数える。
+export const SET_UNIT = { p3: '会話1つと設問3つ', p4: 'トーク1つと設問3つ', p6: '文書1つと空所4つ', p7: '文書1組と設問3〜5つ' };
+const questionCount = (kind, items) => SET_UNIT[kind] ? new Set(items.map(item => item.set)).size : items.length;
 
 const PACE = { p5: 20, p6: 30, p7: 60 };
 
@@ -201,8 +205,8 @@ export function createPracticeTimer(kind, practice) {
   function summary(count) {
     if (!visible) return '';
     return `<div class="timer-result">
-      <b>合計 ${clockText(elapsed)}</b><span>平均 ${(elapsed / 1000 / count).toFixed(1)}秒／問</span>
-      <small>Part ${kind.slice(1)} の目安　約${PACE[kind]}秒／問</small>
+      <b>合計 ${clockText(elapsed)}</b><span>平均 ${(elapsed / 1000 / count).toFixed(1)}秒／${SET_UNIT[kind] ? '設問' : '問'}</span>
+      <small>Part ${kind.slice(1)} の目安　約${PACE[kind]}秒／${SET_UNIT[kind] ? '設問' : '問'}</small>
     </div>`;
   }
   return { start, stop, summary, confirmExit(open) { confirming = open; sync(); } };
@@ -362,7 +366,9 @@ export function bindQuizExit(el, results, timer, leave, hasDraft = () => false) 
 
 function addQuestionCount(el, kind, pool, total, onExam, typeSummary, onCount) {
   const exam = EXAM[kind];
-  const saved = getSettings().questionCounts?.[kind];
+  // セットの Part は数え方が変わったので、前の「設問の数」とは別の名前で覚える。
+  const countKey = SET_UNIT[kind] ? `${kind}set` : kind;
+  const saved = getSettings().questionCounts?.[countKey];
   const count = Number.isSafeInteger(saved) && saved > 0 && saved <= total ? saved : DEFAULT_COUNT[kind];
   const start = el.querySelector('.cta.primary');
   const part = kind === 'ls' ? 2 : kind.slice(1);
@@ -380,7 +386,7 @@ function addQuestionCount(el, kind, pool, total, onExam, typeSummary, onCount) {
   start.insertAdjacentHTML('afterend', `
     <details class="practice-settings">
     <summary>出題設定　<span></span></summary>
-    <p class="hint">本番の目安　Part ${part} は ${exam}問${kind === 'ls' ? '（応答問題）' : ''} ／ ${part <= 4 ? 'リスニング' : 'リーディング'}全体で100問</p></details>`);
+    <p class="hint">本番の目安　Part ${part} は ${exam}問${kind === 'ls' ? '（応答問題）' : ''} ／ ${part <= 4 ? 'リスニング' : 'リーディング'}全体で${SET_UNIT[kind] ? '設問' : ''}100${SET_UNIT[kind] ? 'こ' : '問'}</p></details>`);
   const input = el.querySelector('.count-custom input');
   const note = el.querySelector('.count-note');
   const settings = el.querySelector('.practice-settings');
@@ -411,15 +417,16 @@ function addQuestionCount(el, kind, pool, total, onExam, typeSummary, onCount) {
   toggle.addEventListener('change', describe);
   describe();
   function preview(value) {
-    const size = String(Math.min(value, pool().length));
+    const size = String(Math.min(value, questionCount(kind, pool())));
     if (sizeEl.textContent && sizeEl.textContent !== size) {
       sizeEl.classList.remove('is-bump');
       void sizeEl.offsetWidth;
       sizeEl.classList.add('is-bump');
     }
     sizeEl.textContent = size;
-    const short = value > pool().length;
-    note.textContent = short ? `現在の条件に合う${pool().length}問を出題します。` : '';
+    const short = value > questionCount(kind, pool());
+    note.textContent = short ? `現在の条件に合う${questionCount(kind, pool())}問を出題します。`
+      : SET_UNIT[kind] ? `1問は、${SET_UNIT[kind]}です。` : '';
   }
   function valid() {
     return input.validity.valid && Number.isSafeInteger(input.valueAsNumber);
@@ -437,9 +444,9 @@ function addQuestionCount(el, kind, pool, total, onExam, typeSummary, onCount) {
     if (!validate()) return false;
     const value = input.valueAsNumber;
     const counts = getSettings().questionCounts;
-    if (value !== counts?.[kind]) {
-      setSettings({ questionCounts: { ...counts, [kind]: value } });
-      if (getSettings().questionCounts?.[kind] !== value) {
+    if (value !== counts?.[countKey]) {
+      setSettings({ questionCounts: { ...counts, [countKey]: value } });
+      if (getSettings().questionCounts?.[countKey] !== value) {
         note.textContent = '問題数を保存できませんでした。';
         return false;
       }
@@ -532,7 +539,7 @@ export function addPracticeGroups(el, questions, kind, total, start, onExam, typ
   groupBar.setAttribute('role', 'group');
   groupBar.setAttribute('aria-label', 'どの問題から出すか');
   groupBar.innerHTML = '<i class="seg-mark" aria-hidden="true"></i>' + Object.keys(groupNames).map(name => {
-    const count = groups[name].length;
+    const count = questionCount(kind, groups[name]);
     return `<button type="button" class="group-chip" data-group="${name}" aria-pressed="${name === activeGroup}" ${count ? '' : 'disabled'}>${groupNames[name][1]}<span class="cn">${count}<small>問</small></span></button>`;
   }).join('');
 
@@ -555,11 +562,13 @@ export function addPracticeGroups(el, questions, kind, total, start, onExam, typ
   function describe(value = count) {
     count = value;
     const speed = normalizeSpeed(getSettings().listeningSpeed);
-    const minutes = n => `約${Math.max(1, Math.round(n * SECONDS[demo] / (PACE[kind] ? 1 : speed) / 60))}分`;
+    const size = questionCount(kind, pool());
+    const perQuestion = size ? pool().length / size : 1; // セットの Part は、1問の中の設問の数
+    const minutes = n => `約${Math.max(1, Math.round(n * perQuestion * SECONDS[demo] / (PACE[kind] ? 1 : speed) / 60))}分`;
     el.querySelectorAll('[data-minutes]').forEach(node => { node.textContent = minutes(Number(node.dataset.minutes)); });
-    const short = count > pool().length ? `（全部で${pool().length}問）` : '';
+    const short = count > size ? `（全部で${size}問）` : '';
     button.querySelector('[data-condition]').textContent =
-      [typePart, count && minutes(Math.min(count, pool().length)) + short].filter(Boolean).join('・');
+      [typePart, count && minutes(Math.min(count, size)) + short].filter(Boolean).join('・');
   }
   const begin = addQuestionCount(el, kind, pool, total, onExam, selectedTypeLabel, describe);
   if (picks.fold('speed')) addSpeedSeg(picks.fold('speed'), () => describe());
@@ -831,9 +840,13 @@ export function showResults(el, results, opts, leave, timer, skipped = 0) {
   const rowTag = ({ q, set, n }) => (set ? `${title(set)} 設問${n}` : summaryTag?.(q));
   // 写真描写の一覧用テキストは正解の文なので、まちがえた問題の見出しには出さない。
   const missText = record => (opts.kind === 'p1' ? '写真に合う文を選ぶ問題' : rowText(record));
+  const inSets = !!SET_UNIT[opts.kind];
+  const amount = n => (inSets ? `設問${n}こ` : `${n}問`);
+  const setList = [...new Set(results.map(r => r.set))];
+  const number = j => (inSets ? setList.indexOf(results[j].set) : j) + 1; // 第何問か
   const missTitle = () => {
     const rest = missed.length - fixed.size;
-    return rest ? `見返すのは ${rest}問` : 'まちがえた問題を全部解き直しました';
+    return rest ? `見返すのは ${amount(rest)}` : 'まちがえた問題を全部解き直しました';
   };
 
   function missHtml(j) {
@@ -842,7 +855,7 @@ export function showResults(el, results, opts, leave, timer, skipped = 0) {
     return `<li class="miss" data-miss="${j}">
       <button type="button" class="miss-head" aria-expanded="${opened.has(j)}" aria-controls="miss-${j}">
         <span class="${fixed.has(j) ? 'o' : 'x'}" data-mark aria-label="${fixed.has(j) ? '解き直して正解' : '不正解'}">${fixed.has(j) ? '○' : '×'}</span>
-        <span class="t"><small>第${j + 1}問　${esc(rowTag(record))}</small>${esc(missText(record))}</span><i class="chev" aria-hidden="true"></i>
+        <span class="t"><small>第${number(j)}問　${esc(rowTag(record))}</small>${esc(missText(record))}</span><i class="chev" aria-hidden="true"></i>
       </button>
       <div class="miss-body" id="miss-${j}" ${opened.has(j) ? '' : 'hidden'}>
         <div data-answer>
@@ -888,7 +901,7 @@ export function showResults(el, results, opts, leave, timer, skipped = 0) {
       mark.setAttribute('aria-label', '解き直して正解');
       el.querySelector('#missTitle').textContent = missTitle();
       const all = el.querySelector('#qMissed'), rest = missed.length - fixed.size;
-      if (rest) all.textContent = `間違えた${rest}問をもう一度`;
+      if (rest) all.textContent = `間違えた${amount(rest)}をもう一度`;
       else all?.remove();
       answerBox.hidden = false;
       const next = missed.find(m => m > j && !fixed.has(m)) ?? missed.find(m => !fixed.has(m));
@@ -896,7 +909,7 @@ export function showResults(el, results, opts, leave, timer, skipped = 0) {
       const go = document.createElement('button');
       go.type = 'button';
       go.className = 'btn sm primary';
-      go.textContent = `第${next + 1}問へ`;
+      go.textContent = inSets ? `次の×へ（第${number(next)}問 ${results[next].n}）` : `第${next + 1}問へ`;
       go.onclick = () => {
         toggleMiss(j, false);
         toggleMiss(next, true);
@@ -919,20 +932,20 @@ export function showResults(el, results, opts, leave, timer, skipped = 0) {
     setSplitMode(false);
     const rightRows = results.map((record, j) => (record.ok ? `<li><button data-result="${j}">
           <span class="o" aria-label="正解">○</span>
-          <span class="t"><small>第${j + 1}問　${esc(rowTag(record))}</small>${esc(rowText(record))}</span><span aria-hidden="true">›</span>
+          <span class="t"><small>第${number(j)}問　${esc(rowTag(record))}</small>${esc(rowText(record))}</span><span aria-hidden="true">›</span>
         </button></li>` : '')).join('');
     el.innerHTML = `
       <div class="score session-score">${results.length
         ? `<div class="gauge"><svg viewBox="0 0 200 110" aria-hidden="true" fill="none" stroke-width="18" stroke-linecap="round"><path class="g-back" d="M20 100a80 80 0 0 1 160 0"/>${pct ? `<path class="g-fill" d="M20 100a80 80 0 0 1 160 0" pathLength="100" stroke-dasharray="${pct} 100"/>` : ''}</svg><div class="big">${correct}<small> / ${results.length}</small></div></div>
         <div class="g-chips"><span class="ok">○ 正解 ${correct}</span><span class="ng">× 不正解 ${missed.length}</span></div>
-        <p class="hint">正答率 ${pct}%${skipped ? `（スキップ ${skipped} 問を除く）` : ''}</p>
-        ${missed.length > fixed.size ? `<button type="button" class="btn primary wide" id="qMissed">間違えた${missed.length - fixed.size}問を${canRetry ? 'もう一度' : '見直す'}</button>` : ''}
+        <p class="hint">${inSets ? `${setList.length}問・設問${results.length}こ　` : ''}正答率 ${pct}%${skipped ? `（スキップした${amount(skipped)}を除く）` : ''}</p>
+        ${missed.length > fixed.size ? `<button type="button" class="btn primary wide" id="qMissed">間違えた${amount(missed.length - fixed.size)}を${canRetry ? 'もう一度' : '見直す'}</button>` : ''}
         ${missed.length ? '' : '<p>全問正解です。次は別の問題で確かめましょう。</p>'}
         ${timer?.summary(results.length) ?? ''}`
         : `<div class="big">採点なし</div><p class="hint">音声の再生失敗により ${skipped} 問をスキップしました。学習記録・誤答数には反映していません。</p>`}</div>
       ${missed.length ? `<h2 class="miss-title" id="missTitle" role="status">${missTitle()}</h2>
       <ul class="reslist miss-list">${missed.map(missHtml).join('')}</ul>` : ''}
-      ${rightRows ? `<details class="right-fold" ${missed.length ? '' : 'open'}><summary>正解した ${correct}問</summary>
+      ${rightRows ? `<details class="right-fold" ${missed.length ? '' : 'open'}><summary>正解した ${amount(correct)}</summary>
       <ul class="reslist session-list">${rightRows}</ul></details>` : ''}
       <div class="feedback-inline" id="quizResultFeedback"></div>
       <div class="actionbar"><div class="in${again ? ' two' : ''}">

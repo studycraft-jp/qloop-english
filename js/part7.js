@@ -34,14 +34,14 @@ export function renderPart7(el, data) {
       el.innerHTML = `<div class="empty">問題データがありません。data/part7.json に追加してください。</div>`;
       return;
     }
-    const qTotal = all.reduce((s, x) => s + x.questions.length, 0);
+    const qTotal = all.length;
     const fmts = ['すべて', ...Object.keys(FORMAT).filter(f => all.some(s => s.format === f))];
     const label = f => f === 'すべて' ? f : FORMAT[f];
     const pool = () => fmt === 'すべて' ? all : all.filter(s => s.format === fmt);
     const typeOptions = fmts.map(f => ({
       value: f,
       label: label(f),
-      count: all.reduce((sum, s) => sum + (f === 'すべて' || s.format === f ? s.questions.length : 0), 0),
+      count: all.filter(s => f === 'すべて' || s.format === f).length,
     }));
     el.innerHTML = `
       <button class="cta primary" id="p7Start"><b><span data-size></span>問を始める</b><span data-condition></span><i>→</i></button>`;

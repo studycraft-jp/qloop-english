@@ -70,13 +70,13 @@ function makeRender(part, opts) {
         el.innerHTML = `<div class="empty">このブラウザは読み上げに対応していません。</div>`;
         return;
       }
-      const qTotal = all.reduce((s, x) => s + x.questions.length, 0);
+      const qTotal = all.length;
       const topics = ['すべて', ...new Set(all.map(s => s.topic).filter(Boolean))];
       const pool = () => topic === 'すべて' ? all : all.filter(s => s.topic === topic);
       const typeOptions = topics.map(t => ({
         value: t,
         label: t,
-        count: all.reduce((sum, s) => sum + (t === 'すべて' || s.topic === t ? s.questions.length : 0), 0),
+        count: all.filter(s => t === 'すべて' || s.topic === t).length,
       }));
       el.innerHTML = `
         <button class="cta primary" id="startBtn"><b><span data-size></span>問を始める</b><span data-condition></span><i>→</i></button>`;

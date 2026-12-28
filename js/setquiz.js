@@ -18,32 +18,12 @@ export function addSetPractice(el, sets, options, onExit, total, typeFilter) {
       if (!grouped.has(item.set)) grouped.set(item.set, []);
       grouped.get(item.set).push(item.id);
     }
-    // 指定数に届く組み合わせを先に探す。各資料は一度だけ選ぶ。
-    const target = Math.min(count, questions.length);
+    // 1問は1セット（会話・文書）。指定の数だけ選び、「新規」で前回の続きがある資料を先にする。
     const solved = getSolved();
-    // 「新規」で前回の続きがあるときは、途中まで解いた資料から再開する。
     const unfinished = set => grouped.get(set).length < set.questions.length &&
       grouped.get(set).every(id => !solved[id]);
-    const candidates = shuffle(grouped.keys()).sort((a, b) => Number(unfinished(b)) - Number(unfinished(a)));
-    const plans = new Map([[0, []]]);
-    for (const set of candidates) {
-      const size = grouped.get(set).length;
-      for (let n = target; n >= size; n--) {
-        if (!plans.has(n) && plans.has(n - size)) plans.set(n, [...plans.get(n - size), set]);
-      }
-      if (plans.has(target)) break;
-    }
-    const selected = plans.get(Math.max(...plans.keys()));
+    const selected = shuffle(grouped.keys()).sort((a, b) => Number(unfinished(b)) - Number(unfinished(a))).slice(0, count);
     const onlyIds = new Set(selected.flatMap(set => grouped.get(set)));
-    if (onlyIds.size < target) {
-      const rest = candidates.filter(set => !selected.includes(set));
-      // 端数は未解答の設問を優先し、空所を先頭から順に進める。
-      const set = rest.find(s => grouped.get(s).some(id => !solved[id])) ?? rest[0];
-      const ids = grouped.get(set);
-      const next = [...ids.filter(id => !solved[id]), ...ids.filter(id => solved[id])];
-      next.slice(0, target - onlyIds.size).forEach(id => onlyIds.add(id));
-      selected.push(set);
-    }
     runSetQuiz(el, { ...options, practice: true, sets: selected, onlyIds, onExit });
   }, undefined, typeFilter);
 }
@@ -127,7 +107,6 @@ export function runSetQuiz(el, opts) {
       const it = group[qIdx], { q, n } = it;
       const hidden = hideChoices?.(q, set);
       const globalIdx = answeredBeforeSet + qIdx;
-      const rem = items.length - globalIdx - 1;
       const answeredCount = drafts.filter(d => d !== null).length;
       const unitLabel = bind ? 'この音声の設問' : 'この文書の設問';
       const qLabelPrefix = kind === 'p6' ? '空所' : '設問';
@@ -161,7 +140,7 @@ export function runSetQuiz(el, opts) {
       el.innerHTML = `
         <div class="qbar">
           <button class="btn sm exit-button" id="qExit">終了</button>
-          <span class="cnt">全体 ${globalIdx + 1}/${items.length}（残り${rem}問）</span>
+          <span class="cnt">全体 ${groupIdx + 1}/${groups.length}問（残り${groups.length - groupIdx - 1}問）</span>
           <div class="prog"><span style="width:${(answeredBeforeSet + answeredCount) / items.length * 100}%"></span></div>
         </div>
         ${reading ? `<div class="read-fit${pillsHtml ? ' has-pills' : ''}">${readingHtml(stimHtml, pillsHtml)}` : `<details class="stim" ${stimOpen ? 'open' : ''}>
@@ -293,8 +272,7 @@ export function runSetQuiz(el, opts) {
       let activeIdx = firstWrong >= 0 ? firstWrong : 0;
       const qLabelPrefix = kind === 'p6' ? '空所' : '設問';
       const hasNextGroup = groupIdx + 1 < groups.length;
-      const nextLabel = !hasNextGroup ? '結果を見る'
-        : groups[groupIdx + 1].items.length > 1 ? '次のセットへ' : '次の問題へ';
+      const nextLabel = hasNextGroup ? '次の問題へ' : '結果を見る';
       const sourceRenderer = reviewSource ?? ((s, c) => stimulus(s, c));
       const extraRenderer = reviewExtra ?? ((q, s, n, sf) => extra?.(q, s, n, sf) ?? '');
       const hasAudio = !!bind;
@@ -302,7 +280,7 @@ export function runSetQuiz(el, opts) {
       el.innerHTML = `
         <div class="qbar">
           <button class="btn sm exit-button" id="qExit">終了</button>
-          <span class="cnt">全体 ${results.length + skipped}/${items.length}</span>
+          <span class="cnt">全体 ${groupIdx + 1}/${groups.length}問</span>
           <div class="prog"><span style="width:${(results.length + skipped) / items.length * 100}%"></span></div>
         </div>
         <div class="split-review">

@@ -35,13 +35,13 @@ export function renderPart6(el, data) {
       el.innerHTML = `<div class="empty">問題データがありません。data/part6.json に追加してください。</div>`;
       return;
     }
-    const qTotal = all.reduce((s, x) => s + x.questions.length, 0);
+    const qTotal = all.length;
     const types = ['すべて', ...new Set(all.map(s => s.docType))];
     const pool = () => docType === 'すべて' ? all : all.filter(s => s.docType === docType);
     const typeOptions = types.map(t => ({
       value: t,
       label: t,
-      count: all.reduce((sum, s) => sum + (t === 'すべて' || s.docType === t ? s.questions.length : 0), 0),
+      count: all.filter(s => t === 'すべて' || s.docType === t).length,
     }));
     el.innerHTML = `
       <button class="cta primary" id="p6Start"><b><span data-size></span>問を始める</b><span data-condition></span><i>→</i></button>`;

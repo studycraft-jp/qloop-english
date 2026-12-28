@@ -119,14 +119,14 @@ function showQuestions(el, data, query = null, limit = 50) {
   window.scrollTo(0, 0);
 }
 
-function showReviewPreview(el, data, heading, entries, onStart) {
+function showReviewPreview(el, data, heading, entries, onStart, size = `${entries.length} 問`) {
   const LETTERS = 'ABCD';
   const last = getLastChoices();
   el.innerHTML = `
     <button class="btn sm" id="rvBack">← 記録に戻る</button>
-    <h2 class="sec">${esc(heading)}（${entries.length} 問）</h2>
+    <h2 class="sec">${esc(heading)}（${size}）</h2>
     <p class="hint">間違えた問題の一覧を確認してから復習を始められます。正解すると間違いリストから消えます。</p>
-    <button class="cta primary" id="rvStart"><b>復習を始める（${entries.length} 問）</b><span>ランダム順で出題</span><i>→</i></button>
+    <button class="cta primary" id="rvStart"><b>復習を始める（${size}）</b><span>ランダム順で出題</span><i>→</i></button>
     <ul class="rows review-preview">${entries.map(({ id, label, preview }) => {
       const prev = Number.isInteger(last[id]) ? `前回の解答：${LETTERS[last[id]]}` : '';
       return `<li class="row review-preview-row">
@@ -415,8 +415,8 @@ export function renderStats(el, data) {
   const flaggedCount = flaggedQuestions(data).length;
   const reviewParts = [
     ['rvP1', 'リスニング Part 1', wrongP1.length, true], ['rvLs', 'リスニング Part 2', wrongLs.length, true],
-    ['rvP3', 'リスニング Part 3', w3.ids.size, true], ['rvP4', 'リスニング Part 4', w4.ids.size, true],
-    ['rvP5', 'Part 5', wrongP5.length, false], ['rvP6', 'Part 6', w6.ids.size, false], ['rvP7', 'Part 7', w7.ids.size, false],
+    ['rvP3', 'リスニング Part 3', w3.sets.length, true], ['rvP4', 'リスニング Part 4', w4.sets.length, true],
+    ['rvP5', 'Part 5', wrongP5.length, false], ['rvP6', 'Part 6', w6.sets.length, false], ['rvP7', 'Part 7', w7.sets.length, false],
   ].filter(([, , n]) => n > 0);
   el.innerHTML = `
     <h2 class="sec" data-day="${today}">今日の学習</h2>
@@ -550,7 +550,8 @@ export function renderStats(el, data) {
       preview: esc(opts.summaryText(set, q, n)),
     }));
     showReviewPreview(el, data, `${name} の復習`, entries, () =>
-      runSetQuiz(el, { sets: shuffle(w.sets), onlyIds: w.ids, ...opts, review: true, onExit: () => renderStats(el, data) }));
+      runSetQuiz(el, { sets: shuffle(w.sets), onlyIds: w.ids, ...opts, review: true, onExit: () => renderStats(el, data) }),
+      `${w.sets.length}問・設問${entries.length}こ`);
   };
   el.querySelector('#rvP6')?.addEventListener('click', () => reviewSets('Part 6', w6, p6Options));
   el.querySelector('#rvP7')?.addEventListener('click', () => reviewSets('Part 7', w7, p7Options));
