@@ -79,23 +79,34 @@ export function unlockSpeech() {
   } catch { /* 使えない端末はそのまま */ }
 }
 
+// ボタンのタップの中で呼ぶ。マナーモードでも収録音声が聞こえるように、再生用の扱いにする（iOS 16.4以降）。
 export function unlockAudio() {
   if (!AudioCtx) return;
+  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch { /* 未対応の端末はそのまま */ }
   if (!audioCtx) audioCtx = new AudioCtx();
   if (audioCtx.state !== 'running') audioCtx.resume().catch(() => {});
 }
 
-async function ensureAudioCtx() {
+// 音を出せる状態にする。iOSは画面を離れた後などに再開の返事が来ないことがあるので、
+// 待ちすぎず作り直す（次の再生から新しいものを使う）。
+async function ensureRunning() {
   if (!AudioCtx) return false;
   const fresh = !audioCtx || audioCtx.state !== 'running';
   if (!audioCtx) audioCtx = new AudioCtx();
-  if (audioCtx.state !== 'running') await audioCtx.resume();
+  const ctx = audioCtx;
+  if (ctx.state !== 'running') await Promise.race([ctx.resume().catch(() => {}), wait(1500)]);
+  if (ctx.state !== 'running') {
+    if (audioCtx === ctx) { audioCtx = null; ctx.close?.().catch(() => {}); }
+    return false;
+  }
   if (fresh) await wait(120);
   return true;
 }
 
+// 読み込みと展開は、音を出せる状態でなくてもできる。ここで再開を待つと読み込みが止まる。
 async function getDecodedAudio(fullUrl) {
-  if (!await ensureAudioCtx()) return null;
+  if (!AudioCtx) return null;
+  if (!audioCtx) audioCtx = new AudioCtx();
   if (!audioBufferCache.has(fullUrl)) {
     // 電波が弱いと応答が返らないことがあるので、期限を過ぎたら失敗にする。
     const abort = new AbortController();
@@ -142,8 +153,8 @@ function playAudioClip(src, start, end, { rate } = {}) {
     function cancel() { finish(false); }
     cancelPending = cancel;
 
-    getDecodedAudio(fullUrl).then(buffer => {
-      if (done || !buffer) return finish(false);
+    getDecodedAudio(fullUrl).then(async buffer => {
+      if (done || !buffer || !await ensureRunning() || done) return finish(false);
       const speed = Math.min(2, Math.max(0.5, rate ?? getSettings().rate));
       source = audioCtx.createBufferSource();
       source.buffer = buffer;
@@ -238,8 +249,7 @@ export async function playSegments(segments, { rate, from = 0, to = segments.len
   try {
     const audioUrls = [...new Set(segments.slice(from, to + 1).map(s => s.audio?.src).filter(Boolean))];
     if (audioUrls.length && AudioCtx) {
-      if (!audioCtx) audioCtx = new AudioCtx();
-      if (audioCtx.state !== 'running') audioCtx.resume().catch(() => {});
+      unlockAudio();
       await Promise.allSettled(audioUrls.map(src => getDecodedAudio(new URL(src, location.href).href)));
       if (token !== sequence) return null;
     }
