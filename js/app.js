@@ -4,6 +4,7 @@ import { initMotion } from './motion.js';
 import { initAdFree } from './adfree.js';
 import { skeleton, hideSplash } from './intro.js';
 import { initInAppNotice, inAppName } from './inapp.js';
+import { dateStr } from './srs.js';
 import { getSettings, setSettings, getInstallGuide, setInstallGuideDismissed } from './storage.js';
 import { renderVocab } from './vocab.js';
 import { renderReading } from './reading.js';
@@ -166,14 +167,17 @@ function init() {
   const main = document.querySelector('main');
   let observedBar, observedHeader;
   const tabbar = document.querySelector('.tabbar');
+  // offsetHeight は文字サイズの拡大を含まないので、拡大される場所（.segbody の中）では画面上の高さに直す。
+  const height = target => target.offsetHeight *
+    (target.closest('.segbody') ? Number(document.documentElement.style.getPropertyValue('--text-zoom')) || 1 : 1);
   const resize = new ResizeObserver(entries => {
     for (const { target } of entries) {
       if (target === observedHeader) {
-        document.documentElement.style.setProperty('--quiz-header-height', target.offsetHeight + 'px');
+        document.documentElement.style.setProperty('--quiz-header-height', height(target) + 'px');
         continue;
       }
       const property = target === tabbar ? '--tab-clearance' : '--bar-clearance';
-      if (target.offsetHeight) document.documentElement.style.setProperty(property, (target.offsetHeight + 20) + 'px');
+      if (target.offsetHeight) document.documentElement.style.setProperty(property, (height(target) + 20) + 'px');
     }
   });
   resize.observe(tabbar);
@@ -203,6 +207,11 @@ function init() {
   window.addEventListener('hashchange', () => {
     const view = location.hash.slice(1);
     if (Object.hasOwn(TITLES, view) || Object.hasOwn(READING_HASH, view) || Object.hasOwn(LISTENING_HASH, view)) showView(view);
+  });
+  // 開いたまま日付が変わったら、戻ってきたときに「今日」の表示を作り直す（単語と記録の最初の画面だけ）。
+  document.addEventListener('visibilitychange', () => {
+    const day = document.querySelector('.view.active [data-day]')?.dataset.day;
+    if (!document.hidden && day && day !== dateStr()) showView(resolveHash(), null);
   });
   showView(resolveHash());
 }

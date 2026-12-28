@@ -2,7 +2,7 @@ import { load, getSettings, setSettings, recordResult, recordHistory, getSolved,
 import { dateStr } from './srs.js';
 import { stopSpeech, SPEEDS, speedLabel, normalizeSpeed } from './speech.js';
 import { setSplitMode, scrollSourceToEvidence } from './bilingual.js';
-import { smooth, refocusSelect } from './motion.js';
+import { smooth, refocusSelect, toast } from './motion.js';
 import { addDemo, markDemoSeen } from './demo.js';
 
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -22,6 +22,12 @@ export const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--)
 import { formLink } from './forms.js';
 
 const LETTERS = 'ABCD';
+
+// 画面が替わった直後の二度押しで、同じ場所に出た次のボタンまで押さないようにする。
+export function afterPause(fn) {
+  const shown = performance.now();
+  return () => { if (performance.now() - shown >= 500) fn(); };
+}
 
 export function positionAnswer(el) {
   const card = el.querySelector('.qcard');
@@ -67,7 +73,8 @@ export function questionTools(el, kind, id, prompt, count = 1) {
 // 教材の最初の一文を理由として先に示し、残りの説明・訳はその後で読めるようにする。
 export function answerReason(text, details = false) {
   const explanation = String(text ?? '').trim();
-  const first = explanation.match(/^[^。！？\n]+[。！？]?/)?.[0] ?? explanation;
+  // 「」の中の句点では切らない。
+  const first = explanation.match(/^(?:「[^」\n]*」|『[^』\n]*』|[^。！？\n])+[。！？]?/)?.[0] ?? explanation;
   if (details) {
     const rest = explanation.slice(first.length).trim();
     return rest ? `<h3>詳しい解説</h3><p>${esc(rest)}</p>` : '';
@@ -318,13 +325,22 @@ export function readingLayout(el, { kind = 'p7', documents = [], count = 1, open
   mark(0);
 }
 
+// 1問分の記録を保存する。1つでも保存できなければ false。
+export function saveAnswer(kind, id, chosen, ok, review, genre) {
+  return [recordResult(dateStr(), kind, id, ok, review, genre), recordHistory(kind, id, chosen, ok), saveLastChoice(id, chosen)].every(Boolean);
+}
+// 保存できないことは、1回の演習で1度だけ知らせる。
+export function warnUnsaved(results) {
+  if (results.every(r => r.saved !== false)) toast('記録を保存できませんでした。端末の空き容量を確認してください。', { duration: 6000 });
+}
+
 export function bindQuizExit(el, results, timer, leave, hasDraft = () => false) {
   el.querySelector('#qExit').onclick = () => {
     const draft = hasDraft();
     if (!results.length && !draft) return leave();
-    const note = draft
-      ? `採点前の答えは消えます。${results.length ? '採点した分は保存済みです。' : ''}`
-      : '解答した分は保存済みです。';
+    const unsaved = results.some(r => r.saved === false);
+    const note = (draft ? '採点前の答えは消えます。' : '') + (unsaved ? '端末の空き容量が足りず、保存できていない記録があります。'
+      : !results.length ? '' : draft ? '採点した分は保存済みです。' : '解答した分は保存済みです。');
     const dialog = document.createElement('dialog');
     dialog.className = 'timer-dialog exit-dialog';
     dialog.setAttribute('aria-labelledby', 'exitMessage');
@@ -447,7 +463,8 @@ function addQuestionCount(el, kind, pool, total, onExam, typeSummary, onCount) {
   syncCountSeg();
   preview(count);
   return (pool, start) => {
-    if (!commit()) { customOpen = true; syncCountSeg(); input.focus(); return; }
+    commit(); // 問題数を保存できなくても、演習は始める
+    if (!valid()) { customOpen = true; syncCountSeg(); input.focus(); return; }
     start(pool, input.valueAsNumber);
   };
 }
@@ -679,10 +696,9 @@ export function runQuiz(el, opts) {
       bind(el, q);
     }
     const ok = k === q.answer;
-    results.push({ q, ok, duration, chosen: k, id: q.id });
-    recordResult(dateStr(), kind, q.id, ok, review, q.genre);
-    recordHistory(kind, q.id, k, ok);
-    saveLastChoice(q.id, k);
+    const saved = saveAnswer(kind, q.id, k, ok, review, q.genre);
+    if (!saved) warnUnsaved(results);
+    results.push({ q, ok, duration, chosen: k, id: q.id, saved });
     if (opts.reviewSource) {
       setSplitMode(true);
       const qHtml = (opts.reviewQuestion ?? question)(q);
@@ -718,7 +734,7 @@ export function runQuiz(el, opts) {
       addQuestionFlag(el, q.id);
       questionTools(el, kind, q.id, q.sentence || q.script || q.question);
       afterAnswer?.(el, q);
-      el.querySelector('#qNext').onclick = () => { stopSpeech(); setSplitMode(false); i++; show(); };
+      el.querySelector('#qNext').onclick = afterPause(() => { stopSpeech(); setSplitMode(false); i++; show(); });
       return;
     }
     if (kind === 'p5') {
@@ -754,14 +770,14 @@ export function runQuiz(el, opts) {
     el.querySelector('#answerHint').hidden = true;
     next.hidden = false;
     next.textContent = i + 1 >= items.length ? '結果を見る' : '次へ';
-    next.onclick = () => { stopSpeech(); i++; show(); };
+    next.onclick = afterPause(() => { stopSpeech(); i++; show(); });
     positionAnswer(el);
   }
 
   show();
 }
 
-export const partialNotice = '<p class="hint">他の設問の正解・解説・全文訳は、この資料を全問解答すると表示します。</p>';
+export const partialNotice = '<p class="hint">他の設問の正解・解説は、この資料を全問解答すると表示します。</p>';
 export const singlePartialNotice = '<p class="hint">他の設問の正解・解説は、通常演習でこの資料を全問解答すると表示します。</p>';
 
 export function findEvidenceParagraph(root, q) {
@@ -932,8 +948,8 @@ export function showResults(el, results, opts, leave, timer, skipped = 0) {
       item.querySelector('.miss-head').focus({ preventScroll: true });
       item.scrollIntoView({ block: 'start', behavior: smooth() });
     });
-    el.querySelector('#qBack').onclick = leave;
-    if (again) el.querySelector('#qAgain').onclick = restart;
+    el.querySelector('#qBack').onclick = afterPause(leave);
+    if (again) el.querySelector('#qAgain').onclick = afterPause(restart);
     el.querySelectorAll('[data-result]').forEach(button => button.onclick = () => detail(Number(button.dataset.result)));
     el.querySelectorAll('.miss').forEach(item => {
       const j = Number(item.dataset.miss);

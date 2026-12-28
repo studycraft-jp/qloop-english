@@ -1,4 +1,4 @@
-import { speak, stopSpeech, speechSupported, playSegments, unlockAudio } from './speech.js';
+import { stopSpeech, speechSupported, playSegments, unlockAudio } from './speech.js';
 import { getKnownWords, checkedTest, setKnownWord, getMyWords, removeMyWord, removeMyWords, restoreMyWord } from './storage.js';
 import { toast } from './motion.js';
 import { ask, nil } from './sheet.js';
@@ -37,16 +37,20 @@ export function inRange(index, start) {
   return start === -1 || (index >= start && index < start + BLOCK);
 }
 
+// 検索では、全角と半角、〜と～、’と' の違いを区別しない。
+const searchText = s => String(s ?? '').normalize('NFKC').replace(/[〜∼]/g, '~').replace(/[‘’]/g, "'").toLowerCase();
+
 const listSessions = new Map();
 
-export function renderVocabList(el, words, onBack, initialStatus = 'all', range = -1, priority = 0) {
+export function renderVocabList(el, words, onBack, initialStatus = 'all', range = -1, priority = 0, resume = false) {
   let known = getKnownWords();
   const initialRange = range, initialPriority = priority;
   const normalizedInitial = STATUS.some(([k]) => k === initialStatus) ? initialStatus : 'all';
   const key = [normalizedInitial, range, priority].join('/');
   const saved = listSessions.get(key);
   let q = saved?.q ?? '', tag = saved?.tag ?? '';
-  let status = STATUS.some(([k]) => k === saved?.status) ? saved.status : normalizedInitial;
+  // 前に見ていた区分に戻すのは、タブを移って帰ってきたときだけ。タイルから開くときは、押したタイルの区分にする。
+  let status = resume && STATUS.some(([k]) => k === saved?.status) ? saved.status : normalizedInitial;
   let hide = saved?.hide ?? false;
   range = saved?.range ?? range;
   priority = saved?.priority ?? priority;
@@ -130,10 +134,10 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
   }
 
   function matches() {
-    const k = q.normalize('NFKC').trim().toLowerCase();
+    const k = searchText(q).trim();
     const hit = w => (!tag || (w.tags ?? []).includes(tag)) &&
       matchesStatus(w) &&
-      (!k || w.word.toLowerCase().includes(k) || (w.meaning ?? '').toLowerCase().includes(k));
+      (!k || searchText(w.word).includes(k) || searchText(w.meaning).includes(k));
     return [...myRows().filter(hit), ...words.filter((w, i) => inSelection(w, i) && hit(w))];
   }
 
@@ -429,10 +433,9 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
   function say(w) {
     if (!speechSupported) return;
     const enSrc = vocabAudio[w.id]?.en;
-    if (enSrc) {
-      unlockAudio();
-      playSegments([{ text: w.word, audio: { src: enSrc }, gap: 0 }]);
-    } else speak(w.word);
+    if (enSrc) unlockAudio();
+    // 収録音声のない単語も同じ順番で流し、前の単語の読み込み中でも重ならないようにする。
+    playSegments([{ text: w.word, ...(enSrc && { audio: { src: enSrc } }), gap: 0 }]);
   }
   // 単語の詳細（下から出る）
   let detail = null;
@@ -464,5 +467,5 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
     d.showModal();
   }
   updateCounts();
-  reset(!!saved);
+  reset(saved?.status === status);
 }

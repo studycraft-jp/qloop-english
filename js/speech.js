@@ -65,6 +65,7 @@ const AudioCtx = window.AudioContext || window.webkitAudioContext;
 let audioCtx = null;
 const audioBufferCache = new Map();
 const LOAD_TIMEOUT = 10000;
+const CACHE_MAX = 24; // 展開した音声は大きいので、最近使った分だけ残す
 
 // iOSは、タップの中で一度読み上げておかないと、あとから（タップなしで）声を出せないことがある。
 // 収録音声のあとに端末の読み上げを使う画面は、再生ボタンのタップから呼ぶ。
@@ -122,7 +123,11 @@ async function getDecodedAudio(fullUrl) {
       .catch(err => { audioBufferCache.delete(fullUrl); throw err; });
     audioBufferCache.set(fullUrl, promise);
   }
-  return audioBufferCache.get(fullUrl);
+  const buffer = audioBufferCache.get(fullUrl);
+  audioBufferCache.delete(fullUrl);
+  audioBufferCache.set(fullUrl, buffer);
+  if (audioBufferCache.size > CACHE_MAX) audioBufferCache.delete(audioBufferCache.keys().next().value);
+  return buffer;
 }
 
 // 収録音声の長さ（秒）。先に読み込んでもおくので、続けて流すときの途切れも減る。
@@ -462,6 +467,8 @@ export function bindPlayback(root, getSegments, state, { onSkip, solving = false
 
   async function run(nextMode, opts) {
     const current = ++generation;
+    // 問題を開いたあとに音声の一覧が届いていれば、ここで収録音声に切り替える。
+    getSegments().forEach((s, k) => { if (s.audio) segments[k].audio = s.audio; });
     mode = nextMode;
     progress.failed = false;
     progress.finished = false;

@@ -324,6 +324,7 @@ function initAddWord() {
   dialog.querySelector('[data-cancel]').onclick = () => closeDialog(dialog);
   form.onsubmit = e => {
     e.preventDefault();
+    if (dialog.classList.contains('closing')) return; // 閉じる途中の二度押しで、同じ単語を2つ入れない
     const value = name => form.elements[name].value.trim();
     if (!value('word') || !value('meaning')) { error.textContent = '単語と意味を入力してください。'; return; }
     if (!addMyWord({ word: value('word'), meaning: value('meaning'), example: value('example') })) {

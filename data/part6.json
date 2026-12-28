@@ -4,7 +4,7 @@
     "docType": "メール",
     "title": "家具の配送日の連絡",
     "passage": "To: Linda Parks\nFrom: Tom Reyes\nSubject: Delivery of your order\nDear Ms. Parks,\nThank you for ordering the oak bookshelf from Harbor Furniture, and we hope you enjoy it for many years. Your shelf is [1] for delivery on Friday, June 6. [2] Please let us know whether you will be home between 9 A.M. and noon. If no one is available, we can leave the shelf with a neighbor, [3] you give us written permission. The delivery team will [4] the shelf in the room of your choice at no extra charge, so there is no need to prepare any tools.\nSincerely,\nTom Reyes\nHarbor Furniture",
-    "translation_ja": "宛先: リンダ・パークス\n差出人: トム・レイエス\n件名: ご注文品の配送について\nパークス様\nハーバー家具でオーク材の本棚をご注文いただきありがとうございます。お客様の棚は6月6日金曜日の配送を予定しております。配送担当者が到着の約30分前にお電話いたします。午前9時から正午の間にご在宅かどうかお知らせください。どなたもご不在の場合は、書面で許可をいただければ、隣人の方に棚をお預けすることができます。配送チームは、追加料金なしでお客様ご希望の部屋で棚を組み立てます。\n敬具\nトム・レイエス\nハーバー家具",
+    "translation_ja": "宛先: リンダ・パークス\n差出人: トム・レイエス\n件名: ご注文品の配送について\nパークス様\nハーバー家具でオーク材の本棚をご注文いただいたことに感謝するとともに、末永くご愛用いただけることを願っております。お客様の棚は6月6日金曜日の配送を予定しております。配送担当者が到着の約30分前にお電話いたします。午前9時から正午の間にご在宅かどうかお知らせください。どなたもご不在の場合は、書面で許可をいただければ、隣人の方に棚をお預けすることができます。配送チームが追加料金なしでお客様ご希望の部屋で棚を組み立てますので、工具をご用意いただく必要はありません。\n敬具\nトム・レイエス\nハーバー家具",
     "questions": [
       {
         "kind": "文法",
@@ -81,7 +81,7 @@
     "docType": "メール",
     "title": "研修会場の変更",
     "passage": "To: All Sales Staff\nFrom: Karen Ito\nSubject: Change to Thursday's training session\nDear team,\nI am writing to inform you that Thursday's software training has been moved from Room 204 to the main conference hall [1] the number of registered participants has grown to more than sixty. [2] Please bring your laptop and the login details that were sent to you last week. Participants [3] have not yet registered should do so by Wednesday through the company website. Lunch will be [4] to all attendees at noon in the cafeteria, and drinks will be available all day.\nBest regards,\nKaren Ito\nTraining Coordinator",
-    "translation_ja": "宛先: 営業部全員\n差出人: カレン・イトウ\n件名: 木曜日の研修の変更\nチームの皆さん\n木曜日のソフトウェア研修は、登録者数が60人を超えたため、204号室から大会議場に変更になったことをお知らせします。開始は午前10時のままですが、開場は30分早くなります。ノートパソコンと、先週お送りしたログイン情報をご持参ください。まだ登録していない方は、水曜日までに登録してください。昼食は正午に全参加者に出されます。\nよろしくお願いします。\nカレン・イトウ\n研修担当",
+    "translation_ja": "宛先: 営業部全員\n差出人: カレン・イトウ\n件名: 木曜日の研修の変更\nチームの皆さん\n木曜日のソフトウェア研修は、登録者数が60人を超えたため、204号室から大会議場に変更になったことをお知らせします。開始は午前10時のままですが、開場は30分早くなります。ノートパソコンと、先週お送りしたログイン情報をご持参ください。まだ登録していない方は、水曜日までに会社のウェブサイトから登録してください。昼食は正午にカフェテリアで全参加者に出され、飲み物は終日ご利用いただけます。\nよろしくお願いします。\nカレン・イトウ\n研修担当",
     "questions": [
       {
         "kind": "文法",
@@ -1467,7 +1467,7 @@
     "docType": "メール",
     "title": "保険契約の更新確認",
     "passage": "To: Ms. Karen Ellis\nFrom: Harbor Mutual Insurance\nSubject: Your policy renewal\nDear Ms. Ellis,\nYour home insurance policy with us is scheduled to [1] on March 31. To keep your coverage active, please confirm your current details through our website by March 15. [2] You can reduce your premium by installing a security system, and several customers have already saved money this way. If your address or contact information has changed, please update it [3] the online form. Our team will review your request and respond [4] two business days.\nSincerely,\nDaniel Moore\nHarbor Mutual Insurance",
-    "translation_ja": "宛先：カレン・エリス様\n差出人：ハーバー相互保険\n件名：保険契約の更新について\nエリス様\nお客様の住宅保険契約は3月31日に期限が切れる予定です。補償を継続するため、3月15日までに当社ウェブサイトで現在の情報をご確認ください。確認されない場合、保障が途切れるおそれがあります。防犯システムを設置すると保険料を下げられ、すでに多くのお客様がこの方法で節約されています。ご住所や連絡先が変わった場合は、オンラインフォームを通じて更新してください。担当チームがご依頼を確認し、2営業日以内にご返答します。\n敬具\nダニエル・ムーア\nハーバー相互保険",
+    "translation_ja": "宛先：カレン・エリス様\n差出人：ハーバー相互保険\n件名：保険契約の更新について\nエリス様\nお客様の住宅保険契約は3月31日に期限が切れる予定です。補償を継続するため、3月15日までに当社ウェブサイトで現在の情報をご確認ください。確認されない場合、保障が途切れるおそれがあります。防犯システムを設置すると保険料を下げられ、すでに何名かのお客様がこの方法で節約されています。ご住所や連絡先が変わった場合は、オンラインフォームを通じて更新してください。担当チームがご依頼を確認し、2営業日以内にご返答します。\n敬具\nダニエル・ムーア\nハーバー相互保険",
     "questions": [
       {
         "kind": "語彙",
@@ -4239,7 +4239,7 @@
     "docType": "広告",
     "title": "自転車修理店の広告",
     "passage": "Spoke & Chain Cycle Repair\nIs your bicycle [1] a tune-up before the riding season? Our certified mechanics can inspect brakes, gears, and tires in less than an hour. [2] We also sell a wide range of helmets, lights, and locks at [3] prices. Bring this advertisement to our shop on Fulton Avenue before May 31 and receive fifteen percent off any repair. Appointments are not required, [4] we recommend calling ahead on weekends.",
-    "translation_ja": "スポーク＆チェーン自転車修理店\nお客様の自転車は、乗る季節の前の整備が必要ではありませんか。当店の有資格の整備士が、ブレーキ、ギア、タイヤを1時間足らずで点検いたします。ほとんどの修理は当日中に終わりますので、すぐに再び走り出せます。ヘルメット、ライト、錠も手頃な価格で幅広く取りそろえております。5月31日までにこの広告をフルトン通りの当店にお持ちいただくと、どの修理も15パーセント引きになります。予約は不要ですが、週末は事前のお電話をおすすめします。",
+    "translation_ja": "スポーク＆チェーン自転車修理店\nお客様の自転車は、乗る季節の前の整備が必要ではありませんか。当店の有資格の整備士が、ブレーキ、ギア、タイヤを1時間足らずで点検いたします。ほとんどの修理は当日中に終わりますので、すぐに再び走り出せます。ヘルメット、ライト、錠も手頃な価格で幅広く取りそろえております。5月31日より前にこの広告をフルトン通りの当店にお持ちいただくと、どの修理も15パーセント引きになります。予約は不要ですが、週末は事前のお電話をおすすめします。",
     "questions": [
       {
         "kind": "文法",

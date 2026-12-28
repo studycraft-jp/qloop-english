@@ -1,7 +1,6 @@
-import { recordResult, recordHistory, getSolved, getSettings, saveLastChoice } from './storage.js';
-import { dateStr } from './srs.js';
+import { getSolved, getSettings } from './storage.js';
 import { stopSpeech } from './speech.js';
-import { choiceBadgeHtml, choiceJaHtml, answerReason, answerTime, questionTools, readingHtml, readingLayout, shortChoices, bindQuizExit, createPracticeTimer, esc, shuffle, showResults, partialNotice, singlePartialNotice, addQuestionFlag, addPracticeGroups } from './quiz.js';
+import { choiceBadgeHtml, choiceJaHtml, answerReason, answerTime, questionTools, readingHtml, readingLayout, shortChoices, bindQuizExit, createPracticeTimer, esc, shuffle, showResults, partialNotice, singlePartialNotice, addQuestionFlag, addPracticeGroups, saveAnswer, warnUnsaved, afterPause } from './quiz.js';
 import { setSplitMode, scrollSourceToEvidence } from './bilingual.js';
 
 const LETTERS = 'ABCD';
@@ -110,7 +109,7 @@ export function runSetQuiz(el, opts) {
     const { set, items: group } = groups[groupIdx];
     const drafts = Array(group.length).fill(null);
     const durations = Array(group.length).fill(0);
-    const answeredBeforeSet = results.length;
+    const answeredBeforeSet = results.length + skipped; // スキップした分も番号に数える
     let qIdx = 0;
     let passageScroll = 0;
     const playback = once ? {} : null;
@@ -189,6 +188,9 @@ export function runSetQuiz(el, opts) {
           requestAnimationFrame(() => { stimBody.scrollTop = passageScroll; });
         }
       }
+      // 大きい文字などで「設問1」が丸からはみ出すときは、番号だけにする。
+      const pills = el.querySelector('.set-progress-pills');
+      if (pills && [...pills.children].some(b => b.scrollWidth > b.clientWidth)) pills.classList.add('is-many');
       if (!reading) questionTools(el, kind, it.id, q.question || set.passage, group.length);
       timer.start(el);
       const onSkip = () => {
@@ -269,10 +271,9 @@ export function runSetQuiz(el, opts) {
         const chosen = drafts[idx];
         const ok = chosen === it.q.answer;
         answers[it.n] = it.q.choices[it.q.answer];
-        recordResult(dateStr(), kind, it.id, ok, review, genre?.(it.q, set));
-        recordHistory(kind, it.id, chosen, ok);
-        saveLastChoice(it.id, chosen);
-        const rec = { ...it, ok, duration: durations[idx], chosen, filled: answers };
+        const saved = saveAnswer(kind, it.id, chosen, ok, review, genre?.(it.q, set));
+        if (!saved) warnUnsaved(results);
+        const rec = { ...it, ok, duration: durations[idx], chosen, filled: answers, saved };
         results.push(rec);
         return rec;
       });
@@ -301,8 +302,8 @@ export function runSetQuiz(el, opts) {
       el.innerHTML = `
         <div class="qbar">
           <button class="btn sm exit-button" id="qExit">終了</button>
-          <span class="cnt">全体 ${results.length}/${items.length}</span>
-          <div class="prog"><span style="width:${results.length / items.length * 100}%"></span></div>
+          <span class="cnt">全体 ${results.length + skipped}/${items.length}</span>
+          <div class="prog"><span style="width:${(results.length + skipped) / items.length * 100}%"></span></div>
         </div>
         <div class="split-review">
           <section class="split-source" aria-label="本文と訳"></section>
@@ -369,12 +370,12 @@ export function runSetQuiz(el, opts) {
         };
       });
 
-      el.querySelector('#qNext').onclick = () => {
+      el.querySelector('#qNext').onclick = afterPause(() => {
         stopSpeech();
         setSplitMode(false);
         groupIdx++;
         showGroup();
-      };
+      });
     }
 
     showQuestion(0);

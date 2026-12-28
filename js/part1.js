@@ -12,9 +12,9 @@ let audioMapPromise = null;
 function loadAudioMap() {
   if (!audioMapPromise) {
     audioMapPromise = fetch('data/part1-audio.json', { cache: 'no-cache' })
-      .then(r => (r.ok ? r.json() : {}))
+      .then(r => (r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status))))
       .then(m => { audioMap = m && typeof m === 'object' ? m : {}; return audioMap; })
-      .catch(() => audioMap);
+      .catch(() => { audioMapPromise = null; return audioMap; }); // 失敗したら、次に使うときに読み直す
   }
   return audioMapPromise;
 }
@@ -32,6 +32,7 @@ export const p1Options = {
     <p class="qtext">写真を見て、最も適切な文を選びましょう。</p>`,
   bind: (root, q, state, opts) => {
     const segments = () => {
+      loadAudioMap();
       const list = sequenceSegments(q.choices.map((c, k) => `${LETTERS[k]}. ${c}`), [...LETTERS].map(l => `(${l})`));
       const fixed = audioMap[q.id];
       if (Array.isArray(fixed?.files) && fixed.files.length === list.length) {

@@ -141,7 +141,7 @@
       "questions": [
         {
           "id": "m03-005",
-          "explanation": "承認者を尋ねる Who 疑問文に、上司の名前を答えています。",
+          "explanation": "承認者を尋ねる Who 疑問文に、承認した人の名前（藤本さん）を答えています。",
           "choices": [
             {
               "en": "Ms. Fujimoto signed off on it yesterday.",
@@ -245,7 +245,7 @@
       "questions": [
         {
           "id": "m03-009",
-          "explanation": "頻度を尋ねる How often 疑問文に対し、毎時15分間隔と答えています。",
+          "explanation": "頻度を尋ねる How often 疑問文に対し、混雑時間帯は15分おきだと答えています。",
           "choices": [
             {
               "en": "It stops outside the west exit.",
@@ -401,7 +401,7 @@
       "questions": [
         {
           "id": "m03-015",
-          "explanation": "提案に対し、喜ぶはずだと言って招待を送る対応を申し出ています。",
+          "explanation": "提案に対し、いい案だと賛成し、カレンダーの招待に追加すると申し出ています。",
           "choices": [
             {
               "en": "The logo uses dark green.",
@@ -1860,7 +1860,7 @@
     {
       "part": 6,
       "source": "To: All Retail Branch Managers\nFrom: Naomi Watanabe, Merchandising Director\nSubject: Autumn Window Displays\n\nNext week, our regional logistics partner will deliver the autumn display kits to all twenty-four store locations. Each crate contains wooden risers, fabric banners, and a laminated setup guide. Please [1] the shipment upon arrival and report any missing pieces within twenty-four hours.\n\n[2] Stores should complete the installation before opening on Monday, September 15, so the launch aligns with our national print campaign. Once your front window is [3], upload two clear photographs to the Merchandising Dashboard.\n\n[4], feel free to contact my assistant, Leo Grant, if your display window requires narrower banner rods.",
-      "translation": "宛先：全小売店舗マネージャー\n差出人：渡辺直美（マーチャンダイジング部長）\n件名：秋季ウィンドウディスプレイについて\n\n来週、地域の物流パートナーが全24店舗へ秋季ディスプレイキットを配送します。各箱には木製陳列台、布製バナー、ラミネート加工の設営ガイドが入っています。到着時に荷物を点検し、欠品があれば24時間以内にご報告ください。\n\n設営作業は2人でおよそ90分かかります。全国紙のキャンペーン開始に合わせるため、9月15日（月）の開店前までに設置を完了してください。正面ウィンドウが完成したら、マーチャンダイジング・ダッシュボードに鮮明な写真を2枚アップロードしてください。\n\nなお、店頭ウィンドウにより短いバナーポールが必要な場合は、私のアシスタントのレオ・グラントまで遠慮なくご連絡ください。",
+      "translation": "宛先：全小売店舗マネージャー\n差出人：渡辺直美（マーチャンダイジング部長）\n件名：秋季ウィンドウディスプレイについて\n\n来週、地域の物流パートナーが全24店舗へ秋季ディスプレイキットを配送します。各箱には木製陳列台、布製バナー、ラミネート加工の設営ガイドが入っています。到着時に荷物を点検し、欠品があれば24時間以内にご報告ください。\n\n設営作業は2人でおよそ90分かかります。全国紙のキャンペーン開始に合わせるため、9月15日（月）の開店前までに設置を完了してください。正面ウィンドウが完成したら、マーチャンダイジング・ダッシュボードに鮮明な写真を2枚アップロードしてください。\n\nなお、店頭ウィンドウにより幅の狭いバナーポールが必要な場合は、私のアシスタントのレオ・グラントまで遠慮なくご連絡ください。",
       "questions": [
         {
           "id": "m03-070",
@@ -2423,7 +2423,7 @@
     {
       "part": 7,
       "source": "CAREER OPPORTUNITY — FIELD SERVICE TECHNICIAN\nCompany: ClearStream Filtration (Denver Regional Office)\n\nResponsibilities:\n- Install and calibrate commercial water-purification units at cafes and clinics\n- Log service visits via company tablet and manage van parts inventory\n\nRequirements:\n- At least 2 years of hands-on plumbing or appliance repair experience\n- Valid clean driver's license (company service van provided)\n- Availability for one rotating Saturday shift per month\n\nCompensation & Benefits: $62,000–$68,000 annually, full medical coverage, and a $400 annual work-boot and tool allowance.\nTo apply: Email your resume and two technical references to careers@clearstream.example by May 23.\n\n--- Email ---\nTo: careers@clearstream.example\nFrom: d.kovacs@mail.example\nDate: May 18\nSubject: Application — Field Service Technician\n\nDear Hiring Team,\n\nPlease find attached my resume for the Field Service Technician role in Denver. For the past four years, I have maintained espresso machines and under-counter water filters for restaurant clients across Colorado, so calibrating commercial filtration systems is part of my daily routine. I hold a clean Colorado driver's license and am comfortable with monthly Saturday rotations.\n\nI have included contact details for my current shop supervisor and one senior electrician on page two of my resume. Because I am currently on a family trip out of state until May 26, I would be glad to arrange a phone or video interview any day starting May 27.\n\nSincerely,\nDaniel Kovacs",
-      "translation": "求人案内 — フィールドサービス技術者\n会社名：クリアストリーム・フィルトレーション（デンバー地域事務所）\n\n職務内容：\n・カフェや診療所における業務用浄水装置の設置および校正\n・社用タブレットでの訪問記録入力および社用バン内部品在庫の管理\n\n応募要件：\n・配管または機器修理の実務経験2年以上\n・有効な無事故運転免許（社用サービスバン貸与）\n・月1回のローテーション土曜勤務に対応可能であること\n\n給与・福利厚生：年俸62,000〜68,000ドル、医療保険完備、年間400ドルの作業靴・工具手当。\n応募方法：5月23日までに履歴書と技術系推薦者2名の連絡先を careers@clearstream.example へ送付。\n\n--- メール ---\n宛先：careers@clearstream.example\n差出人：d.kovacs@mail.example\n日付：5月18日\n件名：応募 — フィールドサービス技術者\n\n採用ご担当者様\n\nデンバー拠点のフィールドサービス技術者職への履歴書を添付いたします。過去4年間、コロラド州各地の飲食店顧客向けにエスプレッソマシンとシンク下浄水器の保守を行っており、業務用浄水システムの校正は日常業務です。コロラド州の無事故運転免許を保持しており、月1回の土曜ローテーション勤務も可能です。\n\n履歴書の2ページ目に、現職の工場監督者と上級電気技師1名の連絡先を記載しました。5月26日まで州外への家族旅行中のため、5月27日以降であればいつでも電話またはビデオ面接に対応できます。\n\n敬具\nダニエル・コヴァチ",
+      "translation": "求人案内 — フィールドサービス技術者\n会社名：クリアストリーム・フィルトレーション（デンバー地域事務所）\n\n職務内容：\n・カフェや診療所における業務用浄水装置の設置および校正\n・社用タブレットでの訪問記録入力および社用バン内部品在庫の管理\n\n応募要件：\n・配管または機器修理の実務経験2年以上\n・違反歴のない有効な運転免許（社用サービスバン貸与）\n・月1回のローテーション土曜勤務に対応可能であること\n\n給与・福利厚生：年俸62,000〜68,000ドル、医療保険完備、年間400ドルの作業靴・工具手当。\n応募方法：5月23日までに履歴書と技術系推薦者2名の連絡先を careers@clearstream.example へ送付。\n\n--- メール ---\n宛先：careers@clearstream.example\n差出人：d.kovacs@mail.example\n日付：5月18日\n件名：応募 — フィールドサービス技術者\n\n採用ご担当者様\n\nデンバー拠点のフィールドサービス技術者職への履歴書を添付いたします。過去4年間、コロラド州各地の飲食店顧客向けにエスプレッソマシンとシンク下浄水器の保守を行っており、業務用浄水システムの校正は日常業務です。違反歴のないコロラド州の運転免許を保持しており、月1回の土曜ローテーション勤務も可能です。\n\n履歴書の2ページ目に、現職の工場監督者と上級電気技師1名の連絡先を記載しました。5月26日まで州外への家族旅行中のため、5月27日以降であればいつでも電話またはビデオ面接に対応できます。\n\n敬具\nダニエル・コヴァチ",
       "questions": [
         {
           "id": "m03-091",

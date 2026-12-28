@@ -292,23 +292,24 @@ export function logVocab(date) {
   save('log', log);
 }
 
-// kind: 'p5' | 'ls'。日ごとの [正解数, 解答数] と、間違い回数を更新する
+// kind: 'p5' | 'ls'。日ごとの [正解数, 解答数] と、間違い回数を更新する。保存できなければ false
 export function recordResult(date, kind, id, ok, review = false, genre = null) {
-  markSolved(id);
+  let saved = markSolved(id);
   const log = load('log', {});
   const day = log[date] ?? (log[date] = {});
   const [c, n] = day[kind] ?? [0, 0];
   day[kind] = [c + (ok ? 1 : 0), n + 1];
   if (review) day.review = (day.review ?? 0) + 1;
-  save('log', log);
+  saved = save('log', log) && saved;
   const wrong = load('wrong', {});
   if (!ok) wrong[id] = (wrong[id] ?? 0) + 1;
   else if (review) delete wrong[id];
-  save('wrong', wrong);
+  saved = save('wrong', wrong) && saved;
   if (genre) {
     const g = load('genre', {});
     const [gc, gn] = g[genre] ?? [0, 0];
     g[genre] = [gc + (ok ? 1 : 0), gn + 1];
-    save('genre', g);
+    saved = save('genre', g) && saved;
   }
+  return saved;
 }

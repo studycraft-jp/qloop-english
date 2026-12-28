@@ -1,4 +1,4 @@
-import { load, applyCard, getSettings, setSettings, getKnownWords, getVocabSeen, checkedTest } from './storage.js';
+import { load, applyCard, getSettings, setSettings, getKnownWords, getVocabSeen, checkedTest, getMyWords } from './storage.js';
 import { dateStr } from './srs.js';
 import { stopSpeech, speechSupported, playSegments, unlockAudio } from './speech.js';
 import { streak } from './stats.js';
@@ -55,6 +55,10 @@ function progressRing(completed, remaining, allKnown = false) {
         : '<b>予定なし</b><span>今日の単語</span>'}
   </div>`;
 }
+
+// 単語を追加・削除したとき、開いているホームのタイルの語数を直す。
+let refreshTiles = null;
+window.addEventListener('mywords-changed', () => refreshTiles?.());
 
 export function renderVocab(el, data, part) {
   const words = data.vocab;
@@ -123,6 +127,22 @@ export function renderVocab(el, data, part) {
     const unsureSelected = selected.filter(w => !known[w.id]);
     const completed = words.filter(w => vseen[w.id] === today).length;
     const days = streak(load('log', {}), today);
+    // タイルの語数は、押したときに開く一覧とそろえる（追加した単語は、絞り込んでいないときだけ一覧に出る）。
+    function tileCounts() {
+      const mine = getMyWords();
+      const text = n => `${n.toLocaleString('ja-JP')} 語`;
+      return {
+        vList: text(selected.length + (range === -1 && !priority ? mine.length : 0)),
+        vKnown: text(knownCount + mine.filter(w => known[w.id]).length),
+        vUnsure: text(unsureCount + mine.filter(w => isChecked(w.id)).length),
+      };
+    }
+    refreshTiles = () => {
+      for (const [id, text] of Object.entries(tileCounts())) {
+        const node = el.querySelector(`#${id} > span:not(.row-icon-box)`);
+        if (node) node.textContent = text;
+      }
+    };
     let q = [];
     let more = null; // 今日の分が終わっているときに、続けて出す単語
 
@@ -133,7 +153,7 @@ export function renderVocab(el, data, part) {
     }
 
     el.innerHTML = `
-      <section aria-label="今日の学習"><h2 class="sec">今日の学習</h2>
+      <section aria-label="今日の学習" data-day="${today}"><h2 class="sec">今日の学習</h2>
       <div id="vPlan" aria-live="polite"></div>
       <button class="btn primary daily-start" id="vStart">
         <span id="vStartLabel"></span>${icon('M4 12h16m-7-7 7 7-7 7')}</button>
@@ -144,9 +164,9 @@ export function renderVocab(el, data, part) {
         <span style="width:${knownPct}%"></span>
       </div>
       <div class="list-card word-tiles">
-        ${wordRow('vList', '単語一覧', `${selected.length.toLocaleString('ja-JP')} 語`, icon('M4 5h16v14H4zM8 9h8M8 13h5'), 'navy')}
-        ${wordRow('vKnown', '覚えた', `${knownCount.toLocaleString('ja-JP')} 語`, check, 'red')}
-        ${wordRow('vUnsure', 'チェック', `${unsureCount.toLocaleString('ja-JP')} 語`, icon('M6 21V4h11v9H6'), 'yellow')}
+        ${wordRow('vList', '単語一覧', tileCounts().vList, icon('M4 5h16v14H4zM8 9h8M8 13h5'), 'navy')}
+        ${wordRow('vKnown', '覚えた', tileCounts().vKnown, check, 'red')}
+        ${wordRow('vUnsure', 'チェック', tileCounts().vUnsure, icon('M6 21V4h11v9H6'), 'yellow')}
         ${speechSupported ? `${wordRow('vListenSeq', '順番に聞き流す', '英語 → 日本語', icon('M4 15v-3a8 8 0 0 1 16 0v3M4 15h3v5H4zM17 15h3v5h-3z'), 'green')}
         ${wordRow('vListenRandom', 'ランダムに聞き流す', '英語 → 日本語', icon('M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5'), 'green')}` : ''}
       </div>
@@ -551,6 +571,7 @@ export function renderVocab(el, data, part) {
       canUndo: answered.length > 0,
       undoIcon,
     });
+    window.scrollTo(0, 0);
     el.querySelector('#vDoneFeedback').append(formLink('feedback'));
     el.querySelector('#vUndo').onclick = () => { const r = undo(); if (r) showCard(r); };
     el.querySelector('#vDone').onclick = leave;
@@ -560,6 +581,6 @@ export function renderVocab(el, data, part) {
   if (part !== null && el.dataset.resumeList) {
     const args = JSON.parse(el.dataset.resumeList);
     delete el.dataset.resumeList;
-    renderVocabList(el, words, start, ...args);
+    renderVocabList(el, words, start, ...args, true);
   } else start();
 }

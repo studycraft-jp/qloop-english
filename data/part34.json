@@ -3085,7 +3085,7 @@
     "text": "Then I'll put you in the quiet car. I'll email the ticket in a moment."
    }
   ],
-  "translation_ja": "女性：おはようございます、シービュー・トラベルです。／男性：明日のポートアルダー行きの列車の切符が必要です。会議が1時開始で、9時前には出発したくありません。／女性：急行は8時15分、9時30分、11時発です。どれも所要時間は2時間半です。／男性：では2本目がいいですね。運賃はいくらですか。／女性：普通席は45ドルです。指定席にする場合は6ドル追加です。／男性：指定席でお願いします。ノートパソコンで作業するので静かな場所がいいです。／女性：では静かな車両にお取りします。すぐにチケットをメールします。",
+  "translation_ja": "女性：おはようございます、シービュー・トラベルです。ご用件をお伺いします。／男性：明日のポート・オルダー行きの列車の切符が必要です。会議が1時開始で、9時前には出発したくありません。／女性：急行は8時15分、9時30分、11時発です。どれも所要時間は2時間半です。／男性：では2本目がいいですね。運賃はいくらですか。／女性：普通席は45ドルです。指定席にする場合は6ドル追加です。／男性：指定席でお願いします。ノートパソコンで作業するので静かな場所がいいです。／女性：では静かな車両にお取りします。すぐにチケットをメールします。",
   "questions": [
    {
     "question": "What is the man arranging?",
@@ -4231,7 +4231,7 @@
     "text": "Also, the cafeteria will stay open until three o'clock on Friday so that staff can enjoy the farewell lunch for Mr. Dawson, who is retiring after twenty years with Brightmore Logistics. If you would like to sign his card, it is on the table near the reception desk. Thank you."
    }
   ],
-  "translation_ja": "皆さん、おはようございます。一日を始める前に、施設管理チームからいくつかお知らせがあります。東側の駐車場は、作業員が路面を舗装し直すため、来週いっぱい閉鎖されます。その間はハーロウビル裏の駐車棟をご利用いただき、ゲートを開けるために社員バッジをお持ちください。\nまた、金曜日は、ブライトモア・ロジスティクスで20年間勤めて退職されるドーソンさんの送別ランチのため、カフェテリアは3時まで開いています。カードに署名をされる方は、受付近くのテーブルに置いてあります。よろしくお願いします。",
+  "translation_ja": "皆さん、おはようございます。一日を始める前に、施設管理チームからいくつかお知らせがあります。東側の駐車場は、作業員が路面を舗装し直すため、来週いっぱい閉鎖されます。その間はハーロー・ビル裏の駐車棟をご利用いただき、ゲートを開けるために社員バッジをお持ちください。\nまた、金曜日は、ブライトモア・ロジスティクスで20年間勤めて退職されるドーソンさんの送別ランチのため、カフェテリアは3時まで開いています。カードに署名をされる方は、受付近くのテーブルに置いてあります。よろしくお願いします。",
   "questions": [
    {
     "question": "Who is the speaker most likely addressing?",
@@ -7309,7 +7309,7 @@
     "text": "To hear the status of a flight, press three. To speak with an operator, press zero. You can also manage your booking and check in on our website, which is often faster. Please stay on the line and keep your booking reference ready, and your call will be answered in the order it was received."
    }
   ],
-  "translation_ja": "スカイラインエアの予約センターにお電話いただきありがとうございます。現在、すべての担当者が他のお客様に対応中で、通常より待ち時間が長く、約25分です。既存の予約の変更は1を、手荷物に関するお問い合わせは2を押してください。運航状況をお聞きになるには3を、オペレーターと話すには0を押してください。当社のウェブサイトでも予約の管理や搭乗手続きができ、その方が早いことがよくあります。このままお待ちください。お電話は受付順に対応いたします。",
+  "translation_ja": "スカイラインエアの予約センターにお電話いただきありがとうございます。現在、すべての担当者が他のお客様に対応中で、通常より待ち時間が長く、約25分です。既存の予約の変更は1を押してください。手荷物に関するお問い合わせは2を押してください。運航状況をお聞きになるには3を押してください。オペレーターと話すには0を押してください。当社のウェブサイトでも予約の管理や搭乗手続きができ、その方が早いことがよくあります。予約番号をご用意のうえ、このままお待ちいただければ、受付順に対応いたします。",
   "questions": [
    {
     "question": "Where would this message most likely be heard?",

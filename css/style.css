@@ -179,7 +179,7 @@ p{margin:0}
 .btn.danger{color:var(--ng);border-color:var(--ng)}
 
 /* ---------- feedback ---------- */
-.fb{display:grid;gap:12px;margin-top:16px}
+.fb{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:16px}
 .verdict{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:var(--r)}
 .verdict.ok{background:var(--ok-soft);color:var(--ok)}
 .verdict.ng{background:var(--ng-soft);color:var(--ng)}
@@ -245,7 +245,7 @@ body.inquiz .seg{display:none}
 .stim summary small{font-weight:700;color:var(--ink-soft);white-space:nowrap}
 .stim summary::after{content:"▾";color:var(--ink-soft);margin-left:4px}
 .stim:not([open]) summary::after{content:"▸"}
-.stimbody{padding:0 16px 16px;display:grid;gap:10px}
+.stimbody{padding:0 16px 16px;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
 .doc p{font-size:16px;line-height:1.85;margin:0 0 8px;overflow-wrap:anywhere}
 .doc .dh{font-size:13px;color:var(--ink-soft);margin:0}
 .gap{display:inline-block;min-width:2.2em;text-align:center;border-bottom:2px solid var(--ink-soft);font-family:var(--f-body);font-size:14px;color:var(--ink-soft);padding:0 4px}
@@ -303,7 +303,7 @@ mark.fill{background:var(--ok-soft);color:var(--ink);border-radius:4px;padding:0
 .ctr li { display: flex; gap: 10px; padding: 4px 0; line-height: 1.7; }
 .ctr li b { flex: none; width: 22px; height: 22px; margin-top: 2px; border-radius: 50%; background: var(--surface-2); text-align: center; font-size: 12px; line-height: 22px; }
 .ctr li.ok { font-weight: 700; }
-.ctr li.ok b { background: var(--ok); color: #fff; }
+.ctr li.ok b { background: var(--ok); color: var(--surface); }
 .qja { margin: 0 0 6px; font-weight:700; }
 
 .actionbar .in.two { grid-template-columns: repeat(2, 1fr); gap: 10px; }
@@ -406,7 +406,7 @@ body.inquiz .app-brand { display: none; }
 .vl-sentinel { height: 1px; }
 
 /* 設問ごとのチェックと分類 */
-.question-flag { justify-self: start; }
+.btn.question-flag { justify-self: start; max-width: 100%; white-space: normal; }
 .question-flag[aria-pressed="true"] {
   background: var(--warn-soft);
   border-color: var(--warn);
@@ -630,7 +630,7 @@ input[type="checkbox"] { accent-color: var(--accent); }
 #mockTime { font-size: 20px; font-variant-numeric: tabular-nums; }
 #mockTime.urgent, #mockWarning { color: var(--ng); }
 #mockTime.urgent::before { content: '残り '; font-size: 13px; }
-.mock-dialog { width: min(94vw, 480px); max-height: 85vh; margin: auto; padding: 16px; border-radius: 16px; background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+.mock-dialog { width: min(calc(94vw / var(--text-zoom, 1)), 480px); max-height: calc(85vh / var(--text-zoom, 1)); margin: auto; padding: 16px; border-radius: 16px; background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
 .mock-dialog::backdrop { background: rgb(0 0 0 / 55%); }
 .mock-dialog .wide { margin-top: 10px; }
 .mock-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
@@ -823,8 +823,8 @@ input[role="switch"]:checked::before { left: 21px; background: var(--accent-ink)
 .choice[aria-pressed="true"] { border-color: var(--accent); background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--accent); }
 .choice[aria-pressed="true"] .key { background: var(--accent-cta); color: var(--accent-ink); }
 .choice-badge { grid-column: 2; justify-self: start; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; margin-top: 2px; }
-.choice-badge.ok { background: var(--ok); color: #fff; }
-.choice-badge.ng { background: var(--ng); color: #fff; }
+.choice-badge.ok { background: var(--ok); color: var(--surface); }
+.choice-badge.ng { background: var(--ng); color: var(--surface); }
 .blank.filled { border-bottom: 2px solid var(--ok); color: var(--ok); font-weight: 700; padding: 0 6px; }
 /* Part 5：空所の幅を、答える前からいちばん長い選択肢に合わせる。答えても英文が折り返し直さない。 */
 .blank[data-sizer]{padding:0 6px;text-align:center}
@@ -1313,8 +1313,8 @@ input[role="switch"]:checked::before {
 }
 .choice { transition: none; border-width: 2px; }
 .choice:active { transform: none; background: var(--surface-2); }
-.choice.is-correct .key { background: var(--ok); color: #FFFFFF; }
-.choice.is-wrong .key { background: var(--ng); color: #FFFFFF; }
+.choice.is-correct .key { background: var(--ok); color: var(--surface); }
+.choice.is-wrong .key { background: var(--ng); color: var(--surface); }
 .prog span { background: var(--red-ring); }
 .bar-col .col { background: var(--navy); }
 .stepper button {
@@ -2524,6 +2524,7 @@ body.inquiz .app:has(.vdone){padding-bottom:calc(env(safe-area-inset-bottom,0px)
 .vd-counts .ok{color:var(--ok)}
 .vd-counts .ng{color:var(--ng)}
 .vd-mid{display:grid;align-content:center;justify-items:center;gap:20px;min-height:max(480px,calc((100svh - 110px)/var(--text-zoom,1)));text-align:center}
+@media (max-height:600px){.vd-mid{gap:14px;min-height:calc((100svh - 110px)/var(--text-zoom,1))}}
 .vd-counts{display:flex;justify-content:center;gap:20px;font-size:15px;font-weight:800}
 .vd-counts b{font-size:22px}
 .vd-ring{position:relative;width:172px;height:172px;display:grid;place-items:center}

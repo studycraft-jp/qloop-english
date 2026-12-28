@@ -776,7 +776,7 @@
       {
         "question": "What should Ms. Okafor do if she wants a different appointment time?",
         "choices": [
-          "Telephone the front desk before February 24",
+          "Telephone the front desk by February 24",
           "Send a message to Mr. Reyes directly",
           "Visit the building on Marlow Street and speak with a therapist",
           "Pay a rescheduling charge"
@@ -1224,7 +1224,7 @@
         "docType": "広告",
         "title": "賃貸マンションの広告",
         "text": "Your Next Chapter Starts at Cedar Ridge Residences\nNow leasing: modern one- and two-bedroom apartments in the heart of Alder Heights, just a five-minute walk from the Central Line subway station and the Alder Heights Farmers' Market.\nEvery unit features hardwood floors, energy-efficient appliances, and large windows with views of the river or the city park. Residents also enjoy a rooftop garden, a fitness center open around the clock, and secure storage for bicycles. Pets under 15 kilograms are welcome with a modest monthly fee.\nRents begin at $1,350 for one bedroom and $1,780 for two bedrooms. Leases of twelve months or longer include free high-speed Internet, and new tenants who sign before January 31 will receive their first month at half price.\nPrivate tours are available Monday through Saturday, 10 a.m. to 6 p.m. To arrange a visit, call Harlan Property Group at 555-0187 or fill in the form at cedarridgeresidences.example. Space is limited, and last year every apartment was taken by early February.",
-        "translation_ja": "シダー・リッジ・レジデンスで、次の章が始まります\n\nただいま入居者募集中：オルダー・ハイツの中心にある、モダンな1ベッドルームと2ベッドルームのアパートメント。セントラル線の地下鉄駅とオルダー・ハイツ・ファーマーズマーケットから徒歩わずか5分です。\n\n全戸に、無垢材の床、省エネ型の設備、川または市立公園を望む大きな窓を備えています。入居者は、屋上庭園、24時間利用できるフィットネスセンター、安全な自転車置き場もご利用いただけます。15キログラム未満のペットは、わずかな月額料金で歓迎します。\n\n家賃は、1ベッドルームが1,350ドルから、2ベッドルームが1,780ドルからです。12か月以上の契約には高速インターネットが無料で付き、1月31日までに契約された新規入居者は、最初の1か月が半額になります。\n\n個別見学は月曜日から土曜日の午前10時から午後6時まで可能です。見学のお申し込みは、ハーラン・プロパティ・グループ（555-0187）までお電話いただくか、cedarridgeresidences.example のフォームにご記入ください。戸数には限りがあり、昨年は2月上旬までにすべての部屋が埋まりました。"
+        "translation_ja": "シダー・リッジ・レジデンスで、次の章が始まります\n\nただいま入居者募集中：オルダー・ハイツの中心にある、モダンな1ベッドルームと2ベッドルームのアパートメント。セントラル線の地下鉄駅とオルダー・ハイツ・ファーマーズマーケットから徒歩わずか5分です。\n\n全戸に、無垢材の床、省エネ型の設備、川または市立公園を望む大きな窓を備えています。入居者は、屋上庭園、24時間利用できるフィットネスセンター、安全な自転車置き場もご利用いただけます。15キログラム未満のペットは、わずかな月額料金で歓迎します。\n\n家賃は、1ベッドルームが1,350ドルから、2ベッドルームが1,780ドルからです。12か月以上の契約には高速インターネットが無料で付き、1月31日より前に契約された新規入居者は、最初の1か月が半額になります。\n\n個別見学は月曜日から土曜日の午前10時から午後6時まで可能です。見学のお申し込みは、ハーラン・プロパティ・グループ（555-0187）までお電話いただくか、cedarridgeresidences.example のフォームにご記入ください。戸数には限りがあり、昨年は2月上旬までにすべての部屋が埋まりました。"
       }
     ],
     "questions": [
@@ -1273,7 +1273,7 @@
         ],
         "answer": 3,
         "evidence": "new tenants who sign before January 31 will receive their first month at half price",
-        "explanation_ja": "第3段落で、1月31日までに契約した新規入居者は初月半額とある。",
+        "explanation_ja": "第3段落で、1月31日より前に契約した新規入居者は初月半額とある。",
         "choices_ja": [
           "2年以上の賃貸契約を結ぶ入居者のみ",
           "個別内覧に参加したすべての人",
@@ -1290,7 +1290,7 @@
       {
         "docType": "手紙",
         "title": "口座サービス変更のご案内",
-        "text": "Dear Mr. Castellanos,\nThank you for banking with Northgate Credit Union for the past eight years. I am writing to inform you about several changes to our checking accounts that will take effect on April 1.\nFirst, the monthly maintenance fee of $4 will be eliminated for all members who set up at least one direct deposit, such as a paycheck or pension payment. Members who do not use direct deposit will continue to pay the fee unless their average balance exceeds $1,500. Second, we are introducing a mobile feature that allows you to deposit checks by taking a photograph with your smartphone; this service is free of charge. Finally, because few members still use them, our paper statements will be provided only on request, and electronic statements will become the standard.\nYou do not need to take any action to receive these updates. However, if you prefer to continue receiving paper statements, please call 555-0123 or visit any branch before March 15.\nWe value your loyalty and hope these improvements make managing your money easier.\nSincerely,\nRebecca Ono\nMember Services Director",
+        "text": "Dear Mr. Castellanos,\nThank you for banking with Northgate Credit Union for the past eight years. I am writing to inform you about several changes to our checking accounts that will take effect on April 1.\nFirst, the monthly maintenance fee of $4 will be eliminated for all members who set up at least one direct deposit, such as a paycheck or pension payment. Members who do not use direct deposit will continue to pay the fee unless their average balance exceeds $1,500. Second, we are introducing a mobile feature that allows you to deposit checks by taking a photograph with your smartphone; this service is free of charge. Finally, because few members still use them, our paper statements will be provided only on request, and electronic statements will become the standard.\nYou do not need to take any action to receive these updates. However, if you prefer to continue receiving paper statements, please call 555-0123 or visit any branch by March 15.\nWe value your loyalty and hope these improvements make managing your money easier.\nSincerely,\nRebecca Ono\nMember Services Director",
         "translation_ja": "カステラノス様\n\n過去8年間、ノースゲート信用組合をご利用いただき、ありがとうございます。4月1日に実施される当組合の当座預金口座のいくつかの変更について、お知らせいたします。\n\n第一に、月額4ドルの維持手数料は、給与や年金の受け取りなど、少なくとも1件の自動振込を設定しているすべての組合員様について廃止されます。自動振込をご利用でない組合員様は、平均残高が1,500ドルを超えない限り、引き続き手数料をお支払いいただきます。第二に、スマートフォンで写真を撮るだけで小切手を入金できるモバイル機能を導入します。このサービスは無料です。最後に、ご利用の組合員様が少なくなっているため、紙の取引明細書はご請求があった場合のみの提供となり、電子明細書が標準となります。\n\nこれらの更新をお受けになるために、お手続きは必要ございません。ただし、引き続き紙の明細書をご希望の場合は、3月15日までに555-0123までお電話いただくか、いずれかの支店にお越しください。\n\n日頃のご愛顧に感謝するとともに、これらの改善により、お金の管理がより簡単になることを願っております。\n\n敬具\nレベッカ・オノ\n会員サービス部長"
       }
     ],
@@ -1339,7 +1339,7 @@
           "Call or visit a branch by March 15"
         ],
         "answer": 3,
-        "evidence": "please call 555-0123 or visit any branch before March 15",
+        "evidence": "please call 555-0123 or visit any branch by March 15",
         "explanation_ja": "最終段落に、紙の明細を続けたい場合は3月15日までに電話か支店訪問とある。",
         "choices_ja": [
           "モバイルサービスに登録する",
@@ -1918,7 +1918,7 @@
         "docType": "広告",
         "title": "ハーランズ春の在庫一掃セール",
         "text": "Harlan's Home & Garden - Spring Clearance Event\n\nSpring has arrived at Harlan's Home & Garden, and so have the savings! From April 10 to April 20, take up to 40 percent off hundreds of items throughout our Elmsford store.\n\n- Outdoor furniture: 30 percent off all patio sets, including our popular teak dining collection.\n- Power tools: Buy any cordless drill and get a second battery pack free.\n- Plants: Every Saturday, shrubs and young trees are half price from 8:00 to 11:00 a.m.\n\nMembers of the Harlan's Green Club receive an extra 10 percent off their total purchase. Not a member? Sign up at the customer service desk in two minutes with just your e-mail address - membership is free.\n\nLarge items can be delivered within a 20-mile radius for a flat fee of $25, and assembly service is available for an additional charge. Please note that sale items are limited to stock on hand, and no rain checks will be issued.\n\nOpen daily 8:00 a.m. to 9:00 p.m. 1450 Quarry Road, Elmsford.",
-        "translation_ja": "ハーランズ・ホーム＆ガーデン - 春の在庫一掃セール\n\nハーランズ・ホーム＆ガーデンに春が来ました。お得な特典もやってきました。4月10日から4月20日まで、エルムズフォード店の数百点の商品が最大40パーセント引きです。\n\n- 屋外家具: 人気のチーク製ダイニングシリーズを含む、すべてのパティオセットが30パーセント引き。\n- 電動工具: コードレスドリルをお買い上げで、予備のバッテリーパックをもう1個プレゼント。\n- 植物: 毎週土曜日の午前8時から11時まで、低木と若木が半額。\n\nハーランズ・グリーンクラブの会員の方は、お買い上げ合計金額からさらに10パーセント割引。会員でない方も、カスタマーサービスデスクでメールアドレスだけで2分で登録できます。会員登録は無料です。\n\n大型商品は、半径20マイル以内なら一律25ドルで配達でき、組み立てサービスは追加料金でご利用いただけます。セール品は在庫がある分に限り、レインチェック（後日購入の引換券）は発行いたしませんのでご了承ください。\n\n営業時間は毎日午前8時から午後9時まで。エルムズフォード、クォーリー・ロード1450番地。"
+        "translation_ja": "ハーランズ・ホーム＆ガーデン - 春の在庫一掃セール\n\nハーランズ・ホーム＆ガーデンに春が、そしてお得なセールもやって来ました！4月10日から4月20日まで、エルムズフォード店の数百点の商品が最大40パーセント引きです。\n\n- 屋外家具: 人気のチーク製ダイニングシリーズを含む、すべてのパティオセットが30パーセント引き。\n- 電動工具: コードレスドリルをお買い上げで、予備のバッテリーパックをもう1個プレゼント。\n- 植物: 毎週土曜日の午前8時から11時まで、低木と若木が半額。\n\nハーランズ・グリーンクラブの会員の方は、お買い上げ合計金額からさらに10パーセント割引。会員ではありませんか？カスタマーサービスデスクで、メールアドレスだけで2分で登録でき、会員登録は無料です。\n\n大型商品は、半径20マイル以内なら一律25ドルで配達でき、組み立てサービスは追加料金でご利用いただけます。セール品は在庫がある分に限り、レインチェック（後日購入の引換券）は発行いたしませんのでご了承ください。\n\n営業時間は毎日午前8時から午後9時まで。エルムズフォード、クォーリー・ロード1450番地。"
       }
     ],
     "questions": [
@@ -2689,8 +2689,8 @@
       {
         "docType": "メール",
         "title": "会社からの返信",
-        "text": "From: Peter Ngo, Customer Service\nTo: Laura Hall\nDate: May 17\nSubject: Re: Invoice #4471\nDear Ms. Hall,\nI apologize for the errors. Our records confirm that you ordered eight boxes of paper. We will send a courier on Monday to collect the two extra boxes, and we will issue a corrected invoice. The damaged cartridge will be credited as well, so you do not need to return it.\nDelivery will remain free of any additional charge on your next order as a courtesy.\nSincerely,\nPeter Ngo",
-        "translation_ja": "差出人: Peter Ngo（カスタマーサービス）\n宛先: Laura Hall\n日付: 5月17日\n件名: Re: 請求書 #4471\nHall様\n誤りがありましたことをお詫び申し上げます。当社の記録でも、お客様のご注文は用紙8箱であることを確認しました。月曜日に配送業者を伺わせ、余分な2箱を回収し、訂正した請求書を発行いたします。破損したカートリッジも返金処理いたしますので、ご返送いただく必要はありません。\nお詫びとして、次回のご注文でも引き続き追加料金なしで配送いたします。\n敬具\nPeter Ngo"
+        "text": "From: Peter Ngo, Customer Service\nTo: Laura Hall\nDate: May 17\nSubject: Re: Invoice #4471\nDear Ms. Hall,\nI apologize for the errors. Our records confirm that you ordered eight boxes of paper. We will send a courier on Monday to collect the two extra boxes, and we will issue a corrected invoice. The damaged cartridge will be credited as well, so you do not need to return it.\nDelivery will be free of charge on your next order as a courtesy.\nSincerely,\nPeter Ngo",
+        "translation_ja": "差出人: Peter Ngo（カスタマーサービス）\n宛先: Laura Hall\n日付: 5月17日\n件名: Re: 請求書 #4471\nHall様\n誤りがありましたことをお詫び申し上げます。当社の記録でも、お客様のご注文は用紙8箱であることを確認しました。月曜日に配送業者を伺わせ、余分な2箱を回収し、訂正した請求書を発行いたします。破損したカートリッジも返金処理いたしますので、ご返送いただく必要はありません。\nお詫びとして、次回のご注文は配送料を無料といたします。\n敬具\nPeter Ngo"
       }
     ],
     "questions": [
@@ -2774,7 +2774,7 @@
           "Extended payment terms"
         ],
         "answer": 0,
-        "evidence": "Delivery will remain free of any additional charge on your next order",
+        "evidence": "Delivery will be free of charge on your next order",
         "explanation_ja": "返信の最終段落に次回の配送無料とある。",
         "choices_ja": [
           "次回注文時の配送料を無料にすること",
@@ -3134,7 +3134,7 @@
         "docType": "メール",
         "title": "学会の参加登録変更の確認",
         "text": "From: Dana Whitfield <registration@pacificlogisticsforum.example>\nTo: Kenji Aoyama <k.aoyama@tornwell.example>\nSubject: Your registration change for the Pacific Logistics Forum\nDate: August 14\n\nDear Mr. Aoyama,\n\nThank you for your message of August 12. We have updated your registration for the Pacific Logistics Forum, which will be held at the Harborview Convention Center from October 6 to 8. As you requested, your pass has been changed from the three-day package to the two-day package, which covers October 7 and 8. Because the two-day package costs $120 less, that amount will be returned to your original credit card within ten business days.\n\nPlease note the following. Your name badge will show your new pass type, and you can collect it at the Registration Desk in Hall A starting at 8:00 a.m. on October 7. The Welcome Reception on October 6 is not included in the two-day package, but you may add a ticket for $35 at any time before September 20. The Supply Chain Analytics workshop you selected remains reserved for you on October 8.\n\nIf you need further changes, please log in to your account before September 20. After that date, changes can be made only on-site, and refunds will not be available.\n\nSincerely,\nDana Whitfield\nRegistration Office, Pacific Logistics Forum",
-        "translation_ja": "差出人: Dana Whitfield <registration@pacificlogisticsforum.example>\n宛先: Kenji Aoyama <k.aoyama@tornwell.example>\n件名: パシフィック・ロジスティクス・フォーラムの参加登録変更について\n日付: 8月14日\n\nAoyama 様\n\n8月12日付のメッセージをありがとうございます。10月6日から8日までハーバービュー・コンベンションセンターで開催されますパシフィック・ロジスティクス・フォーラムの、お客様の参加登録を更新いたしました。ご要望のとおり、パスを3日間パッケージから、10月7日と8日を対象とする2日間パッケージに変更しました。2日間パッケージは120ドル安いため、その金額を10営業日以内に元のクレジットカードへ返金いたします。\n\n以下の点にご留意ください。お客様のネームバッジには新しいパスの種類が表示され、10月7日午前8時から、A ホールの受付デスクでお受け取りいただけます。10月6日のウェルカムレセプションは2日間パッケージに含まれておりませんが、9月20日までであればいつでも35ドルでチケットを追加できます。お客様が選択されたサプライチェーン分析のワークショップは、10月8日の分を引き続きご予約済みです。\n\nさらに変更が必要な場合は、9月20日までにアカウントにログインしてください。それ以降は、変更は会場でのみ可能で、返金はできません。\n\n敬具\nDana Whitfield\nパシフィック・ロジスティクス・フォーラム 登録事務局"
+        "translation_ja": "差出人: Dana Whitfield <registration@pacificlogisticsforum.example>\n宛先: Kenji Aoyama <k.aoyama@tornwell.example>\n件名: パシフィック・ロジスティクス・フォーラムの参加登録変更について\n日付: 8月14日\n\nAoyama 様\n\n8月12日付のメッセージをありがとうございます。10月6日から8日までハーバービュー・コンベンションセンターで開催されますパシフィック・ロジスティクス・フォーラムの、お客様の参加登録を更新いたしました。ご要望のとおり、パスを3日間パッケージから、10月7日と8日を対象とする2日間パッケージに変更しました。2日間パッケージは120ドル安いため、その金額を10営業日以内に元のクレジットカードへ返金いたします。\n\n以下の点にご留意ください。お客様のネームバッジには新しいパスの種類が表示され、10月7日午前8時から、A ホールの受付デスクでお受け取りいただけます。10月6日のウェルカムレセプションは2日間パッケージに含まれておりませんが、9月20日より前であればいつでも35ドルでチケットを追加できます。お客様が選択されたサプライチェーン分析のワークショップは、10月8日の分を引き続きご予約済みです。\n\nさらに変更が必要な場合は、9月20日より前にアカウントにログインしてください。それ以降は、変更は会場でのみ可能で、返金はできません。\n\n敬具\nDana Whitfield\nパシフィック・ロジスティクス・フォーラム 登録事務局"
       }
     ],
     "questions": [
@@ -3165,7 +3165,7 @@
           "Switch to a different workshop on October 8"
         ],
         "answer": 3,
-        "explanation_ja": "バッジ受け取り(Hall A)、歓迎レセプション券の追加($35、9/20まで)、9/20までのオンライン変更は本文にある。別のワークショップへの変更は書かれていない(既存の予約が維持されるとあるのみ)。",
+        "explanation_ja": "バッジ受け取り(Hall A)、歓迎レセプション券の追加($35、9/20より前)、9/20より前のオンライン変更は本文にある。別のワークショップへの変更は書かれていない(既存の予約が維持されるとあるのみ)。",
         "choices_ja": [
           "9月20日前にオンラインでさらに変更すること",
           "ホールAで参加証を受け取ること",
@@ -3724,7 +3724,7 @@
         "docType": "記事",
         "title": "新ターミナルCが6月に開業",
         "text": "REDMERE (May 14) -- Redmere Regional Airport will open its new Terminal C on June 2, airport officials announced on Tuesday. The $85 million building, which took three years to construct, is expected to ease crowding that has troubled the airport's older terminals for several years.\n\nTerminal C will house 12 gates, a food hall with eight restaurants, and a quiet room for passengers traveling with young children. Automated check-in kiosks will be placed near the entrance, and a covered walkway will link the new building to the long-term parking garage.\n\n\"Our goal was to make the journey simpler from the moment travelers arrive,\" said airport director Lena Fischer. \"Most people told us that long security lines were their biggest complaint, so we doubled the number of screening lanes.\"\n\nOnly two airlines, Skyward Air and Norland Jet, will operate from Terminal C at first. Others will move over gradually by the end of next year. During the first month, free shuttle buses will run every ten minutes between Terminal C and the older terminals, so passengers who go to the wrong building can still catch their flights.\n\nMs. Fischer added that a rail connection to downtown, now being planned, could be ready within five years.",
-        "translation_ja": "レッドミア（5月14日）— レッドミア地方空港は、新しい第3ターミナル（ターミナル C）を6月2日に開業すると、空港当局が火曜日に発表しました。建設に3年を要した8,500万ドルのこの建物は、数年来、空港の古いターミナルを悩ませてきた混雑を緩和すると期待されています。\n\nターミナル C には、12の搭乗ゲート、8つの飲食店が入るフードホール、幼い子ども連れの旅客向けの静かな部屋が設けられます。入口近くには自動チェックイン機が設置され、屋根付きの通路が新しい建物と長期駐車場を結びます。\n\n「私たちの目標は、旅行者が到着した瞬間から、移動をより簡単にすることでした」と、空港長の Lena Fischer 氏は述べました。「多くの方が、保安検査の長い行列が最大の不満だとおっしゃっていたので、検査レーンの数を倍にしました」\n\n当初、ターミナル C から運航するのはスカイウォード航空とノーランド・ジェットの2社のみです。ほかの航空会社は、来年末までに段階的に移ってきます。最初の1か月間は、ターミナル C と古いターミナルの間を10分おきに無料シャトルバスが運行するため、違う建物に行ってしまった旅客も、便に間に合うことができます。\n\nFischer 氏は、現在計画中の中心部への鉄道接続が、5年以内に整う可能性があるとも付け加えました。"
+        "translation_ja": "レッドミア（5月14日）— レッドミア地方空港は、新しいターミナル Cを6月2日に開業すると、空港当局が火曜日に発表しました。建設に3年を要した8,500万ドルのこの建物は、数年来、空港の古いターミナルを悩ませてきた混雑を緩和すると期待されています。\n\nターミナル C には、12の搭乗ゲート、8つの飲食店が入るフードホール、幼い子ども連れの旅客向けの静かな部屋が設けられます。入口近くには自動チェックイン機が設置され、屋根付きの通路が新しい建物と長期駐車場を結びます。\n\n「私たちの目標は、旅行者が到着した瞬間から、移動をより簡単にすることでした」と、空港長の Lena Fischer 氏は述べました。「多くの方が、保安検査の長い行列が最大の不満だとおっしゃっていたので、検査レーンの数を倍にしました」\n\n当初、ターミナル C から運航するのはスカイウォード航空とノーランド・ジェットの2社のみです。ほかの航空会社は、来年末までに段階的に移ってきます。最初の1か月間は、ターミナル C と古いターミナルの間を10分おきに無料シャトルバスが運行するため、違う建物に行ってしまった旅客も、便に間に合うことができます。\n\nFischer 氏は、現在計画中の中心部への鉄道接続が、5年以内に整う可能性があるとも付け加えました。"
       }
     ],
     "questions": [
@@ -3792,7 +3792,7 @@
         "docType": "案内",
         "title": "コミュニティセンターのプール利用案内",
         "text": "Eastfield Community Center: Pool Guide\n\nWelcome to the Eastfield Community Center pool! Please read the following information before your first visit.\n\nHours: Monday to Friday, 6:00 a.m. to 9:00 p.m.; Saturday and Sunday, 8:00 a.m. to 5:00 p.m. Only lap swimming is offered from 6:00 to 8:00 a.m. on weekdays. Family swim takes place on Saturdays from 1:00 to 4:00 p.m.\n\nFees: Residents of Eastfield pay $5 per visit or $40 for a ten-visit card. Non-residents pay $8 per visit. Children under five swim free with a paying adult. A photo ID or a utility bill is required to receive the resident rate.\n\nRules: All swimmers must shower before entering the pool. Swim caps are required in lap lanes. Food and glass containers are not allowed on the pool deck, but plastic water bottles are welcome. Children under 10 must be accompanied by an adult.\n\nLockers: Lockers are free, but you must bring your own padlock. Items left overnight will be removed.\n\nLessons: Registration for spring swimming lessons opens April 1 at the front desk or online. Classes fill quickly, so early sign-up is advised.",
-        "translation_ja": "イーストフィールド・コミュニティセンター: プールのご利用案内\n\nイーストフィールド・コミュニティセンターのプールへようこそ。初めてご利用になる前に、以下の情報をお読みください。\n\n営業時間: 月曜日から金曜日は午前6時から午後9時まで、土曜日と日曜日は午前8時から午後5時までです。平日の午前6時から8時までは、ラップスイミング（コースでの競泳）のみとなります。ファミリー・スイムは、土曜日の午後1時から4時までです。\n\n料金: イーストフィールドの住民は、1回5ドル、または10回券40ドルです。住民以外の方は1回8ドルです。5歳未満のお子様は、料金を支払う大人と一緒であれば無料で泳げます。住民料金を適用するには、写真付き身分証明書または公共料金の請求書が必要です。\n\n規則: すべての利用者は、プールに入る前にシャワーを浴びてください。ラップレーンでは水泳帽が必要です。プールサイドへの食べ物とガラス容器の持ち込みは禁止ですが、プラスチック製の水筒は構いません。10歳未満のお子様は、大人が付き添ってください。\n\nロッカー: ロッカーは無料ですが、南京錠はご自分でお持ちください。一晩置かれた物は撤去されます。\n\nレッスン: 春の水泳レッスンの申し込みは、4月1日から受付デスクまたはオンラインで始まります。クラスはすぐに埋まりますので、早めのお申し込みをお勧めします。"
+        "translation_ja": "イーストフィールド・コミュニティセンター: プールのご利用案内\n\nイーストフィールド・コミュニティセンターのプールへようこそ。初めてご利用になる前に、以下の情報をお読みください。\n\n営業時間: 月曜日から金曜日は午前6時から午後9時まで、土曜日と日曜日は午前8時から午後5時までです。平日の午前6時から8時までは、ラップスイミング（コースでの往復泳）のみとなります。ファミリー・スイムは、土曜日の午後1時から4時までです。\n\n料金: イーストフィールドの住民は、1回5ドル、または10回券40ドルです。住民以外の方は1回8ドルです。5歳未満のお子様は、料金を支払う大人と一緒であれば無料で泳げます。住民料金を適用するには、写真付き身分証明書または公共料金の請求書が必要です。\n\n規則: すべての利用者は、プールに入る前にシャワーを浴びてください。ラップレーンでは水泳帽が必要です。プールサイドへの食べ物とガラス容器の持ち込みは禁止ですが、プラスチック製の水筒は構いません。10歳未満のお子様は、大人が付き添ってください。\n\nロッカー: ロッカーは無料ですが、南京錠はご自分でお持ちください。一晩置かれた物は撤去されます。\n\nレッスン: 春の水泳レッスンの申し込みは、4月1日から受付デスクまたはオンラインで始まります。クラスはすぐに埋まりますので、早めのお申し込みをお勧めします。"
       }
     ],
     "questions": [
@@ -4048,7 +4048,7 @@
         "docType": "広告",
         "title": "オークライン家具 周年セール",
         "text": "Oakline Furniture Anniversary Sale\nNovember 8–17\n\nSave on our best-selling pieces for a limited time:\n- All sofas: 25% off\n- Dining tables: 15% off\n- Bookshelves: 10% off\nOutdoor furniture is not included in the sale.\n\nDelivery is free on orders over $500 within 15 miles of our store. For addresses farther away, a flat delivery fee of $45 applies. Our team can also assemble your furniture for $30 per item.\n\nVisit us at 220 Mill Street or order online at oaklinefurniture.example.",
-        "translation_ja": "オークライン家具 周年セール\n11月8日～17日\n\n当店の人気商品がお得になります。期間限定です。\n- すべてのソファ: 25%オフ\n- ダイニングテーブル: 15%オフ\n- 本棚: 10%オフ\n屋外用家具はセットの対象外です。\n\n当店から15マイル以内のご住所へは、500ドルを超えるご注文で配送無料です。それより遠いご住所には、一律45ドルの配送料がかかります。スタッフによる家具の組み立ても、1点につき30ドルで承ります。\n\nミル・ストリート220番地の店舗へお越しいただくか、oaklinefurniture.example でオンライン注文をどうぞ。"
+        "translation_ja": "オークライン家具 周年セール\n11月8日～17日\n\n当店の人気商品がお得になります。期間限定です。\n- すべてのソファ: 25%オフ\n- ダイニングテーブル: 15%オフ\n- 本棚: 10%オフ\n屋外用家具はセールの対象外です。\n\n当店から15マイル以内のご住所へは、500ドルを超えるご注文で配送無料です。それより遠いご住所には、一律45ドルの配送料がかかります。スタッフによる家具の組み立ても、1点につき30ドルで承ります。\n\nミル・ストリート220番地の店舗へお越しいただくか、oaklinefurniture.example でオンライン注文をどうぞ。"
       },
       {
         "docType": "メール",

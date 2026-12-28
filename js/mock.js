@@ -296,9 +296,9 @@ let mockAudioPromise = null;
 function loadMockAudio() {
   if (!mockAudioPromise) {
     mockAudioPromise = fetch('data/mock-audio.json', { cache: 'no-cache' })
-      .then(r => (r.ok ? r.json() : {}))
+      .then(r => (r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status))))
       .then(m => { mockAudio = m && typeof m === 'object' ? m : {}; return mockAudio; })
-      .catch(() => mockAudio);
+      .catch(() => { mockAudioPromise = null; return mockAudio; }); // 失敗したら、次の問題で読み直す
   }
   return mockAudioPromise;
 }
@@ -351,7 +351,7 @@ function questionHTML(item, chosen, review = false) {
   const prompt = part === 1 ? '写真を最もよく表す文を選んでください。'
     : part === 2 ? '最も適切な応答を選んでください。'
     : part === 6 ? `空所 [${n}] に入るものを選んでください。` : review && part === 5
-      ? q.prompt.replace('-----', q.choices[q.answer].en) : q.prompt;
+      ? q.prompt.replace(/-{3,}|_{3,}/, () => q.choices[q.answer].en) : q.prompt;
   // Part 6・7 の解答中は、練習と同じく本文を広くとり、選択肢の文は押したときに開く。
   if (fit) return `<div class="read-fit${part === 6 ? ' has-pills' : ''}">${media}
     <div class="qcard"><p class="qtext">${esc(prompt)}</p></div>
@@ -500,6 +500,7 @@ function takeExam(el, items, state, home) {
     el.querySelectorAll('.choices-row .choice').forEach((b, i) => b.classList.toggle('is-reading', i === k));
   }
   function audioControls(item, failed = false) {
+    loadMockAudio();
     const btn = find('#mockPlay');
     const used = state.played[item.key];
     btn.disabled = !speechSupported || !!used || !!activeAudio;
@@ -653,6 +654,7 @@ function showScore(el, items, result, home) {
 
       function bindMockAudio(curItem) {
         if (part > 4) return;
+        loadMockAudio();
         const status = find('#mockAudio');
         const btn = find('#mockPlay');
         if (!btn) return;

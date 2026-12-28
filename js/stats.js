@@ -419,7 +419,7 @@ export function renderStats(el, data) {
     ['rvP5', 'Part 5', wrongP5.length, false], ['rvP6', 'Part 6', w6.ids.size, false], ['rvP7', 'Part 7', w7.ids.size, false],
   ].filter(([, , n]) => n > 0);
   el.innerHTML = `
-    <h2 class="sec">今日の学習</h2>
+    <h2 class="sec" data-day="${today}">今日の学習</h2>
     ${!hasActivity ? `<div class="panel"><p>1問解くと、ここに学習記録が表示されます。</p>
       <button class="btn primary" id="firstPractice">リーディングを練習する</button>
       <button class="btn" id="findQuestions">問題を探す</button></div>` : `<div class="summary">

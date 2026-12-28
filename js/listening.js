@@ -21,9 +21,9 @@ let audioMapPromise = null;
 function loadAudioMap() {
   if (!audioMapPromise) {
     audioMapPromise = fetch('data/part2-audio.json', { cache: 'no-cache' })
-      .then(r => (r.ok ? r.json() : {}))
+      .then(r => (r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status))))
       .then(m => { audioMap = m && typeof m === 'object' ? m : {}; return audioMap; })
-      .catch(() => audioMap);
+      .catch(() => { audioMapPromise = null; return audioMap; }); // 失敗したら、次に使うときに読み直す
   }
   return audioMapPromise;
 }
@@ -135,6 +135,7 @@ export const lsOptions = {
     <p class="qtext">${esc(q.question)}</p>`,
   bind: (root, q, state, opts) => {
     const segments = () => {
+      loadAudioMap();
       // 会話・アナウンスは文ごとに区切って、区間リピートで選べるようにする。
       const parts = q.type === 'talk' ? splitSentences(q.script) : [q.script];
       const list = parts.map((text, k) => ({
@@ -175,30 +176,39 @@ export const lsOptions = {
     if (!box) return;
     const err = box.querySelector('.p2-audio-err');
     const lines = q.type === 'talk' ? splitSentences(q.script) : [q.script];
-    const fixed = audioMap[q.id];
-    async function say(text, segIdx = null) {
+    // from 番目から texts を順に読む。from は収録音声の番号で、文のあとに選択肢が続く。
+    async function say(texts, from) {
       if (err) { err.textContent = ''; err.classList.remove('audio-error'); }
-      const seg = { text, voice: selectedVoice(), gap: 0 };
-      if (segIdx !== null && Array.isArray(fixed?.files) && fixed.files[segIdx]) {
-        seg.audio = { src: fixed.files[segIdx] };
-      } else if (segIdx !== null && fixed?.file && fixed.segments?.[segIdx]) {
-        seg.audio = { src: fixed.file, ...fixed.segments[segIdx] };
-      }
-      const ok = await playSegments([seg], { rate: scaledRate(getSettings().listeningSpeed) });
+      const fixed = audioMap[q.id];
+      const segs = texts.map((text, k) => {
+        const seg = { text, voice: selectedVoice(), gap: k < texts.length - 1 ? 250 : 0 };
+        if (Array.isArray(fixed?.files) && fixed.files[from + k]) {
+          seg.audio = { src: fixed.files[from + k] };
+        } else if (fixed?.file && fixed.segments?.[from + k]) {
+          seg.audio = { src: fixed.file, ...fixed.segments[from + k] };
+        }
+        return seg;
+      });
+      const ok = await playSegments(segs, { rate: scaledRate(getSettings().listeningSpeed) });
       if (ok === false && err) {
         err.textContent = '音声を再生できませんでした。端末の音声設定を確認して再度お試しください。';
         err.classList.add('audio-error');
       }
     }
-    box.querySelector('[data-p2play="prompt"]')?.addEventListener('click', () => say(q.script, q.type === 'response' ? 0 : null));
-    box.querySelector('[data-p2play="answer"]')?.addEventListener('click', () => say(q.choices[q.answer], q.type === 'response' ? q.answer + 1 : null));
-    const lineBtns = box.querySelectorAll('.script-line');
-    lineBtns.forEach(btn => {
-      btn.onclick = () => {
-        const idx = Number(btn.dataset.line);
-        const sameCount = lineBtns.length === lines.length;
-        say(btn.textContent || lines[idx], sameCount ? idx : null);
-      };
+    box.querySelector('[data-p2play="prompt"]')?.addEventListener('click', () => say(lines, 0));
+    box.querySelector('[data-p2play="answer"]')?.addEventListener('click', () => say([q.choices[q.answer]], lines.length + q.answer));
+    // 訳と並べた行は、収録音声の区切り（1文ずつ）と合わないことがあるので、文字の位置で対応する文を探す。
+    const size = text => text.replace(/\s+/g, '').length;
+    let at = 0;
+    box.querySelectorAll('.script-line').forEach(btn => {
+      const start = at, end = at += size(btn.textContent);
+      let pos = 0;
+      const hit = lines.map((_, k) => k).filter(k => {
+        const from = pos;
+        pos += size(lines[k]);
+        return from < end && pos > start;
+      });
+      btn.onclick = () => say(hit.map(k => lines[k]), hit[0]);
     });
     box.querySelectorAll('[data-p2toggle]').forEach(btn => {
       btn.onclick = () => {

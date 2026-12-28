@@ -349,7 +349,7 @@
       "questions": [
         {
           "id": "m02-013",
-          "explanation": "否定疑問文に対して、経理部が昨日振込済みだと事実を伝えています。",
+          "explanation": "否定疑問文に対して、財務部が昨日振込済みだと事実を伝えています。",
           "choices": [
             {
               "en": "Finance wired the amount yesterday.",

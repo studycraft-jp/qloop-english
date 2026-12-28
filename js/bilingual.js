@@ -209,6 +209,8 @@ export function scrollSourceToEvidence(root, instant = false) {
   if (!source || !hit) return;
   const sourceRect = source.getBoundingClientRect();
   const hitRect = hit.getBoundingClientRect();
-  const targetTop = source.scrollTop + (hitRect.top - sourceRect.top) - (source.clientHeight - hitRect.height) / 2;
+  // 文字サイズを変えていると、画面上の長さと scrollTop の長さがそろわないので、比で直す。
+  const scale = sourceRect.height / source.offsetHeight || 1;
+  const targetTop = source.scrollTop + (hitRect.top - sourceRect.top) / scale - Math.max(0, source.clientHeight - hitRect.height / scale) / 2;
   source.scrollTo({ top: Math.max(0, targetTop), behavior: instant ? 'auto' : 'smooth' });
 }

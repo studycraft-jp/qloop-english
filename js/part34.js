@@ -11,9 +11,9 @@ let audioMapPromise = null;
 function loadAudioMap() {
   if (!audioMapPromise) {
     audioMapPromise = fetch('data/part34-audio.json', { cache: 'no-cache' })
-      .then(r => (r.ok ? r.json() : {}))
+      .then(r => (r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status))))
       .then(m => { audioMap = m && typeof m === 'object' ? m : {}; return audioMap; })
-      .catch(() => audioMap);
+      .catch(() => { audioMapPromise = null; return audioMap; }); // 失敗したら、次に使うときに読み直す
   }
   return audioMapPromise;
 }
@@ -28,6 +28,7 @@ function makeOptions(part) {
     stimulus: () => playRow(),
     bind: (root, set, state, opts) => {
       const segments = () => {
+        loadAudioMap();
         const list = dialogueSegments(set.lines, set.speakers);
         const fixed = audioMap[set.id];
         if (Array.isArray(fixed?.files) && fixed.files.length === list.length) {

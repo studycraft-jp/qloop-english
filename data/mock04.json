@@ -375,7 +375,7 @@
       "questions": [
         {
           "id": "m04-014",
-          "explanation": "数量を尋ねる How many 疑問文に対し、追加登録が8名分あるので少なくとも8脚必要と答えています。",
+          "explanation": "数量を尋ねる How many 疑問文に対し、直前の申し込みがあったので少なくとも8脚必要だと答えています。",
           "choices": [
             {
               "en": "They're stored behind the auditorium stage.",
@@ -457,7 +457,7 @@
           "choices": [
             {
               "en": "I picked up my prescription yesterday.",
-              "ja": "昨日処方箋を受け取りました。"
+              "ja": "昨日処方薬を受け取りました。"
             },
             {
               "en": "I believe it stays open until eight on weekdays.",
@@ -945,7 +945,7 @@
           "choices": [
             {
               "en": "In the backstage dressing room",
-              "ja": "舞台裏の楽室。"
+              "ja": "舞台裏の楽屋。"
             },
             {
               "en": "Inside the storage hallway",
@@ -2453,7 +2453,7 @@
         {
           "id": "m04-092",
           "prompt": "How can customers check whether their stove is affected?",
-          "translation": "顧客は自分のコンロが回収対象かどうかわかるにはどうすればよいですか。",
+          "translation": "顧客は自分のコンロが回収対象かどうかをどのように確認できますか。",
           "explanation": "コンロのアルミ製底面の裏側に刻印されたロット番号を確認するよう案内しています。",
           "choices": [
             {

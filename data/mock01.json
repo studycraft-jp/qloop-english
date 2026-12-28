@@ -2122,7 +2122,7 @@
         }
       ],
       "source": "Team chat — 9:10 A.M.\nShipping: The replacement wheels are here, but the packing list says twelve. I count ten.\nPurchasing: Check the narrow compartment under the lid. The last delivery had two spares there.\nShipping: Good catch. We're all set. Shall I send the entire carton to the workshop?\nPurchasing: Hold back the two spares. The design team needs them for tomorrow's demonstration.\nShipping: I'll take them upstairs after the morning pickup. Can you let the team know?\nPurchasing: Already done.",
-      "translation": "チームチャット・午前9時10分。出荷担当：交換用車輪が届きました。明細には12個とありますが10個しか数えられません。／購買担当：ふたの下の細い区画を見てください。前回は予備2個がそこにありました。／出荷：よく気づきましたね。全部そろいました。箱ごと作業場へ送りますか。／購買：予備2個は残してください。設計班が明日の実演に使います。／出荷：朝の集荷後に上へ持っていきます。班に知らせてもらえますか。／購買：もう済みました。"
+      "translation": "チームチャット・午前9時10分\n出荷担当：交換用車輪が届きましたが、明細には12個とあります。10個しか数えられません。\n購買担当：ふたの下の細い区画を見てください。前回は予備2個がそこにありました。\n出荷：よく気づきましたね。全部そろいました。箱ごと作業場へ送りますか。\n購買：予備2個は残してください。設計班が明日の実演に使います。\n出荷：朝の集荷後に上へ持っていきます。班に知らせてもらえますか。\n購買：もう済みました。"
     },
     {
       "part": 7,
@@ -2418,7 +2418,7 @@
         }
       ],
       "source": "Rental rates — Portable exhibition walls\nNarrow (90 cm): $18 per day\nWide (150 cm): $26 per day\nCorner connector: $4 per day\nDelivery: $30 per order within the city. Pickup from our depot is free. Rental days include both the collection and return dates.\n\n--- Email from Exhibitions ---\nWe're setting up a small art display in the city library on Friday and taking it down on Saturday. The alcove is 3 meters across. Please order two panels that will cover the entire width with no overlap. They'll stand in a straight line, so there's no need for connectors. The library van is available both mornings. I'll collect the panels myself on Friday and bring them back on Saturday. Could you confirm the budget today?",
-      "translation": "展示用可動壁の料金。幅90センチは1日18ドル、150センチは26ドル。角の連結具は1日4ドル。市内配送は1注文30ドルで、倉庫受け取りは無料。受取日・返却日も日数に含みます。／展示担当からのメール。市立図書館で金曜に作品展示を設置し、土曜に撤去します。くぼみの幅は3メートルです。重ねずに全幅を覆うパネル2枚を注文してください。直線に立てるので連結具は不要です。両日とも午前中に図書館の車を使えます。金曜に自分で取りに行き、土曜に返します。今日予算を確認できますか。"
+      "translation": "レンタル料金 — 展示用可動壁\n幅の狭いもの（90センチ）：1日18ドル\n幅の広いもの（150センチ）：1日26ドル\n角の連結具：1日4ドル\n配送：市内は1注文につき30ドル。倉庫での受け取りは無料です。レンタル日数には受取日と返却日の両方を含みます。\n\n--- 展示担当からのメール ---\n市立図書館で金曜に作品展示を設置し、土曜に撤去します。くぼみの幅は3メートルです。重ねずに全幅を覆うパネル2枚を注文してください。直線に立てるので連結具は不要です。両日とも午前中に図書館の車を使えます。金曜に自分で取りに行き、土曜に返します。今日予算を確認できますか。"
     },
     {
       "part": 7,
@@ -2550,7 +2550,7 @@
         }
       ],
       "source": "Workshop announcement — Recording outdoors\nChoose one session: June 8 at the marina or June 15 in the botanical garden. Both run from 6 to 9 A.M. Bring headphones. We lend recorders at no charge if requested at least five days in advance. In heavy rain, participants meet at the radio studio on the same date.\n\n--- Registration confirmation, June 6 ---\nSession: Botanical garden\nEquipment request: One recorder, confirmed\nMeeting point: South gate\n\n--- Message sent June 14 ---\nTomorrow's forecast is clear. The gardeners will be testing the sprinklers near our usual entrance at dawn, so please meet by the fountain at the north end instead. Our instructor will be carrying a purple umbrella so you can spot her. The first bus reaches the garden at 6:20. If you need a ride from downtown, reply by four this afternoon.",
-      "translation": "屋外録音講座。6月8日のマリーナか6月15日の植物園から選択。両日とも午前6時から9時。ヘッドホン持参。5日前までに申し込むと録音機を無料で貸し出します。大雨なら同日ラジオスタジオに集合。／6月6日登録確認。植物園の回、録音機1台の予約確定。集合は南門。／6月14日連絡。明日は晴れの予報です。夜明けに庭師がいつもの入口近くで散水装置を試すため、代わりに北端の噴水で集合してください。講師は目印に紫の傘を持っています。始発バスは6時20分に到着します。中心街からの送迎が必要なら本日午後4時までに返信してください。"
+      "translation": "講座のお知らせ — 屋外での録音\n6月8日のマリーナか6月15日の植物園のどちらか1回をお選びください。両日とも午前6時から9時までで、ヘッドホンをご持参ください。5日前までに申し込むと録音機を無料で貸し出します。大雨なら同日ラジオスタジオに集合。\n\n--- 登録確認（6月6日） ---\n講座：植物園\n機材の希望：録音機1台、確定\n集合場所：南門\n\n--- 6月14日送信のメッセージ ---\n明日は晴れの予報です。夜明けに庭師がいつもの入口近くで散水装置を試すため、代わりに北端の噴水で集合してください。講師は目印に紫の傘を持っています。始発バスは6時20分に到着します。中心街からの送迎が必要なら本日午後4時までに返信してください。"
     },
     {
       "part": 7,
@@ -2682,7 +2682,7 @@
         }
       ],
       "source": "From: Production\nSubject: September issue\nThe travel feature has grown by two pages. We can keep the issue at 48 pages if we move the equipment review online. Please check with the sponsor before changing anything. The print deadline is Thursday at noon.\n\n--- Sponsorship agreement, excerpt ---\nThe sponsor's full-page advertisement must appear immediately opposite the equipment review in the printed edition. Digital placement may supplement but may not replace the printed advertisement.\n\n--- Reply from Editorial ---\nI read the agreement and spoke with the sponsor. They want us to stick to the original arrangement. Fortunately, the events guide still lists two fairs that have been canceled. Removing those entries frees up one page. The photographer also agreed to put the last page of the travel feature on our website as a photo essay. I'll send the revised layout on Wednesday afternoon.",
-      "translation": "制作部から・9月号について。旅行特集が2ページ増えました。機材レビューをウェブに移せば全48ページを維持できます。変更前にスポンサーにご確認ください。印刷の締切は木曜正午です。／協賛契約抜粋。スポンサーの全面広告は印刷版で機材レビューの真向かいのページに掲載すること。デジタル掲載は追加できますが、印刷広告の代わりにはできません。／編集部からの返信。契約を読みスポンサーと話しました。先方は当初の取り決めを守ることを希望しています。幸いイベント案内に中止された催しが2件残っており、削ると1ページ空きます。写真家も旅行特集の最終ページをウェブ上の写真記事にすることに同意しました。水曜午後に改訂レイアウトを送ります。"
+      "translation": "差出人：制作部\n件名：9月号\n旅行特集が2ページ増えました。機材レビューをウェブに移せば全48ページを維持できます。変更前にスポンサーにご確認ください。印刷の締切は木曜正午です。\n\n--- 協賛契約（抜粋） ---\nスポンサーの全面広告は印刷版で機材レビューの真向かいのページに掲載すること。デジタル掲載は追加できますが、印刷広告の代わりにはできません。\n\n--- 編集部からの返信 ---\n契約を読みスポンサーと話しました。先方は当初の取り決めを守ることを希望しています。幸いイベント案内に中止された催しが2件残っています。それらを削ると1ページ空きます。写真家も旅行特集の最終ページをウェブ上の写真記事にすることに同意しました。水曜午後に改訂レイアウトを送ります。"
     }
   ]
 }

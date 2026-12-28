@@ -23,7 +23,7 @@
             },
             {
               "en": "Two dark stools are positioned at a kitchen counter.",
-              "ja": "2脚の暗い色のスツールがキッチンカウンターの下に置かれている。"
+              "ja": "2脚の暗い色のスツールがキッチンカウンターのところに置かれている。"
             },
             {
               "en": "Pots and pans are stacked high beside the sink.",
@@ -1059,7 +1059,7 @@
           "choices": [
             {
               "en": "To share laboratory test results",
-              "ja": "血液検査の結果を伝えるため。"
+              "ja": "検査の結果を伝えるため。"
             },
             {
               "en": "To confirm a prescription refill is ready",
@@ -1455,7 +1455,7 @@
         {
           "id": "m05-054",
           "prompt": "The city council postponed the bridge paving work _____ overnight temperatures dropped below freezing.",
-          "translation": "夜間の気温が氷点下を下回ったため、市議会は橋の舗装工事を延期しました。",
+          "translation": "夜間の気温が氷点下になったため、市議会は橋の舗装工事を延期しました。",
           "explanation": "理由を表す接続詞 because が後ろの節と自然につながります。",
           "choices": [
             {

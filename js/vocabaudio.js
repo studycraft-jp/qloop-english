@@ -120,8 +120,9 @@ export function renderVocabListen(el, words, onBack, initialOrder) {
   async function keepAwake(on) {
     try {
       if (on && !wakeLock && navigator.wakeLock) {
-        wakeLock = await navigator.wakeLock.request('screen');
-        wakeLock.addEventListener?.('release', () => { wakeLock = null; });
+        const lock = wakeLock = await navigator.wakeLock.request('screen');
+        lock.addEventListener?.('release', () => { if (wakeLock === lock) wakeLock = null; });
+        if (!playing) keepAwake(false);
       } else if (!on && wakeLock) {
         const lock = wakeLock;
         wakeLock = null;
@@ -209,7 +210,13 @@ export function renderVocabListen(el, words, onBack, initialOrder) {
     const wasPlaying = playing;
     halt();
     list = pick();
-    const place = prefs.order === 'seq' ? list.findIndex(w => w.id === prefs.at[spotKey()]) : -1;
+    const at = prefs.order === 'seq' ? prefs.at[spotKey()] : null;
+    let place = list.findIndex(w => w.id === at);
+    // 前回の単語が「覚えた」などで対象から外れていたら、その次の単語から続ける。
+    if (at && place < 0) {
+      const rest = new Set(words.slice(words.findIndex(w => w.id === at) + 1));
+      if (rest.size < words.length) place = list.findIndex(w => rest.has(w));
+    }
     index = Math.max(0, place);
     status = '';
     told = true;
@@ -454,8 +461,13 @@ export function renderVocabListen(el, words, onBack, initialOrder) {
     window.scrollTo(0, 0);
   }
 
+  // ほかのアプリに移ると画面を消さない指定が外れるので、戻ったときにつけ直す。
+  const onVisible = () => { if (!document.hidden && playing) keepAwake(true); };
+  document.addEventListener('visibilitychange', onVisible);
+
   function dispose() {
     viewObserver.disconnect();
+    document.removeEventListener('visibilitychange', onVisible);
     if (playing) { session++; playing = false; stopSpeech(); }
     keepAwake(false);
   }
