@@ -37,7 +37,7 @@ class CleanJaMeaningTest(unittest.TestCase):
     def test_overrides(self):
         overrides = load_ja_overrides()
         self.assertNotIn("v4869", overrides)  # 「過去最高値」は現行の読みが正しい
-        self.assertEqual(len(overrides), 76)
+        self.assertEqual(len(overrides), 78)
         for wid, o in overrides.items():
             word = {"id": wid, "meaning": o["meaning"]}
             self.assertEqual(ja_reading_text(word, overrides), o["text"])
