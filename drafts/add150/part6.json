@@ -1538,5 +1538,775 @@
         "kind": "語彙"
       }
     ]
+  },
+  {
+    "id": "s921",
+    "docType": "メール",
+    "title": "会場の床面に残る台車の跡",
+    "passage": "Subject: Casters for the temporary display\nThe display units will be moved across the hall several times each day. The original wheels have a narrow tread that can leave tracks on the soft floor. We've requested a set of wider wheels [1] the weight of each unit is spread over a larger area. [2] No marks appeared during that test.\nPlease attach the spare wheels to one unit first and make sure all four are firmly [3] on their mounts before loading it. If the fastening holes do not line up, do not [4] the new wheels onto the bolts. Our supplier can provide a different mounting plate.",
+    "translation_ja": "件名：仮設展示台のキャスター\n展示台は毎日、会場の床を何度も横切って移動します。元の車輪は接地面が細く、柔らかい床に跡を残す場合があります。各台の重さを広い範囲に分散させるよう、幅の広い車輪を手配しました。昨日、そのような車輪を一組借りて、展示台に荷物を積んだ状態で床材の見本上を動かしました。試験では跡が付きませんでした。\nまず予備車輪を展示台1台に付け、荷物を積む前に4つすべてが取付部にしっかりと固定されているか確認してください。固定穴の位置が合わなければ、新しい車輪をボルトに無理にねじ込まないでください。納入業者が別の取付板を用意できます。",
+    "questions": [
+      {
+        "choices": [
+          "despite",
+          "instead of",
+          "so that",
+          "in addition to"
+        ],
+        "choices_ja": [
+          "～にもかかわらず",
+          "～の代わりに",
+          "～するように",
+          "～に加えて"
+        ],
+        "answer": 2,
+        "explanation_ja": "目的を表す so that は主語と動詞がある節を導けます。他の候補には名詞句が必要です。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "We have not yet placed a wheeled unit on any piece of the flooring.",
+          "We inspected the empty frames but never attached wheels to them.",
+          "We found fresh tracks as soon as the new wheels crossed the sample.",
+          "Yesterday we borrowed a set and rolled a loaded unit across a flooring sample."
+        ],
+        "choices_ja": [
+          "まだ一度も車輪付きの展示台を床材の上に置いていません。",
+          "空の枠は調べましたが、車輪は取り付けませんでした。",
+          "新しい車輪が見本を横切るとすぐに跡が付きました。",
+          "昨日、そのような車輪を一組借りて、荷物を積んだ展示台を床材の見本上で動かしました。"
+        ],
+        "answer": 3,
+        "explanation_ja": "That test が指す試験を示す文です。床材の見本の上を動かし、跡は付かなかったという流れです。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "portable",
+          "flexible",
+          "secure",
+          "visible"
+        ],
+        "choices_ja": [
+          "持ち運びできる",
+          "曲げられる",
+          "しっかり固定された",
+          "見える状態の"
+        ],
+        "answer": 2,
+        "explanation_ja": "荷物を積む前に取り付け状態を確認するため、車輪がしっかり固定されていることを示す secure が適切です。",
+        "kind": "語彙"
+      },
+      {
+        "choices": [
+          "report",
+          "force",
+          "measure",
+          "stack"
+        ],
+        "choices_ja": [
+          "報告する",
+          "無理にはめる",
+          "測る",
+          "積む"
+        ],
+        "answer": 1,
+        "explanation_ja": "穴が合わないときに無理にボルトにはめないようにする指示なので force が合います。",
+        "kind": "語彙"
+      }
+    ]
+  },
+  {
+    "id": "s922",
+    "docType": "お知らせ",
+    "title": "集合ポスト上の案内灯の位置",
+    "passage": "Residents have reported that the entry light shines into their eyes while they are reading the mailbox numbers. Maintenance will [1] the light onto a new bracket above the row of boxes. The switch will remain in its current position, and the new bracket uses the original power line. [2] That extra minute should be enough to find the right box without hurrying.\nWhile the work takes place, the electrician will turn [3] the circuit for that corner of the lobby. The mailboxes will still be [4] through the main entrance, although the corner may be darker than usual.",
+    "translation_ja": "集合ポストの番号を読む際に玄関灯が目に入ると住民から連絡がありました。保守担当が照明を新たに、ポスト列の上の金具に取り付けます。スイッチの位置は変わらず、新しい金具でも元の電源線を使います。点灯時間も1分長く設定します。1分長ければ急がずに自分のポストを見つけられます。\n工事中、電気工事担当者はロビーのその一角の回路を切ります。その一角は通常より暗いかもしれませんが、正面入口からポストは引き続き利用できます。",
+    "questions": [
+      {
+        "choices": [
+          "mount",
+          "dim",
+          "charge",
+          "test"
+        ],
+        "choices_ja": [
+          "取り付ける",
+          "暗くする",
+          "充電する",
+          "試験する"
+        ],
+        "answer": 0,
+        "explanation_ja": "新しい金具で位置を変える作業なので mount が適切です。",
+        "kind": "語彙"
+      },
+      {
+        "choices": [
+          "The new bracket will take about a minute to remove from the wall.",
+          "The timer will give residents one minute less than it does now.",
+          "Please allow one minute for the old power line to cool before work starts.",
+          "We will also set the timer to keep the light on for one minute longer."
+        ],
+        "choices_ja": [
+          "新しい金具を壁から外すのに1分ほどかかります。",
+          "タイマーの点灯時間は今より1分短くなります。",
+          "工事を始める前に元の電源線が冷えるまで1分待ってください。",
+          "点灯時間も1分長く設定します。"
+        ],
+        "answer": 3,
+        "explanation_ja": "次文の That extra minute は、ポストを探すために照明が余分に点灯する1分です。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "into",
+          "off",
+          "under",
+          "across"
+        ],
+        "choices_ja": [
+          "～に変えて",
+          "切って",
+          "下へ",
+          "横切って"
+        ],
+        "answer": 1,
+        "explanation_ja": "作業する間は回路を切るため turn off が適切です。",
+        "kind": "語彙"
+      },
+      {
+        "choices": [
+          "accessible",
+          "transferable",
+          "replaceable",
+          "adjustable"
+        ],
+        "choices_ja": [
+          "立入り・利用が可能な",
+          "譲渡可能な",
+          "交換可能な",
+          "調節可能な"
+        ],
+        "answer": 0,
+        "explanation_ja": "暗くなるものの正面入口からポストを使えるという案内なので accessible が入ります。",
+        "kind": "語彙"
+      }
+    ]
+  },
+  {
+    "id": "s923",
+    "docType": "記事",
+    "title": "音で知らせる信号機の周波数変更",
+    "passage": "The crossing tones at Darsaven Hospital have been revised after tests with users wearing hearing aids. With the old tone sequence, some users heard the first part of the signal but [1] the second. The sound engineer played several alternatives at the same volume. [2] The pilot crossing now uses that pair in place of the previous tone sequence.\nThe signal is no [3] than it was before. The sound level was deliberately left unchanged so that it would not be more [4] to people in the apartments opposite the hospital.",
+    "translation_ja": "補聴器を着けた利用者による試験の結果、ダルサヴェン病院前の横断用の音が見直された。従来の音の並びでは、最初の音は聞こえても後ろの音を聞き逃す人がいた。音響担当者は同じ音量で複数の候補を再生した。試験参加者は音程の差が大きい2音を最もよく聞き分けた。試験導入の横断歩道では、旧来の音の並びの代わりにその組合せを採用している。\n信号音の音量は従来より大きくなっていない。病院の向かい側の集合住宅に住む人の迷惑が増えないよう、音量は意図的に据え置かれた。",
+    "questions": [
+      {
+        "choices": [
+          "miss",
+          "missed",
+          "missing",
+          "misses"
+        ],
+        "choices_ja": [
+          "聞き逃す（原形）",
+          "聞き逃した（過去形）",
+          "聞き逃して（分詞）",
+          "聞き逃す（三単現）"
+        ],
+        "answer": 1,
+        "explanation_ja": "but の前の動詞 heard が過去形なので、同じ主語の並列を作る過去形 missed が適切です。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "Only the original single note could be heard by all the listeners.",
+          "The engineer decided not to try any combination of two tones.",
+          "Listeners best distinguished two notes with a larger difference in pitch.",
+          "Several workers asked for a single tone instead of any sequence."
+        ],
+        "choices_ja": [
+          "すべての参加者に聞こえたのは元の単音だけでした。",
+          "音響担当者は2音の組合せを一切試さないことにしました。",
+          "試験参加者は音程の差が大きい2音を最もよく聞き分けました。",
+          "複数の職員が音の並びではなく単音を求めました。"
+        ],
+        "answer": 2,
+        "explanation_ja": "次文の that pair を受けられる、試験で識別しやすかった具体的な2音の説明です。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "loud",
+          "loudest",
+          "as loud",
+          "louder"
+        ],
+        "choices_ja": [
+          "音が大きい",
+          "最も音が大きい",
+          "同じくらい音が大きい",
+          "より大きな音で"
+        ],
+        "answer": 3,
+        "explanation_ja": "than it was before と対応する比較級 louder を使います。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "disruptive",
+          "visible",
+          "tolerant",
+          "accessible"
+        ],
+        "choices_ja": [
+          "迷惑となる",
+          "見える",
+          "寛容な",
+          "利用しやすい"
+        ],
+        "answer": 0,
+        "explanation_ja": "音量を据え置いたのは住人への騒音の影響を増やさないためであり、disruptive が適切です。",
+        "kind": "語彙"
+      }
+    ]
+  },
+  {
+    "id": "s924",
+    "docType": "広告",
+    "title": "箱の印刷を消さずに補修する透明膜",
+    "passage": "At Lelvord Box Care, we seal scuffed collector's cartons without painting over the original artwork. We apply a clear film to selected panels rather than coating the entire package. Sections of loose paper are first pressed flat so the film can [1] evenly against the surface. [2] Those exposed edges can still be lifted from either side.\nIf you want the box to [3] its original size, ask us for the thinnest film. For oversized cartons, please call before visiting so we can [4] enough space on a worktable.",
+    "translation_ja": "レルヴォード箱補修では、コレクション用の擦れた箱を、元の絵柄を塗りつぶさずに保護します。箱全体をコーティングせず、一部の面に透明な膜を貼ります。まず浮いた紙を押さえて平らにし、膜が表面全体に均一に密着できるようにします。開け閉めに使う部分の縁は覆いません。覆っていない縁は、どちらの側からも引き上げられます。\n箱の元の寸法を保ちたい場合は、最も薄い膜をご指定ください。特大の箱は、作業台に十分な場所を確保できるようご来店前にお電話ください。",
+    "questions": [
+      {
+        "choices": [
+          "lean",
+          "hang",
+          "fold",
+          "lie"
+        ],
+        "choices_ja": [
+          "寄りかかる",
+          "つるされる",
+          "折りたたむ",
+          "接している・横たわる"
+        ],
+        "answer": 3,
+        "explanation_ja": "表面全体にぴたりと接する状態を表す lie が適切です。",
+        "kind": "語彙"
+      },
+      {
+        "choices": [
+          "We leave the edges used for opening uncovered.",
+          "We heat-seal the film across every opening on the lid.",
+          "All exposed edges are permanently glued flat against the carton.",
+          "We wrap the film all the way around both sides of every lid."
+        ],
+        "choices_ja": [
+          "開け閉めに使う部分の縁は覆いません。",
+          "ふたの開く部分すべてに膜を熱圧着します。",
+          "露出した縁はすべて箱に平らに永久接着します。",
+          "各ふたの両側を膜で完全に包みます。"
+        ],
+        "answer": 0,
+        "explanation_ja": "次文の Those exposed edges は、開けるために覆わずに残した縁を指します。他の候補では開く縁が覆われるか固定されます。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "exceed",
+          "retain",
+          "double",
+          "measure"
+        ],
+        "choices_ja": [
+          "超える",
+          "保持する",
+          "倍にする",
+          "測る"
+        ],
+        "answer": 1,
+        "explanation_ja": "最も薄い膜を選ぶのは元の寸法をできるだけ保つためなので retain が適切です。",
+        "kind": "語彙"
+      },
+      {
+        "choices": [
+          "combine",
+          "borrow",
+          "reserve",
+          "erase"
+        ],
+        "choices_ja": [
+          "組み合わせる",
+          "借りる",
+          "確保する",
+          "消す"
+        ],
+        "answer": 2,
+        "explanation_ja": "来店に備えて作業台の場所を確保するための連絡なので reserve が合います。",
+        "kind": "語彙"
+      }
+    ]
+  },
+  {
+    "id": "s925",
+    "docType": "社内文書",
+    "title": "予備カードの切り取り線を残す",
+    "passage": "Our packing cards are now printed with two copies of each reference number. One stays at the station while the other travels with the batch. The line between the copies has been [1] to make them easier to separate by hand. Keep the traveling section in the clear sleeve attached to the batch. [2] In that position it can be viewed without pulling apart the wrapping.\nThe copy that stays behind should be filed [3] date. If it is missing, do not enter an estimated reference number. Instead, [4] the batch at the station until someone compares it with the packing record.",
+    "translation_ja": "新しい梱包カードには参照番号が2つずつ印刷されています。一方は作業場所に残し、もう一方を製品の一群に添えます。手で切り離しやすいよう、2つの間の線にミシン目を入れました。添付用部分は製品の一群に付いた透明の袋に入れます。印刷された番号が外を向くようにしてください。その向きなら包装を解かずに番号を読めます。\n作業場所に残す控えは日付別に整理します。見当たらない場合は推定で番号を書かず、担当者が梱包記録と照合するまで製品を作業場所に留めます。",
+    "questions": [
+      {
+        "choices": [
+          "perforate",
+          "perforation",
+          "perforated",
+          "perforating"
+        ],
+        "choices_ja": [
+          "ミシン目を入れる（原形）",
+          "ミシン目（名詞）",
+          "ミシン目が入れられた",
+          "ミシン目を入れている"
+        ],
+        "answer": 2,
+        "explanation_ja": "has been に続く受け身の過去分詞 perforated が合います。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "Fold the section so the printed face is hidden inside.",
+          "Turn the clear sleeve over and slide it under the wrapping.",
+          "Make sure the printed number faces outward.",
+          "Put the traveling section in an opaque envelope."
+        ],
+        "choices_ja": [
+          "印刷面が内側に隠れるよう折ってください。",
+          "透明の袋を裏返し、包装の下に差し込んでください。",
+          "印刷された番号が外を向くようにしてください。",
+          "添付用部分を不透明な封筒に入れてください。"
+        ],
+        "answer": 2,
+        "explanation_ja": "次文の In that position は、包装を解かなくても番号が見える向きです。印字面が外向きのときだけ成立します。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "by",
+          "since",
+          "between",
+          "onto"
+        ],
+        "choices_ja": [
+          "～ごとに",
+          "～以来",
+          "複数の～の間に",
+          "～の上へ"
+        ],
+        "answer": 0,
+        "explanation_ja": "日付を分類基準にする filed by date が適切です。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "forward",
+          "divide",
+          "ship",
+          "hold"
+        ],
+        "choices_ja": [
+          "先へ送る",
+          "分割する",
+          "発送する",
+          "留め置く"
+        ],
+        "answer": 3,
+        "explanation_ja": "照合が終わるまでは製品を先に送らず止めておくので hold が適切です。",
+        "kind": "語彙"
+      }
+    ]
+  },
+  {
+    "id": "s926",
+    "docType": "案内",
+    "title": "野外ステージの振動を避ける録音席",
+    "passage": "The listening chairs behind the outdoor stage are useful if you want to record the concert for personal use. Their location is [1] enough to the stage for a clear recording, yet the legs of the chairs do not touch the stage deck. [2] The separation prevents low vibrations from traveling directly into your microphone stand.\nPlease set the recorder to start [3] the conductor enters. The first piece has a very quiet opening and is easily clipped if you wait for a loud note. You may [4] the settings between pieces, but please keep the screen dim.",
+    "translation_ja": "屋外ステージの後ろの聴取席は、個人用に演奏を録音したい場合に便利です。明瞭に録音できるほどステージに近い一方、椅子の脚は舞台床に触れません。マイクスタンドも同じように、舗装した地面に置いてください。舞台と離すことで、低い振動が直接マイクスタンドに伝わるのを防ぎます。\n指揮者が入場する前にレコーダーが録音を開始するように設定してください。最初の曲は非常に静かな出だしで、大きな音まで待つと冒頭が切れやすくなります。曲の間で設定を変更しても構いませんが、画面は暗くしておいてください。",
+    "questions": [
+      {
+        "choices": [
+          "rigid",
+          "close",
+          "straight",
+          "smooth"
+        ],
+        "choices_ja": [
+          "硬い",
+          "近い",
+          "まっすぐな",
+          "滑らかな"
+        ],
+        "answer": 1,
+        "explanation_ja": "録音が明瞭な理由はステージとの距離なので close enough to が適切です。",
+        "kind": "語彙"
+      },
+      {
+        "choices": [
+          "Put your microphone stand on the paved ground as well.",
+          "Set the microphone directly on the stage deck.",
+          "Bridge the gap between the stand and the deck with a board.",
+          "Press the stand against the side of the stage for support."
+        ],
+        "choices_ja": [
+          "マイクスタンドも同じように、舗装した地面に置いてください。",
+          "マイクを舞台床に直接置いてください。",
+          "スタンドと舞台床の間に板を渡してください。",
+          "スタンドを支えるためにステージの側面に押し付けてください。"
+        ],
+        "answer": 0,
+        "explanation_ja": "振動を防ぐには舞台とマイクスタンドを接触させず、別のところに置きます。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "despite",
+          "before",
+          "whereas",
+          "both"
+        ],
+        "choices_ja": [
+          "～にもかかわらず",
+          "～する前に",
+          "～である一方で",
+          "両方とも"
+        ],
+        "answer": 1,
+        "explanation_ja": "静かな冒頭を切らないために、指揮者の入場を待たず事前に録音を始めるという流れです。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "discard",
+          "adjust",
+          "dismantle",
+          "translate"
+        ],
+        "choices_ja": [
+          "廃棄する",
+          "調整する",
+          "解体する",
+          "翻訳する"
+        ],
+        "answer": 1,
+        "explanation_ja": "録音時の設定を曲間に調整してよいという指示です。",
+        "kind": "語彙"
+      }
+    ]
+  },
+  {
+    "id": "s927",
+    "docType": "手紙",
+    "title": "預かり期限を過ぎた上着の扱い",
+    "passage": "Dear Ms. Molvennek,\nOur records show that the coat at our alterations counter has not been [1]. We will hold it for another three weeks as requested. If you cannot come in by then, your sister may pick it up on your behalf. [2] The ticket allows us to identify the coat without opening its garment bag.\nPlease tell your sister to call before she leaves home so we can [3] the coat from the upstairs rail. If she doesn't have the ticket, we will accept your written permission [4] she brings her identification with her.",
+    "translation_ja": "モルヴェンネク様\n記録によると、お直しカウンターでお預かりしている上着はまだ引き取られていません。ご依頼どおり、あと3週間お預かりします。それまでにご来店できない場合は、妹様が代理で受け取れます。ご来店の際に受取票をお持ちいただけるようお伝えください。受取票があれば、衣類カバーを開けずに上着を特定できます。\n上の階のハンガー掛けから上着を下ろして用意できるよう、妹様が出発する前にお電話くださるようお伝えください。受取票がない場合でも、ご本人の身分証をお持ちなら、お客様の書面による同意で受け付けます。",
+    "questions": [
+      {
+        "kind": "文法",
+        "choices": [
+          "collect",
+          "collection",
+          "collecting",
+          "collected"
+        ],
+        "choices_ja": [
+          "引き取る（原形）",
+          "引き取り（名詞）",
+          "引き取っている（現在分詞）",
+          "引き取られた（過去分詞）"
+        ],
+        "answer": 3,
+        "explanation_ja": "has not been に続いて現在完了の受け身を作る過去分詞 collected が必要です。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Please have her bring the claim ticket when she visits.",
+          "She should leave the claim ticket at home when she visits.",
+          "Please collect a new garment bag from our upstairs rail.",
+          "We will destroy the claim ticket before she reaches the counter."
+        ],
+        "choices_ja": [
+          "ご来店の際に受取票をお持ちいただけるようお伝えください。",
+          "来店時、受取票はご自宅に置いてくるようお伝えください。",
+          "上の階のハンガー掛けから新しい衣類カバーをお取りください。",
+          "妹様がカウンターに着く前に受取票を破棄します。"
+        ],
+        "answer": 0,
+        "explanation_ja": "次文の The ticket は係員が上着を特定できる受取票で、持参を依頼する流れです。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "discard",
+          "display",
+          "donate",
+          "retrieve"
+        ],
+        "choices_ja": [
+          "廃棄する",
+          "陳列する",
+          "寄付する",
+          "取ってくる"
+        ],
+        "answer": 3,
+        "explanation_ja": "来店前に電話をもらう目的は、上の階から上着を取ってきてお渡しできるようにすることです。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "even though",
+          "instead of",
+          "provided that",
+          "wherever"
+        ],
+        "choices_ja": [
+          "～にもかかわらず",
+          "～する代わりに",
+          "～という条件で",
+          "どこで～しても"
+        ],
+        "answer": 2,
+        "explanation_ja": "受取票がなくても、代理人が身分証を持参することを条件に書面で受け付けるので provided that が適切です。"
+      }
+    ]
+  },
+  {
+    "id": "s928",
+    "docType": "レビュー",
+    "title": "踏み台の靴底の滑りにくさ",
+    "passage": "We bought this short step for reaching the top shelf in our design room. The rubber feet grip the painted floor well, but the top has a striped surface rather than a full rubber mat. With wet shoes, I could feel my foot [1] sideways as I turned. [2] After that small change, the shoes held still even when I reached sideways to lift a box.\nI use the step indoors only, [3] other people may want something with better wet grip from the start. The strip is firmly [4] to the top and doesn't need replacing yet.",
+    "translation_ja": "設計室の最上段の棚に手が届くよう、低い踏み台を買いました。ゴム脚は塗装した床をしっかりとらえますが、上面は全面ゴムマットではなく縞状です。濡れた靴で向きを変えると、足が横に滑るのが分かりました。そこで、隙間を覆うノンスリップの帯を台の上に貼りました。少し変えただけで、横に手を伸ばして箱を下ろしても靴がずれませんでした。\n私は室内でしか使いませんが、初めから濡れても滑りにくいものを求める人もいるでしょう。滑り止めの帯は上面にしっかり付いていて、今のところ交換不要です。",
+    "questions": [
+      {
+        "choices": [
+          "dry",
+          "warm",
+          "slide",
+          "stand"
+        ],
+        "choices_ja": [
+          "乾く",
+          "暖まる",
+          "滑る",
+          "立つ"
+        ],
+        "answer": 2,
+        "explanation_ja": "濡れた靴が回ったとき横方向へずれたことを示す slide が適切です。",
+        "kind": "語彙"
+      },
+      {
+        "choices": [
+          "I added a non-slip strip across the gaps in the top surface.",
+          "I replaced the rubber feet with thinner ones of the same size.",
+          "I moved the step to a wetter part of the room without modifying it.",
+          "I removed the strips and left the smooth surface exposed."
+        ],
+        "choices_ja": [
+          "そこで、隙間を覆うノンスリップの帯を台の上に貼りました。",
+          "ゴム脚を同じ大きさでより薄いものに交換しました。",
+          "踏み台を改造せず、室内のさらに湿った場所へ移しました。",
+          "帯を外して滑らかな面をむき出しにしました。"
+        ],
+        "answer": 0,
+        "explanation_ja": "終盤で上面に帯がしっかり付いていると述べ、次文ではその小さな変更で靴の滑りが改善したと説明します。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "unless",
+          "because",
+          "so that",
+          "but"
+        ],
+        "choices_ja": [
+          "～しない限り",
+          "～だから",
+          "～するように",
+          "しかし"
+        ],
+        "answer": 3,
+        "explanation_ja": "室内のみで使う自分と、濡れた状態でも滑らない製品を求める他の利用者を対比するので but が適切です。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "opposed",
+          "attached",
+          "confined",
+          "exposed"
+        ],
+        "choices_ja": [
+          "反対した",
+          "取り付けられた",
+          "閉じ込められた",
+          "露出した"
+        ],
+        "answer": 1,
+        "explanation_ja": "帯が上面に固定されているため、firmly attached to が自然です。",
+        "kind": "語彙"
+      }
+    ]
+  },
+  {
+    "id": "s929",
+    "docType": "記事",
+    "title": "車の光が反射する案内板を改善",
+    "passage": "The service board outside Velmorren Hall used to have a glossy cover. At dusk, passing headlights [1] off the cover and briefly hid the small print. The caretaker installed a matte cover that scatters the light instead of reflecting a sharp image. [2] The bright band now fades before it reaches the printed text.\nThe hall kept the existing notices, so the improvement did not [3] any reprinting. A group of evening visitors helped [4] the change by reading a schedule as cars passed. All could read the last line without waiting for the road to clear.",
+    "translation_ja": "ヴェルモレン公会堂の外の案内板には、以前は光沢のあるカバーがあった。夕暮れ時に通過する車のライトがカバーに反射し、小さな文字が一時読めなくなった。管理人は、くっきり反射する代わりに光を散らすつや消しのカバーを取り付けた。さらに専用の枠を使い、カバーの上端を前側に傾けた。明るい帯は今では印刷された文字に届く前に薄くなる。\n公会堂は既存の掲示を使ったので、改善のために刷り直す必要はなかった。夕方の来館者の一団が車の通過中に予定表を読み、効果を試すのを手伝った。全員が車の途切れるのを待たずに最終行まで読めた。",
+    "questions": [
+      {
+        "kind": "語彙",
+        "choices": [
+          "settled",
+          "bounced",
+          "peeled",
+          "wore"
+        ],
+        "choices_ja": [
+          "落ち着いた",
+          "反射した",
+          "はがれた",
+          "すり減った"
+        ],
+        "answer": 1,
+        "explanation_ja": "車のヘッドライトの光がカバーで跳ね返ったので bounced off が適切です。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "A frame also tilts the top edge of the new cover forward.",
+          "The new cover concentrates passing light into a narrow strip over the text.",
+          "The frame now keeps the cover in the same position as the glossy one.",
+          "The caretaker removed the cover entirely before testing passing headlights."
+        ],
+        "choices_ja": [
+          "さらに専用の枠を使い、カバーの上端を前側に傾けました。",
+          "新しいカバーは通過する車のライトを文字の上の細い帯に集めます。",
+          "枠は今もカバーを旧来の光沢カバーと同じ位置に固定しています。",
+          "管理人は車のライトを試す前にカバー全体を外しました。"
+        ],
+        "answer": 0,
+        "explanation_ja": "カバーを傾けることで残る反射の帯が文字に達しにくくなります。文字に光が集まる説明は次文と矛盾します。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "quote",
+          "fold",
+          "upload",
+          "require"
+        ],
+        "choices_ja": [
+          "引用する",
+          "折る",
+          "アップロードする",
+          "必要とする"
+        ],
+        "answer": 3,
+        "explanation_ja": "掲示物を再利用したので再印刷を必要としなかったという意味です。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "dismantle",
+          "mail",
+          "test",
+          "withdraw"
+        ],
+        "choices_ja": [
+          "解体する",
+          "郵送する",
+          "試す",
+          "取り下げる"
+        ],
+        "answer": 2,
+        "explanation_ja": "車が通る中で文字を読んで変更の効果を試したので test が適切です。"
+      }
+    ]
+  },
+  {
+    "id": "s930",
+    "docType": "広告",
+    "title": "傘の布を使った丸型の袋",
+    "passage": "We turn worn umbrellas into round drawstring pouches at Trenavell Stitch Studio. We can use the original fabric even when the frame is broken, provided the fabric is [1] enough to form an unbroken circle. Any tear in the selected circle rules that piece out. Bring the complete umbrella to your first visit. We will open it on a wide table and mark the largest circle we can cut. [2] This lets you choose which portion of the print goes at the front.\nOnce you have [3] a layout, we can stitch the pouch in three days. We do not use the damaged frame, but we'll [4] it to you if you want to keep the parts.",
+    "translation_ja": "トレナヴェル縫製工房では、使い古した傘を丸い巾着に作り替えます。骨が折れていても、欠けのない円を取れるほど布が傷んでいなければ、元の生地を使えます。使う円の内側に破れが一つでもあれば、その部分は使えません。初回は傘を丸ごとお持ちください。広い机で開き、切り出せる最大の円に印を付けます。切る前に、円をどこへずらせるかもお見せします。そうすれば、柄のどの部分を正面にするか選べます。\n配置案を選んでから3日で巾着に縫い上げます。壊れた骨は使いませんが、部品を取っておきたければお返しします。",
+    "questions": [
+      {
+        "choices": [
+          "bright",
+          "thick",
+          "intact",
+          "stiff"
+        ],
+        "choices_ja": [
+          "鮮やかな",
+          "厚い",
+          "傷や欠けがない",
+          "硬い"
+        ],
+        "answer": 2,
+        "explanation_ja": "穴や欠けのない円を切り出すために、生地が十分無傷であることが条件です。",
+        "kind": "語彙"
+      },
+      {
+        "choices": [
+          "We cut every circle before the customer sees the original pattern.",
+          "Every finished pouch has the same cloth design on the front.",
+          "We choose the largest circle in one fixed position without asking.",
+          "Before cutting, we'll also show you where the circle can be shifted."
+        ],
+        "choices_ja": [
+          "客が元の柄を見る前に円をすべて切ります。",
+          "完成する巾着はどれも同じ柄が前面になります。",
+          "確認せず、固定した一つの位置で最大の円を選びます。",
+          "切る前に、円をどこへずらせるかもお見せします。"
+        ],
+        "answer": 3,
+        "explanation_ja": "円を置く位置を動かして見せるので、客が正面に出る柄を選べるという説明がつながります。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "approved",
+          "approval",
+          "approves",
+          "approving"
+        ],
+        "choices_ja": [
+          "承認した（過去分詞）",
+          "承認（名詞）",
+          "承認する（三単現）",
+          "承認している（現在分詞）"
+        ],
+        "answer": 0,
+        "explanation_ja": "have に続く現在完了の過去分詞 approved が適切です。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "attach",
+          "return",
+          "scrap",
+          "combine"
+        ],
+        "choices_ja": [
+          "取り付ける",
+          "返す",
+          "廃棄する",
+          "組み合わせる"
+        ],
+        "answer": 1,
+        "explanation_ja": "再加工には使わないものの、客が部品を手元に置きたければ返すという流れです。",
+        "kind": "語彙"
+      }
+    ]
   }
 ]
