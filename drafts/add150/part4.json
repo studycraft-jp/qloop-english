@@ -2338,5 +2338,785 @@
         "question_ja": "最初のコードをなくした場合はどうしますか。"
       }
     ]
+  },
+  {
+    "id": "t531",
+    "part": 4,
+    "topic": "社内連絡",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "This is a reminder for everyone drawing samples from the test line. From today, take your sample after the material passes the cooling wheel. We previously took it above the wheel, but the samples were still changing shape by the time they reached the inspection bench."
+      },
+      {
+        "s": 0,
+        "text": "The old collection point will remain marked for this week so we can compare readings. Please use it only if your test sheet asks for an early sample. Mark that bag with an E before you go to the bench. Leave the regular bags unmarked and record their time on the usual sheet."
+      }
+    ],
+    "translation_ja": "試験ラインから試料を取る皆さんへのお知らせです。今日から材料が冷却ローラーを通過したあとに採取してください。以前はローラーの手前でしたが、検査台に着くまで形が変わり続けていました。\n\n数値を比較できるよう、今週は旧採取位置にも印を残します。試験票で早い位置の試料が指定された場合にのみ使ってください。検査台へ行く前に、その袋にEと書きます。通常の試料袋には印を付けず、通常の用紙に時刻を記入してください。",
+    "questions": [
+      {
+        "choices": [
+          "The sheet used for recording the time",
+          "The usual point for taking specimens",
+          "The temperature at the inspection bench",
+          "The type of container used at every station"
+        ],
+        "choices_ja": [
+          "時刻を記録する用紙",
+          "通常の試料を採取する位置",
+          "検査台の温度",
+          "各作業場所で使う容器の種類"
+        ],
+        "answer": 1,
+        "explanation_ja": "通常の試料は材料が冷却ローラーを通過したあとに取ることになりました。",
+        "question": "What is changing today?",
+        "question_ja": "今日から何が変わりますか。"
+      },
+      {
+        "choices": [
+          "The specimens did not keep their form.",
+          "The wheel often failed to turn on time.",
+          "The inspectors received all bags without timing sheets.",
+          "The line could not hold enough material for the test."
+        ],
+        "choices_ja": [
+          "試料が形を保てなかった。",
+          "ローラーが時間どおりに回らないことが多かった。",
+          "検査員は採取時刻の用紙なしで袋をすべて受け取った。",
+          "ラインに試験に十分な材料がなかった。"
+        ],
+        "answer": 0,
+        "explanation_ja": "ローラーの手前で取った試料は、検査台に届くまで形が変わっていました。",
+        "question": "What problem occurred at the former collection point?",
+        "question_ja": "以前の採取位置では何が問題でしたか。"
+      },
+      {
+        "choices": [
+          "A different inspection bench",
+          "A tag with two times on it",
+          "A letter on its bag",
+          "A mark on the cooling wheel"
+        ],
+        "choices_ja": [
+          "別の検査台",
+          "時刻を2つ記した札",
+          "袋にある文字",
+          "冷却ローラー上の目印"
+        ],
+        "answer": 2,
+        "explanation_ja": "旧位置で取った試料の袋にはEと書くよう求めています。",
+        "question": "What distinguishes an early sample during the trial?",
+        "question_ja": "試験期間中、早い位置の試料はどう見分けられますか。"
+      }
+    ]
+  },
+  {
+    "id": "t532",
+    "part": 4,
+    "topic": "留守番電話",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Hello, this is the bookkeeper at Tervanell Exhibition Services. I'm calling about your request to use the unused part of a booth payment for your new display. The treasurer has approved the transfer. It will show up on the next statement, but the confirmation we sent this morning lists the old total."
+      },
+      {
+        "s": 0,
+        "text": "Let's give it time to show up. A change to the confirmation would also change the amount listed on your payment slip. We want to let the credit post first. If the revised balance is missing when the statement arrives, please call the bookkeeping desk and mention the booth number."
+      }
+    ],
+    "translation_ja": "こんにちは。テルヴァネル展示サービスの経理担当です。ブース代の未使用分を新しい展示に充当するご依頼についてお電話しました。会計責任者が振替を承認しました。次の明細に反映されますが、今朝お送りした確認書には従来の合計額が載っています。\n\n反映されるまで待ちましょう。確認書を変更すると、払込票に記された額も変わります。先に充当分を計上させたいのです。明細書が届いても修正された残額が載っていない場合は、経理窓口へ電話してブース番号をお伝えください。",
+    "questions": [
+      {
+        "choices": [
+          "Opening another bookkeeping desk",
+          "Changing the booth number on the statement",
+          "Applying a credit to another purchase",
+          "Making a second payment for the old display"
+        ],
+        "choices_ja": [
+          "経理の窓口をもう一つ開設すること",
+          "明細上のブース番号を変えること",
+          "余った支払金を別の注文に充てること",
+          "古い展示の代金を二重に払うこと"
+        ],
+        "answer": 2,
+        "explanation_ja": "従来のブース料金の未使用分を新しい展示に振り替えることが承認されました。",
+        "question": "What has been approved?",
+        "question_ja": "何が承認されましたか。"
+      },
+      {
+        "choices": [
+          "The booth number cannot be used for the new display.",
+          "The credit needs to be entered before the amount is changed.",
+          "The amount on the next statement has already been corrected.",
+          "The treasurer decided to cancel the original transfer."
+        ],
+        "choices_ja": [
+          "ブース番号が新しい展示には使えないから。",
+          "金額を変更する前に充当分を記録する必要があるから。",
+          "次の明細の額はすでに修正されたから。",
+          "会計責任者が最初の振替を取り消したから。"
+        ],
+        "answer": 1,
+        "explanation_ja": "先に充当を計上しないと、確認書の変更が払込票の金額にも影響するためです。",
+        "question": "Why does the speaker say, \"Let's give it time to show up.\"?",
+        "question_ja": "話し手はなぜ「反映されるまで待ちましょう」と言いますか。"
+      },
+      {
+        "choices": [
+          "As soon as the morning confirmation arrives",
+          "If the bill doesn't reflect the change",
+          "Before the treasurer looks at the transfer request",
+          "If they want to keep the old total permanently"
+        ],
+        "choices_ja": [
+          "朝の確認書が届き次第",
+          "請求明細に変更が反映されていない場合",
+          "会計責任者が振替依頼を見る前",
+          "元の合計額を恒久的に維持したい場合"
+        ],
+        "answer": 1,
+        "explanation_ja": "次の明細書が来ても新しい残額が表示されていなければ電話するよう案内しています。",
+        "question": "When should the customer call back?",
+        "question_ja": "客はどんな場合に折り返し電話すべきですか。"
+      }
+    ]
+  },
+  {
+    "id": "t533",
+    "part": 4,
+    "topic": "店内放送",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Shoppers at Venlarek Sporting Supply, please put sample walking poles back into the stand with their grips facing up. The older stand by the stairway took them the other way around, but this new one has deep cups in the base. Those cups hold the tips without wearing down the rubber covers."
+      },
+      {
+        "s": 0,
+        "text": "Please don't force a pole that won't stand straight. Lay it on the counter if the rubber cover won't go into a cup. Some poles still have the wide covers used in the snow display, and a member of staff can change those for you."
+      }
+    ],
+    "translation_ja": "ヴェンラレク・スポーツ用品店のお客様、見本の歩行用ポールは持ち手を上にしてスタンドにお戻しください。階段脇の旧型スタンドは上下が逆でしたが、新しいものは底に深い受けがあります。ゴムカバーをすり減らさずに先端を支えます。\n\nまっすぐ立たないポールを無理に入れないでください。ゴムカバーが受けに入らなければカウンターに置いてください。雪用展示で使う幅広のカバーが付いたままのポールもあり、スタッフが取り替えられます。",
+    "questions": [
+      {
+        "choices": [
+          "Return them handle-end up.",
+          "Remove every rubber cover before returning them.",
+          "Put them beside the stairway stand.",
+          "Bring one sample at a time to the checkout clerk."
+        ],
+        "choices_ja": [
+          "持ち手を上にして戻す。",
+          "ゴムカバーをすべて外してから戻す。",
+          "階段脇のスタンドの隣に置く。",
+          "レジ係に見本を1本ずつ持っていく。"
+        ],
+        "answer": 0,
+        "explanation_ja": "新しいスタンドでは持ち手を上にした向きで戻します。",
+        "question": "What are customers asked to do with the samples?",
+        "question_ja": "客は見本をどうするよう頼まれていますか。"
+      },
+      {
+        "choices": [
+          "Its grip has been damaged by the stairway.",
+          "Its length has changed in the snow display.",
+          "Its label may be attached to the rubber handle.",
+          "Its tip covering may be too broad."
+        ],
+        "choices_ja": [
+          "階段で持ち手が傷んでいるから。",
+          "雪用展示で長さが変わったから。",
+          "ラベルがゴムの持ち手に付いているから。",
+          "先端カバーの幅が広すぎることがあるから。"
+        ],
+        "answer": 3,
+        "explanation_ja": "雪用の幅広いカバーが付いていると、スタンドの受けにうまく収まりません。",
+        "question": "Why might a pole not fit into its space?",
+        "question_ja": "ポールが入らないことがあるのはなぜですか。"
+      },
+      {
+        "choices": [
+          "In the old stairway stand",
+          "On the service surface",
+          "Under the display of snow equipment",
+          "Beside the rubber covers in the base cups"
+        ],
+        "choices_ja": [
+          "階段脇の古いスタンド",
+          "カウンターの上",
+          "雪用具展示の下",
+          "底の受けのゴムカバーのそば"
+        ],
+        "answer": 1,
+        "explanation_ja": "カバーが合わないポールは無理に入れず、カウンターに置くよう求めています。",
+        "question": "Where should a pole that doesn't fit be placed?",
+        "question_ja": "収まらないポールはどこに置けばよいですか。"
+      }
+    ]
+  },
+  {
+    "id": "t534",
+    "part": 4,
+    "topic": "空港・駅の案内",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Attention, passengers at Selmerek Station. The bicycle spaces on the next train all have lower rails with a new locking arrangement. Keep the front wheel on the floor as you enter the carriage. Then slide the rear wheel into a gap between the yellow bars. The attendant will check the position of each bicycle."
+      },
+      {
+        "s": 0,
+        "text": "Don't go by what you can see. Check the little screen above the rail before you roll your bicycle into a gap. If you don't have a bicycle reservation, wait at the door until the attendant tells you where to go. It may show a reservation even if no bicycle is there."
+      }
+    ],
+    "translation_ja": "セルメレク駅をご利用のお客様へ。次の列車の自転車用スペースは、すべて下のレールに新しい固定方式を備えています。車両に入る際は前輪を床に置いたままにしてください。そのあと後輪を黄色い棒の間に入れます。係員が自転車ごとの位置を確認します。\n\n見た目だけで判断しないでください。自転車を入れる前に、レールの上の小さな画面を確認してください。自転車用区画の予約がなければ、係員が案内するまでドアの所でお待ちください。自転車が置かれていなくても予約が表示されることがあります。",
+    "questions": [
+      {
+        "choices": [
+          "People returning rented bikes outside the station",
+          "Staff replacing the yellow platform bars",
+          "Customers buying tickets for a later train",
+          "Passengers bringing cycles aboard"
+        ],
+        "choices_ja": [
+          "駅の外でレンタサイクルを返す人",
+          "ホームの黄色い棒を交換する職員",
+          "後の列車の乗車券を買う客",
+          "自転車を車内に持ち込む乗客"
+        ],
+        "answer": 3,
+        "explanation_ja": "次の列車に自転車を載せる人に、車内の固定方法を案内しています。",
+        "question": "Who is the speaker addressing?",
+        "question_ja": "話し手は誰を対象にしていますか。"
+      },
+      {
+        "choices": [
+          "An unused slot may be assigned to someone.",
+          "Yellow bars have been reserved for staff bicycles.",
+          "The screen will stay blank until the train leaves.",
+          "Passengers must leave the carriage to make a reservation."
+        ],
+        "choices_ja": [
+          "使われていない区画も予約済みの場合があるから。",
+          "黄色い棒は職員の自転車用に確保されているから。",
+          "列車が出発するまで画面に何も出ないから。",
+          "予約のために乗客が車両を出る必要があるから。"
+        ],
+        "answer": 0,
+        "explanation_ja": "現時点で自転車が置かれていなくても予約済みの場合があり、画面で確認するよう促しています。",
+        "question": "Why does the speaker say, \"Don't go by what you can see.\"?",
+        "question_ja": "話し手はなぜ「見た目だけで判断しないでください」と言いますか。"
+      },
+      {
+        "choices": [
+          "The tire pressure on each bicycle",
+          "The booking information on every passenger's ticket",
+          "How each cycle has been placed",
+          "Whether the train can depart with the carriage door open"
+        ],
+        "choices_ja": [
+          "自転車ごとのタイヤの空気圧",
+          "各人の乗車券の予約情報",
+          "各自転車の置き方",
+          "車両のドアを開けたまま発車できるか"
+        ],
+        "answer": 2,
+        "explanation_ja": "係員が自転車の固定位置を確認します。",
+        "question": "What will the attendant check?",
+        "question_ja": "係員は何を確認しますか。"
+      }
+    ]
+  },
+  {
+    "id": "t535",
+    "part": 4,
+    "topic": "ツアー・案内",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "You can see the original canal route through this glass floor. The dark strip on the left shows where boats once entered the basin. We installed a second strip across it to show the foot crossing that appeared after the water was drained. The strips are made of the same stone, so color won't tell you which is older."
+      },
+      {
+        "s": 0,
+        "text": "Look at which edge continues underneath the other. The exhibit uses that overlap to show which route came first. In the next room, we'll look at an old plan from before either of these stone outlines was installed. Please keep the center panel clear."
+      }
+    ],
+    "translation_ja": "このガラスの床を通して昔の水路が見られます。左の濃い帯は船が水域に入った場所です。その上を横切るように、排水後にできた歩行者用の通路を示す帯を付けました。帯は同じ石でできていて、色ではどちらが古いか分かりません。\n\nどちらの縁がもう一方の下に続いているかを見てください。この重なりでどちらの経路が先にできたか示す展示です。次の部屋では、この2つの石の輪郭を設ける前の古い図面を見ます。中央のガラス板の上は空けておいてください。",
+    "questions": [
+      {
+        "choices": [
+          "An additional dock for large boats",
+          "The source of the stone in the floor",
+          "A route for people on foot",
+          "The route by which the basin was drained"
+        ],
+        "choices_ja": [
+          "大型船用の追加の船着き場",
+          "床石の産地",
+          "歩行者の通路",
+          "水域の排水に使った経路"
+        ],
+        "answer": 2,
+        "explanation_ja": "水を抜いたあとにできた歩行者の通路を示しています。",
+        "question": "What does the second strip represent?",
+        "question_ja": "2本目の帯は何を示していますか。"
+      },
+      {
+        "choices": [
+          "Compare the color of the two strips.",
+          "Count the number of boats on the old plan.",
+          "Find the label beside the glass floor.",
+          "Observe how the two outlines overlap."
+        ],
+        "choices_ja": [
+          "2つの帯の色を比べる。",
+          "古い図面で船の数を数える。",
+          "ガラス床の横の札を探す。",
+          "輪郭がどのように重なるか見る。"
+        ],
+        "answer": 3,
+        "explanation_ja": "どちらの縁が下に続いているかでできた順が分かります。",
+        "question": "How can visitors identify the order of the features?",
+        "question_ja": "来館者は2つの構造ができた順をどう特定できますか。"
+      },
+      {
+        "choices": [
+          "An earlier drawing of the area",
+          "A full-sized water gate",
+          "A display of different stone colors",
+          "A marked glass panel for visitors to walk on"
+        ],
+        "choices_ja": [
+          "以前の周辺図",
+          "実寸の水門",
+          "異なる色の石の展示",
+          "来館者が歩ける目印付きのガラス板"
+        ],
+        "answer": 0,
+        "explanation_ja": "来館者は石の帯を取り付ける前に作られた古い図面を次の部屋で見ます。",
+        "question": "What is in the next room?",
+        "question_ja": "次の部屋には何がありますか。"
+      }
+    ]
+  },
+  {
+    "id": "t536",
+    "part": 4,
+    "topic": "ニュース・天気",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "In community news, the tool lending project at the Merlovek Center has found a new place for its sharpening bench. The tool cabinet will stay near the front entrance, but the bench is moving into the teaching room. That room has a higher work surface beside the sink, which is useful for washing the sharpening stones."
+      },
+      {
+        "s": 0,
+        "text": "The move is also expected to free up enough space for people to queue indoors during rainy weather. The center says access to the sharpening bench will be limited to times when an instructor is in the room. Tool borrowing hours aren't changing."
+      }
+    ],
+    "translation_ja": "地域ニュースです。メルロヴェク・センターの工具貸出事業で、刃を研ぐ作業台の移設先が決まりました。工具棚は正面入口の近くに残りますが、作業台は教室へ移ります。そこには流しの横に高めの作業面があり、研ぎ石を洗うのに便利です。\n\nこの移動で雨天時に屋内で列を作れる空間も確保できる見込みです。センターによると、研ぎ台を使用できるのは指導者が教室にいる時間に限ります。工具の貸出時間は変わりません。",
+    "questions": [
+      {
+        "choices": [
+          "The cabinet of tools available to borrow",
+          "A station for maintaining sharp edges",
+          "The front entrance to the center",
+          "The teaching room's sink and water supply"
+        ],
+        "choices_ja": [
+          "貸出用工具の収納棚",
+          "刃を研ぐ作業場所",
+          "センターの正面入口",
+          "教室の流しと給水設備"
+        ],
+        "answer": 1,
+        "explanation_ja": "刃を研ぐ作業台が教室に移ります。",
+        "question": "What is being relocated?",
+        "question_ja": "何が移されますか。"
+      },
+      {
+        "choices": [
+          "An indoor waiting area can be enlarged.",
+          "The teaching room can fit a larger water supply.",
+          "The tool cabinet will open earlier each day.",
+          "Loaned tools can be cleaned outdoors in the rain."
+        ],
+        "choices_ja": [
+          "室内で待機できる場所が広がる。",
+          "教室に大きな給水設備が収まる。",
+          "工具棚が毎日早く開くようになる。",
+          "貸出工具を屋外の雨で洗える。"
+        ],
+        "answer": 0,
+        "explanation_ja": "空いたところを使って雨の日に屋内で列を作れます。",
+        "question": "What benefit will the move provide near the entrance?",
+        "question_ja": "移設で入口付近にはどんな利点がありますか。"
+      },
+      {
+        "choices": [
+          "Before the center officially opens",
+          "Anytime the front cabinet is unlocked",
+          "Only after all borrowers have left",
+          "When a trainer is in the room"
+        ],
+        "choices_ja": [
+          "正式な開館前",
+          "正面の工具棚が開いていればいつでも",
+          "借りに来た人が全員帰った後だけ",
+          "指導者が教室にいるとき"
+        ],
+        "answer": 3,
+        "explanation_ja": "教室内に指導者がいる時間に利用を限ると報じています。",
+        "question": "When will people be able to use the bench?",
+        "question_ja": "研ぎ台はいつ使えますか。"
+      }
+    ]
+  },
+  {
+    "id": "t537",
+    "part": 4,
+    "topic": "広告・宣伝",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Do you want more room to lay out a puzzle without giving up your dining table for a week? Tesselvorn Boards makes a pad with a shallow rim and a smooth cover. When you need the table, set the cover on the pad and carry both pieces together. Your puzzle stays in progress inside."
+      },
+      {
+        "s": 0,
+        "text": "Carry it like a tray. The cover stops the pieces bouncing out during a short move, but it isn't designed to grip them against gravity. You can slip the pad under most couches if you lower it evenly and leave the handles flat."
+      }
+    ],
+    "translation_ja": "食卓を1週間占領せずにパズルを広げる場所が欲しい方へ。テッセルヴォーン・ボードでは、浅い縁と滑らかなカバーの付いた台を作っています。食卓を使うときは台にカバーを載せ、2つを一緒に運んでください。途中のパズルは中に残ります。\n\nお盆のように運んでください。短い移動ならピースが飛び出るのをカバーが防ぎますが、重力に逆らって固定するものではありません。水平に下ろし、取っ手を倒せば多くのソファの下に入れられます。",
+    "questions": [
+      {
+        "choices": [
+          "Finishing a puzzle with fewer pieces",
+          "Temporarily clearing a surface during a project",
+          "Making a dining table easier to fold",
+          "Replacing the storage space inside a couch"
+        ],
+        "choices_ja": [
+          "少ないピースでパズルを完成させること",
+          "作業途中でも机の上を一時的に空けること",
+          "食卓をたたみやすくすること",
+          "ソファ内部の収納の代わりにすること"
+        ],
+        "answer": 1,
+        "explanation_ja": "組みかけのパズルをカバー付きの台ごと運び、食卓を空けられます。",
+        "question": "What benefit is the product supposed to provide?",
+        "question_ja": "製品によってどのようなことができますか。"
+      },
+      {
+        "choices": [
+          "The cover is meant to hold drinking glasses.",
+          "The table cannot support it if the handles are flat.",
+          "The pad's rim must face down when lifted.",
+          "Tilting it may disturb the arrangement inside."
+        ],
+        "choices_ja": [
+          "カバーに飲み物のグラスを置くためのものだから。",
+          "持ち手を倒すと食卓が支えられないから。",
+          "持ち上げるとき台の縁を下に向ける必要があるから。",
+          "傾けると中の配置が崩れることがあるから。"
+        ],
+        "answer": 3,
+        "explanation_ja": "カバーは飛び出しを抑えますが、傾けたときに重力で動くピースを固定する機能はありません。",
+        "question": "Why does the speaker say, \"Carry it like a tray.\"?",
+        "question_ja": "話し手はなぜ「お盆のように運んでください」と言いますか。"
+      },
+      {
+        "choices": [
+          "On top of a high puzzle shelf",
+          "Inside a dining table drawer",
+          "Beneath a sofa",
+          "Behind a cover hung on the wall"
+        ],
+        "choices_ja": [
+          "パズル用の高い棚の上",
+          "食卓の引き出しの中",
+          "ソファの下",
+          "壁に掛けたカバーの裏"
+        ],
+        "answer": 2,
+        "explanation_ja": "水平に下ろして取っ手を倒せば、たいていのソファの下に入ります。",
+        "question": "Where does the speaker suggest storing the pad?",
+        "question_ja": "話し手は台をどこに収納できると言っていますか。"
+      }
+    ]
+  },
+  {
+    "id": "t538",
+    "part": 4,
+    "topic": "講演・紹介",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Our final speaker grew up above a repair shop and was never allowed to throw away a chipped cup. His father stored them upside down in boxes until there were enough to make a mosaic. Years later, our guest began using the bottoms of broken cups as stamps for the clay tiles he makes."
+      },
+      {
+        "s": 0,
+        "text": "We've placed two tiles next to the water jugs on your tables. Please keep them face up for now. One of the patterns was stamped with a cup, and the other was cut with a tool. He'll show you a clue that helps you tell which is which."
+      }
+    ],
+    "translation_ja": "最後の講演者は修理店の2階で育ち、欠けたカップを捨てさせてもらえませんでした。父親が箱の中に逆さにして集め、十分な数がたまったらモザイクに使っていたためです。何年かたって、ゲストは自作の粘土タイルに、割れたカップの底で模様を付けるようになりました。\n\nテーブルの水差しの横にタイルを2枚置きました。今は表を上にしたままにしてください。一方はカップで模様を押し、もう一方は道具で刻みました。講演者が区別のための手掛かりを示します。",
+    "questions": [
+      {
+        "question": "What does the speaker mainly do?",
+        "question_ja": "話し手は主に何をしていますか。",
+        "choices": [
+          "Asks guests to repair the water jugs",
+          "Explains how to buy boxes of mosaic tiles",
+          "Reports a problem with a shop upstairs",
+          "Introduces a presenter and his method"
+        ],
+        "choices_ja": [
+          "来客に水差しの修理を頼む",
+          "箱入りのモザイクタイルの購入方法を説明する",
+          "上の階の店の問題を報告する",
+          "登壇者とその手法を紹介する"
+        ],
+        "answer": 3,
+        "explanation_ja": "登壇者の育った環境と、壊れたカップで模様を付ける手法を紹介しています。"
+      },
+      {
+        "question": "What did the guest's father do with chipped cups?",
+        "question_ja": "ゲストの父親は欠けたカップをどうしましたか。",
+        "choices": [
+          "Collected them for decorative work",
+          "Replaced their bottoms with new clay",
+          "Sold them as water jugs in his shop",
+          "Sorted them by the tool used to cut them"
+        ],
+        "choices_ja": [
+          "装飾に使うために集めた",
+          "底を新しい粘土と交換した",
+          "店で水差しとして売った",
+          "切るのに使った道具別に仕分けた"
+        ],
+        "answer": 0,
+        "explanation_ja": "父親はモザイクを作れる数がたまるまで箱に保管しました。"
+      },
+      {
+        "question": "What will the audience learn to distinguish?",
+        "question_ja": "聴衆は何の違いを見分ける方法を学びますか。",
+        "choices": [
+          "Two layouts for placing tables in a shop",
+          "Two sizes of water jugs on a tray",
+          "Two glazes used on the chipped cups",
+          "Two ways of producing a tile pattern"
+        ],
+        "choices_ja": [
+          "店の机を置く2種類の配置",
+          "トレー上の水差しの2つの寸法",
+          "欠けたカップに使った2種類の釉薬",
+          "タイルの模様を作る2つの方法"
+        ],
+        "answer": 3,
+        "explanation_ja": "カップの底を押した模様と、道具で刻んだ模様の識別方法を学びます。"
+      }
+    ]
+  },
+  {
+    "id": "t539",
+    "part": 4,
+    "topic": "研修・説明",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "In today's reception training, we'll practice dealing with parcels too heavy for the front counter. If a courier brings one in, do not ask them to lift it onto the counter just to read the label. The trolley has a flat board clipped to its side that you can use to bring the label near eye level."
+      },
+      {
+        "s": 0,
+        "text": "Keep the parcel on the trolley and ask for the duplicate label first. That is the copy you should put on the board. Scan its code, then put the copy in the envelope for that day's arrivals. Leave that envelope at reception."
+      }
+    ],
+    "translation_ja": "今日の受付研修では、受付台に載せるには重すぎる荷物の扱いを練習します。配達員が持ってきても、ラベルを読むためだけに台に持ち上げてもらわないでください。台車の横に平らな板が留めてあり、それを使ってラベルを目の高さに近づけられます。\n\n荷物は台車に置いたまま、まず控えのラベルを求めてください。板に載せるのはその写しです。コードを読み取ったら、その日の到着分を入れる封筒に写しを入れます。その封筒は受付に置いておきます。",
+    "questions": [
+      {
+        "choices": [
+          "Staff accepting deliveries",
+          "Employees packing parcels for shipment",
+          "Couriers learning to drive a trolley",
+          "Customers collecting orders from the counter"
+        ],
+        "choices_ja": [
+          "荷物を受け取る担当者",
+          "発送に向けて荷物を梱包する社員",
+          "台車の動かし方を学ぶ配達員",
+          "窓口で注文品を引き取る顧客"
+        ],
+        "answer": 0,
+        "explanation_ja": "受付で重い荷物を受け取る担当者の研修です。",
+        "question": "Who is the talk mainly for?",
+        "question_ja": "この話は主に誰に向けたものですか。"
+      },
+      {
+        "choices": [
+          "Sending the courier a second shipping label",
+          "Protecting the surface of the trolley from scratches",
+          "Capturing package information without lifting it",
+          "Measuring whether a parcel fits on the counter"
+        ],
+        "choices_ja": [
+          "配達員に2枚目の送り状を送ること",
+          "台車の表面が傷つかないようにすること",
+          "荷物を持ち上げずに情報を読み取ること",
+          "荷物が受付台に載る大きさか測ること"
+        ],
+        "answer": 2,
+        "explanation_ja": "荷物を持ち上げず、控えのラベルを板に載せてコードを読み取ります。",
+        "question": "What is the extra copy used for?",
+        "question_ja": "予備の写しは何に使いますか。"
+      },
+      {
+        "choices": [
+          "Behind the counter's scanning equipment",
+          "On the side of the original package",
+          "Under the trolley's flat board",
+          "With the day's delivery records"
+        ],
+        "choices_ja": [
+          "受付台の読み取り機器の裏",
+          "元の荷物の側面",
+          "台車の平らな板の下",
+          "その日の分を整理する封筒の中"
+        ],
+        "answer": 3,
+        "explanation_ja": "読み取り後は、その日の到着分を入れる封筒に控えを入れます。",
+        "question": "Where does the copy go afterward?",
+        "question_ja": "その後、写しはどこへ入れますか。"
+      }
+    ]
+  },
+  {
+    "id": "t540",
+    "part": 4,
+    "topic": "自動音声",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "You've reached Narvessel Print Desk. To listen to the status of a job, enter the number from the lower half of your pickup slip. If you sent several files together, the system may report that only part of your job is ready. This can happen when some files have special binding instructions."
+      },
+      {
+        "s": 0,
+        "text": "Ready isn't always ready to take. Please wait for the system to say the whole job can be collected unless you specifically requested separate pickups. If you need to collect only the finished files today, press four to discuss that with the print desk."
+      }
+    ],
+    "translation_ja": "ナーヴェセル印刷窓口です。注文の進み具合を聞くには、受取票の下半分の番号を入力してください。複数のファイルをまとめて送った方には、注文の一部だけができていると案内する場合があります。一部のファイルに特別な製本指定があるとこうなります。\n\n仕上がったからといって、いつも引き取れるとは限りません。個別の引き取りを指定していなければ、注文全体が受け取れるという案内をお待ちください。今日中にできた分だけ回収したい場合は、4を押して印刷窓口とご相談ください。",
+    "questions": [
+      {
+        "choices": [
+          "The total number of finished files",
+          "The customer's preferred pickup time",
+          "A code shown on the collection slip",
+          "A number printed on the binding machine"
+        ],
+        "choices_ja": [
+          "仕上がったファイルの合計件数",
+          "顧客の希望する受取時刻",
+          "受取票に載った番号",
+          "製本機に印刷された番号"
+        ],
+        "answer": 2,
+        "explanation_ja": "受取票の下半分にある注文番号を入力します。",
+        "question": "What information must a caller enter first to hear a status?",
+        "question_ja": "進捗を聞くには最初に何を入力しますか。"
+      },
+      {
+        "choices": [
+          "The pickup slip has to be ordered through another desk.",
+          "One finished portion may be held for the rest.",
+          "Special binding cannot be provided on weekdays.",
+          "Every file must be resent after it is printed."
+        ],
+        "choices_ja": [
+          "受取票を別の窓口で注文しなければならないから。",
+          "一部が仕上がっても残りを待って保管されることがあるから。",
+          "特別な製本は平日に対応できないから。",
+          "すべてのファイルを印刷後に再送する必要があるから。"
+        ],
+        "answer": 1,
+        "explanation_ja": "分割受取を指定していなければ、全体がそろうまで受取案内が出ません。",
+        "question": "Why does the speaker say, \"Ready isn't always ready to take.\"?",
+        "question_ja": "話し手はなぜ「仕上がったからといって、いつも引き取れるとは限りません」と言いますか。"
+      },
+      {
+        "choices": [
+          "Change the binding on all printed files automatically.",
+          "Read out the code from the top of the pickup slip.",
+          "Ask about taking a portion early.",
+          "Cancel the part of the order that is already complete."
+        ],
+        "choices_ja": [
+          "印刷済みの全ファイルの製本を自動で変える。",
+          "受取票の上半分の番号を読み上げる。",
+          "一部分を先に受け取れるか相談する。",
+          "すでにできた分の注文を取り消す。"
+        ],
+        "answer": 2,
+        "explanation_ja": "仕上がったファイルだけ当日中に受け取りたい場合、4で印刷窓口へ相談できます。",
+        "question": "What does pressing four allow a caller to do?",
+        "question_ja": "4を押すと何ができますか。"
+      }
+    ]
   }
 ]
