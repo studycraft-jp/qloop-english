@@ -780,5 +780,829 @@
         "evidence": "leave the item details blank"
       }
     ]
+  },
+  {
+    "id": "s811",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "記事",
+        "title": "横開きのふたになった路上回収箱",
+        "text": "A different way to open the depot bins\nThe public battery bins in Orvanel Square used to have lids that opened upward. When the glass shelter went up over the collection point, however, those lids could no longer open all the way. Moving the bins outside the shelter would have exposed the paper labels to rain, so the depot asked a local maker to develop a different lid.\nThe new lid slides sideways and can be opened with one hand. A shallow channel keeps the lid from dropping when it is pulled out. So far, only the battery bin beside the entrance has received one, because workers want to see whether grit collects in the channel during the winter.\nThe shelter already reduces the number of wet labels that need replacing. The depot has added a brush to the cleaning cart so staff can clear the channel without removing the lid. If the trial is successful, the remaining lids will be replaced in the spring.",
+        "translation_ja": "回収箱の新しい開け方\nオルヴァネル広場の家庭用電池の回収箱には、以前、上へ開くふたが付いていた。しかし回収場所にガラス張りの屋根が設置されると、それらのふたは最後まで開かなくなった。箱を屋根の外へ移すと紙のラベルが雨にさらされるため、回収施設は地元の製造業者に別のふたの開発を頼んだ。\n新しいふたは横に滑らせて片手でも開けられる。浅い溝があるので、ふたを引き出しても落ちない。冬に砂粒が溝にたまるか確認したいので、今のところ新しいふたを取り付けたのは入口の隣の回収箱だけだ。\n屋根のおかげで濡れて交換が必要なラベルはすでに減っている。施設は清掃カートにブラシを加え、ふたを外さず溝を掃除できるようにした。試験が成功すれば、春に残りのふたも交換される。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "The depot needed to make the paper labels bigger.",
+          "The old bins could not hold enough batteries.",
+          "The structure overhead limited movement.",
+          "The collection point was moved out into the rain."
+        ],
+        "choices_ja": [
+          "回収施設が紙のラベルを大きくする必要があったから。",
+          "古い箱に十分な数の電池が入らなかったから。",
+          "頭上の構造物で動かせる範囲が狭くなったから。",
+          "回収場所が雨の当たる所へ移されたから。"
+        ],
+        "answer": 2,
+        "explanation_ja": "屋根が上へ開く従来のふたの動きを遮り、完全に開かなくなりました。",
+        "question": "Why did the depot need a different lid?",
+        "evidence": "those lids could no longer open all the way"
+      },
+      {
+        "choices": [
+          "A latch that locks from above",
+          "The frame of the glass shelter",
+          "A brush attached to the cleaning cart",
+          "A groove that supports it"
+        ],
+        "choices_ja": [
+          "上から掛ける留め金",
+          "ガラス屋根の枠",
+          "清掃カートに付けたブラシ",
+          "ふたを支える溝"
+        ],
+        "answer": 3,
+        "explanation_ja": "引き出したふたが落ちないよう、浅い溝で支えています。",
+        "question": "What feature prevents the new lid from falling?",
+        "evidence": "A shallow channel keeps the lid from dropping"
+      },
+      {
+        "choices": [
+          "How often the entrance bin is emptied",
+          "Whether the labels on the remaining bins get wet",
+          "Whether debris builds up in the track",
+          "How frequently the shelter has to be replaced"
+        ],
+        "choices_ja": [
+          "入口の箱が何回空にされるか",
+          "残りの箱のラベルが濡れるかどうか",
+          "溝に細かいごみがたまるかどうか",
+          "屋根をどの頻度で交換する必要があるか"
+        ],
+        "answer": 2,
+        "explanation_ja": "本格導入前に冬の間、ふたの溝に砂粒がたまるかを観察します。",
+        "question": "What will staff monitor during the winter?",
+        "evidence": "whether grit collects in the channel during the winter"
+      }
+    ]
+  },
+  {
+    "id": "s812",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "案内",
+        "title": "夕暮れ観察会の赤い灯り",
+        "text": "Dusk moth count: Visitor notes\nThe grass terrace at Evrenack Field Station is used for a moth count once each month in the warm season. Visitors can join the count without knowing the names of the species. The volunteer at each sheet will identify the moths as they settle and ask you to record a mark for each example on a numbered form.\nPlease leave your own flashlight switched off after sunset. The station lends lights with red covers so the volunteers can read the tallies without making the moths abandon one sheet for another. If you wish to photograph a specimen, use a phone without a flash and stay outside the thin rope that surrounds each sheet.\nThe count lasts fifty minutes, starting at 8:10 P.M. Participants who need to leave early should hand their forms to the volunteer rather than leaving them on the grass. Please do not write a total at the bottom; counts from the different sheets are combined by the station staff.",
+        "translation_ja": "夕暮れのガ観察会：参加者向け\nエヴレナック観測所の芝のテラスでは、暖かい季節に月1回、ガを数えます。種の名前を知らなくても観察に参加できます。各観察シートにいるボランティアが、ガが止まったら種類を識別し、1匹ずつ番号付きの用紙に印を記録するようお願いします。\n日没後は持参した懐中電灯を消してください。観測所では赤いカバーを付けたライトを貸し出します。ボランティアが記録を読み取る際に、ガがあるシートから別のシートに移らないようにするためです。撮影したい場合はスマートフォンのフラッシュを使わず、各シートを囲む細いロープの外にいてください。\n観察は午後8時10分から50分です。途中で退出する場合は参加用紙を芝生に置かず、ボランティアに渡してください。各シートの数を観測所職員が合算するので、下欄に合計を書かないでください。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "Help keep a tally.",
+          "Assign a species name to each specimen.",
+          "Select the location for the observation sheet.",
+          "Combine the figures from every numbered form."
+        ],
+        "choices_ja": [
+          "個体数の記録を手伝う。",
+          "各個体の種名を付ける。",
+          "観察シートの設置場所を選ぶ。",
+          "番号付き用紙すべての数を合算する。"
+        ],
+        "answer": 0,
+        "explanation_ja": "種類の識別はボランティアが行い、参加者は見つかったガの数を記録できます。",
+        "question": "What can a participant do without specialist knowledge?",
+        "evidence": "ask you to record a mark for each example"
+      },
+      {
+        "choices": [
+          "To light the way to the terrace after the event",
+          "To find tools left outside the ropes",
+          "To make the phone camera flash less bright",
+          "To avoid disturbing where the insects settle"
+        ],
+        "choices_ja": [
+          "終了後にテラスまでの道を照らすため",
+          "ロープの外に置き忘れた道具を探すため",
+          "携帯電話のフラッシュを弱くするため",
+          "虫が止まる場所に影響を与えないため"
+        ],
+        "answer": 3,
+        "explanation_ja": "ライトで集計表を読む間に、ガが別のシートへ移らないようにするためです。",
+        "question": "Why are red-covered lights provided?",
+        "evidence": "without making the moths abandon one sheet for another"
+      },
+      {
+        "choices": [
+          "At eight forty in the evening",
+          "At nine in the evening",
+          "At nine ten in the evening",
+          "At ten in the evening"
+        ],
+        "choices_ja": [
+          "午後8時40分",
+          "午後9時",
+          "午後9時10分",
+          "午後10時"
+        ],
+        "answer": 1,
+        "explanation_ja": "午後8時10分に50分を足すと午後9時です。",
+        "question": "When is the count scheduled to end?",
+        "evidence": "lasts fifty minutes, starting at 8:10 P.M."
+      }
+    ]
+  },
+  {
+    "id": "s813",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "メール",
+        "title": "作業靴の購入前の試着比較",
+        "text": "To: Team leads\nSubject: Wear test for assembly shoes\nTwo suppliers have offered shoes with the same slip rating for the assembly floor. We asked them to send one pair in each size for a short wear test. The shoes won't leave the plant, but testers should wear them for at least one whole shift rather than walking around for a few minutes and returning them.\nThe test focuses on the parts of an ordinary shift that are hardest to reproduce at the store. For example, staff at the small parts station often crouch to replenish the boxes on the bottom shelf. They should make a note if a shoe pinches when they do that, even if it feels fine while they are standing.\nThe purchasing office will compare the comments before ordering. When you collect the sheet from a tester, enter the shoe code printed inside the tongue. The printed codes on the shoe boxes cannot be used because some of the pairs were rearranged after we checked sizes.",
+        "translation_ja": "宛先：各班の責任者\n件名：組立作業用の靴の試用\n2社から、組立現場向けの同じ滑り止め等級の靴の提案を受けました。短期間の試用のため、各サイズにつき1足ずつ送ってもらいます。靴は工場から持ち出しませんが、試す人は数分歩いて返却するのではなく、少なくとも1シフトは通しで履いてください。\n試用では、店頭では再現しにくい普段の勤務中の動きに注目します。例えば、小型部品の担当者は最下段の箱へ部材を補充するためよくしゃがみます。立ったときには問題がなくても、しゃがむと靴がきつい場合は記録してください。\n購買部門は発注前に感想を比較します。試用した人から記録用紙を集める際は、靴のベロの内側に印刷されたコードを記入してください。サイズ確認の後に一部の靴を入れ替えたので、箱にあるコードは使えません。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "To replace the assembly floor's slip rating",
+          "To assess footwear during actual work",
+          "To choose a different supplier for parts boxes",
+          "To train staff to spend less time crouching"
+        ],
+        "choices_ja": [
+          "組立現場の滑り止め等級を更新すること",
+          "実作業中の靴の履き心地を評価すること",
+          "部品箱の別の仕入先を選ぶこと",
+          "しゃがむ時間を減らすよう社員を訓練すること"
+        ],
+        "answer": 1,
+        "explanation_ja": "通常の勤務中に靴を履き、店頭では試しにくい動きでの具合を確認します。",
+        "question": "What is the main goal of the wear test?"
+      },
+      {
+        "choices": [
+          "It is a way to locate the number on the shoe box.",
+          "It should be avoided during every assembly shift.",
+          "It could reveal a fit issue missed while standing.",
+          "It lowers the supplier's advertised slip rating."
+        ],
+        "choices_ja": [
+          "靴箱の番号を見つける方法だから。",
+          "組立勤務中に避けるべき動作だから。",
+          "立っているときには分からない窮屈さが出ることがあるから。",
+          "仕入先が宣伝する滑り止め等級を下げるから。"
+        ],
+        "answer": 2,
+        "explanation_ja": "しゃがむ動作をすると、立っているときは快適だった靴でもきつく感じることがあります。",
+        "question": "Why is crouching mentioned?",
+        "evidence": "often crouch to replenish the boxes on the bottom shelf"
+      },
+      {
+        "choices": [
+          "On each pair's original carton",
+          "On the lowest shelf at the parts station",
+          "On a supplier's shipping invoice",
+          "On the footwear itself"
+        ],
+        "choices_ja": [
+          "各足の元の箱",
+          "部品担当の最下段の棚",
+          "仕入先の発送請求書",
+          "靴本体"
+        ],
+        "answer": 3,
+        "explanation_ja": "靴のベロの内側の印字を読みます。サイズ確認後に靴が入れ替わったため箱の表示は使えません。",
+        "question": "Where should leads look for the identification code?",
+        "evidence": "printed inside the tongue"
+      }
+    ]
+  },
+  {
+    "id": "s814",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "チャット",
+        "title": "午前中の催事用電源の調整",
+        "text": "Event team chat\n9:05, Neralin: The customer with the heated sampling stand has arrived. Its cable is much shorter than the one we saw during the demonstration. The only outlet it reaches is already powering the check-in tablets.\n9:07, Velnek: Does the customer need their stand energized before the tasting starts?\n9:08, Neralin: It needs a twelve-minute warm-up. The first visitors are due at 9:40. The customer can keep the serving trays closed while we sort it out, but the surface has to be warm when the lids come off.\n9:10, Ralvey: I can disconnect the tablets. They've been charging since seven and the check-in app works without the cable. We don't need to move the desk or add an extension cord across the aisle.\n9:11, Velnek: Good. Let the customer use the outlet that is already there. Keep their cable against the wall, then we can secure it with the tape in the desk drawer before anyone comes through.",
+        "translation_ja": "催事班のチャット\n9時05分、ネラリン：温め機能のある試食台を使うお客様が到着しました。ケーブルが実演時に見たものよりずっと短いです。届くコンセントは受付のタブレットがすでに使っています。\n9時07分、ヴェルネク：お客様は試食開始前から台に電源を入れる必要がありますか。\n9時08分、ネラリン：予熱に12分かかります。最初の来場者は9時40分に来ます。こちらが手配している間は配膳トレーのふたを閉じておけますが、ふたを外すときに表面が温まっていないといけません。\n9時10分、ラルヴェイ：タブレットのプラグを抜けます。7時から充電済みですし、受付アプリはケーブルなしで動きます。机を動かしたり、通路に延長コードを渡したりする必要はありません。\n9時11分、ヴェルネク：分かりました。お客様にそこにあるコンセントを使ってもらいましょう。ケーブルは壁沿いに置いてください。人が通る前に机の引き出しにあるテープで固定できます。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "The check-in tablets are not charging.",
+          "The sampling stand is not producing heat.",
+          "The stand arrived after the first visitors.",
+          "A power lead has limited reach."
+        ],
+        "choices_ja": [
+          "受付用タブレットが充電されていない。",
+          "試食台が熱を出さない。",
+          "試食台が最初の来場者より遅く到着した。",
+          "電源ケーブルが十分に届かない。"
+        ],
+        "answer": 3,
+        "explanation_ja": "試食台のケーブルが短く、使用中のコンセントにしか届きません。",
+        "question": "What problem is reported at 9:05?",
+        "evidence": "Its cable is much shorter than the one we saw"
+      },
+      {
+        "choices": [
+          "At 9:28 at the latest",
+          "At 9:32 at the latest",
+          "At 9:38 at the latest",
+          "At 9:52 at the latest"
+        ],
+        "choices_ja": [
+          "遅くとも9時28分",
+          "遅くとも9時32分",
+          "遅くとも9時38分",
+          "遅くとも9時52分"
+        ],
+        "answer": 0,
+        "explanation_ja": "9時40分の12分前は9時28分です。",
+        "question": "By when must the stand start warming up to be ready at 9:40?",
+        "evidence": "It needs a twelve-minute warm-up. The first visitors are due at 9:40."
+      },
+      {
+        "choices": [
+          "Move the customer to a different booth.",
+          "Run the tablets on their batteries.",
+          "Stop using the check-in app altogether.",
+          "Run an extension from the opposite side of the aisle."
+        ],
+        "choices_ja": [
+          "お客様を別の区画に移動させる。",
+          "タブレットをバッテリーで作動させる。",
+          "受付アプリの使用を完全に中止する。",
+          "通路の反対側から延長コードを引く。"
+        ],
+        "answer": 1,
+        "explanation_ja": "タブレットは7時から充電しており、コードを抜いても受付アプリは動きます。",
+        "question": "How will the team free up the socket?",
+        "evidence": "I can disconnect the tablets."
+      },
+      {
+        "choices": [
+          "Keeping the serving trays closed until warm",
+          "Attaching a charger to the check-in desk",
+          "Holding the lead against the wall",
+          "Marking where the customers should stand"
+        ],
+        "choices_ja": [
+          "トレーが温まるまでふたを閉めておくこと",
+          "受付机へ充電器を取り付けること",
+          "ケーブルを壁沿いに固定すること",
+          "お客様が立つ場所に印を付けること"
+        ],
+        "answer": 2,
+        "explanation_ja": "通行が始まる前に、壁沿いの電源ケーブルが動かないようにテープで固定します。",
+        "question": "What is the tape for?",
+        "evidence": "secure it with the tape in the desk drawer"
+      }
+    ]
+  },
+  {
+    "id": "s815",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "広告",
+        "title": "遠方宛ての寄せ書きを一枚にまとめるサービス",
+        "text": "One card from several places\nAt Venralink Greetings, we make a single printed card from handwritten messages sent in by coworkers in different locations. Each person writes on plain paper, takes a photo in good light, and submits it through a private link. We arrange the messages on the card without changing the shapes of the handwriting.\nStandard cards hold twelve messages. The wide version can hold twenty, provided each message fits in roughly the space of a short sentence. If both halves of a folded card are needed, we print the messages on the inside and leave the outside blank for an image of your choice.\nThe person who places the order receives a layout preview. Check that everyone who should appear is present before you approve it. We can correct the order of the messages at that point. Once approved, the card is printed that afternoon and sent to one address, either yours or the recipient's.",
+        "translation_ja": "離れた場所から一枚のカードを\nヴェンラリンク・グリーティングスは、別々の場所にいる同僚から送られた手書きのメッセージを一枚の印刷カードにまとめます。それぞれが無地の紙に書いて明るいところで撮影し、専用リンクから提出します。手書き文字の形は変えずに、カードにメッセージを配置します。\n標準カードには12件、幅広のカードには、各文がおおむね短い一文に収まることを条件に20件を載せられます。二つ折りの両面が必要な場合、メッセージは内側に印刷し、表側はお好みの画像用に空けます。\n注文した方に配置の確認画像を送ります。承認前に、載せるべき全員のメッセージがあるかご確認ください。この時点ならメッセージの順序を修正できます。承認した日の午後にカードを印刷し、お客様か受取人のいずれか一つの宛先に送ります。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "Delivery of blank paper to branch offices",
+          "Classes for improving handwriting",
+          "Assembly of a shared greeting",
+          "Photo sessions with groups of coworkers"
+        ],
+        "choices_ja": [
+          "支店に無地の紙を届けるサービス",
+          "手書き文字を上達させる講座",
+          "複数人の挨拶を一枚にまとめるサービス",
+          "同僚たちを集めた撮影会"
+        ],
+        "answer": 2,
+        "explanation_ja": "離れた場所にいる人から手書き文を集め、一枚のカードに印刷するサービスです。",
+        "question": "What is being advertised?"
+      },
+      {
+        "choices": [
+          "Up to twelve",
+          "Exactly twenty-four",
+          "Up to twenty",
+          "No more than sixteen"
+        ],
+        "choices_ja": [
+          "最大12件",
+          "ちょうど24件",
+          "最大20件",
+          "最大16件"
+        ],
+        "answer": 2,
+        "explanation_ja": "短い一文程度なら幅広サイズは20件まで載せられます。",
+        "question": "How many short messages can fit on the larger version?",
+        "evidence": "The wide version can hold twenty"
+      },
+      {
+        "choices": [
+          "While reviewing the proposed layout",
+          "After the recipient signs for the delivery",
+          "Before all contributors are sent a private link",
+          "After the card has gone to print"
+        ],
+        "choices_ja": [
+          "配置案を確認している間に",
+          "受取人が受領署名した後に",
+          "全員に専用リンクを送る前に",
+          "カードの印刷が始まった後に"
+        ],
+        "answer": 0,
+        "explanation_ja": "注文者が配置を確認し承認する前なら、メッセージの並びを修正できます。",
+        "question": "When can the order of contributions be corrected?",
+        "evidence": "We can correct the order of the messages at that point."
+      },
+      {
+        "choices": [
+          "Each coworker is sent an individual copy.",
+          "Only the recipient can place the order for shipping.",
+          "Cards are available for collection at the print shop only.",
+          "Each order goes to a single destination."
+        ],
+        "choices_ja": [
+          "同僚一人ずつに複製が送られる。",
+          "受取人だけが発送を依頼できる。",
+          "カードは印刷店でしか受け取れない。",
+          "注文品は一つの宛先に発送される。"
+        ],
+        "answer": 3,
+        "explanation_ja": "注文者の住所か受取人の住所の一方に送ります。",
+        "question": "What does the company say about delivery?",
+        "evidence": "sent to one address, either yours or the recipient's"
+      }
+    ]
+  },
+  {
+    "id": "s816",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "案内",
+        "title": "試験乾燥室の時間欄と重量欄",
+        "text": "Reading the sample drying board\nAt Colsareth Paper School, each tray in the drying room has a numbered position. For a new sheet, write its tray number on the white board next to the scale. Enter the starting weight on the left and the time on the right. When you return for the second reading, find the same row; a fresh row will make the two readings look as though they came from different sheets.\nRemove your sheet from the drying room only after its weight has stayed the same on two consecutive checks. Do not round weights to the nearest ten grams, because that can make a sheet appear stable while it is still losing water.\nIf you have to leave before you can collect your sheet, put a spare label in the empty slot at the end of the row. The next instructor can use your label to find the tray without guessing which sheets belong to which person.",
+        "translation_ja": "乾燥標本の記録板の読み方\nコルサレス製紙学校では、乾燥室のトレーごとに置き場所の番号があります。新しい紙なら、はかりの横の白板にトレー番号を書き、左に開始時の重量、右に時刻を記入してください。2回目を測るときは同じ行を見つけてください。新しい行に書くと、2つの測定値が別々の紙のものに見えます。\n2回連続の確認で重さが変わらなくなって初めて、紙を乾燥室から出してください。10グラム単位で丸めないでください。まだ水分を失っている途中でも重さが安定したように見えてしまうためです。\n紙を回収する前に帰らなければならないときは、行末の空いた差込口に予備の名札を入れてください。次の指導者が、どの紙が誰の物か推測せずに札を使ってトレーを見つけられます。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "The instructor's next collection time",
+          "The initial mass of the sheet",
+          "The name of the paper supplier",
+          "The number of available tray positions"
+        ],
+        "choices_ja": [
+          "指導者が次に回収する時刻",
+          "紙の最初の重さ",
+          "紙の仕入先の名前",
+          "空いているトレーの位置の数"
+        ],
+        "answer": 1,
+        "explanation_ja": "開始時の重量を左に、時刻を右に書くよう指示しています。",
+        "question": "What should be written to the left of the time?",
+        "evidence": "Enter the starting weight on the left"
+      },
+      {
+        "choices": [
+          "It may conceal continuing moisture loss.",
+          "It may cause the tray to move to a different position.",
+          "It changes the written time by ten minutes.",
+          "It makes the school scale stop working."
+        ],
+        "choices_ja": [
+          "水分が抜け続けていることが数値に表れなくなるから。",
+          "トレーが別の場所に動くおそれがあるから。",
+          "記入した時刻が10分ずれるから。",
+          "学校のはかりが動かなくなるから。"
+        ],
+        "answer": 0,
+        "explanation_ja": "粗く丸めると、水分の減少による小さな重量変化が記録されません。",
+        "question": "Why does the guide caution against rounding?",
+        "evidence": "make a sheet appear stable while it is still losing water"
+      },
+      {
+        "choices": [
+          "After every line on the board has been filled",
+          "When repeated measurements agree",
+          "As soon as the sheet loses ten grams",
+          "When a different instructor weighs another sheet"
+        ],
+        "choices_ja": [
+          "白板の全行が埋まった後",
+          "連続する測定で重量が一致したとき",
+          "紙が10グラム軽くなった直後",
+          "別の指導者が別の紙を量ったとき"
+        ],
+        "answer": 1,
+        "explanation_ja": "2回連続で同じ重量になってから出す決まりです。",
+        "question": "When may a sheet be removed?",
+        "evidence": "its weight has stayed the same on two consecutive checks"
+      },
+      {
+        "choices": [
+          "To remind people to round their readings",
+          "To identify a particular tray for collection",
+          "To show that the scale is available again",
+          "To cover the written weights at the end of class"
+        ],
+        "choices_ja": [
+          "測定値を丸めるよう思い出させるため",
+          "回収するトレーを特定するため",
+          "はかりが再び使えることを示すため",
+          "授業の終わりに記入値を隠すため"
+        ],
+        "answer": 1,
+        "explanation_ja": "回収前に帰る人が札を残せば、後任の指導者がどのトレーがその人のものか確認できます。",
+        "question": "Why is a spare label used?",
+        "evidence": "can use your label to find the tray"
+      }
+    ]
+  },
+  {
+    "id": "s817",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "社内文書",
+        "title": "在庫を借りるデモ機の返却確認",
+        "text": "Returning a demo handset\nThe display phones used at customer demonstrations are registered in the showroom's account. A demo unit cannot be sold until it is removed from that account. The sales system will show the unit as available once it has been put back on the shelf, but this only confirms its physical return.\nAt closing time, connect every returned unit to the service dock. The screen on the dock shows a list of the units that are still registered. Select each returned unit that appears on the list and choose “release.” A green ring appears around its number when the account has been cleared.\nThe next morning, the floor lead can check the green ring before moving a unit to regular stock. If a unit was returned but has no ring, leave it in the display area and ask the service desk to check the account. A blank space should be left on the sales shelf until that check is complete.",
+        "translation_ja": "実演用端末の返却\n顧客向け実演で使う展示用電話機はショールームのアカウントに登録されています。実演機はそのアカウントから外して初めて販売できます。棚に戻ると販売システムでは在庫ありと表示しますが、それは現物の返却だけを確認したものです。\n閉店時、返ってきた端末をすべて作業用ドックに接続してください。ドックの画面には登録が残る端末の一覧が出ます。一覧のうち返却されている端末を選択し、「登録解除」を選びます。アカウントが解除されると機番の周りに緑の輪が出ます。\n翌朝、売り場責任者は通常在庫へ移す前に緑の輪を確認できます。端末が返っていても輪がないときは展示場所に残し、サービス窓口にアカウントの確認を頼みます。確認が済むまでは販売棚のスペースを空けておいてください。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "The customer has reported a problem.",
+          "The showroom account has been cleared.",
+          "The item is back on its shelf.",
+          "The floor lead has moved it to regular stock."
+        ],
+        "choices_ja": [
+          "顧客が不具合を報告した。",
+          "ショールームのアカウントから解除された。",
+          "商品が元の棚に戻った。",
+          "売り場責任者が通常在庫へ移した。"
+        ],
+        "answer": 2,
+        "explanation_ja": "販売システムの在庫あり表示は、現物が棚に戻ったことのみを示します。",
+        "question": "What does an available status in the sales system confirm?",
+        "evidence": "this only confirms its physical return"
+      },
+      {
+        "choices": [
+          "The device is no longer linked to the account.",
+          "The device is now being used in a customer demo.",
+          "The device has just been moved onto the sales shelf.",
+          "The device needs another inspection by the service desk."
+        ],
+        "choices_ja": [
+          "端末はアカウントとの紐付けがなくなっている。",
+          "端末は現在顧客向けの実演で使われている。",
+          "端末が販売棚に移されたばかりである。",
+          "端末はサービス窓口で再点検が必要だ。"
+        ],
+        "answer": 0,
+        "explanation_ja": "機番の周りの緑の輪は登録解除が完了した印です。",
+        "question": "What does a green ring on the dock display confirm?",
+        "evidence": "A green ring appears around its number when the account has been cleared."
+      },
+      {
+        "choices": [
+          "The customer who watched the demonstration",
+          "The employee who built the service dock",
+          "The person who entered the account at the showroom",
+          "The person managing the sales floor"
+        ],
+        "choices_ja": [
+          "実演を見た顧客",
+          "作業用ドックを組み立てた従業員",
+          "ショールームでアカウントを入力した人",
+          "売り場を管理する担当者"
+        ],
+        "answer": 3,
+        "explanation_ja": "翌朝、売り場責任者が確認してから通常在庫に移せます。",
+        "question": "Who is expected to check before moving a phone to stock?",
+        "evidence": "the floor lead can check the green ring"
+      }
+    ]
+  },
+  {
+    "id": "s818",
+    "format": "double",
+    "passages": [
+      {
+        "docType": "広告",
+        "title": "観察レンズの撮影用アダプター",
+        "text": "Osvarek Lens Mounts: Adapter sizes\nThe D15 adapter fits a 15-millimeter eyepiece and accepts a camera with a 28-millimeter collar. It has a fixed grip that cannot be tightened around a narrower eyepiece. The D18 fits an 18-millimeter eyepiece and accepts the same camera collar. The C18 fits the same eyepiece as the D18 but requires a 31-millimeter camera collar.\nAll adapters come with a padded case. Trial units can be collected at the shop on Tuesday and kept until the next Tuesday. Bring the measuring slip when you pick one up. A deposit is returned after we inspect the trial unit.",
+        "translation_ja": "オスヴァレク・レンズマウント：アダプターのサイズ\nD15のアダプターは15ミリの接眼レンズに合い、28ミリの取付環付きのカメラに対応します。固定式で、細い接眼レンズに締め付けて合わせることはできません。D18は18ミリの接眼レンズに合い、同じ取付環付きのカメラに対応します。C18はD18と同じ接眼レンズに合いますが、31ミリの取付環が必要です。\nすべてのアダプターにクッション入りのケースが付きます。試用品は火曜日に店で受け取れ、翌週の火曜日まで使えます。受け取り時に計測票をお持ちください。試用品を点検した後で、預かり金をお返しします。"
+      },
+      {
+        "docType": "メール",
+        "title": "接眼レンズの外径の訂正",
+        "text": "Subject: Updated dimensions for the trial\nThe 15 millimeters on my first slip was the width of the glass in the center. I've now measured the outside of the eyepiece, as you requested, and that measurement is 18 millimeters. The collar of my camera is still 28 millimeters. I don't want to replace the collar for this test.\nPlease have a suitable unit ready for me on Tuesday. I'll bring the corrected slip. I'd like to try the adapter before ordering because our observation club has to agree that the camera can stay steady while we adjust the focus.",
+        "translation_ja": "件名：試用に向けた寸法の更新\n最初の計測票の15ミリは中央のガラスの幅でした。ご指示のとおり接眼レンズ外側を測り直すと18ミリでした。カメラの取付環は引き続き28ミリです。今回は取付環を交換したくありません。\n火曜日に合う試用品をご用意ください。修正済みの計測票を持参します。ピント調整中にカメラがぶれないと観察クラブで確認する必要があるため、購入前に試したいです。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "Model D15",
+          "Model C18",
+          "Model D18",
+          "Any model with a 31-millimeter collar"
+        ],
+        "choices_ja": [
+          "D15型",
+          "C18型",
+          "D18型",
+          "31ミリの取付環に対応する型ならどれでも"
+        ],
+        "answer": 2,
+        "explanation_ja": "メールの接眼レンズ外径18ミリと取付環28ミリに合うのは、仕様表ではD18です。",
+        "question": "Which adapter meets the sender's current requirements?"
+      },
+      {
+        "choices": [
+          "One week later",
+          "By the end of the same day",
+          "On the following Thursday",
+          "After exactly two weeks"
+        ],
+        "choices_ja": [
+          "1週間後",
+          "同日の終了まで",
+          "次の木曜日",
+          "ちょうど2週間後"
+        ],
+        "answer": 0,
+        "explanation_ja": "火曜日に借りた試用品は翌週の火曜日まで使えます。",
+        "question": "When must a trial unit picked up on Tuesday be returned?",
+        "evidence": "kept until the next Tuesday"
+      },
+      {
+        "choices": [
+          "The width of the padded case",
+          "The outside rim of the eyepiece",
+          "The camera collar's opening",
+          "The central optical surface"
+        ],
+        "choices_ja": [
+          "クッション入りケースの幅",
+          "接眼レンズの縁の外側",
+          "カメラの取付環の開口部",
+          "中央のガラス面"
+        ],
+        "answer": 3,
+        "explanation_ja": "最初は外径ではなく、中央のガラス部分の幅を測っていました。",
+        "question": "What had the sender initially measured?",
+        "evidence": "the width of the glass in the center"
+      },
+      {
+        "choices": [
+          "To check that the collar can be swapped on Tuesday",
+          "To establish that the camera remains stable in use",
+          "To measure a different eyepiece owned by the shop",
+          "To find a padded case without having to pay a deposit"
+        ],
+        "choices_ja": [
+          "火曜日に取付環を交換できるか確認するため",
+          "使用中にカメラが安定するか確かめるため",
+          "店が持つ別の接眼レンズを測るため",
+          "預かり金なしでケースを入手するため"
+        ],
+        "answer": 1,
+        "explanation_ja": "観察クラブで、ピント調整時にカメラがぶれないと確認する必要があります。",
+        "question": "Why does the sender want to test the adapter?",
+        "evidence": "the camera can stay steady while we adjust the focus"
+      }
+    ]
+  },
+  {
+    "id": "s819",
+    "format": "double",
+    "passages": [
+      {
+        "docType": "案内",
+        "title": "壁画助成の図案提出方法",
+        "text": "Submitting a mural concept\nThe Velkerran arts committee sends drawings to its reviewers without the artists' names. Submit a single image of the proposed mural, showing where it will sit on the wall. Remove identifiable signatures and studio logos from the image itself. Reviewers see the image, the project title, and a short statement about the design. The contact form stays with the committee office and should include the artist's full name.\nWhen an artist is chosen, the name on the contact form will be included on the public project page. A drawing will not be sent to the panel if a signature can be read on the image.",
+        "translation_ja": "壁画の構想案の提出方法\nヴェルケラン芸術委員会は、審査員に作家名を伏せて図案を送ります。壁のどこに描くかを示す壁画案の画像を1点提出してください。画像そのものから、作家を特定できる署名とスタジオロゴを取り除いてください。審査員が見るのは画像、作品名、デザインに関する短い説明です。連絡先用紙は事務局で保管し、作家の氏名を記入してください。\n作家の採用が決まったら、連絡先用紙の名前を公開企画ページに載せます。画像の署名が判読できる図案は審査員に送りません。"
+      },
+      {
+        "docType": "メール",
+        "title": "図案に含まれる署名について",
+        "text": "To: The committee office\nMy contact form already includes my full name, and I've called the project River Shadows. The scan shows the whole stretch of wall as requested, but the design has my signature in the lower right corner. The file name consists of the project title only. Our studio logo is not present.\nI want my design to be eligible for review but would like to receive credit if it is selected. Let me know which details need to change before I submit the finished image.",
+        "translation_ja": "宛先：委員会事務局\n連絡先用紙にはすでに私の氏名を書いており、作品名は「川の影」としました。ご指定どおり壁の全体が画像に入っていますが、図案の右下に私の署名があります。ファイル名は作品名だけです。スタジオのロゴは入っていません。\n審査対象になるようにしたいですが、採用されたら名前を載せてほしいと思っています。完成画像を提出する前に、何を変更する必要があるか教えてください。"
+      }
+    ],
+    "questions": [
+      {
+        "evidence": "the image, the project title, and a short statement about the design",
+        "question": "What does the panel receive?",
+        "choices": [
+          "The artist's complete contact record",
+          "A visual proposal with a brief description",
+          "The committee's public project page",
+          "A form bearing each studio's logo"
+        ],
+        "choices_ja": [
+          "作家の連絡先の完全な記録",
+          "短い説明付きの図案",
+          "委員会の公開企画ページ",
+          "各スタジオのロゴ入り用紙"
+        ],
+        "answer": 1,
+        "explanation_ja": "審査員は図案、作品名、デザインの短い説明に目を通します。"
+      },
+      {
+        "question": "What should the sender change before submitting?",
+        "choices": [
+          "Use a title that refers to the studio.",
+          "Remove the name from the contact form.",
+          "Crop out both ends of the wall.",
+          "Delete the signature from the drawing."
+        ],
+        "choices_ja": [
+          "スタジオ名を含む作品名にする。",
+          "連絡先用紙から氏名を削除する。",
+          "壁の両端を図から切り落とす。",
+          "図案から署名を消す。"
+        ],
+        "answer": 3,
+        "explanation_ja": "メールによれば図案右下に本人の署名があります。提出案内では審査画像そのものから署名を除く必要があり、事務局用の氏名は残します。"
+      },
+      {
+        "evidence": "the name on the contact form will be included",
+        "question": "What identifying detail will the office use to credit a selected artist?",
+        "choices": [
+          "The complete name kept on file",
+          "A mark hidden in the drawing",
+          "The location of the studio entrance",
+          "The file name of the drawing"
+        ],
+        "choices_ja": [
+          "連絡先用紙で保管している氏名",
+          "図案に隠してある印",
+          "スタジオ入口の場所",
+          "図案のファイル名"
+        ],
+        "answer": 0,
+        "explanation_ja": "選定後は、事務局が保管した連絡先用紙の氏名を公開企画ページに載せます。"
+      },
+      {
+        "evidence": "The file name consists of the project title only.",
+        "question": "What does the sender indicate about the file name?",
+        "choices": [
+          "It contains a studio logo.",
+          "It gives the artwork's name.",
+          "It repeats the artist's contact address.",
+          "It includes a description of the whole wall."
+        ],
+        "choices_ja": [
+          "スタジオロゴが入っている。",
+          "作品の名前が入っている。",
+          "作家の連絡先住所が入っている。",
+          "壁全体の説明が入っている。"
+        ],
+        "answer": 1,
+        "explanation_ja": "ファイル名は作品名だけだとメールにあります。"
+      }
+    ]
+  },
+  {
+    "id": "s820",
+    "format": "triple",
+    "passages": [
+      {
+        "docType": "案内",
+        "title": "野外アートの台座用留め金",
+        "text": "Installing artwork in the open court\nThe open court at Varmelock Assembly Hall has three temporary mounting bases. Base A is in the covered area and only accepts shallow screw fittings. Base B stands in the center and can take deeper fittings but does not have a cable outlet. Base C can take deep fittings, and there is an outlet under its deck. It is beside the garden wall. Before reserving a base, contact the hall if your piece must be placed away from sprinklers.",
+        "translation_ja": "屋外広場での作品設置\nヴァルメロック公会堂の屋外広場には仮設の取付台座が3つあります。台座Aは屋根の下にあり、浅いねじ留め具にしか対応しません。台座Bは中央にあり、深い留め具に対応しますがコンセントはありません。台座Cは深い留め具に対応し、踏み板の下にコンセントがあります。庭の壁のそばにあります。スプリンクラーの水がかからない場所が必要な作品の場合、台座予約前に公会堂へご連絡ください。"
+      },
+      {
+        "docType": "メール",
+        "title": "モーター駆動作品の設置条件",
+        "text": "To: The hall's exhibition office\nMy sculpture moves slowly using a small electric motor. It cannot run on batteries. The stand has deep screw fittings that are part of the frame, so I cannot shorten or replace them. The finish can stand occasional water from a sprinkler once it has hardened. Until that happens, however, it needs a cover during any watering. I'll install the work on Monday and apply the final coat by 3 P.M. that day. It hardens after twenty-four hours.",
+        "translation_ja": "宛先：公会堂の展示事務所\n私の彫刻は小さな電動モーターでゆっくり動きます。電池では動きません。スタンドには枠と一体の深いねじ留め具があり、短くすることも交換することもできません。仕上げが硬化すれば、スプリンクラーの水が時々かかっても大丈夫です。ただ、それまでは散水時に覆いが要ります。月曜に設置し、その日の午後3時までに最終の塗装を行います。硬化には24時間かかります。"
+      },
+      {
+        "docType": "社内文書",
+        "title": "屋外広場の今週の作業",
+        "text": "Grounds and exhibition notes\nMonday watering in the garden is scheduled for 6 P.M. The sprinkler closest to the wall normally reaches base C. We cannot switch off that sprinkler separately from the rest of the system. The exhibition office has a tall waterproof cover that can go over a newly installed piece until opening. It is kept in the locked cupboard under the stairs. The technician can fit it after the artist has finished, provided the finish is not touched by the cover.",
+        "translation_ja": "外構・展示の作業引継ぎ\n月曜の庭園散水は午後6時です。壁に最も近いスプリンクラーは通常、台座Cまで水が届きます。そのスプリンクラーだけを他のシステムから切り離して停止することはできません。展示事務所には、設置したばかりの作品に開場までかぶせられる背の高い防水カバーがあります。階段下の施錠された戸棚に保管しています。作品の仕上げにカバーが触れないようにできれば、作家の作業後に技術者が取り付けられます。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "It has a power supply under the deck.",
+          "It is beside the garden wall.",
+          "Its location is sheltered overhead.",
+          "It is designed for long screw fittings."
+        ],
+        "choices_ja": [
+          "踏み板の下に電源がある。",
+          "庭の壁の横にある。",
+          "頭上に屋根のある場所にある。",
+          "長いねじ留め具で使うように設計されている。"
+        ],
+        "answer": 2,
+        "explanation_ja": "台座Aだけは屋根のある場所にあります。",
+        "question": "What advantage does base A have?",
+        "evidence": "Base A is in the covered area"
+      },
+      {
+        "choices": [
+          "Base A",
+          "Base B",
+          "Either base A or base B",
+          "Base C"
+        ],
+        "choices_ja": [
+          "台座A",
+          "台座B",
+          "台座Aか台座Bのどちらか",
+          "台座C"
+        ],
+        "answer": 3,
+        "explanation_ja": "作品は外部電源と深い留め具の両方が必要で、案内ではCだけが両方に対応します。",
+        "question": "Which base meets the artist's equipment requirements?"
+      },
+      {
+        "choices": [
+          "Water will reach the suitable base before the finish sets.",
+          "The exhibition office will unplug base C for the opening.",
+          "The artist plans to move the sculpture to the covered area.",
+          "A technician will dismantle every stand during watering."
+        ],
+        "choices_ja": [
+          "適した台座に、塗装が硬化する前に水がかかるから。",
+          "開場に備えて展示事務所が台座Cの電源を外すから。",
+          "作家は作品を屋根のある場所へ移動する予定だから。",
+          "散水中に技術者が台をすべて解体するから。"
+        ],
+        "answer": 0,
+        "explanation_ja": "設置可能なCには月曜午後6時に水がかかります。月曜午後3時までに塗っても硬化には24時間かかるため、午後6時の散水にはカバーが必要です。",
+        "question": "Why will the artist need help before 6 P.M. on Monday?"
+      },
+      {
+        "choices": [
+          "Behind the sprinkler closest to the garden wall",
+          "In secured storage below the staircase",
+          "In the area below base C's deck",
+          "Next to the batteries at the exhibition office"
+        ],
+        "choices_ja": [
+          "庭の壁に最も近いスプリンクラーの後ろ",
+          "階段下の施錠された保管場所",
+          "台座Cの踏み板の下",
+          "展示事務所の電池の横"
+        ],
+        "answer": 1,
+        "explanation_ja": "引継ぎで、階段下の施錠した戸棚にあると述べています。",
+        "question": "Where is the protective cover stored?",
+        "evidence": "the locked cupboard under the stairs"
+      },
+      {
+        "choices": [
+          "It must be connected to the exhibition power supply.",
+          "The feet of the stand must first be shortened.",
+          "The sprinkler system must be switched off at the wall.",
+          "It must stay clear of the coated surface."
+        ],
+        "choices_ja": [
+          "展示用電源に接続する必要がある。",
+          "先にスタンドの脚を短くする必要がある。",
+          "壁で散水設備を停止する必要がある。",
+          "塗装面に接触しないようにする。"
+        ],
+        "answer": 3,
+        "explanation_ja": "カバーが塗りたての仕上げに触れなければ取り付けできます。",
+        "question": "What condition applies when staff put the cover on?",
+        "evidence": "provided the finish is not touched by the cover"
+      }
+    ]
   }
 ]
