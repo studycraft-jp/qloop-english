@@ -3078,5 +3078,775 @@
         "kind": "語彙"
       }
     ]
+  },
+  {
+    "id": "s941",
+    "docType": "メール",
+    "title": "試験用の引き手を先に送る連絡",
+    "passage": "Subject: Sample handles for the drawer test\nThe sample drawer faces will arrive in two cases. We will send the handles separately because our supplier has [1] the finish on them. Before drilling any holes, place one handle against a face and check that both ends lie flat. [2] That residue can prevent the handle from sitting level even when the holes are correctly spaced.\nIf the gaps are caused by the shape of the handle, send a close-up [3] shows both ends. Please do not [4] the back with a file. We can replace any handle whose feet are uneven.",
+    "translation_ja": "件名：引き出し試験用の見本取っ手\n見本の引き出し前板は2箱で届きます。納入業者が取っ手の仕上げを変更したため、取っ手は別便で送ります。穴を開ける前に取っ手を一つ前板に当て、両端が平らに接するか確認してください。端の下に研磨材の残りが付いていないか見てください。それが残ると、穴の間隔が正しくても取っ手が水平に収まらない場合があります。\n隙間の原因が取っ手の形そのものなら、両端が写った拡大写真を送ってください。裏をやすりで削らないでください。脚が不ぞろいな取っ手は交換できます。",
+    "questions": [
+      {
+        "choices": [
+          "changed",
+          "change",
+          "changing",
+          "changes"
+        ],
+        "choices_ja": [
+          "変更した（過去分詞）",
+          "変更する（原形）",
+          "変更している（現在分詞）",
+          "変更する（三単現）"
+        ],
+        "answer": 0,
+        "explanation_ja": "has に続き、業者が仕上げを変更したことを表す現在完了にするため changed が必要です。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "Make sure the mounting holes are wide enough for the screws.",
+          "Check the underside of each end for leftover polishing compound.",
+          "Every handle has already been washed and dried before packing.",
+          "Leave the test drawer closed while you remove its front panel."
+        ],
+        "choices_ja": [
+          "ねじを入れられる穴の幅か確認してください。",
+          "端の下に研磨材の残りが付いていないか見てください。",
+          "取っ手はすべて梱包前に洗って乾燥させました。",
+          "前板を外す間、試験用の引き出しは閉めたままにしてください。"
+        ],
+        "answer": 1,
+        "explanation_ja": "次文の That residue は取っ手の下に残った研磨材を指します。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "that",
+          "whom",
+          "where",
+          "whose"
+        ],
+        "choices_ja": [
+          "～するところの（関係代名詞）",
+          "～する人を（関係代名詞）",
+          "～する場所（関係副詞）",
+          "～の（所有を表す関係代名詞）"
+        ],
+        "answer": 0,
+        "explanation_ja": "先行詞は a close-up で、shows の主語になれる関係代名詞 that が適切です。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "lock",
+          "fold",
+          "declare",
+          "grind"
+        ],
+        "choices_ja": [
+          "施錠する",
+          "折る",
+          "申告する",
+          "削る"
+        ],
+        "answer": 3,
+        "explanation_ja": "やすりで取っ手の裏側を削ると形を変えてしまうので、grind しないよう指示しています。",
+        "kind": "語彙"
+      }
+    ]
+  },
+  {
+    "id": "s942",
+    "docType": "お知らせ",
+    "title": "催事開始前に閉じる引換箱",
+    "passage": "Prize envelopes for the children's drawing day will be placed in the small box beside the entrance. Please collect an envelope only after your claim code has been [1] at the desk. The numbers on the envelopes are in a different order from the list on the desk. [2] This lets us put the envelopes into the box without showing which prize goes with each number.\nThe box will be [3] during the welcome speech. When it reopens, wait for the clerk to read your number instead of [4] into the box yourself.",
+    "translation_ja": "子どものお絵描き会の賞品封筒は入り口そばの小箱に入れます。窓口で引換コードが確認されてから封筒を受け取ってください。封筒の番号は窓口の一覧と違う順です。各封筒の賞品名は中のカードにだけ記載します。そうすれば、各番号の賞品を見せずに封筒を箱に入れられます。\n歓迎の挨拶中は箱を閉めます。再開したら、自分で箱の中に手を入れず、係員が番号を読むのをお待ちください。",
+    "questions": [
+      {
+        "choices": [
+          "verify",
+          "verifies",
+          "verified",
+          "verifying"
+        ],
+        "choices_ja": [
+          "確認する（原形）",
+          "確認する（三単現）",
+          "確認された（過去分詞）",
+          "確認している（現在分詞）"
+        ],
+        "answer": 2,
+        "explanation_ja": "has been に続く現在完了の受け身を作るため verified が適切です。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "A description of the prize appears beside every number on the outside.",
+          "The prize name is printed only on the card inside each envelope.",
+          "Every envelope will be left open with the name card sticking out.",
+          "The desk clerk will display each envelope next to a picture of its prize."
+        ],
+        "choices_ja": [
+          "各番号の横、封筒の外側に賞品の説明があります。",
+          "各封筒の賞品名は中のカードにだけ記載します。",
+          "カードの名前が見えるよう封筒はすべて開けたままにします。",
+          "窓口係は各封筒を対応する賞品の絵の横に置きます。"
+        ],
+        "answer": 1,
+        "explanation_ja": "賞品と番号の対応が見えないようにするには、中のカードのみに名前を載せます。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "painted",
+          "counted",
+          "sorted",
+          "closed"
+        ],
+        "choices_ja": [
+          "塗装された",
+          "数えられた",
+          "仕分けされた",
+          "閉められた"
+        ],
+        "answer": 3,
+        "explanation_ja": "続いて再開時の指示があるので、歓迎の挨拶中は箱を閉じると分かります。",
+        "kind": "語彙"
+      },
+      {
+        "choices": [
+          "reached",
+          "reach",
+          "reaching",
+          "reaches"
+        ],
+        "choices_ja": [
+          "手を伸ばした（過去・過去分詞）",
+          "手を伸ばす（原形）",
+          "手を伸ばすこと",
+          "手を伸ばす（三単現）"
+        ],
+        "answer": 2,
+        "explanation_ja": "instead of の直後には動名詞 reaching を置きます。",
+        "kind": "文法"
+      }
+    ]
+  },
+  {
+    "id": "s943",
+    "docType": "記事",
+    "title": "商店街の雨どいの水を植木へ分ける試験",
+    "passage": "A row of shops in Belraven is testing a small divider inside a rain gutter. Until now, almost all the water flowed into the container under the first drain. In heavy rain, the other two containers remained [1]. The new divider guides part of the stream into a second channel. [2] The shop owners can now water the plants at both ends without carrying a full can along the row.\nThe divider can be [3] without detaching the gutter. Workers will [4] how much water reaches each container before deciding whether to keep it.",
+    "translation_ja": "ベルラヴェンの商店の並びで、雨どいに小さな仕切りを入れる試験をしている。これまでは雨水のほとんどが最初の排出口の下の容器にだけ入った。大雨でも他の2つの容器はほぼ空のままだった。新しい仕切りは流れの一部を第2の水路へ導く。そこから両端の容器に水を送る小さな吐き口2つに水が入る。店主たちは今では満杯のじょうろを通りに沿って運ばず、両端で植物に水をやれる。\n雨どいを外さず仕切りだけ取り外せる。作業者は各容器にどれだけ水が来るかを測定し、仕切りを残すか決める。",
+    "questions": [
+      {
+        "choices": [
+          "extremely heavy",
+          "fully sealed",
+          "deliberately blocked",
+          "nearly empty"
+        ],
+        "choices_ja": [
+          "非常に重い",
+          "完全に密閉された",
+          "意図的に塞がれた",
+          "ほぼ空の"
+        ],
+        "answer": 3,
+        "explanation_ja": "水のほとんどが最初の容器に入っていたので、ほかの容器はほぼ空のままでした。",
+        "kind": "語彙"
+      },
+      {
+        "choices": [
+          "That channel leads to two small outlets that feed the containers at the ends.",
+          "The second channel directs all the water back to the first container.",
+          "Both end containers will remain disconnected until the experiment finishes.",
+          "Workers plugged the second channel when the first plants were watered."
+        ],
+        "choices_ja": [
+          "そこから両端の容器に水を送る小さな吐き口2つに水が入ります。",
+          "第2の水路は水をすべて最初の容器に戻します。",
+          "試験が終わるまで両端の容器には水路を接続しません。",
+          "最初の植物に水をやったときに第2水路を栓で塞ぎました。"
+        ],
+        "answer": 0,
+        "explanation_ja": "両端で水を使えるのは、第2水路が両端の容器に水を送るからです。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "remove",
+          "removed",
+          "removal",
+          "removing"
+        ],
+        "choices_ja": [
+          "取り外す（原形）",
+          "取り外された（過去分詞）",
+          "取り外し（名詞）",
+          "取り外している（現在分詞）"
+        ],
+        "answer": 1,
+        "explanation_ja": "can be に続く受け身の過去分詞 removed が適切です。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "deliver",
+          "erase",
+          "measure",
+          "empty"
+        ],
+        "choices_ja": [
+          "配達する",
+          "消す",
+          "測定する",
+          "空にする"
+        ],
+        "answer": 2,
+        "explanation_ja": "各容器に届く水の量を把握して試験の成果を判断するため measure が適切です。",
+        "kind": "語彙"
+      }
+    ]
+  },
+  {
+    "id": "s944",
+    "docType": "広告",
+    "title": "交換用の名札の裏に付ける静音ピン",
+    "passage": "At Selvask Badge Works we replace damaged badge pins without making a new nameplate. Bring the badge and any loose pieces so we can see how the original pin was [1] to the back. Our quieter fastener uses a padded clip instead of a spring that snaps shut. [2] The cloth has to pass through the clip without being compressed too tightly.\nIf you want to compare two fasteners, we can [3] them on a plain badge while you wait. Once you've chosen one, we will [4] it to your own nameplate.",
+    "translation_ja": "セルヴァスク名札工房では、新しい名札を作らず壊れたピンだけを交換します。元のピンが裏にどのように取り付けられていたか確認できるよう、名札と外れた部品をお持ちください。静かな留め具にはパチンと閉まるばねではなく、パッド付きクリップを使います。クリップを使う予定の制服なども持参してください。布は強く締め付けられずにクリップに通る必要があります。\n比較したい場合は、お待ちの間に無地の名札で2種類の留め具を実演できます。選んだ留め具をご自身の名札に取り付けます。",
+    "questions": [
+      {
+        "choices": [
+          "attach",
+          "attached",
+          "attaching",
+          "attachment"
+        ],
+        "choices_ja": [
+          "取り付ける（原形）",
+          "取り付けられた（過去分詞）",
+          "取り付けている（現在分詞）",
+          "取付部（名詞）"
+        ],
+        "answer": 1,
+        "explanation_ja": "was に続き元のピンが裏に付けられていたことを表す受け身の attached が合います。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "You won't need to show us any of the clothing you wear with the badge.",
+          "Always remove the pad before trying the fastener on cloth.",
+          "Please bring the uniform or other garment you intend to clip it to.",
+          "Choose the tightest clip without testing it on the garment."
+        ],
+        "choices_ja": [
+          "名札と一緒に使う衣類をお見せいただく必要はありません。",
+          "布に試す前に必ずパッドを外してください。",
+          "クリップを使う予定の制服なども持参してください。",
+          "衣類に試さず一番きついクリップを選んでください。"
+        ],
+        "answer": 2,
+        "explanation_ja": "布の厚みがクリップに合うか確認するため、実際の衣類を持参するよう頼む文です。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "fold",
+          "predict",
+          "translate",
+          "demonstrate"
+        ],
+        "choices_ja": [
+          "折りたたむ",
+          "予測する",
+          "翻訳する",
+          "実演する"
+        ],
+        "answer": 3,
+        "explanation_ja": "比較のため、見本の名札で使い方を見せられるので demonstrate が適切です。",
+        "kind": "語彙"
+      },
+      {
+        "choices": [
+          "fit",
+          "mail",
+          "erase",
+          "borrow"
+        ],
+        "choices_ja": [
+          "取り付ける",
+          "郵送する",
+          "消す",
+          "借りる"
+        ],
+        "answer": 0,
+        "explanation_ja": "選んだ金具を客の名札に装着するので fit A to B が適切です。",
+        "kind": "語彙"
+      }
+    ]
+  },
+  {
+    "id": "s945",
+    "docType": "社内文書",
+    "title": "清掃後の作業ブースを予約枠に戻す",
+    "passage": "When a booth finishes a dusty task, mark its status as “cleaning” on the booking board. The display will [1] the booth from the list of available spaces. Do not mark it available just because the floor looks clear. [2] Both surfaces must be checked before the booth can be allocated to another user.\nOnce the booth has been [3], enter your initials beside the time. Your initials record who completed the check. To reserve the booth yourself, open the booking form and [4] a new reservation for your own time slot.",
+    "translation_ja": "ブースでほこりの出る作業が終わったら、予約画面で「清掃中」と記録してください。画面の空きスペース一覧からそのブースが外れます。床がきれいに見えるだけで空きとしないでください。作業台にも薄いほこりが残っていないか確認します。両方を点検してから次の利用者に割り当てます。\nブースの点検が終わったら、時刻の横にイニシャルを入れてください。イニシャルで確認者を記録します。ご自身でブースを確保するには予約フォームを開き、使う時間枠の新規予約を作成します。",
+    "questions": [
+      {
+        "choices": [
+          "remove",
+          "freeze",
+          "count",
+          "announce"
+        ],
+        "choices_ja": [
+          "取り除く",
+          "凍らせる",
+          "数える",
+          "公表する"
+        ],
+        "answer": 0,
+        "explanation_ja": "清掃中は空きスペース一覧に表示しないので remove が適切です。",
+        "kind": "語彙"
+      },
+      {
+        "choices": [
+          "The worktop also needs to be examined for a fine layer of dust.",
+          "The floor is the only surface we check after dusty work.",
+          "A booking can begin as soon as the user moves their tools away.",
+          "We check the worktop the next day, after another user has worked there."
+        ],
+        "choices_ja": [
+          "作業台にも薄いほこりが残っていないか確認します。",
+          "ほこりの出る作業後に見る表面は床だけです。",
+          "利用者が道具を移した時点で次の予約を開始できます。",
+          "次の利用者が使った翌日に作業台を点検します。"
+        ],
+        "answer": 0,
+        "explanation_ja": "Both surfaces のもう一方が作業台で、次の利用前に点検する必要があります。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "inspect",
+          "inspects",
+          "inspected",
+          "inspection"
+        ],
+        "choices_ja": [
+          "点検する（原形）",
+          "点検する（三単現）",
+          "点検された（過去分詞）",
+          "点検（名詞）"
+        ],
+        "answer": 2,
+        "explanation_ja": "has been に続いて点検されたことを示す受け身の inspected を使います。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "cancel",
+          "create",
+          "deny",
+          "postpone"
+        ],
+        "choices_ja": [
+          "取り消す",
+          "作成する",
+          "拒否する",
+          "延期する"
+        ],
+        "answer": 1,
+        "explanation_ja": "ブースを自分用に確保したい場合は、予約フォームで新規予約を作成するので create が適切です。",
+        "kind": "語彙"
+      }
+    ]
+  },
+  {
+    "id": "s946",
+    "docType": "案内",
+    "title": "回収待ちの紙の模型を保護する",
+    "passage": "When the paper model workshop ends, put your unfinished model on the covered shelf at the back of the room. Each shelf position is [1] with a removable tag. Write your name on the tag, not on the model. [2] That will prevent the rough underside of the box from scratching the work below.\nReturn within a week to collect your model. We will keep completed work on a [3] shelf so staff can find it without moving any unfinished pieces. The instructor can [4] a small container if you need to take loose parts home.",
+    "translation_ja": "紙模型の講座が終わったら、未完成の作品は部屋の奥の覆い付きの棚に置きます。棚の各位置に外せる札が付いています。模型ではなく札に氏名を書きます。作品の上にもう一つ箱を置く必要があれば、間に滑らかな板を挟んでください。そうすれば箱のざらざらした底が下の作品を傷つけません。\n模型は1週間以内に戻って受け取ってください。完成作は別の棚に保管するので、職員は未完成品を動かさずに見つけられます。ばらの部品を持ち帰る必要があれば、講師が小さな容器を用意できます。",
+    "questions": [
+      {
+        "choices": [
+          "mark",
+          "marking",
+          "marks",
+          "marked"
+        ],
+        "choices_ja": [
+          "目印を付ける（原形）",
+          "目印を付けている（現在分詞）",
+          "目印を付ける（三単現）",
+          "目印を付けられた（過去分詞）"
+        ],
+        "answer": 3,
+        "explanation_ja": "is と with a removable tag の間で、札で印を付けられているという受け身の marked が適切です。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "Put every spare box directly on the model underneath it.",
+          "The model can stay in contact with the rough bottom of its neighbor's box.",
+          "If a storage box must sit above a model, place a smooth board between them.",
+          "Remove the smooth board before setting a rough-bottomed box on top."
+        ],
+        "choices_ja": [
+          "予備の箱はすべて下の模型に直接載せてください。",
+          "隣の箱のざらざらした底が模型に触れていても構いません。",
+          "作品の上にもう一つ箱を置く必要があれば、間に滑らかな板を挟んでください。",
+          "底のざらついた箱を上に置く前に、滑らかな板を外してください。"
+        ],
+        "answer": 2,
+        "explanation_ja": "箱と模型の接触を防ぐ板を挟む手順が、直後の傷を防ぐという説明につながります。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "collapsed",
+          "missing",
+          "locked away",
+          "separate"
+        ],
+        "choices_ja": [
+          "崩れた",
+          "見当たらない",
+          "利用できない場所にしまわれた",
+          "別の"
+        ],
+        "answer": 3,
+        "explanation_ja": "未完成作を動かさず見つけられるよう、完成作を別に保管します。",
+        "kind": "語彙"
+      },
+      {
+        "choices": [
+          "puncture",
+          "scan",
+          "flatten",
+          "provide"
+        ],
+        "choices_ja": [
+          "穴を開ける",
+          "読み取る",
+          "平らにする",
+          "用意する"
+        ],
+        "answer": 3,
+        "explanation_ja": "部品を持ち帰れるよう容器を提供する意味の provide が適切です。",
+        "kind": "語彙"
+      }
+    ]
+  },
+  {
+    "id": "s947",
+    "docType": "手紙",
+    "title": "包装表示に混じった暫定ロゴの確認",
+    "passage": "Dear Ms. Trevenhal,\nThank you for sending a photograph of the box from your first model kit. The illustrated side matches the print sample we kept. The back, though, carries a logo [1] from the one used on the final production runs. [2] If that reading is accurate, the box may have been printed before the new logo was approved.\nPlease send a close photograph of the back flap if it has not been [3]. We are trying to [4] the order in which the designs appeared, so please leave any old inspection marks in the photograph.",
+    "translation_ja": "トレヴェンハル様\n初回の模型キットの箱の写真をお送りくださりありがとうございます。イラスト面は保管していた印刷見本と一致します。ただし、裏面には最終製造時に使ったものとは異なるロゴがあります。ロゴのすぐ下の小さな印は「試作」と読めるようです。その読みが正しければ、新ロゴ承認前に印刷した箱かもしれません。\n裏の折り返しが切り落とされていなければ、そこの拡大写真を送ってください。どの順でデザインが現れたかを確認しようとしているので、古い検査印も写真に残してください。",
+    "questions": [
+      {
+        "kind": "語彙",
+        "choices": [
+          "correct",
+          "different",
+          "unrelated",
+          "identical"
+        ],
+        "choices_ja": [
+          "正しい",
+          "異なる",
+          "無関係な",
+          "同一の"
+        ],
+        "answer": 1,
+        "explanation_ja": "from the one と合わせて「採用品とは異なる」を表す different が適切です。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "The small mark under the logo is completely illegible.",
+          "The new logo was put on the box after the kit was sold.",
+          "The small mark just under the logo seems to say 'trial.'",
+          "We have already erased the only mark below the logo."
+        ],
+        "choices_ja": [
+          "ロゴ下の小さな印は完全に判読不能です。",
+          "キットを販売した後に新ロゴが箱に付けられました。",
+          "ロゴのすぐ下の小さな印は「試作」と読めるようです。",
+          "ロゴ下にあった唯一の印はすでに消しました。"
+        ],
+        "answer": 2,
+        "explanation_ja": "次文でいう that reading は小さな印の文字を「試作」と読んだことです。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "removing",
+          "removed",
+          "remove",
+          "removal"
+        ],
+        "choices_ja": [
+          "切り離している（現在分詞）",
+          "切り離された（過去分詞）",
+          "切り離す（原形）",
+          "取り外し（名詞）"
+        ],
+        "answer": 1,
+        "explanation_ja": "has not been と組み合わせ、折り返しが切り離されていないことを表す removed が適切です。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "establish",
+          "dictate",
+          "delete",
+          "invert"
+        ],
+        "choices_ja": [
+          "確定する",
+          "指示する",
+          "削除する",
+          "逆にする"
+        ],
+        "answer": 0,
+        "explanation_ja": "古い印を資料として、デザインが登場した順を確認するので establish が適切です。"
+      }
+    ]
+  },
+  {
+    "id": "s948",
+    "docType": "レビュー",
+    "title": "机の下のフックでコードを分ける",
+    "passage": "I needed a cable hook that would attach to a desk without a screw. This version has two soft loops, one wide and one narrow. It kept the cords off the floor, but my charging lead was too [1] for the larger loop and slid out whenever I moved the laptop. [2] After I switched loops, the lead stayed in place when I moved the computer.\nThe hook is firmly [3] under the edge of the desk. I would buy it again, [4] users with several thick cables may need a model with more wide loops.",
+    "translation_ja": "ねじなしで机に付けられるコード用フックが必要でした。この製品には大小2つのやわらかい輪があります。コードを床から離せましたが、充電コードは大きい輪には細すぎて、ノートパソコンを動かすたびに抜けました。そこで、大きい輪から充電コードを外して、小さい輪に通しました。輪を替えると、パソコンを動かしてもコードは所定の場所にとどまりました。\nフックは机の縁の下にしっかり取り付けられています。また買いたいですが、太いコードが何本もある人には広い輪の多い機種が必要かもしれません。",
+    "questions": [
+      {
+        "choices": [
+          "thin",
+          "wide",
+          "thick",
+          "bulky"
+        ],
+        "choices_ja": [
+          "細い",
+          "幅広い",
+          "太い",
+          "かさばる"
+        ],
+        "answer": 0,
+        "explanation_ja": "大きい輪だと抜けて小さい輪で固定できるため、コードが細すぎたと分かります。",
+        "kind": "語彙"
+      },
+      {
+        "choices": [
+          "I left the charging lead in the large loop without changing anything.",
+          "I removed both loops and let the lead run directly to the floor.",
+          "I took the lead out of the wide loop and put it through the narrow one.",
+          "I returned the hook before trying the smaller loop."
+        ],
+        "choices_ja": [
+          "何も変えず、充電コードは大きい輪に入れたままにしました。",
+          "両方の輪を外し、コードを床に直接伸ばしました。",
+          "大きい輪から充電コードを外して小さい輪に通しました。",
+          "小さい輪を試す前にフックを返品しました。"
+        ],
+        "answer": 2,
+        "explanation_ja": "次文は輪を替えた後に改善したと述べるため、大きい輪から小さい輪へ移し替える文が合います。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "mount",
+          "mounted",
+          "mounting",
+          "mounts"
+        ],
+        "choices_ja": [
+          "取り付ける（原形）",
+          "取り付けられた（過去分詞）",
+          "取り付けている（現在分詞）",
+          "取り付ける（三単現）"
+        ],
+        "answer": 1,
+        "explanation_ja": "is firmly に続き、フックが取り付けられているという受け身の mounted を使います。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "unless",
+          "because",
+          "so that",
+          "although"
+        ],
+        "choices_ja": [
+          "～しない限り",
+          "～だから",
+          "～するように",
+          "～ではあるけれど"
+        ],
+        "answer": 3,
+        "explanation_ja": "自分なら買い直すが太いコードが複数ある利用者には別機種がよい場合がある、という譲歩の although が合います。",
+        "kind": "文法"
+      }
+    ]
+  },
+  {
+    "id": "s949",
+    "docType": "手紙",
+    "title": "座ったままでも届く受取棚への変更",
+    "passage": "Dear Mr. Parvenek,\nThank you for pointing out that the shelf in the delivery alcove is hard for customers to [1] from a seated position. We measured the space yesterday. The regular delivery cart fits beneath the shelf, but lowering the shelf over the cart would block its sliding handle. [2] Customers will not need to wait for the cart to be moved before collecting their bags.\nThe new shelf will be [3] next Thursday. Until that work is done, call the desk when you arrive and a staff member will [4] your order out to you.",
+    "translation_ja": "パーヴェネク様\n荷物受取のくぼみにある棚は、座った姿勢から手が届きにくいというご指摘をありがとうございました。昨日、空間を測りました。通常の配送カートは棚の下に入りますが、そのまま棚を低くすると引き出し式の取っ手がふさがります。そこで、壁の反対側に高さを下げた棚を設けます。お客様は、台車が移されるまで待たずに袋を受け取れます。\n新しい棚は次の木曜に取り付けます。工事が済むまでは到着時に窓口へお電話ください。職員がお客様の注文品を外までお持ちします。",
+    "questions": [
+      {
+        "choices": [
+          "rename",
+          "promote",
+          "catalog",
+          "reach"
+        ],
+        "choices_ja": [
+          "名前を変更する",
+          "販売を促進する",
+          "目録に載せる",
+          "手が届く"
+        ],
+        "answer": 3,
+        "explanation_ja": "座った状態から棚に手を届かせるのが難しいので reach が適切です。",
+        "kind": "語彙"
+      },
+      {
+        "choices": [
+          "The shelf will be lowered directly over the parked delivery cart.",
+          "Customers must move the cart before they can use the low shelf.",
+          "We will put a lower shelf on the opposite side of the alcove.",
+          "We intend to make the existing tall shelf even higher."
+        ],
+        "choices_ja": [
+          "停めた配送カートの真上で棚の高さを下げます。",
+          "お客様が台車を動かさないと低い棚を使えません。",
+          "そこで、くぼみの反対側に高さを下げた棚を設けます。",
+          "今の高い棚をさらに高くする予定です。"
+        ],
+        "answer": 2,
+        "explanation_ja": "棚の場所を離せばカートの取っ手をふさがず、台車を移すのを待つ必要がありません。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "install",
+          "installed",
+          "installation",
+          "installing"
+        ],
+        "choices_ja": [
+          "取り付ける（原形）",
+          "取り付けられた（過去分詞）",
+          "取付工事（名詞）",
+          "取り付けている（現在分詞）"
+        ],
+        "answer": 1,
+        "explanation_ja": "will be に続いて受け身を作る過去分詞 installed が適切です。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "bring",
+          "move away",
+          "store",
+          "cancel"
+        ],
+        "choices_ja": [
+          "持ってくる",
+          "運び去る",
+          "保管する",
+          "取り消す"
+        ],
+        "answer": 0,
+        "explanation_ja": "棚の工事が済むまでは、担当者が注文品を外で待つ客のところへ持っていきます。",
+        "kind": "語彙"
+      }
+    ]
+  },
+  {
+    "id": "s950",
+    "docType": "レビュー",
+    "title": "小さなカメラ用の手首ストラップの留め具",
+    "passage": "I bought this camera strap so I could keep the camera steady when taking pictures outside. The loop fits over my wrist, and there is a button for [1] the strap from the camera body. The first time I tried it with gloves, my thumb covered the guide mark next to the button. [2] Once I could see that mark again, I could undo the strap without pressing the nearby power switch.\nThe strap feels secure [3] it is clipped in fully. I would still [4] it over a table the first time you take it off.",
+    "translation_ja": "外で写真を撮るときにカメラを安定させるため、このストラップを買いました。輪は手首に通せて、カメラ本体からストラップを外すボタンがあります。手袋をしたまま初めて試すと、親指がボタン横の目印を隠しました。そこで、反対側から近づけるようカメラを手の中で回しました。その印がまた見えるようになり、そばにある電源スイッチを押さずに外せました。\nストラップは奥までしっかりはまっていれば安定しています。それでも最初に外すときは机の上で試すことを勧めます。",
+    "questions": [
+      {
+        "choices": [
+          "releasing",
+          "release",
+          "released",
+          "releases"
+        ],
+        "choices_ja": [
+          "外すこと",
+          "外す（原形）",
+          "外した（過去・過去分詞）",
+          "外す（三単現）"
+        ],
+        "answer": 0,
+        "explanation_ja": "前置詞 for に続き、そのボタンの用途を示す動名詞 releasing が適切です。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "I left my thumb over the mark because the mark was already visible.",
+          "I turned the camera in my hand so I could approach from the other side.",
+          "I covered both the switch and the guide with thick tape.",
+          "I scraped off the guide mark before trying the button again."
+        ],
+        "choices_ja": [
+          "印はすでに見えたので、親指をその上に置いたままにしました。",
+          "反対側から近づけるようカメラを手の中で回しました。",
+          "スイッチと目印の両方を分厚いテープで覆いました。",
+          "ボタンを試し直す前に目印を削り落としました。"
+        ],
+        "answer": 1,
+        "explanation_ja": "次文で印が再び見えたと述べています。持ち方を変えて親指が印を隠さなくなったと考えられます。",
+        "kind": "文挿入"
+      },
+      {
+        "choices": [
+          "despite",
+          "during",
+          "when",
+          "alongside"
+        ],
+        "choices_ja": [
+          "～にもかかわらず",
+          "～の間に",
+          "～するとき",
+          "～と並んで"
+        ],
+        "answer": 2,
+        "explanation_ja": "it is clipped in fully という節を導いて状態の条件を示せる when が適切です。",
+        "kind": "文法"
+      },
+      {
+        "choices": [
+          "hang",
+          "discard",
+          "market",
+          "test"
+        ],
+        "choices_ja": [
+          "つるす",
+          "廃棄する",
+          "販売する",
+          "試す"
+        ],
+        "answer": 3,
+        "explanation_ja": "初めて外すときは落下を防ぐため机の上で操作を試すという意味です。",
+        "kind": "語彙"
+      }
+    ]
   }
 ]
