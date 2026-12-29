@@ -1,0 +1,782 @@
+[
+  {
+    "id": "t501",
+    "part": 4,
+    "topic": "社内連絡",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Before you put today's prototype photos in the shared folder, here's a reminder about the naming rule. The folder is sorted by model, not by department. If two departments photograph the same prototype, use the same model code at the start of both file names."
+      },
+      {
+        "s": 0,
+        "text": "The sticker isn't always the whole story. Some of the cases were reused, so the code printed on the outside may belong to an earlier model. Check the card tied to the handle before you name the file. If the card is missing, leave the photo in your own folder until the lab identifies it."
+      }
+    ],
+    "translation_ja": "今日の試作品の写真を共有フォルダーに入れる前に、ファイル名の決まりを確認します。フォルダーは部署別ではなく、型式別に整理されています。2部署が同じ試作品を撮ったら、両方のファイル名を同じ型式コードで始めてください。\n\nシールだけでは分からないこともあります。再利用したケースがあるので、外側に印刷されたコードは旧型のものかもしれません。ファイル名を付ける前に取っ手に結んであるカードを確認してください。カードがなければ、試験室で型式を確認できるまで自分のフォルダーに写真を置いてください。",
+    "questions": [
+      {
+        "choices": [
+          "Lab workers printing new case stickers",
+          "Clients selecting a model from photos",
+          "Staff documenting test products",
+          "Handle suppliers sorting their orders"
+        ],
+        "choices_ja": [
+          "ケース用の新しいシールを印刷する試験室の職員",
+          "写真で型式を選ぶ顧客",
+          "試験用製品を記録する社員",
+          "注文を仕分ける取っ手の納入業者"
+        ],
+        "answer": 2,
+        "explanation_ja": "試作品の写真を撮って社内の共有フォルダーに入れる担当者が対象です。",
+        "question": "Who most likely are the listeners?",
+        "question_ja": "聞き手はおそらくどのような人たちですか。"
+      },
+      {
+        "choices": [
+          "The lab needs a larger sticker for each case.",
+          "New cases do not have handles for the cards.",
+          "Teams must photograph every sticker separately.",
+          "Labels may refer to a different item."
+        ],
+        "choices_ja": [
+          "試験室が各ケースにより大きなシールを必要としているから。",
+          "新しいケースにはカードを付ける取っ手がないから。",
+          "各チームが各シールを個別に撮影しなければならないから。",
+          "ラベルが別の品を指すことがあるから。"
+        ],
+        "answer": 3,
+        "explanation_ja": "ケースは再利用されることがあり、シールのコードが中の試作品と一致しない場合があります。",
+        "question": "Why does the speaker say, \"The sticker isn't always the whole story.\"?",
+        "question_ja": "話し手はなぜ「シールだけでは分からないこともあります」と言いますか。"
+      },
+      {
+        "choices": [
+          "Put the photo in another shared folder.",
+          "Enter the code from an earlier model.",
+          "Tie a second card to the case handle.",
+          "Hold back the image."
+        ],
+        "choices_ja": [
+          "別の共有フォルダーに写真を入れる。",
+          "以前の型式のコードを入力する。",
+          "ケースの取っ手に2枚目のカードを結ぶ。",
+          "写真の共有を見合わせる。"
+        ],
+        "answer": 3,
+        "explanation_ja": "試験室が型式を特定するまで、写真を自分のフォルダーに残すよう求めています。",
+        "question": "What should a listener do if there is no card?",
+        "question_ja": "カードがない場合、聞き手はどうすべきですか。"
+      }
+    ]
+  },
+  {
+    "id": "t502",
+    "part": 4,
+    "topic": "留守番電話",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Hi, this is the accountant from Norvekin Audio. Thanks for offering to buy our old mixing desk. Before you send the deposit, I need to clear something up about the photos you saw. The wooden stand in those pictures is attached to the floor of our studio."
+      },
+      {
+        "s": 0,
+        "text": "The desk lifts right off it, but it won't sit level on a normal table because some cables plug into the bottom. You might want to measure twice. There's a drawing with the depth and clearance on the last page of the manual. Call me if you'd like to go through it together."
+      }
+    ],
+    "translation_ja": "こんにちは。ノーヴェキン・オーディオの経理担当です。古いミキシング卓の購入をお申し出いただき、ありがとうございます。手付金を送っていただく前に、写真についてお伝えしたいことがあります。写真にある木製の台はスタジオの床に固定されています。\n\n卓は台から簡単に外せますが、底に差し込むケーブルがあるので普通のテーブルには水平に置けません。寸法は念入りに確認したほうがいいですよ。取扱説明書の最終ページに、奥行きと必要な空間を示した図があります。一緒に確認したければお電話ください。",
+    "questions": [
+      {
+        "choices": [
+          "To ask for a larger deposit on the mixing desk",
+          "To explain an equipment limitation",
+          "To plan a photo session in the studio",
+          "To recommend a cable manufacturer"
+        ],
+        "choices_ja": [
+          "ミキシング卓の手付金を増額してもらうため",
+          "機材の設置上の制約を説明するため",
+          "スタジオでの撮影を計画するため",
+          "ケーブルメーカーを勧めるため"
+        ],
+        "answer": 1,
+        "explanation_ja": "売却予定のミキシング卓には下側の配線用の空間が必要だと伝える電話です。",
+        "question": "Why is the speaker calling?",
+        "question_ja": "話し手はなぜ電話していますか。"
+      },
+      {
+        "choices": [
+          "The buyer should check that the setup will fit.",
+          "The studio needs to order another wooden stand.",
+          "The drawing gives conflicting measurements for the table.",
+          "The desk is too heavy to lift off its base."
+        ],
+        "choices_ja": [
+          "買い手は設置に必要な寸法を確認すべきだから。",
+          "スタジオは別の木製の台を発注する必要があるから。",
+          "図面のテーブル寸法の記載が矛盾しているから。",
+          "卓は重すぎて台から外せないから。"
+        ],
+        "answer": 0,
+        "explanation_ja": "台は付属せず、底面にケーブルを差すので、設置場所に必要な空間があるか事前に確認してほしいという意味です。",
+        "question": "Why does the speaker say, \"You might want to measure twice.\"?",
+        "question_ja": "話し手はなぜ「寸法は念入りに確認したほうがいいですよ」と言いますか。"
+      },
+      {
+        "choices": [
+          "It must be ordered separately online.",
+          "It contains an installation diagram.",
+          "It includes recent photos of the studio.",
+          "It shows how to detach the wooden stand from the floor."
+        ],
+        "choices_ja": [
+          "別途オンラインで注文する必要があります。",
+          "設置に役立つ図が載っています。",
+          "スタジオの最近の写真が載っています。",
+          "木製の台を床から取り外す方法が載っています。"
+        ],
+        "answer": 1,
+        "explanation_ja": "最終ページに奥行きと必要な空間を示す図があると述べています。",
+        "question": "What does the speaker say about the manual?",
+        "question_ja": "話し手は取扱説明書について何と言っていますか。"
+      }
+    ]
+  },
+  {
+    "id": "t503",
+    "part": 4,
+    "topic": "店内放送",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "If you've arranged a trade-in here today, please leave any lenses attached to the camera body until our staff have checked the serial numbers. A lens you want to keep can still help us see how the camera responds. Let us know before you set the camera down if you're keeping any of its parts."
+      },
+      {
+        "s": 0,
+        "text": "For a camera without a battery, we have a few charged ones at the service desk. We can check the older models there, too, but the test takes longer if parts have to warm up. Feel free to browse the used equipment while you wait."
+      }
+    ],
+    "translation_ja": "本日当店で下取りを申し込まれたお客様は、スタッフが製造番号を確認するまで、レンズをカメラ本体に付けたままにしてください。お手元に残したいレンズでも、カメラの動作確認に役立ちます。カメラを台に置く前に、手元に残す部品があればお知らせください。\n\nバッテリーがないカメラには、サービスカウンターに充電済みのバッテリーがいくつかあります。古い機種もそこで点検できますが、部品を暖める必要があれば点検に時間がかかります。お待ちの間、中古機材をどうぞご覧ください。",
+    "questions": [
+      {
+        "choices": [
+          "Customers exchanging used gear",
+          "Staff organizing the battery inventory",
+          "Photographers renting lenses for the day",
+          "Shoppers looking for a serial number label"
+        ],
+        "choices_ja": [
+          "中古機材を下取りに出す客",
+          "バッテリーの在庫を整理するスタッフ",
+          "その日だけレンズを借りる撮影者",
+          "製造番号のラベルを探している客"
+        ],
+        "answer": 0,
+        "explanation_ja": "店にカメラの下取りを申し込んでいる人への案内です。",
+        "question": "Who is the announcement intended for?",
+        "question_ja": "誰に向けた放送ですか。"
+      },
+      {
+        "choices": [
+          "It must be sold with any older camera.",
+          "It needs to warm up before display.",
+          "It will be used to charge a battery.",
+          "It can help with a functional check."
+        ],
+        "choices_ja": [
+          "古い機種ではカメラと一緒に売却しなければならないから。",
+          "展示前に暖める必要があるから。",
+          "バッテリーの充電に使うから。",
+          "動作確認に役立つから。"
+        ],
+        "answer": 3,
+        "explanation_ja": "手元に残す予定のレンズでも、カメラがどのように作動するかを確認するのに使えると説明しています。",
+        "question": "Why should a lens stay on the camera for now?",
+        "question_ja": "なぜ今はレンズをカメラに付けたままにするのですか。"
+      },
+      {
+        "choices": [
+          "Lenses for all of the older models",
+          "Replacement serial number stickers",
+          "Ready-to-use power sources",
+          "Brochures listing the used equipment"
+        ],
+        "choices_ja": [
+          "全旧型機種に対応するレンズ",
+          "交換用の製造番号シール",
+          "すぐに使える電源",
+          "中古機材の一覧パンフレット"
+        ],
+        "answer": 2,
+        "explanation_ja": "バッテリーのないカメラに使える充電済みのバッテリーが数個あると案内しています。",
+        "question": "What does the speaker say is available at the service desk?",
+        "question_ja": "サービスカウンターには何があると言っていますか。"
+      }
+    ]
+  },
+  {
+    "id": "t504",
+    "part": 4,
+    "topic": "空港・駅の案内",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Passengers using a digital ticket for today's airport express, please open the ticket itself before you reach the turnstiles. The white page with your purchase receipt may look nearly identical, but its code is for refunds. The scanners at the barriers won't recognize that code."
+      },
+      {
+        "s": 0,
+        "text": "Look for the green stripe across the top. If you bought several tickets together, slide to the next one after each person passes through. A staff member at the wide gate will help if you need to hand your phone back to someone. Please keep the lane clear for passengers behind you."
+      }
+    ],
+    "translation_ja": "本日の空港急行でデジタル乗車券をご利用のお客様は、改札に到着する前に乗車券そのものを表示してください。購入時の領収書を載せた白いページはほとんど同じに見えますが、そちらのコードは払い戻し用です。改札機では読み取れません。\n\n上部に緑色の帯がある画面をお探しください。乗車券をまとめて購入した場合は、お一人が通るたびにスライドして次の券を表示してください。後ろの方にスマートフォンを渡す必要がある場合は、幅の広い改札にいる係員がお手伝いします。後続のお客様のため通路を空けておいてください。",
+    "questions": [
+      {
+        "choices": [
+          "Airport staff checking purchase receipts",
+          "Drivers waiting near the wide gate",
+          "Customers requesting a refund at the ticket desk",
+          "Rail travelers using mobile passes"
+        ],
+        "choices_ja": [
+          "購入時の領収書を確認する空港職員",
+          "幅広の改札付近で待つ運転手",
+          "窓口で払い戻しを求める客",
+          "スマートフォンの乗車券を使う鉄道利用者"
+        ],
+        "answer": 3,
+        "explanation_ja": "空港急行のデジタル乗車券で改札を通る利用者に操作を説明しています。",
+        "question": "Who is this announcement intended for?",
+        "question_ja": "この放送は誰に向けたものですか。"
+      },
+      {
+        "choices": [
+          "It marks the lane for groups of several passengers.",
+          "It identifies the screen needed for entry.",
+          "It indicates that a refund has been approved.",
+          "It shows where to hand a phone to staff."
+        ],
+        "choices_ja": [
+          "複数人で利用する客のための列を示すから。",
+          "入場に必要な画面を見分けられるから。",
+          "払い戻しが承認されたことを示すから。",
+          "係員にスマートフォンを渡す場所を示すから。"
+        ],
+        "answer": 1,
+        "explanation_ja": "領収書画面は改札で使えず、緑の帯で乗車券の画面を見分けられます。",
+        "question": "Why does the speaker say, \"Look for the green stripe across the top.\"?",
+        "question_ja": "話し手はなぜ「上部に緑色の帯がある画面をお探しください」と言いますか。"
+      },
+      {
+        "choices": [
+          "On board the airport express",
+          "At the window that issues refunds",
+          "At the broad entry lane",
+          "At the end of the ticket line"
+        ],
+        "choices_ja": [
+          "空港急行の車内",
+          "払い戻し窓口",
+          "幅の広い改札口",
+          "切符購入の列の最後尾"
+        ],
+        "answer": 2,
+        "explanation_ja": "スマートフォンを後ろの人に渡す場合、幅広の改札にいる係員が手伝います。",
+        "question": "Where can passengers get help passing a phone back?",
+        "question_ja": "利用者はスマートフォンを後ろに渡す際、どこで手伝ってもらえますか。"
+      }
+    ]
+  },
+  {
+    "id": "t505",
+    "part": 4,
+    "topic": "ツアー・案内",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "We're about to walk onto the old flood platform. Stop at the first metal post and look at the rings cut into it. Our town used those marks to compare water levels long before anyone had instruments that sent readings to an office. The marks on the newer post are in centimeters."
+      },
+      {
+        "s": 0,
+        "text": "Take the numbers with a grain of salt. The old marks show how far the water rose above the lower steps, and two of those steps are now under a layer of gravel. When we get back to the entrance, you'll see a picture taken before that layer was added."
+      }
+    ],
+    "translation_ja": "これから古い洪水観測台に上がります。最初の金属の支柱で止まり、刻まれた輪を見てください。この町では、観測値を事務所に送る機器ができるずっと前から、あの印で水位を比較していました。新しいほうの支柱にはセンチメートルの目盛りがあります。\n\n数値はそのまま受け取らないでください。古い印は下の段からどれだけ水位が上がったかを示すもので、そのうち2段は今は砂利の下にあります。入口に戻ったら、砂利を敷く前に撮られた写真が見られます。",
+    "questions": [
+      {
+        "choices": [
+          "A factory making gravel for steps",
+          "A town office for flood insurance",
+          "A historical water-monitoring site",
+          "A gallery of metal instruments"
+        ],
+        "choices_ja": [
+          "階段向けの砂利を作る工場",
+          "洪水保険を扱う役所",
+          "昔の水位観測施設",
+          "金属製機器の展示室"
+        ],
+        "answer": 2,
+        "explanation_ja": "古い観測台に上がり、洪水時の水位を比較していた支柱の印を観察します。",
+        "question": "What are the listeners about to visit?",
+        "question_ja": "聞き手はこれからどこを見学しますか。"
+      },
+      {
+        "choices": [
+          "The original reference point is partly buried.",
+          "The newer post was removed from the platform.",
+          "The original instrument sent readings to the wrong office.",
+          "The entrance photo has an incorrect date."
+        ],
+        "choices_ja": [
+          "当初の測定の基準地点が一部埋まっているから。",
+          "新しい支柱が観測台から撤去されたから。",
+          "当時の機器が誤った事務所に観測値を送ったから。",
+          "入口の写真の日付が誤っているから。"
+        ],
+        "answer": 0,
+        "explanation_ja": "古い印は下の段からの水位を示しますが、そのうち2段が砂利の下にあり、今見える段からは正しく読み取れません。",
+        "question": "Why does the speaker say, \"Take the numbers with a grain of salt.\"?",
+        "question_ja": "話し手はなぜ「数値はそのまま受け取らないでください」と言いますか。"
+      },
+      {
+        "choices": [
+          "An earlier view of the site",
+          "Instruments that report water levels remotely",
+          "A metal post meant for a newer platform",
+          "A map of the gravel paths"
+        ],
+        "choices_ja": [
+          "以前の観測台の様子が分かる写真",
+          "遠隔で水位を報告する機器",
+          "新しい観測台用の金属支柱",
+          "砂利道の地図"
+        ],
+        "answer": 0,
+        "explanation_ja": "砂利が追加される前の写真が入口にあると説明しています。",
+        "question": "What will listeners see near the entrance?",
+        "question_ja": "聞き手は入口付近で何を見ますか。"
+      }
+    ]
+  },
+  {
+    "id": "t506",
+    "part": 4,
+    "topic": "ニュース・天気",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "A change is coming to the public scales at the waste depot this month. Until now, the depot has rounded every load up to the next ten kilograms. New scales will let it bill by the kilogram. Anyone bringing a very small load is likely to notice the biggest difference."
+      },
+      {
+        "s": 0,
+        "text": "There's one charge that won't budge. The fee for bringing in an old mattress is still twelve dollars. Depot staff say mattresses take up roughly the same space on the truck regardless of what they weigh. The change to the scales follows a successful trial at the depot's commercial entrance last winter."
+      }
+    ],
+    "translation_ja": "今月、ごみ処理場の一般利用者用の計量器が変わります。これまで、搬入物の重量は10キログラム単位で切り上げていました。新しい計量器の導入で、1キログラム単位で料金を請求できます。ごく少量を持ち込む人ほど大きな違いを感じそうです。\n\n変わらない料金が一つあります。古いマットレスの持ち込みは引き続き12ドルです。処理場の職員によると、マットレスは重量にかかわらずトラックでおおむね同じスペースを取ります。昨冬に業者用入口で試験導入が成功し、今回の変更に至りました。",
+    "questions": [
+      {
+        "choices": [
+          "A shortage of trucks at a depot",
+          "A change to disposal billing",
+          "A new entrance for commercial vehicles",
+          "A program to collect old mattresses at home"
+        ],
+        "choices_ja": [
+          "処理場のトラック不足",
+          "廃棄物処理の料金計算の変更",
+          "業者の車用の新しい入口",
+          "家庭で古いマットレスを回収する制度"
+        ],
+        "answer": 1,
+        "explanation_ja": "新しい計量器の導入で、搬入重量を1キログラム単位で請求できるようになります。",
+        "question": "What is the report mainly about?",
+        "question_ja": "このニュースは主に何についてですか。"
+      },
+      {
+        "choices": [
+          "The person will be sent to the commercial entrance.",
+          "The weight-based portion of the bill may fall.",
+          "The load will still be rounded to ten kilograms.",
+          "The person will be charged the mattress fee."
+        ],
+        "choices_ja": [
+          "その人は業者用入口へ案内される。",
+          "重量に応じた料金が下がる可能性がある。",
+          "重量は依然として10キログラム単位で切り上げられる。",
+          "その人はマットレスの処理料金を請求される。"
+        ],
+        "answer": 1,
+        "explanation_ja": "従来は10キログラム単位の切り上げでした。ごく少量なら1キログラム単位の計量で請求額が下がる可能性があります。",
+        "question": "What is suggested about a person bringing a very small load?",
+        "question_ja": "ごく少量を持ち込む人について何が示唆されますか。"
+      },
+      {
+        "choices": [
+          "The equipment was piloted elsewhere at the depot.",
+          "The mattress fee increased to twelve dollars.",
+          "The depot bought an extra commercial truck.",
+          "The public scales stopped working for a month."
+        ],
+        "choices_ja": [
+          "処理場の別の入口で機器が試験導入された。",
+          "マットレスの処理料金が12ドルに上がった。",
+          "処理場が業務用トラックを1台追加購入した。",
+          "一般利用者用の計量器が1か月間故障した。"
+        ],
+        "answer": 0,
+        "explanation_ja": "前の冬に業者用入口で計量器の試験導入が行われ、成功したと述べています。",
+        "question": "What happened last winter?",
+        "question_ja": "昨冬に何がありましたか。"
+      }
+    ]
+  },
+  {
+    "id": "t507",
+    "part": 4,
+    "topic": "広告・宣伝",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "The zipper on your favorite jacket may be the only part that needs replacing. At Darsivel Zip Works, we repair jackets, backpacks, and sleeping bags instead of asking you to buy new ones. Bring the item in so we can check the teeth and figure out what's wrong."
+      },
+      {
+        "s": 0,
+        "text": "The whole zipper may not be the problem. A zipper that keeps opening behind the slider often needs only a new slider, and we can fit one while you wait. If it's the fabric tape that has torn, we'll need to take the whole zipper out. Either way, we'll give you a price before we begin."
+      }
+    ],
+    "translation_ja": "お気に入りの上着、交換が必要なのはファスナーだけかもしれません。ダルシヴェル・ジップワークスでは、上着やリュック、寝袋の買い替えを勧める代わりに修理します。かみ合わせ部分を点検して原因を調べますので、現物をお持ちください。\n\nファスナー全体が悪いとは限りません。スライダーを通したそばから開いてしまう場合は、スライダーの交換だけで済むことが多く、その場で取り付けできます。布製のテープが裂けている場合はファスナー全体を外す必要があります。どちらでも作業前に料金をお伝えします。",
+    "questions": [
+      {
+        "choices": [
+          "A clearance sale on jackets and backpacks",
+          "A brand of fabric tape for tents",
+          "A service for fixing fasteners",
+          "A class on replacing sleeping bag linings"
+        ],
+        "choices_ja": [
+          "上着とリュックの在庫一掃セール",
+          "テント用の布テープのブランド",
+          "留め具の修理サービス",
+          "寝袋の裏地を取り替える講座"
+        ],
+        "answer": 2,
+        "explanation_ja": "上着やリュック、寝袋のファスナーを修理する店の宣伝です。",
+        "question": "What is being advertised?",
+        "question_ja": "何の宣伝ですか。"
+      },
+      {
+        "choices": [
+          "Customers should remove the slider before visiting.",
+          "Loose pulls are covered by a manufacturer's warranty.",
+          "The fabric tape needs replacing on every jacket.",
+          "A minor repair may solve the problem."
+        ],
+        "choices_ja": [
+          "来店前に客がスライダーを外すべきだから。",
+          "緩んだ引き手はメーカー保証の対象だから。",
+          "すべての上着で布テープを取り替える必要があるから。",
+          "簡単な修理で不具合が解消する場合があるから。"
+        ],
+        "answer": 3,
+        "explanation_ja": "開いてしまうファスナーでも、全体の交換ではなくスライダーの交換だけで済む場合があります。",
+        "question": "Why does the speaker say, \"The whole zipper may not be the problem.\"?",
+        "question_ja": "話し手はなぜ「ファスナー全体が悪いとは限りません」と言いますか。"
+      },
+      {
+        "choices": [
+          "A cost estimate",
+          "A demonstration on a new backpack",
+          "A temporary replacement sleeping bag",
+          "A printed guide to the teeth and slider"
+        ],
+        "choices_ja": [
+          "費用の提示",
+          "新しいリュックでの実演",
+          "一時的な代わりの寝袋",
+          "かみ合わせ部分とスライダーの説明書"
+        ],
+        "answer": 0,
+        "explanation_ja": "作業の種類にかかわらず、始める前に料金を伝えると言っています。",
+        "question": "What is promised before the work starts?",
+        "question_ja": "作業を始める前に何をすると約束していますか。"
+      }
+    ]
+  },
+  {
+    "id": "t508",
+    "part": 4,
+    "topic": "講演・紹介",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "At our last gathering, many of you asked how an empty shop window became the most photographed spot on this street. The answer starts with the woman sitting next to me. She organizes the pictures for the neighborhood history archive, and she asked residents to lend family photos that were taken on this block."
+      },
+      {
+        "s": 0,
+        "text": "I'll let her tell you what came back. Just before she starts, take a look at the cards on your chairs. They show the places visible in two of the photos, but we've left the years blank. See if you can work them out as she speaks."
+      }
+    ],
+    "translation_ja": "前回の集まりでは、空き店舗の窓がどうしてこの通りで最も写真を撮られる場所になったのか、多くの方に聞かれました。答えは私の隣に座る女性から始まります。彼女は地区の歴史資料館の写真を整理しており、この街区で撮られた家族写真を住民から借りることにしたのです。\n\nどんなものが集まったかはご本人に話していただきます。始まる前に、椅子の上のカードをご覧ください。写真のうち2枚に写った場所が示されていますが、年は空欄です。お話を聞きながら推測してみてください。",
+    "questions": [
+      {
+        "choices": [
+          "Introducing a guest contributor",
+          "Opening a new shop on the street",
+          "Collecting cards from the audience",
+          "Explaining how to apply for archive funding"
+        ],
+        "choices_ja": [
+          "ゲストの活動を紹介して話を引き継ぐ",
+          "通りに新しい店を開く",
+          "聴衆からカードを回収する",
+          "資料館への助成金の申請方法を説明する"
+        ],
+        "answer": 0,
+        "explanation_ja": "地区の歴史資料館で写真を整理する女性とその活動を紹介し、これから本人に話してもらうところです。",
+        "question": "What is the speaker mainly doing?",
+        "question_ja": "話し手は主に何をしていますか。"
+      },
+      {
+        "choices": [
+          "Take new pictures of the audience's chairs.",
+          "Rent the empty shop to the archive permanently.",
+          "Temporarily share personal photographs.",
+          "Label the cards with the names of local families."
+        ],
+        "choices_ja": [
+          "聴衆の椅子の新しい写真を撮ってほしい。",
+          "空き店舗を資料館に恒久的に貸してほしい。",
+          "個人の写真を一時的に貸してほしい。",
+          "地元の家族の名前をカードに書いてほしい。"
+        ],
+        "answer": 2,
+        "explanation_ja": "この街区で撮った家族写真を貸すよう住民にお願いしました。",
+        "question": "What did the woman beside the speaker ask residents to do?",
+        "question_ja": "話し手の隣の女性は、住民に何を頼みましたか。"
+      },
+      {
+        "choices": [
+          "Where the pictures were taken",
+          "When the images were taken",
+          "Which chair the speaker will use",
+          "How to reach the neighborhood archive"
+        ],
+        "choices_ja": [
+          "写真が撮られた場所",
+          "写真が撮られた時期",
+          "話し手が座る椅子",
+          "地区の資料館への行き方"
+        ],
+        "answer": 1,
+        "explanation_ja": "カードには写真の場所が示されていますが、年は空欄です。",
+        "question": "What information is missing from the cards?",
+        "question_ja": "カードにはどの情報が載っていませんか。"
+      }
+    ]
+  },
+  {
+    "id": "t509",
+    "part": 4,
+    "topic": "研修・説明",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Before we try measuring rainfall, let's go over where to put the gauge. An open spot is best. Under a tree, the drops that fall from the leaves may keep adding to the reading after the rain has stopped. Next to a wall, on the other hand, the gauge can miss some of the rain."
+      },
+      {
+        "s": 0,
+        "text": "Keep the top level even if the ground slopes. There's a little bubble on the rim to help you check. Once yours is in position, leave it there while we compare the readings from three different spots in the garden."
+      }
+    ],
+    "translation_ja": "雨量の測定を試す前に、雨量計をどこに置くか確認しましょう。開けた場所が最適です。木の下では、雨が止んだあとも葉から落ちるしずくで測定値が増えることがあります。一方、壁の横では雨の一部が雨量計に入りません。\n\n地面が傾いていても上端は水平にしてください。縁に小さな気泡があり、水平を確認できます。設置できたらそのままにして、庭の3か所で測定値を比較します。",
+    "questions": [
+      {
+        "choices": [
+          "How to grow trees against a garden wall",
+          "How to predict when rain will stop",
+          "How to remove water from the gauge rim",
+          "How to position a measuring device"
+        ],
+        "choices_ja": [
+          "庭の壁に沿って木を育てる方法",
+          "雨が止む時刻を予測する方法",
+          "雨量計のふちの水を取り除く方法",
+          "測定器を設置する方法"
+        ],
+        "answer": 3,
+        "explanation_ja": "雨量を正確に測るために雨量計の設置場所と水平の取り方を学んでいます。",
+        "question": "What skill are listeners learning?",
+        "question_ja": "聞き手はどんな技能を学んでいますか。"
+      },
+      {
+        "choices": [
+          "The amount of rain can be overstated.",
+          "The gauge can miss every drop during the storm.",
+          "The rim can stay level on a slope.",
+          "The bubble can disappear after the rain stops."
+        ],
+        "choices_ja": [
+          "測定される雨量が多すぎることがある。",
+          "降雨中に雨が一滴も雨量計に入らない。",
+          "斜面でも器具の縁が水平を保つ。",
+          "雨が止んだあと、気泡が消えてしまう。"
+        ],
+        "answer": 0,
+        "explanation_ja": "雨が止んだ後も葉からしずくが落ち、本来の雨量よりも測定値が増えることがあります。",
+        "question": "What can happen if a gauge is placed under a tree?",
+        "question_ja": "雨量計を木の下に置くと何が起こり得ますか。"
+      },
+      {
+        "choices": [
+          "Whether the leaves have stopped dripping",
+          "Whether the wall is blocking the wind",
+          "Whether the opening is horizontal",
+          "Whether the readings match in all three spots"
+        ],
+        "choices_ja": [
+          "葉からしずくが落ちなくなったかどうか",
+          "壁が風を遮っているかどうか",
+          "開口部が水平かどうか",
+          "3か所すべての測定値が一致しているかどうか"
+        ],
+        "answer": 2,
+        "explanation_ja": "地面に傾斜があっても雨量計の上端を水平にするため、縁の気泡で確認します。",
+        "question": "What is the bubble used to check?",
+        "question_ja": "気泡は何を確認するために使いますか。"
+      }
+    ]
+  },
+  {
+    "id": "t510",
+    "part": 4,
+    "topic": "自動音声",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "You've reached the recorded checkout line at the Naverix Pattern Library. To borrow a sewing pattern from our unattended shelves, enter the six digits printed next to the title. Then enter your member number. The system will read out the date your item is due. Press one to accept it and register the loan."
+      },
+      {
+        "s": 0,
+        "text": "The calendar can change things. Items needed for the beginner class may have to come back sooner than usual. If the due date doesn't give you enough time, press two instead of one to cancel. A volunteer at the desk can show you other patterns for the same kind of garment."
+      }
+    ],
+    "translation_ja": "ナヴェリクス型紙図書館の自動貸出電話です。無人の棚から裁縫用の型紙を借りるには、題名の横に印刷された6桁の番号を入力してください。続いて会員番号を入力してください。システムが返却期限を読み上げます。了承して貸し出しを登録するには、1を押してください。\n\n予定表によって変わることがあります。初級講座で使用するものは通常より早く返していただく場合があります。返却までの日数が足りなければ、1の代わりに2を押して取り消してください。窓口のボランティアが、同じ種類の服を作る別の型紙をご案内します。",
+    "questions": [
+      {
+        "choices": [
+          "Replace their existing member number.",
+          "Check out an item remotely.",
+          "Order a new pattern in a custom size.",
+          "Register as a volunteer for a beginners' class."
+        ],
+        "choices_ja": [
+          "現在の会員番号を変更する。",
+          "窓口に行かずに貸出手続きをする。",
+          "特注サイズの新しい型紙を注文する。",
+          "初級講座のボランティアに登録する。"
+        ],
+        "answer": 1,
+        "explanation_ja": "窓口に行かずに、型紙の番号と会員番号を入力して型紙を借りられます。",
+        "question": "What can callers do on this line?",
+        "question_ja": "この電話で利用者は何ができますか。"
+      },
+      {
+        "choices": [
+          "The desk only lends garments on selected dates.",
+          "The volunteer has to reschedule a class.",
+          "The reference number changes every calendar month.",
+          "A teaching schedule can shorten a loan."
+        ],
+        "choices_ja": [
+          "窓口が指定日にのみ服を貸し出すから。",
+          "ボランティアが講座の日程を変更する必要があるから。",
+          "参照番号が毎月変わるから。",
+          "講座の日程によって貸出期間が短くなるから。"
+        ],
+        "answer": 3,
+        "explanation_ja": "初級講座で使う型紙は、通常より期限を早めて返却してもらうことがあるためです。",
+        "question": "Why does the speaker say, \"The calendar can change things.\"?",
+        "question_ja": "話し手はなぜ「予定表によって変わることがあります」と言いますか。"
+      },
+      {
+        "choices": [
+          "It extends the original due date.",
+          "It puts the item aside for a class.",
+          "It stops the transaction.",
+          "It requests that a garment be returned."
+        ],
+        "choices_ja": [
+          "元の返却期限を延長する。",
+          "講座のために品物を取り置く。",
+          "手続きを取り消す。",
+          "服の返却を要求する。"
+        ],
+        "answer": 2,
+        "explanation_ja": "返却期限が合わない場合、1で登録する代わりに2で貸出手続きを取り消します。",
+        "question": "What does pressing two do?",
+        "question_ja": "2を押すとどうなりますか。"
+      }
+    ]
+  }
+]
