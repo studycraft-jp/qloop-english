@@ -5599,22 +5599,21 @@
         "explanation_ja": "第2段落に「空の木製クレートは午後4時30分までに後方通路へ出す」と明記されている。"
       },
       {
-        "question": "What is the deadline for adding a new booth staff member?",
+        "question": "What can be inferred about the staff badges?",
         "choices": [
-          "September 8",
-          "September 16",
-          "September 17",
-          "September 18"
+          "They can be picked up before move-in begins.",
+          "They will be mailed to each company in advance.",
+          "They must be shown to order extra equipment.",
+          "They will be given out only on opening day."
         ],
         "choices_ja": [
-          "9月8日",
-          "9月16日",
-          "9月17日",
-          "9月18日"
+          "搬入が始まる前に受け取ることができる。",
+          "事前に各社へ郵送される。",
+          "追加の機材を注文する際に提示しなければならない。",
+          "開幕当日にのみ配布される。"
         ],
-        "answer": 1,
-        "evidence": "no later than Tuesday, September 16",
-        "explanation_ja": "第3段落に「直前にチームメンバーを追加する場合は9月16日（火）までにメールで連絡」とある。"
+        "answer": 0,
+        "explanation_ja": "第3段落でバッジは水曜日の午後1時から受け取れるとあり、第1段落で搬入は9月18日（木）とある。したがって搬入開始の前日から受け取れると推測できる。"
       }
     ]
   },
@@ -5667,22 +5666,22 @@
         "explanation_ja": "第2段落に「最大の課題は一方向ガス抜きバルブだった（the biggest obstacle was the one-way degassing valve）」とある。"
       },
       {
-        "question": "What does the article indicate about Copper Ridge's prices this year?",
+        "question": "What is suggested about Copper Ridge Roasters?",
         "choices": [
-          "Wholesale prices will rise by twelve cents.",
-          "Retail bags will be sold in smaller sizes.",
-          "The company does not plan to raise them.",
-          "Tasting room drinks will be discounted by fifty cents."
+          "It owns more than forty cafes in the county.",
+          "It makes its own valves at a plant in Brampton.",
+          "It plans to stop selling coffee to wholesale buyers.",
+          "It is covering an added expense itself this year."
         ],
         "choices_ja": [
-          "卸売価格が12セント値上がりする。",
-          "小売用の袋が小さいサイズで販売される。",
-          "会社は値上げをする予定がない。",
-          "試飲室のドリンクが50セント引きになる。"
+          "郡内に40軒以上のカフェを所有している。",
+          "ブランプトンの工場でバルブを自社製造している。",
+          "卸売業者へのコーヒー販売をやめる予定である。",
+          "今年は増えた費用を自社で負担している。"
         ],
-        "answer": 2,
-        "evidence": "will not raise wholesale or retail prices this year",
-        "explanation_ja": "第3段落に「今年は卸売価格も小売価格も引き上げない」と明記されている。"
+        "answer": 3,
+        "evidence": "Copper Ridge will not raise wholesale or retail prices this year",
+        "explanation_ja": "第3段落で、新しい袋は従来より1枚約12セント高いが、今年は卸売・小売価格を上げないと述べている。つまり増えた費用は自社で負担していると考えられる。40軒以上のカフェは供給先であり、所有しているわけではない。"
       }
     ]
   },
@@ -5698,6 +5697,23 @@
       }
     ],
     "questions": [
+      {
+        "question": "For whom is the notice most likely intended?",
+        "choices": [
+          "Companies that rent space in Meridian Plaza",
+          "Engineers who will carry out the generator test",
+          "City inspectors who enforce fire-safety rules",
+          "Technicians hired to repair Elevators C and D"
+        ],
+        "choices_ja": [
+          "メリディアン・プラザに入居している会社",
+          "発電機テストを実施する技術者",
+          "防火安全規定を取り締まる市の検査官",
+          "エレベーターC・D号機の修理に雇われた技術者"
+        ],
+        "answer": 0,
+        "explanation_ja": "停電がテナント（tenants）に影響すること、オフィス管理者に機器の電源を切るよう勧めていることから、ビルに入居している会社に向けたお知らせとわかる。"
+      },
       {
         "question": "What might happen at 7:00 A.M.?",
         "choices": [
@@ -5715,24 +5731,6 @@
         "answer": 1,
         "evidence": "tenants may experience a brief electrical interruption",
         "explanation_ja": "第1段落に「午前7時00分の予備電源への切替時に、約10秒間の瞬間停電が発生する場合がある」とある。"
-      },
-      {
-        "question": "What will happen between 7:30 A.M. and 8:15 A.M.?",
-        "choices": [
-          "All four elevators will be out of service.",
-          "Hallway emergency lights will be turned off.",
-          "Elevators C and D will stop temporarily.",
-          "Power to office computers will be shut down."
-        ],
-        "choices_ja": [
-          "4基すべてのエレベーターが停止する。",
-          "廊下の非常灯が消灯される。",
-          "エレベーターC号機とD号機が一時停止する。",
-          "オフィスのパソコンの電源が遮断される。"
-        ],
-        "answer": 2,
-        "evidence": "Elevators C and D will be temporarily paused",
-        "explanation_ja": "第2段落に「エレベーターC号機・D号機は午前7時30分から8時15分まで一時停止する」と明記されている。"
       },
       {
         "question": "What are office managers recommended to do on Friday evening?",
@@ -5785,22 +5783,22 @@
         "explanation_ja": "第1段落に「従業員50名未満の会計事務所、歯科医院、小規模代理店向けに特別設計された」とある。"
       },
       {
-        "question": "What is included at no extra cost thirty days after the checkup?",
+        "question": "What is implied about open-ended consulting contracts?",
         "choices": [
-          "A new office Wi-Fi router",
-          "An in-person staff workshop",
-          "A follow-up security scan",
-          "A second 45-minute video briefing"
+          "They usually include a free second visit.",
+          "They must be completed within five days.",
+          "They are preferred by most dental offices.",
+          "Their final cost can be hard to predict."
         ],
         "choices_ja": [
-          "新しいオフィス用Wi-Fiルーター",
-          "対面での社員ワークショップ",
-          "フォローアップの再スキャン",
-          "2回目の45分間ビデオ説明会"
+          "通常、無料の再訪問が含まれている。",
+          "5日以内に完了しなければならない。",
+          "ほとんどの歯科医院に好まれている。",
+          "最終的な費用が予測しにくいことがある。"
         ],
-        "answer": 2,
-        "evidence": "complimentary thirty-day follow-up scan",
-        "explanation_ja": "第3段落に「推奨対策が正しく機能しているか確認する30日後の無料再スキャンをお付けします」とある。"
+        "answer": 3,
+        "evidence": "with zero surprise hourly add-ons",
+        "explanation_ja": "「上限のないコンサルティング契約とは異なり」、同社は定額で想定外の時間課金がないとある。裏を返せば、そうした契約では追加料金が発生し、総額が読みにくいことが示唆されている。"
       },
       {
         "question": "What do clients receive if they book by October 31?",
@@ -5870,22 +5868,22 @@
         "explanation_ja": "商品選定、棚卸し、シフト作成は業務内容に記載されているが、館内ガイドツアーの案内は含まれていない。"
       },
       {
-        "question": "What should applicants include in their e-mail subject line?",
+        "question": "What is suggested about applicants for the position?",
         "choices": [
-          "Their desired salary range",
-          "The date they can start work",
-          "The words \"Shop Manager\"",
-          "The name of a former supervisor"
+          "They do not need previous museum experience.",
+          "They need a university degree in science.",
+          "They should be available only on weekdays.",
+          "They must already hold a museum pass."
         ],
         "choices_ja": [
-          "希望する給与水準",
-          "勤務開始可能日",
-          "「Shop Manager」という文言",
-          "前職の上司の氏名"
+          "博物館で働いた経験は必要ない。",
+          "科学の大学の学位が必要である。",
+          "平日だけ勤務できればよい。",
+          "すでに博物館の入館パスを持っていなければならない。"
         ],
-        "answer": 2,
-        "evidence": "mentioning \"Shop Manager\" in the subject line",
-        "explanation_ja": "最終段落に「件名に \"Shop Manager\" と明記して送信する」と指示されている。"
+        "answer": 0,
+        "evidence": "preferably in a museum, bookstore, or specialty shop",
+        "explanation_ja": "応募要件の小売管理経験は「博物館、書店、専門店での経験があれば尚可（preferably）」とあり、必須ではない。したがって博物館での勤務経験がなくても応募できる。"
       }
     ]
   },
@@ -5920,22 +5918,22 @@
         "explanation_ja": "利用規則の3点目に「駐車場横の無料洗浄ステーション（the free wash station beside the parking lot）で船体を洗い流す」とある。"
       },
       {
-        "question": "What time does the boathouse begin renting kayaks and canoes?",
+        "question": "What can be inferred about visitors who arrive at 7:00 A.M.?",
         "choices": [
-          "6:00 A.M.",
-          "7:30 A.M.",
-          "8:30 A.M.",
-          "9:00 A.M."
+          "They can park without paying a fee.",
+          "They will find the launch still closed.",
+          "They need to call ahead for permission.",
+          "They will be too early to rent a boat."
         ],
         "choices_ja": [
-          "午前6時00分",
-          "午前7時30分",
-          "午前8時30分",
-          "午前9時00分"
+          "料金を払わずに駐車できる。",
+          "乗り場がまだ閉まっている。",
+          "事前に電話で許可を得る必要がある。",
+          "ボートを借りるには早すぎる。"
         ],
-        "answer": 2,
-        "evidence": "rented at the boathouse window starting at 8:30 A.M.",
-        "explanation_ja": "最終段落に「ボートハウス窓口で午前8時30分から貸し出している」と明記されている。"
+        "answer": 3,
+        "evidence": "can be rented at the boathouse window starting at 8:30 A.M.",
+        "explanation_ja": "乗り場は午前6時から開いているが、ボートハウスでの貸し出しは午前8時30分から始まる。したがって午前7時に来た人はまだボートを借りられない。"
       },
       {
         "question": "Who does NOT have to pay the $6 parking fee?",
@@ -5988,22 +5986,22 @@
         "explanation_ja": "ミナは10:16の発言で「6〜7ページの深緑の背景がほとんど紺色に印刷されている」と指摘している。"
       },
       {
-        "question": "Why does the team need to approve the press file by 3:00 P.M. today?",
+        "question": "At 10:20 A.M., what does Mina most likely mean when she writes, \"Good catch\"?",
         "choices": [
-          "Ridgeway Press closes its office for a holiday tomorrow.",
-          "Leo is leaving for a business trip at four o'clock.",
-          "The catalogs must arrive before next Thursday's buyer preview.",
-          "The printer charges extra for afternoon file uploads."
+          "She is pleased that Leo found the cause of a problem.",
+          "She is relieved that the courier arrived on schedule.",
+          "She agrees with Sam that the cover photos look sharp.",
+          "She wants Leo to collect the corrected proof in person."
         ],
         "choices_ja": [
-          "リッジウェイ印刷が明日から祝日休業になるから。",
-          "レオが4時に出張へ出発するから。",
-          "来週木曜日のバイヤー内覧会前にカタログが届く必要があるから。",
-          "印刷所が午後のアップロードに追加料金を課すから。"
+          "レオが問題の原因を見つけたことを喜んでいる。",
+          "宅配便が予定どおりに届いたので安心している。",
+          "表紙の写真がくっきりしているというサムの意見に同意している。",
+          "レオに修正後の校正を直接受け取ってきてほしいと思っている。"
         ],
-        "answer": 2,
-        "evidence": "reach our showroom before next Thursday's buyer preview",
-        "explanation_ja": "ミナは10:20の発言で「来週木曜日のバイヤー内覧会前に2,000部がショールームへ届くよう今日午後3時までに承認が必要」と述べている。"
+        "answer": 0,
+        "evidence": "Those two pages were still saved in RGB instead of CMYK!",
+        "explanation_ja": "直前にレオが、2ページだけCMYKではなくRGBで保存されていたことに気づいたと書いている。色の問題の原因を見つけたことへの反応である。"
       },
       {
         "question": "What will Sam do next?",
@@ -6038,22 +6036,22 @@
     ],
     "questions": [
       {
-        "question": "What is the client asked to include with its payment?",
+        "question": "What is suggested about Riverview Medical Plaza?",
         "choices": [
-          "A signed estimate",
-          "An invoice number",
-          "The date of the work",
-          "A copy of the contract"
+          "It has used Briarwood's services before.",
+          "It recently expanded its north parking lot.",
+          "It paid for the work before May 12.",
+          "It asked for the sprinklers to be inspected."
         ],
         "choices_ja": [
-          "署名した見積書",
-          "請求書番号",
-          "作業日",
-          "契約書の写し"
+          "以前にもブライアーウッドのサービスを利用したことがある。",
+          "最近、北側駐車場を拡張した。",
+          "5月12日より前に作業代金を支払った。",
+          "スプリンクラーの点検を依頼した。"
         ],
-        "answer": 1,
-        "evidence": "Please reference Invoice #BL-2094 on checks or electronic transfers",
-        "explanation_ja": "支払条件に「小切手または電子送金には請求書番号 #BL-2094 をご記載ください」とある。"
+        "answer": 0,
+        "evidence": "Returning-Client Contract Discount (10%): -$112.00",
+        "explanation_ja": "「継続契約顧客割引（Returning-Client Contract Discount）」が適用されているので、以前にも同社を利用した顧客だとわかる。"
       },
       {
         "question": "Which service was provided at no additional charge?",
@@ -6124,22 +6122,22 @@
         "explanation_ja": "第1段落に「愛猫ジンジャーの年次健康診断と狂犬病追加接種が来月予定されている」とリマインドしている。"
       },
       {
-        "question": "What is special about Wednesday mornings starting April 1?",
+        "question": "What is suggested about Ginger?",
         "choices": [
-          "Walk-in visits require no appointment.",
-          "Vaccinations are offered at half price.",
-          "The clinic sees only cats at that time.",
-          "The clinic opens at 7:00 A.M."
+          "She recently had expensive dental treatment.",
+          "She becomes nervous when dogs are nearby.",
+          "She already received a booster this spring.",
+          "She has been a patient at the clinic before."
         ],
         "choices_ja": [
-          "予約なしの飛び込み受診ができる。",
-          "予防接種が半額で受けられる。",
-          "その時間帯は猫だけを診察する。",
-          "病院が午前7時に開院する。"
+          "最近、高額な歯の治療を受けた。",
+          "犬が近くにいると落ち着かなくなる。",
+          "この春すでに追加接種を受けた。",
+          "以前にもこの病院で診てもらったことがある。"
         ],
-        "answer": 2,
-        "evidence": "when we schedule only feline patients",
-        "explanation_ja": "第2段落に「毎週水曜午前8時〜11時は猫の患者のみ予約を受け付ける『静かな猫の午前枠』」と説明している。"
+        "answer": 3,
+        "evidence": "Our records show that your cat, Ginger, is due for her annual wellness examination",
+        "explanation_ja": "第1段落に「当院の記録によると」年次健診と狂犬病の追加接種の時期が来月に迫っているとある。記録があり、年1回の健診の案内が届いていることから、以前に受診したことがあるとわかる。犬が苦手だとは書かれていない。"
       },
       {
         "question": "How can Mr. Nakamura get a free nail trim for his cat?",
@@ -6174,22 +6172,22 @@
     ],
     "questions": [
       {
-        "question": "Why did Jordan P. appreciate the speaker's charging port?",
+        "question": "The word \"rich\" in paragraph 1 is closest in meaning to",
         "choices": [
-          "It charges completely in ten minutes.",
-          "It works with a common type of cable.",
-          "It can recharge a smartphone at the same time.",
-          "It works with a built-in solar panel."
+          "wealthy",
+          "expensive",
+          "fertile",
+          "full"
         ],
         "choices_ja": [
-          "10分で満充電になるから。",
-          "一般的なケーブルが使えるから。",
-          "同時にスマートフォンも充電できるから。",
-          "内蔵のソーラーパネルで充電できるから。"
+          "裕福な",
+          "高価な",
+          "（土地が）肥えた",
+          "（音などが）豊かな、深みのある"
         ],
-        "answer": 1,
-        "evidence": "standard USB-C cable, which meant one fewer cord to pack",
-        "explanation_ja": "第2段落に「標準のUSB-Cケーブルを使うため、持参するコードが1本減った」と述べている。"
+        "answer": 3,
+        "evidence": "how rich the sound is for something the size of a coffee mug",
+        "explanation_ja": "コーヒーマグほどの大きさにしては音が驚くほど豊かだ、という文脈なので、音に厚みがあるという意味の full が近い。"
       },
       {
         "question": "Why did the reviewer give the speaker four stars instead of five?",
@@ -6278,22 +6276,21 @@
         "explanation_ja": "2:00–3:30の項目に「Barn B: Beekeeping Basics for Beginners」とある。"
       },
       {
-        "question": "What is stated about the shuttle vans?",
+        "question": "What is suggested about visitors who stay for the entire ribbon ceremony?",
         "choices": [
-          "They cost $10 round-trip.",
-          "They stop operating at 5:00 P.M.",
-          "They connect Gate 2 with Oakdale Rail Station.",
-          "They depart only once every hour."
+          "They can still ride a free van to the station.",
+          "They will miss the last shuttle of the day.",
+          "They must buy a separate admission ticket.",
+          "They should reserve their seats in advance."
         ],
         "choices_ja": [
-          "往復10ドルかかる。",
-          "午後5時に運行を終了する。",
-          "2番ゲートとオークデール駅を結んでいる。",
-          "1時間に1回しか出発しない。"
+          "まだ無料のバンで駅まで行くことができる。",
+          "その日の最終シャトルに乗り遅れる。",
+          "別の入場券を買わなければならない。",
+          "事前に席を予約しておくべきである。"
         ],
-        "answer": 2,
-        "evidence": "between Fairgrounds Gate 2 and the Oakdale Rail Station",
-        "explanation_ja": "備考に「会場2番ゲートとオークデール駅の間を20分間隔で無料シャトルバンが運行」とある。"
+        "answer": 0,
+        "explanation_ja": "リボン授与式は午後5時に終わり、無料シャトルバンは午後6時まで20分おきに運行する。したがって最後まで見ても駅行きのバンに乗れる。"
       }
     ]
   },
@@ -6328,6 +6325,24 @@
         "explanation_ja": "第1段落に「20件未満の不具合報告の大半は旧型タブレットでの軽微な表示の乱れだった」とある。"
       },
       {
+        "question": "What can be inferred about the Mobile Launch Team?",
+        "choices": [
+          "It is managed by the vice president.",
+          "Some of its members work off-site.",
+          "It released version 3.0 behind schedule.",
+          "Its members meet every Wednesday."
+        ],
+        "choices_ja": [
+          "副社長が管理している。",
+          "一部のメンバーは社外の場所で働いている。",
+          "バージョン3.0を予定より遅れて公開した。",
+          "メンバーは毎週水曜日に会議をしている。"
+        ],
+        "answer": 1,
+        "evidence": "Remote engineers can join via the usual video link",
+        "explanation_ja": "第2段落に「リモートのエンジニアはいつものビデオリンクから参加できる」とあるので、オフィス以外の場所で働くメンバーがいるとわかる。副社長は昼食会の費用を出すだけである。"
+      },
+      {
         "question": "What are team members asked to do before Wednesday's meeting?",
         "choices": [
           "Test the app on older tablets",
@@ -6344,24 +6359,6 @@
         "answer": 3,
         "evidence": "add at least two notes to the shared feedback board",
         "explanation_ja": "第3段落に「水曜日までに共有フィードバックボードへ最低2件のメモを追加してください」と依頼している。"
-      },
-      {
-        "question": "Who is sponsoring the lunch at Bistro Verde?",
-        "choices": [
-          "The company's vice president",
-          "The remote engineering team",
-          "Fiona Alvarez",
-          "Clearpath Transit riders"
-        ],
-        "choices_ja": [
-          "会社の副社長",
-          "リモート勤務のエンジニアチーム",
-          "フィオナ・アルバレス",
-          "クリアパス・トランジットの利用者"
-        ],
-        "answer": 0,
-        "evidence": "our vice president is sponsoring a celebratory team lunch",
-        "explanation_ja": "第3段落に「副社長が打ち上げランチを主催する（our vice president is sponsoring a celebratory team lunch）」とある。"
       }
     ]
   },
@@ -6414,22 +6411,22 @@
         "explanation_ja": "第2段落に「クッション入りケース、電子チューナー、初心者向けガイドブックが付属」とある。"
       },
       {
-        "question": "Where must borrowed instruments be returned?",
+        "question": "What is suggested about the Westfield Public Library?",
         "choices": [
-          "At the Westfield Arts Guild office",
-          "In any outdoor book-drop bin",
-          "At any neighborhood branch library",
-          "In person at the central branch's music desk"
+          "It charges a fee for renewals.",
+          "It bought most of the instruments.",
+          "It has more than one location.",
+          "It gives music lessons to children."
         ],
         "choices_ja": [
-          "ウェストフィールド芸術協会の事務所",
-          "いずれかの屋外返却ポスト",
-          "近隣のどの分館でも可",
-          "中央館の音楽カウンターで直接"
+          "貸出の更新に料金を取っている。",
+          "楽器の大半を自ら購入した。",
+          "複数の館がある。",
+          "子どもに音楽のレッスンを行っている。"
         ],
-        "answer": 3,
-        "evidence": "returned in person at the central branch's music desk",
-        "explanation_ja": "第3段落に「屋外返却ポストではなく中央館の音楽カウンターで直接返却する」とある。"
+        "answer": 2,
+        "evidence": "at the central branch's music desk",
+        "explanation_ja": "第3段落で、楽器の貸出・返却は「中央館（central branch）」の音楽デスクで行うとある。わざわざ中央館と指定していることから、ほかにも分館があるとわかる。楽器の大半は寄贈か、地元団体の資金によるものである。"
       }
     ]
   },
@@ -6446,22 +6443,21 @@
     ],
     "questions": [
       {
-        "question": "By what time must laundry bags be placed in the lobby locker on Tuesday?",
+        "question": "What can be inferred about a bag left in the locker at 8:00 A.M. on a Thursday?",
         "choices": [
-          "9:00 A.M.",
-          "8:30 A.M.",
-          "4:00 P.M.",
-          "5:00 P.M."
+          "It will not be collected until the following Tuesday.",
+          "Its owner will be charged for express service.",
+          "Its contents should be back by Friday afternoon.",
+          "It was left too late to be picked up that day."
         ],
         "choices_ja": [
-          "午前9時00分",
-          "午前8時30分",
-          "午後4時00分",
-          "午後5時00分"
+          "次の火曜日まで回収されない。",
+          "持ち主は特急サービスの料金を請求される。",
+          "中身は金曜日の午後までに戻ってくるはずである。",
+          "その日の回収には間に合わなかった。"
         ],
-        "answer": 0,
-        "evidence": "by 9:00 A.M. on Tuesday or Thursday",
-        "explanation_ja": "手順2に「火曜日または木曜日の午前9時00分までにロビーのロッカーへ入れる」とある。"
+        "answer": 2,
+        "explanation_ja": "木曜日の午前9時までにロッカーに入れれば回収され、翌営業日の午後4時までに戻る。午前8時なら締切に間に合い、翌営業日の金曜日の午後4時までに返却される。"
       },
       {
         "question": "How do customers know their cleaned clothes are ready to collect?",
@@ -6514,22 +6510,22 @@
     ],
     "questions": [
       {
-        "question": "What will become available to Zone B restaurants on June 9?",
+        "question": "What is suggested about Valley Fresh Foods?",
         "choices": [
-          "Early-morning deliveries",
-          "Online ordering",
-          "Weekend deliveries",
-          "Free replacement of crates"
+          "It takes most of its orders by telephone.",
+          "It currently sends two vans to Zone B.",
+          "It is about to open its own restaurant.",
+          "It will stop midday deliveries in June."
         ],
         "choices_ja": [
-          "早朝の配達",
-          "オンライン注文",
-          "週末の配達",
-          "クレートの無料交換"
+          "注文の大半を電話で受けている。",
+          "現在、ゾーンBに2台のバンを送っている。",
+          "まもなく自社のレストランを開く。",
+          "6月に昼の配送をやめる。"
         ],
-        "answer": 0,
-        "evidence": "we can now offer early-morning drop-offs",
-        "explanation_ja": "第1段落に「6月9日から3台目の冷蔵バンが加わり、月・水・金の午前5時30分〜7時30分の早朝配達が可能になる」とある。"
+        "answer": 1,
+        "evidence": "adding a third refrigerated delivery van to our Zone B route",
+        "explanation_ja": "第1段落に、6月9日からゾーンBのルートに「3台目」の冷蔵配送バンを追加するとある。つまり現在は2台で配送しているとわかる。昼の配送枠をやめるとは書かれていない。"
       },
       {
         "question": "What change is being made to the order cutoff time?",
@@ -6617,22 +6613,22 @@
         "explanation_ja": "記事全体を通じて、港湾歩道橋の開通によって東桟橋の商店の売上増や空き店舗解消が進んだことを報じている。"
       },
       {
-        "question": "How long does it now take to walk from the train station to East Pier?",
+        "question": "What does Ms. Taniguchi imply about her shop?",
         "choices": [
-          "Less than four minutes",
-          "About twelve minutes",
-          "Twenty-eight minutes",
-          "Nearly half an hour"
+          "It no longer attracts visitors on weekends.",
+          "It gets more weekday customers than it once did.",
+          "It moved to Pier Street after the bridge opened.",
+          "It now closes later to serve train passengers."
         ],
         "choices_ja": [
-          "4分未満",
-          "約12分",
-          "28分",
-          "約30分"
+          "もう週末の観光客が来なくなった。",
+          "以前より平日の客が増えている。",
+          "橋の開通後にピア通りへ移転した。",
+          "電車の利用客のために閉店時間を遅くした。"
         ],
-        "answer": 0,
-        "evidence": "cuts that walk to under four minutes",
-        "explanation_ja": "第2段落に「高架橋はその徒歩時間を4分未満に短縮する（under four minutes）」とある。"
+        "answer": 1,
+        "evidence": "We used to rely almost entirely on weekend tourists",
+        "explanation_ja": "タニグチ氏は、以前はほぼ週末の観光客だけに頼っていたが、今は会社員が昼休みや帰宅途中に立ち寄ると述べている。つまり平日の客が増えたことを示している。"
       },
       {
         "question": "What happened to three vacant storefronts this summer?",
@@ -6703,22 +6699,22 @@
         "explanation_ja": "昼間循環便は商業地区にも停車するのに対し、夕方急行便は地下鉄ハブ駅までノンストップである。"
       },
       {
-        "question": "What will be discontinued on October 6?",
+        "question": "What is implied about the paper vouchers?",
         "choices": [
-          "The Route A morning shuttle",
-          "Free rides for tenant employees",
-          "Live GPS bus tracking",
-          "Paper shuttle vouchers"
+          "They were sold to contractors for $2 each.",
+          "They were accepted only on evening shuttles.",
+          "They will be mailed to tenant companies.",
+          "They made it hard to count riders precisely."
         ],
         "choices_ja": [
-          "朝のルートAシャトル",
-          "テナント社員の無料乗車",
-          "バスのリアルタイムGPS追跡",
-          "紙のシャトル利用券"
+          "業者に1枚2ドルで販売されていた。",
+          "夕方のシャトルでしか使えなかった。",
+          "入居企業に郵送される予定である。",
+          "乗客数を正確に数えにくかった。"
         ],
         "answer": 3,
-        "evidence": "paper shuttle vouchers will be discontinued on October 6",
-        "explanation_ja": "「紙のシャトル利用券は10月6日をもって廃止される」と明記されている。"
+        "evidence": "To track ridership accurately, paper shuttle vouchers will be discontinued on October 6",
+        "explanation_ja": "「乗車人数を正確に把握するため」紙の乗車券を廃止し、バッジをかざす方式にするとある。つまり紙の乗車券では正確な人数がつかみにくかったと推測できる。"
       },
       {
         "question": "How do employees of participating companies ride the shuttle for free?",
@@ -6807,22 +6803,22 @@
         "explanation_ja": "業務内容の3点目に「サンプル受領から48時間以内（within 48 hours of sample receipt）」とある。"
       },
       {
-        "question": "What is mentioned about the one-year laboratory experience requirement?",
+        "question": "What can be inferred about recent university graduates?",
         "choices": [
-          "It must be gained at a commercial bakery.",
-          "It requires a master's degree in chemistry.",
-          "It is waived for applicants who work weekends.",
-          "Academic lab coursework can count toward it."
+          "They will start at a lower salary than other technicians.",
+          "They must complete an extra course before they apply.",
+          "They will work night shifts during their first year.",
+          "They may qualify without having had a laboratory job."
         ],
         "choices_ja": [
-          "商業ベーカリーでの経験でなければならない。",
-          "化学の修士号が必要である。",
-          "週末勤務が可能な応募者は免除される。",
-          "大学での実験実習履修も要件に算入できる。"
+          "ほかの技術者より低い給料から始まる。",
+          "応募の前に追加の講座を修了しなければならない。",
+          "最初の1年は夜勤をすることになる。",
+          "研究所での職歴がなくても応募資格を満たす可能性がある。"
         ],
         "answer": 3,
         "evidence": "academic lab coursework counts toward this requirement",
-        "explanation_ja": "応募要件の2点目に「大学での実験実習履修もこの要件に算入される」と明記されている。"
+        "explanation_ja": "1年以上の実験経験が必要だが、「大学での実験実習もこの要件に数える」とある。したがって関連分野の卒業生なら、職歴がなくても要件を満たせる可能性がある。"
       },
       {
         "question": "What is stated about the work schedule?",
@@ -6875,22 +6871,21 @@
         "explanation_ja": "「90日前から予約可能（booked up to ninety days in advance）」と明記されている。"
       },
       {
-        "question": "Where should campers who arrive after 7:00 P.M. pick up their parking tag?",
+        "question": "What can be inferred about campers who arrive at 8:00 P.M.?",
         "choices": [
-          "At the Loop B shower house",
-          "Inside the ranger kiosk",
-          "From a patrolling park ranger",
-          "On the late-arrival board by the main gate"
+          "They will have to park outside the main gate.",
+          "They must keep their generators off on arrival.",
+          "They will be charged for one additional night.",
+          "They will not be able to buy firewood that evening."
         ],
         "choices_ja": [
-          "ループBのシャワー棟",
-          "レンジャー受付の中",
-          "巡回中のパークレンジャーから",
-          "正面ゲート横の夜間到着ボード"
+          "正門の外に駐車しなければならない。",
+          "到着したらすぐに発電機を止めておかなければならない。",
+          "追加で1泊分の料金を請求される。",
+          "その晩は薪を買うことができない。"
         ],
         "answer": 3,
-        "evidence": "illuminated late-arrival board beside the main gate",
-        "explanation_ja": "「午後7時以降に到着する場合は、正面ゲート横の照明付き夜間到着ボードにサイト地図と駐車タグがある」とある。"
+        "explanation_ja": "薪はレンジャー窓口（ranger kiosk）で売られているが、窓口は午後7時に閉まる。外部の薪の持ち込みも禁止なので、午後8時に着いた人はその晩、薪を買えない。発電機の使用が禁止されるのは午後10時からである。"
       },
       {
         "question": "What is indicated about firewood?",
@@ -6979,6 +6974,24 @@
         "explanation_ja": "プリヤが3:15の発言で「ラミネート機が詰まったため明朝7時45分配達になった」と伝えている。"
       },
       {
+        "question": "At 3:17 P.M., what does Hana most likely mean when she writes, \"That still gives us over an hour before doors open\"?",
+        "choices": [
+          "The store should open later than planned.",
+          "The print shop needs to work faster.",
+          "The new delivery time is acceptable.",
+          "There is time to repair register two."
+        ],
+        "choices_ja": [
+          "店は予定より遅く開けるべきだ。",
+          "印刷店はもっと急ぐ必要がある。",
+          "新しい配達時間で問題ない。",
+          "2番レジを修理する時間がある。"
+        ],
+        "answer": 2,
+        "evidence": "they're delivering it at 7:45 A.M. tomorrow instead of today",
+        "explanation_ja": "看板の配達が今日から明日の午前7時45分に変わったと聞き、開店の午前9時までまだ1時間以上あると答えている。つまりその配達時間でも間に合うという意味である。"
+      },
+      {
         "question": "What will Devon do at 7:30 A.M. tomorrow?",
         "choices": [
           "Pick up pastry trays for customers",
@@ -6995,24 +7008,6 @@
         "answer": 3,
         "evidence": "be here at 7:30 A.M. to accept the delivery",
         "explanation_ja": "ハナが「7時30分に来て看板の配達を受け取ってもらえる？」と頼み、デヴォンが承諾している。"
-      },
-      {
-        "question": "What will Hana do tomorrow morning before the store opens?",
-        "choices": [
-          "Collect pastry trays for opening-day shoppers",
-          "Meet the print shop manager",
-          "Test register two with her own card",
-          "Install the outdoor A-frame sign alone"
-        ],
-        "choices_ja": [
-          "開店初日の来店客用にペストリートレイを受け取る",
-          "印刷屋の店長と会う",
-          "自分のカードで2番レジをテストする",
-          "一人で屋外A型看板を設置する"
-        ],
-        "answer": 0,
-        "evidence": "pick up the pastry trays for our opening-day customers",
-        "explanation_ja": "ハナは3:17の発言で「私が開店初日のお客さん用のペストリートレイを取りに行っている間」と述べている。"
       }
     ]
   },
@@ -7047,22 +7042,21 @@
         "explanation_ja": "明細の1点目に「演台、投影スクリーン、Wi-Fi込みで1,600ドル」と記載されている。"
       },
       {
-        "question": "By what date must the client confirm the final guest count?",
+        "question": "What can be inferred about the $3,360 catering charge?",
         "choices": [
-          "April 14",
-          "March 18",
-          "April 17",
-          "April 24"
+          "It was paid in full on March 18.",
+          "It could change after attendance is confirmed.",
+          "It covers only the morning pastries.",
+          "It includes a fee for bringing in outside food."
         ],
         "choices_ja": [
-          "4月14日",
-          "3月18日",
-          "4月17日",
-          "4月24日"
+          "3月18日に全額支払われた。",
+          "参加人数が確定した後に変わる可能性がある。",
+          "朝のペストリーの分だけである。",
+          "外部の食べ物を持ち込む料金が含まれている。"
         ],
-        "answer": 0,
-        "evidence": "Final guest count and special meal requests must be confirmed by April 14",
-        "explanation_ja": "重要事項に「最終参加人数と特別食の要望は4月14日までに確定する」とある。"
+        "answer": 1,
+        "explanation_ja": "飲食代は「120名×1人28ドル」で計算され、合計は「見積もり（Estimated Total）」である。最終人数は4月14日までに確定するとあるので、人数によって金額が変わる可能性がある。3月18日に支払われたのは1,500ドルの手付金だけである。"
       },
       {
         "question": "How much money does Midland Renewable Energy Association still owe?",
@@ -7151,24 +7145,6 @@
         "explanation_ja": "11月13日（木）の先行内覧会が「一般公開の2日前」とあるため、一般公開は11月15日（土）。"
       },
       {
-        "question": "How can Mr. Okafor earn a $5 voucher for the rooftop espresso bar?",
-        "choices": [
-          "By bringing four guests in November",
-          "By volunteering for Saturday art classes",
-          "By upgrading from Individual to Family membership",
-          "By selecting a paperless digital membership card"
-        ],
-        "choices_ja": [
-          "11月に4人のゲストを連れて行く",
-          "土曜日のアート教室でボランティアをする",
-          "個人会員から家族会員へアップグレードする",
-          "ペーパーレスのデジタル会員証を選択する"
-        ],
-        "answer": 3,
-        "evidence": "choose paperless digital cards will also receive a $5 voucher",
-        "explanation_ja": "最終段落に「ペーパーレスのデジタル会員証を選んだ方に屋上エスプレッソバーの5ドル分の利用券を進呈」とある。"
-      },
-      {
         "question": "What does the letter say about Mr. Okafor's annual membership fee?",
         "choices": [
           "It is increasing slightly on November 1.",
@@ -7185,6 +7161,24 @@
         "answer": 1,
         "evidence": "with no increase to your $75 annual dues",
         "explanation_ja": "第2段落に「11月1日から、年会費75ドルを引き上げることなく（with no increase to your $75 annual dues）新特典が追加される」とある。"
+      },
+      {
+        "question": "What is suggested about members who renew after November 20?",
+        "choices": [
+          "They may have to pay more than the current rate.",
+          "They will not be allowed to use guest passes.",
+          "They will be unable to see the sculpture exhibition.",
+          "They must choose a digital membership card."
+        ],
+        "choices_ja": [
+          "現在の料金より多く払うことになるかもしれない。",
+          "招待券を使うことができなくなる。",
+          "彫刻展を見ることができなくなる。",
+          "デジタル会員証を選ばなければならない。"
+        ],
+        "answer": 0,
+        "evidence": "you can lock in your current rate by renewing online",
+        "explanation_ja": "第3段落に「11月20日までに更新すれば現在の料金を確定できる（lock in your current rate）」とある。つまり、それより後に更新すると料金が高くなる可能性があることを示している。"
       }
     ]
   },
@@ -7207,22 +7201,21 @@
     ],
     "questions": [
       {
-        "question": "What is included in the $480 tuition fee?",
+        "question": "For whom is the workshop most likely intended?",
         "choices": [
-          "Parking at the Midtown Training Center",
-          "Workbooks, recorded video feedback, and lunches",
-          "One-on-one coaching for three months",
-          "Custom slide design for client pitches"
+          "Employees who present information to clients",
+          "Engineers who are preparing for a safety audit",
+          "Trainers who want to teach public speaking",
+          "Designers who create printed advertisements"
         ],
         "choices_ja": [
-          "ミッドタウン研修センターの駐車場",
-          "テキスト、動画フィードバック録画、昼食",
-          "3か月間の個別コーチング",
-          "顧客プレゼン用の特注スライド作成"
+          "顧客に情報を説明する社員",
+          "安全監査の準備をしている技術者",
+          "話し方を教えたい講師",
+          "印刷広告を制作するデザイナー"
         ],
-        "answer": 1,
-        "evidence": "includes workbooks, video feedback recordings, and hot lunches",
-        "explanation_ja": "広告に「受講料480ドルにはテキスト、動画フィードバック録画、温かい昼食が含まれる」とある。"
+        "answer": 0,
+        "explanation_ja": "広告の冒頭で「プロジェクトのリーダーが顧客への説明を簡潔で説得力のあるものにするのに苦労していませんか」と呼びかけ、スライドの構成や質疑応答の対応を教えるとある。顧客向けの説明をする社員が対象である。"
       },
       {
         "question": "Where will the session that Mr. Morales's team wants to attend be held?",
@@ -7242,21 +7235,21 @@
         "explanation_ja": "メールで5月22日〜23日の回に申し込むと述べており、広告によると5月22日〜23日（セッションB）の会場はハーバー別館（Harbor Annex）。"
       },
       {
-        "question": "Why does Meridian Tech qualify for the 15% discount?",
+        "question": "What is the total amount that Mr. Morales's company will most likely be charged?",
         "choices": [
-          "It is enrolling five employees in the same session.",
-          "It is paying by bank transfer before May 5.",
-          "It attended a ClearVoice workshop last year.",
-          "It is booking both Session A and Session B."
+          "$1,632",
+          "$1,920",
+          "$2,040",
+          "$2,400"
         ],
         "choices_ja": [
-          "同一セッションに5名の社員を申し込むから。",
-          "5月5日までに銀行振込で支払うから。",
-          "昨年もクリアボイスの講座に参加したから。",
-          "セッションAとセッションBの両方を予約するから。"
+          "1,632ドル",
+          "1,920ドル",
+          "2,040ドル",
+          "2,400ドル"
         ],
-        "answer": 0,
-        "explanation_ja": "広告に「同一セッションに4名以上申し込む団体は15%割引」とあり、モラレス氏は5名全員を5月22日〜23日に申し込もうとしている。"
+        "answer": 2,
+        "explanation_ja": "メールで5名全員を同じ回に申し込みたいとある。広告によると1名480ドルで、同じ回に4名以上申し込むと15%割引になる。480×5=2,400ドルから15%引いて2,040ドル。"
       },
       {
         "question": "What special request does Mr. Morales make in his e-mail?",
@@ -7297,22 +7290,21 @@
     ],
     "questions": [
       {
-        "question": "What does the notice indicate about shops on Ellery Street?",
+        "question": "What is suggested about Mr. Baptiste's request for help?",
         "choices": [
-          "They must close at 6:00 P.M.",
-          "They can remain open during filming.",
-          "They will be shown in a television program.",
-          "They will receive a payment from the city."
+          "It was made before the deadline.",
+          "It will cost him a small fee.",
+          "It involves two deliveries.",
+          "It was suggested by his driver."
         ],
         "choices_ja": [
-          "午後6時に閉店しなければならない。",
-          "撮影中も営業を続けられる。",
-          "テレビ番組に映る。",
-          "市から支払いを受ける。"
+          "締切前に行われた。",
+          "少額の費用がかかる。",
+          "2回の配達に関するものである。",
+          "運転手に勧められたものである。"
         ],
-        "answer": 1,
-        "evidence": "Shops may stay open, and staff will guide pedestrians",
-        "explanation_ja": "お知らせ第1段落に「店舗は営業していただけます（Shops may stay open）」とある。"
+        "answer": 0,
+        "explanation_ja": "お知らせでは、カートと手伝いの依頼は9月15日までに連絡するようにとある。バティスト氏のメールは9月10日付なので、締切に間に合っている。カートは無料で、対象の配達は1回だけである。"
       },
       {
         "question": "Where will Mr. Baptiste's wholesaler most likely stop on September 22?",
@@ -7332,21 +7324,21 @@
         "explanation_ja": "メールによると配達は午前8時30分で、時間を早めることはできない。お知らせでは、午前7時〜午後6時の配達はフィンチ大通りの立体駐車場裏の荷捌き場を使うとされている。"
       },
       {
-        "question": "On which day does Mr. Baptiste need a helper?",
+        "question": "What can be inferred about the wholesaler's Thursday delivery that week?",
         "choices": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday"
+          "It will arrive earlier than usual.",
+          "It can be made in front of the shop.",
+          "It has to be canceled.",
+          "It is meant for a hotel banquet."
         ],
         "choices_ja": [
-          "月曜日",
-          "火曜日",
-          "水曜日",
-          "木曜日"
+          "いつもより早く届く。",
+          "店の前で行うことができる。",
+          "中止しなければならない。",
+          "ホテルの宴会のためのものである。"
         ],
-        "answer": 0,
-        "explanation_ja": "メールによると配達は毎週月曜日と木曜日。お知らせでは撮影は月曜日から水曜日までなので、影響を受ける1回の配達は月曜日である。"
+        "answer": 1,
+        "explanation_ja": "撮影による通行止めは9月22日（月）から24日（水）まで。木曜日の25日には終わっているので、いつもどおり店の前で配達できる。早い時間への変更は断られ、宴会は火曜日なので月曜日の配達が使われる。"
       },
       {
         "question": "What does Mr. Baptiste offer to do?",
@@ -7405,22 +7397,21 @@
         "explanation_ja": "求人広告第1段落に、業務として「予約表の管理（manage our appointment calendar）」が挙げられている。"
       },
       {
-        "question": "Why will Ms. Lind's current job end?",
+        "question": "What is suggested about Ms. Lind?",
         "choices": [
-          "She is moving to another city.",
-          "Her employer is going to retire.",
-          "The clinic is changing its hours.",
-          "She plans to study dentistry."
+          "She sent her application after the deadline.",
+          "She has less experience than the studio requires.",
+          "She once had her portrait taken at the studio.",
+          "She will be free to start on the required date."
         ],
         "choices_ja": [
-          "別の市へ引っ越すから。",
-          "雇い主が引退するから。",
-          "医院の診療時間が変わるから。",
-          "歯学を学ぶ予定だから。"
+          "締切後に応募書類を送った。",
+          "写真館が求めるより経験が少ない。",
+          "以前この写真館で写真を撮ってもらったことがある。",
+          "求められている日から働き始めることができる。"
         ],
-        "answer": 1,
-        "evidence": "which will close on May 30 when the dentist retires",
-        "explanation_ja": "メール第1段落に「歯科医の引退に伴い、医院は5月30日に閉院する」とある。"
+        "answer": 3,
+        "explanation_ja": "求人広告では6月3日から働けることが条件である。リンド氏の今の職場は5月30日に閉まるので、6月3日には働き始められる。応募は締切（5月9日）前の5月6日で、予約業務の経験も3年ある。"
       },
       {
         "question": "How much would Ms. Lind most likely be paid per hour at the studio?",
@@ -7440,22 +7431,22 @@
         "explanation_ja": "求人広告では、スペイン語・韓国語・ポルトガル語のいずれかでも接客できる人は時給20ドル。リンドさんはメールで、ポルトガル語を患者との会話でよく使うと述べている。"
       },
       {
-        "question": "What did Ms. Lind do for a patient last winter?",
+        "question": "What can be inferred about the patient Ms. Lind describes?",
         "choices": [
-          "She translated a medical form for her.",
-          "She lowered the cost of a visit.",
-          "She drove her to another clinic.",
-          "She found her another opening."
+          "She was satisfied with how she was treated.",
+          "She had written down the wrong date herself.",
+          "She decided to go to a different clinic.",
+          "She had to come back on another day."
         ],
         "choices_ja": [
-          "患者のために医療書類を翻訳した。",
-          "診察費を下げた。",
-          "別の医院まで車で送った。",
-          "別の空き枠を見つけた。"
+          "受けた対応に満足した。",
+          "自分で間違った日付を書き留めていた。",
+          "別の医院に行くことにした。",
+          "別の日に出直さなければならなかった。"
         ],
-        "answer": 3,
-        "evidence": "gave her a time that same afternoon",
-        "explanation_ja": "メール第2段落に、予約日の入力を誤った患者のため「その日の午後に予約を取り直した」とある。"
+        "answer": 0,
+        "evidence": "She has since sent two friends to our clinic",
+        "explanation_ja": "リンド氏が謝罪し、同じ日の午後の予約とお茶を用意した後、その患者は友人を2人この医院に紹介している。対応に満足したと推測できる。日付を間違えたのはリンド氏である。"
       }
     ]
   },
@@ -7478,40 +7469,38 @@
     ],
     "questions": [
       {
-        "question": "What did Derek N. praise about Kiln & Cup Pottery Cafe?",
+        "question": "What is suggested about the sign Derek N. saw near the register?",
         "choices": [
-          "The rapid kiln turnaround time",
-          "The bright studio, helpful staff, and cafe snacks",
-          "The free nationwide shipping policy",
-          "The discounted weekend mug prices"
+          "It listed the wrong prices for drinks and scones.",
+          "It had been put up earlier that same morning.",
+          "It had not been changed after the kiln became busier.",
+          "It explained how to have a finished mug mailed."
         ],
         "choices_ja": [
-          "迅速な窯焼きの仕上がり期間",
-          "明るいスタジオ、親切なスタッフ、カフェの軽食",
-          "全国送料無料のポリシー",
-          "週末限定のマグカップ割引価格"
-        ],
-        "answer": 1,
-        "evidence": "studio itself is bright and well organized, and the staff explained the glazing colors clearly",
-        "explanation_ja": "レビュー第1段落で、明るいスタジオ、わかりやすいスタッフの説明、新鮮で手頃なココアとスコーンを褒めている。"
-      },
-      {
-        "question": "What caused the longer kiln wait time?",
-        "choices": [
-          "One of the studio's kilns broke down.",
-          "A delivery of glazing supplies was delayed.",
-          "Autumn school-group bookings doubled the kiln workload.",
-          "The cafe was closed for a national holiday."
-        ],
-        "choices_ja": [
-          "スタジオの窯の1基が故障した。",
-          "釉薬の納品が遅れた。",
-          "秋の学校団体の予約で窯の稼働予定が2倍になった。",
-          "カフェが祝日で休業していた。"
+          "飲み物とスコーンの値段が間違っていた。",
+          "その日の朝に掲示されたばかりだった。",
+          "窯が忙しくなった後も変更されていなかった。",
+          "完成したマグの郵送方法を説明していた。"
         ],
         "answer": 2,
-        "evidence": "autumn school-group bookings doubled our kiln schedule",
-        "explanation_ja": "店主のメール第1段落に「秋の学校団体の予約で窯の稼働予定が2倍になった」とある。"
+        "explanation_ja": "レビューでは看板に「7日で完成」とあったが実際は14日だった。店主は、秋の学校団体の予約で窯の予定が倍になった時点で看板を更新すべきだったと認めている。つまり看板は古い内容のままだった。"
+      },
+      {
+        "question": "What can be inferred about the date when the niece's mug will be finished?",
+        "choices": [
+          "It is one week later than the clerk said.",
+          "It is earlier than the original sign promised.",
+          "It was chosen to suit her travel plans.",
+          "It is in line with what the clerk said."
+        ],
+        "choices_ja": [
+          "店員が言ったより1週間遅い。",
+          "元の看板に書かれていたより早い。",
+          "姪の旅行の予定に合わせて選ばれた。",
+          "店員が言ったとおりである。"
+        ],
+        "answer": 3,
+        "explanation_ja": "メールの件名から来店日は10月11日で、店員は14日待つ必要があると言った。14日後は10月25日で、メールにあるマグが窯から出る日と一致する。"
       },
       {
         "question": "What expense mentioned in the review will Derek no longer have to pay?",
@@ -7621,22 +7610,21 @@
         "explanation_ja": "ガイドでは品物を道路脇に出すとされているが、日程表の注記によると、第4地区（港地区）の住民は魚市場横の駐車場まで品物を持って行く。"
       },
       {
-        "question": "What can residents do if they miss their collection date?",
+        "question": "What is the earliest date on which a Zone 1 resident who misses the October collection can take items to the recycling center?",
         "choices": [
-          "Take their items elsewhere",
-          "Leave their items beside the fish market",
-          "Pay $15 for a second visit",
-          "Ask a truck to come the next day"
+          "October 8",
+          "October 11",
+          "October 14",
+          "October 18"
         ],
         "choices_ja": [
-          "品物を別の場所へ持ち込む",
-          "魚市場の横に品物を置いておく",
-          "15ドルを払って再訪問してもらう",
-          "翌日にトラックに来てもらう"
+          "10月8日",
+          "10月11日",
+          "10月14日",
+          "10月18日"
         ],
-        "answer": 0,
-        "evidence": "you may take your items to the Quarry Road Recycling Center on any Saturday",
-        "explanation_ja": "ガイド最終段落に「回収日に出せなかった場合は、土曜日にリサイクルセンターへ持ち込める」とある。"
+        "answer": 1,
+        "explanation_ja": "日程表でゾーン1の回収日は10月7日（火）。案内によると、逃した場合はクオリー・ロードのリサイクルセンターに土曜日に持ち込める。次の土曜日は10月11日である。"
       }
     ]
   },
@@ -7659,40 +7647,21 @@
     ],
     "questions": [
       {
-        "question": "Why did Mr. Reeves contact Tideline Aquarium Care?",
+        "question": "What is suggested about Silverline Legal Group's fish tanks?",
         "choices": [
-          "To cancel a cleaning contract",
-          "To ask for a corrected invoice",
-          "To order two additional tanks",
-          "To report that some fish are ill"
+          "They were installed in August.",
+          "They are kept in more than one area.",
+          "They belong to one of its clients.",
+          "They will be moved in September."
         ],
         "choices_ja": [
-          "清掃契約を解約するため",
-          "訂正した請求書を頼むため",
-          "水槽を2台追加で注文するため",
-          "魚が病気だと報告するため"
+          "8月に設置された。",
+          "複数の場所に置かれている。",
+          "顧客の1人の持ち物である。",
+          "9月に移動される予定である。"
         ],
         "answer": 1,
-        "evidence": "Could you issue a revised invoice reducing that line to $70?",
-        "explanation_ja": "メール第2段落で、フィルター交換の項目を70ドルに減額した修正版請求書の発行を依頼している。"
-      },
-      {
-        "question": "Why were only two filters replaced on August 15?",
-        "choices": [
-          "The other two were still clean.",
-          "The supplier had run out of filters.",
-          "One area was closed.",
-          "The technician arrived late that day."
-        ],
-        "choices_ja": [
-          "ほかの2個はまだきれいだったから。",
-          "仕入先のフィルターが品切れだったから。",
-          "閉鎖中の区域があったから。",
-          "その日、技術者の到着が遅れたから。"
-        ],
-        "answer": 2,
-        "evidence": "Our lobby was closed from August 12 to August 18",
-        "explanation_ja": "メール第2段落に、カーペットを敷くためロビーが閉鎖されていて、会議室の2台しか作業できなかったとある。"
+        "explanation_ja": "請求書から水槽は4つある。メールによると、作業員は会議室の2つにしか近づけず、ロビーのフィルター2つは9月に交換することになった。つまり水槽は会議室とロビーに分かれて置かれている。"
       },
       {
         "question": "What should the revised total on Invoice #TA-5519 be?",
@@ -7727,6 +7696,24 @@
         ],
         "answer": 0,
         "explanation_ja": "請求書によると36ドルは水槽用ライトの交換費用。メールでは「140ドルのフィルター交換を除き、すべて正確に見える」と述べているので、36ドルは正しいと考えている。"
+      },
+      {
+        "question": "What does Mr. Reeves imply about some of his visitors?",
+        "choices": [
+          "They were upset that the lobby was closed.",
+          "They have offered to feed the fish.",
+          "They may want to use Tideline's services.",
+          "They already work with Tideline."
+        ],
+        "choices_ja": [
+          "ロビーが閉まっていたことに腹を立てていた。",
+          "魚に餌をやると申し出た。",
+          "タイドラインのサービスを利用したいと思っているかもしれない。",
+          "すでにタイドラインと取引している。"
+        ],
+        "answer": 2,
+        "evidence": "several clients have asked who looks after them",
+        "explanation_ja": "数名の顧客から誰が魚の世話をしているのか尋ねられたので、名刺を送ってくれれば受付に置くと書いている。同社に依頼することに関心がある来客がいることを示している。"
       }
     ]
   },
@@ -7755,22 +7742,22 @@
     ],
     "questions": [
       {
-        "question": "What is indicated about the Wharf Street location?",
+        "question": "What is suggested about Bramble Hearth Bakehouse before May?",
         "choices": [
-          "It is owned by the city.",
-          "It has been renovated.",
-          "It will open only on weekends.",
-          "It used to be a grocery store."
+          "It had no place for customers to sit and eat.",
+          "It bought its bread from grocery stores.",
+          "It was closed for six years of renovations.",
+          "It sold breakfast boxes on the harbor walk."
         ],
         "choices_ja": [
-          "市が所有している。",
-          "改装されている。",
-          "週末だけ営業する。",
-          "以前は食料品店だった。"
+          "客が座って食べる場所がなかった。",
+          "食料品店からパンを仕入れていた。",
+          "6年間、改装のため閉まっていた。",
+          "港の遊歩道で朝食ボックスを販売していた。"
         ],
-        "answer": 1,
-        "evidence": "the renovated brick corner space will seat forty guests indoors",
-        "explanation_ja": "記事に、ワーフ通りの新店舗は「改装されたレンガ造りの角地店舗（the renovated brick corner space）」とある。"
+        "answer": 0,
+        "evidence": "will open its first sit-down cafe at 118 Wharf Street",
+        "explanation_ja": "記事によると、6年間は食料品店にパンを卸しており、5月3日に「初めての」座って食べられるカフェを開く。したがってそれまでは客が座って食べる場所がなかったとわかる。"
       },
       {
         "question": "What is scheduled for Saturday at 11:00 A.M.?",
@@ -7826,22 +7813,22 @@
         "explanation_ja": "メール最終段落で「50箱以上の注文向けの卸売価格表を持ってきてほしい」と依頼している。"
       },
       {
-        "question": "Where will the 80 breakfast boxes be delivered if Mr. Hale places the order?",
+        "question": "What is indicated about Mr. Hale's order for the forum?",
         "choices": [
-          "To 118 Wharf Street",
-          "To the harbor walk",
-          "To regional grocery stores",
-          "To the Civic Hall"
+          "He will pick it up on Wharf Street.",
+          "It is too small for wholesale pricing.",
+          "He has not made a final decision about it.",
+          "It is the same as one he placed last year."
         ],
         "choices_ja": [
-          "ワーフ通り118番地",
-          "港の遊歩道",
-          "地域の食料品店",
-          "市民ホール"
+          "ワーフ通りで受け取る予定である。",
+          "少なすぎて卸売価格の対象にならない。",
+          "まだ最終決定をしていない。",
+          "昨年の注文と同じ内容である。"
         ],
-        "answer": 3,
-        "evidence": "eighty individual breakfast boxes delivered to the Civic Hall",
-        "explanation_ja": "メール第1段落に「5月16日午前7時45分に市民ホール（Civic Hall）へ80個配達」と明記されている。"
+        "answer": 2,
+        "evidence": "to sample the savory quiches and scones before finalizing our order",
+        "explanation_ja": "メールで、注文を確定する前に（before finalizing our order）日曜日の試食会でキッシュやスコーンを試したいと述べている。したがって注文はまだ最終決定していない。80個は、価格表を求めている「50個以上」に当たり、配達先はシビックホールである。"
       }
     ]
   },
@@ -7870,22 +7857,21 @@
     ],
     "questions": [
       {
-        "question": "Why does Ms. Takahashi cook in the evening?",
+        "question": "What is suggested about Ms. Takahashi's membership plan?",
         "choices": [
-          "She has another job during the day.",
-          "Her customers order late at night.",
-          "Berries are delivered after 6:00 P.M.",
-          "She sells jam at a night market."
+          "It allows more hours than she expects to need.",
+          "It lets her use the kitchen during the afternoon.",
+          "It includes cold storage at no additional charge.",
+          "It costs more than any other plan on offer."
         ],
         "choices_ja": [
-          "昼間は別の仕事があるから。",
-          "客が深夜に注文するから。",
-          "ベリーが午後6時以降に届くから。",
-          "夜の市場でジャムを売っているから。"
+          "必要だと見込んでいる時間より多く使える。",
+          "午後にキッチンを使うことができる。",
+          "冷蔵保管が追加料金なしで含まれている。",
+          "提供されているプランの中で最も高い。"
         ],
         "answer": 0,
-        "evidence": "Because I work in an office during the day",
-        "explanation_ja": "メール第1段落に「昼間はオフィスで働いているため、平日の夜のみ調理する」とある。"
+        "explanation_ja": "申込書で選んだのはオフピークプラン。広告によると月20時間使え、メールによると本人が調理するのは月に約18時間である。したがって必要な時間より多く使える。冷蔵棚は月65ドルの追加である。"
       },
       {
         "question": "How much will Ms. Takahashi pay each month?",
@@ -7905,21 +7891,21 @@
         "explanation_ja": "申込書で選んだのはオフピークプランと冷蔵棚オプション。広告によると月額320ドルと65ドルなので、合計は385ドルである。"
       },
       {
-        "question": "How much did Copperline receive by bank transfer on July 17?",
+        "question": "What can be inferred about Ms. Takahashi's tour of the kitchen?",
         "choices": [
-          "$65",
-          "$150",
-          "$185",
-          "$250"
+          "It was led by another jam maker.",
+          "It was held after she paid for August.",
+          "It took place on the day she had proposed.",
+          "It included a trial of the burners."
         ],
         "choices_ja": [
-          "65ドル",
-          "150ドル",
-          "185ドル",
-          "250ドル"
+          "別のジャム製造者が案内した。",
+          "8月分を支払った後に行われた。",
+          "本人が希望した日に行われた。",
+          "バーナーの試用が含まれていた。"
         ],
-        "answer": 3,
-        "explanation_ja": "申込書に「7月17日、銀行振込にて保証金を全額受領」とあり、広告によると保証金は250ドルである。"
+        "answer": 2,
+        "explanation_ja": "メールで7月17日（木）の見学を希望しており、7月17日付の申込書に「見学をありがとうございました」と書いている。希望した日に見学したとわかる。バーナーの試用は7月21日に予定されている。"
       },
       {
         "question": "What is indicated about Ms. Takahashi's food-handler certificate?",
@@ -7984,24 +7970,6 @@
     ],
     "questions": [
       {
-        "question": "What are departments asked to do before their move?",
-        "choices": [
-          "Remove unnecessary files",
-          "Attend a training session",
-          "Copy documents onto laptops",
-          "Call the help desk"
-        ],
-        "choices_ja": [
-          "不要なファイルを取り除く",
-          "研修に出席する",
-          "文書をノートパソコンにコピーする",
-          "ヘルプデスクに電話する"
-        ],
-        "answer": 0,
-        "evidence": "please delete any files you no longer need",
-        "explanation_ja": "案内第2段落に「移行の前に、不要になったファイルを削除してください」とある。"
-      },
-      {
         "question": "How will the move for Product Design be different from the others?",
         "choices": [
           "It will be done on two nights.",
@@ -8037,6 +8005,23 @@
         "explanation_ja": "メール第1段落に「10月9日は営業部の全員が顧客の工場へ行く」とある。"
       },
       {
+        "question": "What is suggested about Mr. Farrow's request to change the date?",
+        "choices": [
+          "It would move Sales to an earlier date.",
+          "It was turned down by Ms. Moon.",
+          "It follows the company's instructions.",
+          "It was sent less than a week in advance."
+        ],
+        "choices_ja": [
+          "営業部の日程が早まることになる。",
+          "ムーン氏に断られた。",
+          "会社の指示に沿っている。",
+          "1週間前を過ぎてから送られた。"
+        ],
+        "answer": 2,
+        "explanation_ja": "案内によると、日程の変更は他部署との交換に限り、1週間以上前にITへメールする必要がある。ファロー氏は顧客サポート部と交換の合意を得て、移行日（10月8日）の1週間以上前の9月26日にメールしているので、指示どおりである。"
+      },
+      {
         "question": "If the request is approved, when will Ms. Whitfield most likely check the files?",
         "choices": [
           "On October 8",
@@ -8054,22 +8039,22 @@
         "explanation_ja": "メールで営業部はカスタマーサポート部と日程を交換したいと述べている。日程表ではカスタマーサポート部の移行は10月16日で、案内によると担当者は翌朝に確認するので、10月17日になる。"
       },
       {
-        "question": "What does Mr. Farrow ask about?",
+        "question": "What does Mr. Farrow imply about some price lists?",
         "choices": [
-          "The cost of the new system",
-          "The hours of the help desk",
-          "A replacement for a laptop",
-          "Files on a computer"
+          "They may not be part of the scheduled move.",
+          "They are too large to be stored in FileHub.",
+          "They were left at a factory in Denton.",
+          "They should be deleted before October."
         ],
         "choices_ja": [
-          "新しいシステムの費用",
-          "ヘルプデスクの対応時間",
-          "ノートパソコンの交換品",
-          "パソコンに保存されているファイル"
+          "予定された移行に含まれないかもしれない。",
+          "大きすぎてFileHubに保存できない。",
+          "デントンの工場に置き忘れられた。",
+          "10月までに削除すべきである。"
         ],
-        "answer": 3,
-        "evidence": "Some of our price lists are saved on a laptop rather than on the network drive",
-        "explanation_ja": "メール第3段落で、ネットワークドライブではなくノートパソコンに保存されている価格表も移してもらえるか尋ねている。"
+        "answer": 0,
+        "evidence": "Can you move those as well, or should we do it ourselves?",
+        "explanation_ja": "今回移行するのは旧ネットワークドライブの文書である。ファロー氏は、価格表の一部はネットワークドライブではなくノートパソコンにあるので、それも移してもらえるのか、自分たちでするのかと尋ねている。移行の対象外かもしれないと考えているとわかる。"
       }
     ]
   },
@@ -8098,22 +8083,21 @@
     ],
     "questions": [
       {
-        "question": "What is Ms. Osei using the pressure washer for?",
+        "question": "What can be inferred about the ladder?",
         "choices": [
-          "Cleaning a terrace",
-          "Painting a guesthouse",
-          "Washing rental cars",
-          "Repairing a stone wall"
+          "No additional rental charge will be made for it.",
+          "It was rented for only one day.",
+          "It was taken back by Marcus.",
+          "It was used in the parking area."
         ],
         "choices_ja": [
-          "テラスを掃除すること",
-          "ゲストハウスを塗装すること",
-          "レンタカーを洗うこと",
-          "石の壁を修理すること"
+          "追加のレンタル料金はかからない。",
+          "1日だけ借りられた。",
+          "マーカスが引き取りに来た。",
+          "駐車場で使われた。"
         ],
         "answer": 0,
-        "evidence": "The pressure washer worked wonders on our stone terrace",
-        "explanation_ja": "メール第1段落に、石造りのテラスが見違えるほどきれいになったとある。"
+        "explanation_ja": "案内によると、追加料金がかかるのは期限を過ぎた品だけである。メールによるとはしごは今朝、期限どおりに返却されているので、追加のレンタル料金はかからない。契約書によるとはしごも2日間借りている。"
       },
       {
         "question": "How much will Ms. Osei be charged for the extra day?",
@@ -8150,6 +8134,23 @@
         "explanation_ja": "契約書によると保証金は100ドル。メールでは、きれいに拭くが給油はしないと述べている。案内によると給油しない場合は15ドルが差し引かれるので、100 - 15 = 85ドルが戻る。"
       },
       {
+        "question": "What is suggested about Ms. Osei's call to the shop?",
+        "choices": [
+          "It was made to ask for a different washer.",
+          "It was in keeping with the shop's instructions.",
+          "It took place after she returned the washer.",
+          "It was made to report a cleaning problem."
+        ],
+        "choices_ja": [
+          "別の洗浄機を頼むためのものだった。",
+          "店の指示に沿ったものだった。",
+          "洗浄機を返却した後に行われた。",
+          "清掃の問題を報告するためのものだった。"
+        ],
+        "answer": 1,
+        "explanation_ja": "案内の「故障」の項に、すぐに知らせるようにとある。オセイ氏はホースの留め具が壊れると、すぐに店に電話している。したがって店の指示どおりの行動である。"
+      },
+      {
         "question": "What is suggested about the broken clip?",
         "choices": [
           "Marcus has already replaced it.",
@@ -8165,24 +8166,6 @@
         ],
         "answer": 3,
         "explanation_ja": "メールでは、説明書のとおりに使っていて折れたと述べている。案内によると、通常の使用中に壊れた部品の代金を客が払う必要はない。"
-      },
-      {
-        "question": "What is true about the ladder?",
-        "choices": [
-          "It was not needed.",
-          "It was returned dirty.",
-          "It will be used again on October 13.",
-          "It has been brought back."
-        ],
-        "choices_ja": [
-          "必要なかった。",
-          "汚れたまま返却された。",
-          "10月13日にもう一度使われる。",
-          "すでに返却された。"
-        ],
-        "answer": 3,
-        "evidence": "I returned the ladder on time this morning",
-        "explanation_ja": "10月12日付のメールに「はしごは今朝、期限どおりに返却した」とある。"
       }
     ]
   }

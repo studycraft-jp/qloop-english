@@ -12600,22 +12600,22 @@
     "explanation_ja": "男性はコンタクトレンズが届いたという伝言を聞き、「今日、仕事の後に受け取れますか（Can I pick them up after work today?）」と尋ねている。"
    },
    {
-    "question": "What problem does the man mention?",
-    "question_ja": "男性はどのような問題について述べていますか。",
+    "question": "What does the man imply when he says, \"that's on my way home\"?",
+    "question_ja": "男性が「それなら帰り道です」と言う際、何をほのめかしていますか。",
     "choices": [
-     "He cannot arrive before the clinic closes.",
-     "He was sent the wrong type of contact lenses.",
-     "He lost his prescription during a trip.",
-     "He has to work late tomorrow evening."
+     "He would rather have the lenses mailed to his house.",
+     "Picking up his order there would be convenient.",
+     "He has collected orders at that branch before.",
+     "He plans to leave work earlier than usual."
     ],
     "choices_ja": [
-     "クリニックが閉まる前に着けない。",
-     "違う種類のコンタクトレンズが送られてきた。",
-     "旅行中に処方箋をなくした。",
-     "明日の夜は残業しなければならない。"
+     "レンズを自宅に郵送してもらうほうがよい。",
+     "そこで注文品を受け取るのは都合がよい。",
+     "以前その支店で注文品を受け取ったことがある。",
+     "いつもより早く退勤するつもりである。"
     ],
-    "answer": 0,
-    "explanation_ja": "クリニックは5時30分に閉まるが、男性は「着けるのは6時ごろ（I can't get there until about six）」と言っている。"
+    "answer": 1,
+    "explanation_ja": "8時まで開いているエルム通りの支店を案内された後の発言で、直後に「そちらへ送っていただけますか（Could you send them over there?）」と頼んでいる。帰り道なので支店での受け取りは都合がよい、という含意。"
    },
    {
     "question": "What does the woman ask the man to do?",
@@ -12706,22 +12706,22 @@
     "explanation_ja": "女性は「シャンプーと爪切り（a bath and nail trim）」を追加したいと言っており、グルーミング（a grooming session）に該当する。"
    },
    {
-    "question": "When will the requested service take place?",
-    "question_ja": "依頼されたサービスはいつ行われますか。",
+    "question": "What does the woman imply when she says, \"Good thing I asked\"?",
+    "question_ja": "女性が「聞いておいてよかったです」と言う際、何をほのめかしていますか。",
     "choices": [
-     "Friday morning",
-     "Saturday afternoon",
-     "Sunday morning",
-     "Sunday afternoon"
+     "She expected the lodge to provide her dog's food.",
+     "She did not know a document was out of date.",
+     "She was worried that Saturday was fully booked.",
+     "She thought the extra service would cost more."
     ],
     "choices_ja": [
-     "金曜日の午前",
-     "土曜日の午後",
-     "日曜日の午前",
-     "日曜日の午後"
+     "施設が犬のえさを用意してくれると思っていた。",
+     "書類の期限が切れているとは知らなかった。",
+     "土曜日の予約がいっぱいではないかと心配していた。",
+     "追加サービスの料金はもっと高いと思っていた。"
     ],
     "answer": 1,
-    "explanation_ja": "日曜はトリマーが満員のため土曜午後に空きがあると案内され、女性も「土曜日の午後で大丈夫」と了承している。"
+    "explanation_ja": "控えの予防接種証明書が「先月期限切れになった（expired last month）」と聞いた直後の発言。尋ねなければ気づかなかった、という含意。"
    },
    {
     "question": "What will the woman send tonight?",
@@ -12794,22 +12794,22 @@
   "translation_ja": "女性：ヴァーヴ・オプティクスへようこそ。本日は何かお探しのものはございますか。／男性：はい、来週の海外旅行用にコンパクトな三脚が必要なんです。バックパックに入る大きさで、持ち歩けるくらい軽いものがよくて。／女性：人気の旅行用モデルが2種類ございます。こちらのアルミ製は85ドルで、重さは約3ポンドです。／男性：その隣にある黒いのはどうですか。／女性：そちらはカーボンファイバー製です。0.5ポンド軽く、振動も抑えやすいのですが、140ドルになります。／男性：それは少し予算オーバーですね。アルミ製のモデルにはキャリングケースは付いていますか。／女性：通常、クッション入りのケースは別売りで20ドルですが、日曜日まではどの三脚にも無料でお付けしています。／男性：それはいいですね！ではアルミ製をいただきます。",
   "questions": [
    {
-    "question": "Why does the man want a compact tripod?",
-    "question_ja": "男性はなぜコンパクトな三脚を欲しがっていますか。",
+    "question": "What is suggested about the aluminum tripod?",
+    "question_ja": "アルミ製の三脚について何が示唆されていますか。",
     "choices": [
-     "He is taking a trip abroad soon.",
-     "His studio has very little storage space.",
-     "He plans to film indoor interviews.",
-     "His old tripod broke on a hike."
+     "It reduces vibration better than the other model.",
+     "It is heavier than the black model.",
+     "It is too large to fit in a backpack.",
+     "It has recently been marked down."
     ],
     "choices_ja": [
-     "もうすぐ海外旅行に行くから。",
-     "スタジオの収納スペースがとても狭いから。",
-     "室内インタビューを撮影する予定だから。",
-     "古い三脚がハイキング中に壊れたから。"
+     "もう一方のモデルより振動をよく抑える。",
+     "黒いモデルより重い。",
+     "大きすぎてバックパックに入らない。",
+     "最近値下げされた。"
     ],
-    "answer": 0,
-    "explanation_ja": "男性は「来週の海外旅行用に（for an overseas trip next week）」コンパクトな三脚が必要だと述べている。"
+    "answer": 1,
+    "explanation_ja": "黒いカーボンファイバー製はアルミ製より「0.5ポンド軽い（half a pound lighter）」と説明されているので、アルミ製のほうが重いと分かる。振動を抑えやすいのはカーボンファイバー製のほう。"
    },
    {
     "question": "Why does the man decide against the carbon fiber model?",
@@ -12918,22 +12918,22 @@
     "explanation_ja": "女性は2週間前に買ったチェロの弓の毛が何本も外れたと報告し、店員も新品で起きてはいけない不具合だと認めている。"
    },
    {
-    "question": "Why does the woman decline the repair option?",
-    "question_ja": "女性が修理の提案を断るのはなぜですか。",
+    "question": "What does the woman imply when she says, \"Four days would cut it too close\"?",
+    "question_ja": "女性が「4日だとぎりぎりすぎますね」と言う際、何をほのめかしていますか。",
     "choices": [
-     "The workshop fee is too expensive.",
-     "It may not be finished in time for her performance.",
-     "She wants to upgrade to a pricier model.",
-     "She prefers to fix the bow herself."
+     "The workshop should do the work at a lower price.",
+     "The repair might not be done before her recital.",
+     "The bow will not last long without a repair.",
+     "The recital should be moved to a later date."
     ],
     "choices_ja": [
-     "工房の料金が高すぎるから。",
-     "演奏会に間に合わない可能性があるから。",
-     "より高価なモデルに買い替えたいから。",
-     "自分で弓を修理したいから。"
+     "工房はもっと安い料金で作業すべきだ。",
+     "修理が演奏会までに終わらないかもしれない。",
+     "修理しなければ弓は長くもたない。",
+     "演奏会を後の日に延ばすべきだ。"
     ],
     "answer": 1,
-    "explanation_ja": "土曜に演奏会があるため金曜までに必要だが、修理は4営業日かかると言われ「ぎりぎりすぎる」と断っている。"
+    "explanation_ja": "土曜日の演奏会のため金曜日までに弓が必要だと話した後、修理に4営業日ほどかかると聞いての発言。間に合わないおそれがあるという含意で、続けて別の弓への交換を頼んでいる。"
    },
    {
     "question": "What will the woman probably do next?",
@@ -13006,22 +13006,22 @@
   "translation_ja": "女性：いらっしゃいませ！リーフティーのご試飲をご希望でしたら、お気軽にお声がけください。／男性：ありがとうございます。実は、法人顧客20社ほどへのお礼の品を用意していて、オンラインでホリデーギフト缶を見かけたんです。／女性：そちらはビジネスギフトに大変人気です。1缶に2種類のブレンドが入り、15点以上のご注文で10パーセント割引になります。／男性：いいですね。缶に入れる茶葉は選べますか。／女性：はい、季節限定ラインから2種類お選びいただけます。法人のお客様の多くは、焙煎ウーロン茶とジンジャーミントの組み合わせを選ばれます。／男性：無難で良さそうな組み合わせですね。缶に会社のロゴを印刷することもできますか。／女性：水曜日までにデータをお送りいただければ、1缶につき2ドルの追加料金で特注のスリーブをお付けできます。／男性：職場で正確な個数を確認して、明日の朝にロゴのファイルをメールでお送りします。",
   "questions": [
    {
-    "question": "How can the man receive a discount?",
-    "question_ja": "男性はどのようにすれば割引を受けられますか。",
+    "question": "What is suggested about the man's order?",
+    "question_ja": "男性の注文について何が示唆されていますか。",
     "choices": [
-     "By joining a loyalty program",
-     "By ordering at least fifteen tins",
-     "By paying in cash today",
-     "By choosing seasonal clearance items"
+     "It will probably qualify for a reduced price.",
+     "It was already placed on the store's Web site.",
+     "It will be shipped directly to his clients.",
+     "It is larger than most corporate orders."
     ],
     "choices_ja": [
-     "会員プログラムに入会する",
-     "ギフト缶を15点以上注文する",
-     "本日現金で支払う",
-     "季節の在庫処分品を選ぶ"
+     "おそらく割引価格の対象になる。",
+     "すでに店のウェブサイトで済ませてある。",
+     "顧客に直接発送される。",
+     "ほとんどの法人注文より数が多い。"
     ],
-    "answer": 1,
-    "explanation_ja": "女性は「15点以上のご注文で10パーセント割引（orders of fifteen or more get ten percent off）」と説明している。"
+    "answer": 0,
+    "explanation_ja": "男性は約20社の顧客への贈り物を用意しており、店では「15点以上の注文で10パーセント割引（orders of fifteen or more get ten percent off）」になる。約20点なら割引の対象になると考えられる。"
    },
    {
     "question": "What does the woman say about adding a company logo?",
@@ -13152,22 +13152,22 @@
     "explanation_ja": "女性2は「フェリー乗り場から会場までバナーとパンフレットの箱をどうやって運ぶのか」と尋ねている。"
    },
    {
-    "question": "What will the first woman bring on Friday?",
-    "question_ja": "1人目の女性は金曜日に何を持ってきますか。",
+    "question": "What does the second woman mean when she says, \"Then we're fine\"?",
+    "question_ja": "2人目の女性が「それなら大丈夫ね」と言う際、何を意味していますか。",
     "choices": [
-     "A folding cart",
-     "The ferry tickets",
-     "Extra brochure boxes",
-     "A shuttle schedule"
+     "They have enough time to catch the shuttle.",
+     "They do not need to bring a folding cart.",
+     "They can leave some of the brochures behind.",
+     "They will not be charged extra for their boxes."
     ],
     "choices_ja": [
-     "折りたたみカート",
-     "フェリーの乗船券",
-     "予備のパンフレット箱",
-     "シャトルバスの時刻表"
+     "シャトルに乗る時間は十分にある。",
+     "折りたたみカートを持って行く必要はない。",
+     "パンフレットの一部は置いて行ってもよい。",
+     "箱に追加料金はかからない。"
     ],
-    "answer": 0,
-    "explanation_ja": "女性1は「車のトランクに折りたたみカートがある（I have a collapsible cart in my trunk）」と述べている。"
+    "answer": 3,
+    "explanation_ja": "追加料金は50ポンドを超える荷物だけで、パンフレットの箱は1つ約20ポンドだと聞いた直後の発言。自分たちの荷物には追加料金がかからないという意味。"
    }
   ]
  },
@@ -13218,24 +13218,6 @@
   "translation_ja": "女性：こんばんは、スカイラーク航空の手荷物カウンターです。ご用件をお伺いします。／男性：こんばんは、デンバーからの便で着いたところです。スーツケースは出てきたのですが、製品サンプルを入れたケースが出てこなくて。／女性：手荷物引換証を読み取りますね。なるほど、積み込みに間に合わなかったようです。明日の始発便に載り、8時15分に到着します。／男性：それは困ったな。10時に顧客にそのサンプルを見せるんです。それまでにケースをホテルに届けてもらえますか。／女性：申し訳ありませんが、配送担当は正午からなんです。どなたかがこのカウンターで受け取られれば、もっと早くお渡しできます。／男性：それなら同僚に受け取りを頼みます。彼女は出勤の途中で空港のそばを通るので。何を持って来ればいいですか。／女性：ご本人の身分証明書と、お客様の署名入りの受取委任書です。今、1部印刷しますね。",
   "questions": [
    {
-    "question": "What problem does the man report?",
-    "question_ja": "男性はどのような問題を報告していますか。",
-    "choices": [
-     "One of his bags did not arrive.",
-     "His flight was canceled.",
-     "His suitcase was badly damaged.",
-     "He left his samples at a client's office."
-    ],
-    "choices_ja": [
-     "荷物の1つが届かなかった。",
-     "搭乗予定の便が欠航になった。",
-     "スーツケースがひどく破損した。",
-     "サンプルを顧客の事務所に置き忘れた。"
-    ],
-    "answer": 0,
-    "explanation_ja": "男性は「スーツケースは出てきたが、製品サンプルを入れたケースが出てこない」と報告している。"
-   },
-   {
     "question": "Why does the man decide against the delivery service?",
     "question_ja": "男性が配送サービスを使わないことにしたのはなぜですか。",
     "choices": [
@@ -13252,6 +13234,24 @@
     ],
     "answer": 0,
     "explanation_ja": "男性は10時に顧客にサンプルを見せるが、配送担当は「正午から（doesn't start until noon）」と言われ、同僚に受け取りを頼むことにしている。"
+   },
+   {
+    "question": "What does the man imply when he says, \"She drives past the airport on her way in\"?",
+    "question_ja": "男性が「彼女は出勤の途中で空港のそばを通る」と言う際、何をほのめかしていますか。",
+    "choices": [
+     "His coworker may be late for the client meeting.",
+     "The errand will be easy for his coworker.",
+     "His coworker can give him a ride to the hotel.",
+     "The courier should follow a different route."
+    ],
+    "choices_ja": [
+     "同僚は顧客との打ち合わせに遅れるかもしれない。",
+     "その用事は同僚にとって負担にならない。",
+     "同僚が彼をホテルまで車で送ってくれる。",
+     "配送担当は別の道を通るべきだ。"
+    ],
+    "answer": 1,
+    "explanation_ja": "ケースの受け取りを同僚に頼むと言った直後の発言。通勤の途中で寄れるので、同僚に無理なく頼めるという含意。"
    },
    {
     "question": "What will the woman do next?",
@@ -13356,22 +13356,22 @@
     "explanation_ja": "女性が、レンタカー会社で1日6ドルの電子通行パス（an electronic toll pass）を付けられると伝え、男性が「絶対付けよう」と同意している。"
    },
    {
-    "question": "What will the man send the woman after lunch?",
-    "question_ja": "男性は昼食後に女性へ何を送りますか。",
+    "question": "What is suggested about the speakers?",
+    "question_ja": "話し手たちについて何が示唆されていますか。",
     "choices": [
-     "A list of clinic addresses",
-     "A picture of his driver's license",
-     "Receipts for hotel rooms",
-     "The dimensions of the demo kits"
+     "They will take turns at the wheel.",
+     "They have visited the clinics before.",
+     "They will travel in separate cars.",
+     "They plan to ship the demo kits ahead."
     ],
     "choices_ja": [
-     "クリニックの住所一覧",
-     "運転免許証の写真",
-     "ホテルの領収書",
-     "デモキットの寸法"
+     "交代で運転する。",
+     "以前そのクリニックを訪れたことがある。",
+     "別々の車で移動する。",
+     "デモキットを先に発送しておくつもりである。"
     ],
-    "answer": 1,
-    "explanation_ja": "男性は「昼食のすぐ後に運転免許証の写真を送る（send you a photo of my driver's license）」と言っている。"
+    "answer": 0,
+    "explanation_ja": "女性が「運転を交代できるように（so we can share the driving）」2人の名前を契約書に入れようかと尋ね、男性が賛成している。これを take turns at the wheel と言い換えている。"
    }
   ]
  },
@@ -13444,22 +13444,22 @@
     "explanation_ja": "ゾーン1〜3の定期を持っているが、月曜から2週間ゾーン5のキングストンで監査を行うため延長が必要になっている。"
    },
    {
-    "question": "What is required to ride the 7:10 express train?",
-    "question_ja": "7時10分発の急行列車に乗るには何が必要ですか。",
+    "question": "What does the man imply when he says, \"That's reasonable\"?",
+    "question_ja": "男性が「手頃ですね」と言う際、何をほのめかしていますか。",
     "choices": [
-     "A first-class ticket",
-     "A paid seat reservation",
-     "A printed paper receipt",
-     "Approval from an employer"
+     "He understands why the express is often crowded.",
+     "He thinks a two-week audit is long enough.",
+     "He would accept a seat on a slower train.",
+     "He is willing to pay for a seat reservation."
     ],
     "choices_ja": [
-     "一等車の切符",
-     "有料の座席予約",
-     "印刷された紙の領収書",
-     "勤務先からの承認"
+     "急行がよく混む理由を理解している。",
+     "監査は2週間で十分だと考えている。",
+     "もっと遅い列車の席でもかまわない。",
+     "座席の予約料金を払ってもよいと思っている。"
     ],
-    "answer": 1,
-    "explanation_ja": "女性は「急行では座席の予約も必要で、パスに追加する場合は週12ドル（you also have to reserve a seat）」と説明している。"
+    "answer": 3,
+    "explanation_ja": "急行の座席予約に1週間12ドルかかると聞いての発言。直後にカードの更新を頼み、手続きを進めているので、その料金を払うつもりだと分かる。"
    },
    {
     "question": "What must the man do tomorrow morning?",
@@ -13468,13 +13468,13 @@
      "Pick up a new card at the ticket counter",
      "Call back to confirm the payment",
      "Tap his card at a station kiosk",
-     "Board the train from Platform Five"
+     "Show his payment receipt to a conductor"
     ],
     "choices_ja": [
      "切符売り場で新しいカードを受け取る",
      "支払い確認のため折り返し電話する",
      "駅の端末にカードをかざす",
-     "5番ホームから列車に乗る"
+     "車掌に支払いの領収書を見せる"
     ],
     "answer": 2,
     "explanation_ja": "女性は「明日の朝、駅の端末にカードをかざして新しいゾーンを有効にしてください」と案内している。"
@@ -13546,22 +13546,22 @@
     "explanation_ja": "女性は「化学薬品保管室の風量モニターが月曜日から黄色く点滅している」と報告している。"
    },
    {
-    "question": "Why will the filter replacement be done early in the morning?",
-    "question_ja": "フィルター交換が早朝に行われるのはなぜですか。",
+    "question": "What does the woman imply when she says, \"we can't run any solvent tests while the fan is turned off\"?",
+    "question_ja": "女性が「ファンが止まっている間は溶剤の試験ができない」と言う際、何をほのめかしていますか。",
     "choices": [
-     "The technician is only free before eight.",
-     "The safety inspector arrives at seven.",
-     "Solvent tests require a working fan.",
-     "The building's power is shut off in the afternoon."
+     "The tests should be moved to a different room.",
+     "The technician should watch the tests closely.",
+     "Doing the work before the lab opens is a good idea.",
+     "The state inspection may have to be postponed."
     ],
     "choices_ja": [
-     "技術者が8時前しか空いていないから。",
-     "安全検査官が7時に到着するから。",
-     "溶剤の試験にはファンの稼働が必要だから。",
-     "午後は建物の電源が切られるから。"
+     "試験を別の部屋に移すべきだ。",
+     "技術者は試験を注意深く見守るべきだ。",
+     "実験室が開く前に作業をするのはよい考えだ。",
+     "州の検査を延期しなければならないかもしれない。"
     ],
     "answer": 2,
-    "explanation_ja": "男性が実験室の開く前の交換を提案し、女性も「ファンが止まっている間は溶剤の試験ができない」ので助かると答えている。"
+    "explanation_ja": "男性が「実験室が開く前（before the lab opens）」の交換を提案し、女性は「Great」と答えてこの理由を述べている。開く前なら試験の妨げにならず都合がよい、という含意。"
    },
    {
     "question": "What will the man leave on the woman's desk?",
@@ -13652,22 +13652,22 @@
     "explanation_ja": "男性1が「このスペースを2つの防音電話ブース（two soundproof phone booths）に改装する」と説明している。"
    },
    {
-    "question": "What needs to be done before the booths are installed?",
-    "question_ja": "ブースを設置する前に何をする必要がありますか。",
+    "question": "What does the second man imply when he says, \"there are already two outlets behind those shelves\"?",
+    "question_ja": "2人目の男性が「あの棚の後ろにすでにコンセントが2か所ある」と言う際、何をほのめかしていますか。",
     "choices": [
-     "Install new power outlets",
-     "Repaint the back wall",
-     "Remove the old sorting cabinets",
-     "Order a waiting bench"
+     "The old cabinets should stay where they are.",
+     "The booths should be placed on another floor.",
+     "There is no space left for a waiting bench.",
+     "Hiring an electrician is unnecessary."
     ],
     "choices_ja": [
-     "新しい電源コンセントを設置する",
-     "奥の壁を塗り直す",
-     "古い仕分け棚を撤去する",
-     "待機ベンチを注文する"
+     "古い棚は今の場所に残すべきだ。",
+     "ブースは別の階に置くべきだ。",
+     "待機ベンチを置く場所は残っていない。",
+     "電気工事士を雇う必要はない。"
     ],
-    "answer": 2,
-    "explanation_ja": "男性2はコンセントはすでにあると述べ、「まずは古い仕分け棚を片付けるだけ（clear out the old sorting cabinets first）」と言っている。"
+    "answer": 3,
+    "explanation_ja": "「コンセントを引くために電気工事士が必要か（Will we need an electrician ...?）」という質問への返答。すでにコンセントがあるので、工事を頼む必要はないという含意。"
    },
    {
     "question": "How will employees use the new booths?",
@@ -13736,24 +13736,6 @@
   "translation_ja": "女性：こんにちはトレバー、競泳用プールの第1レーン脇のプールサイドで割れているタイルを見た？／男性：はい、朝のスイムクラスの直後にそのレーンをロープで仕切りました。7時に会員の方が教えてくれたんです。／女性：よく気づいたわ。タイル業者はどれくらい早く補修に来られる？／男性：月曜日の午前5時に来て6時までには終えられますが、接着剤が乾くのに4時間かかります。／女性：じゃあ第1・第2レーンは10時まで閉鎖ね。シニア向けアクアクラスに影響するわ。／男性：9時は競泳利用が少ないので、そのクラスを第4・第5レーンに移せますよ。／女性：いい考えね。今日中に受付に案内を出して、講師にもメールしておくわ。",
   "questions": [
    {
-    "question": "How did the man learn about the cracked tiles?",
-    "question_ja": "男性は割れたタイルについてどのように知りましたか。",
-    "choices": [
-     "A club member reported them.",
-     "He noticed them during cleaning.",
-     "The tile contractor called him.",
-     "An instructor sent an e-mail."
-    ],
-    "choices_ja": [
-     "クラブの会員が報告した。",
-     "清掃中に自分で気づいた。",
-     "タイル業者から電話があった。",
-     "講師がメールを送ってきた。"
-    ],
-    "answer": 0,
-    "explanation_ja": "男性は「7時に会員の方が教えてくれた（A member pointed them out at seven）」と述べている。"
-   },
-   {
     "question": "Why will lanes one and two remain closed until 10:00 A.M. on Monday?",
     "question_ja": "月曜日の午前10時まで第1・第2レーンが閉鎖されるのはなぜですか。",
     "choices": [
@@ -13770,6 +13752,24 @@
     ],
     "answer": 3,
     "explanation_ja": "作業は午前6時までに終わるが「接着剤が乾くのに4時間かかる（the adhesive needs four hours to dry）」ため、10時まで閉鎖となる。"
+   },
+   {
+    "question": "What does the woman imply when she says, \"That affects the seniors' aqua class\"?",
+    "question_ja": "女性が「シニア向けアクアクラスに影響するわ」と言う際、何をほのめかしていますか。",
+    "choices": [
+     "The class members complained about the tiles.",
+     "The class cannot use its regular space.",
+     "The class instructor is away on Monday.",
+     "The class has too many members for the pool."
+    ],
+    "choices_ja": [
+     "クラスの参加者がタイルについて苦情を言った。",
+     "クラスはいつもの場所を使えない。",
+     "クラスの講師が月曜日は不在である。",
+     "クラスの人数がプールに対して多すぎる。"
+    ],
+    "answer": 1,
+    "explanation_ja": "第1・第2レーンを10時まで閉鎖すると述べた直後の発言で、男性は別のレーンへの移動を提案している。クラスが普段の場所を使えなくなるという含意。"
    },
    {
     "question": "What does the man suggest for the seniors' class?",
@@ -13856,22 +13856,22 @@
     "explanation_ja": "女性は「配達員に番号を教えてしまう人がいる（people share the code with delivery drivers）」ため不十分だと言っている。"
    },
    {
-    "question": "What advantage of the new system does the woman point out?",
-    "question_ja": "女性は新しいシステムのどのような利点を指摘していますか。",
+    "question": "What does the woman imply when she says, \"Well within our quarterly maintenance budget\"?",
+    "question_ja": "女性が「四半期の維持管理予算に十分収まるわ」と言う際、何をほのめかしていますか。",
     "choices": [
-     "It requires no electricity.",
-     "It is cheaper to repair.",
-     "It opens the door automatically.",
-     "It records who enters the room."
+     "She has no objection to the cost.",
+     "She expects the vendor to lower its quote.",
+     "She prefers to wait until the next quarter.",
+     "She has already paid for the new badges."
     ],
     "choices_ja": [
-     "電気を必要としないこと。",
-     "修理費がより安いこと。",
-     "ドアが自動で開くこと。",
-     "誰が入室したかを記録できること。"
+     "費用について異論はない。",
+     "業者が見積額を下げると思っている。",
+     "次の四半期まで待つほうがよい。",
+     "新しいバッジの代金をすでに支払った。"
     ],
-    "answer": 3,
-    "explanation_ja": "女性は「入室履歴も残る（give us an entry log）」という利点を挙げている。"
+    "answer": 0,
+    "explanation_ja": "1,200ドルという見積もりを聞いての発言。続けて「今月末までに設置できる？」と尋ねており、その費用で進めてよいと考えていることが分かる。"
    },
    {
     "question": "What will the man ask tenants to do in his notice?",
@@ -13940,6 +13940,24 @@
   "translation_ja": "女性：アーサー、マーサー講堂の舞台照明を交換する件で、照明業者から返事はあった？／男性：はい、新しいLED器具が今週木曜日に届きます。電力消費をほぼ半分に減らせますよ。／女性：古いハロゲンみたいに舞台が暑くならないわね。設置にはどれくらいかかる？／男性：上部のキャットウォークに届くようリフトを使う必要があるので、丸2日ほどかかります。／女性：じゃあ来週の月曜日と火曜日を押さえましょう。秋の連続講演会はその次の金曜日に始まるから。／男性：了解です。プリセットが滑らかに動くか確認するため、水曜日の朝に調光卓のテストも行います。／女性：完璧ね。すぐに学内の施設カレンダーを更新しておくわ。",
   "questions": [
    {
+    "question": "Where do the speakers most likely work?",
+    "question_ja": "話し手たちはどこで働いていると考えられますか。",
+    "choices": [
+     "At a lighting supplier",
+     "At a university",
+     "At a movie theater",
+     "At an electric power company"
+    ],
+    "choices_ja": [
+     "照明器具の販売会社",
+     "大学",
+     "映画館",
+     "電力会社"
+    ],
+    "answer": 1,
+    "explanation_ja": "「秋の連続講演会（autumn lecture series）」や「学内の施設カレンダー（the campus room calendar）」という言葉から、大学で働いていると考えられる。照明業者は取引先である。"
+   },
+   {
     "question": "What benefit of the new fixtures does the man mention?",
     "question_ja": "男性は新しい照明器具のどのような利点に言及していますか。",
     "choices": [
@@ -13956,24 +13974,6 @@
     ],
     "answer": 3,
     "explanation_ja": "男性は「電力消費をほぼ半分に減らせる（cut our electricity use by nearly half）」と述べている。"
-   },
-   {
-    "question": "When will the crew install the new lights?",
-    "question_ja": "作業員はいつ新しい照明を設置しますか。",
-    "choices": [
-     "This Thursday and Friday",
-     "Next Monday and Tuesday",
-     "Next Wednesday morning",
-     "The following Friday"
-    ],
-    "choices_ja": [
-     "今週の木曜と金曜",
-     "来週の月曜と火曜",
-     "来週の水曜の午前",
-     "その次の金曜"
-    ],
-    "answer": 1,
-    "explanation_ja": "女性が「来週の月曜日と火曜日を押さえましょう」と言い、男性が同意している。"
    },
    {
     "question": "What will the man do on Wednesday morning?",
@@ -14046,22 +14046,22 @@
   "translation_ja": "女性1：地域の建築賞ディナーまであと3日ね。最終チェックをしましょう。ナオミ、座席表はどう？／女性2：すべて印刷済みよ。12名のゲストがベジタリアン料理を希望されたので、席札に緑の葉のマークを付けたわ。／男性：いい工夫だね、給仕スタッフが一目でわかるよ。ステージのほうは、手持ちマイクがもう1本必要なんだ。／女性1：どうして？パネリストは4人じゃなかった？／男性：そうなんだけど、司会者にもマイクが要るんだ。それで5本になるんだよ。／女性2：視聴覚室の保管庫から予備のワイヤレスマイクを1本借りて、金曜の午後に持って行けるわ。／女性1：助かるわ。金曜日の3時にホテルの宴会場に集合してサウンドチェックをしましょう。",
   "questions": [
    {
-    "question": "Why did Naomi put a green icon on some place cards?",
-    "question_ja": "ナオミが一部の席札に緑色のマークを付けたのはなぜですか。",
+    "question": "What does the man imply when he says, \"the servers will spot those immediately\"?",
+    "question_ja": "男性が「給仕スタッフが一目でわかるよ」と言う際、何をほのめかしていますか。",
     "choices": [
-     "To mark the award winners' seats",
-     "To identify guests who ordered vegetarian meals",
-     "To show which tables are for sponsors",
-     "To indicate seats reserved for panelists"
+     "The servers will notice errors on the seating chart.",
+     "The icons will help staff serve the right meals.",
+     "The place cards should be put out before Friday.",
+     "The green leaves will make the tables look nicer."
     ],
     "choices_ja": [
-     "受賞者の席を示すため",
-     "ベジタリアン料理を注文した客を識別するため",
-     "スポンサー用のテーブルを示すため",
-     "パネリスト用に予約された席を示すため"
+     "給仕スタッフは座席表の間違いに気づくだろう。",
+     "そのマークは、スタッフが正しい料理を出すのに役立つ。",
+     "席札は金曜日より前に並べておくべきだ。",
+     "緑の葉でテーブルの見栄えがよくなる。"
     ],
     "answer": 1,
-    "explanation_ja": "ナオミは「12名のゲストがベジタリアン料理を希望したので、席札に緑の葉のマークを付けた」と説明している。"
+    "explanation_ja": "ベジタリアン料理を希望した客の席札に緑の葉のマークを付けたと聞き、「いい工夫だね（Nice touch）」と褒めた後の発言。マークがあれば、どの席に出す料理か給仕スタッフがすぐ分かるという含意。"
    },
    {
     "question": "Why does the man say an extra microphone is needed?",
@@ -14166,6 +14166,24 @@
     "explanation_ja": "女性は今朝届いた白いユリがひどくしおれていることを報告するために電話している。"
    },
    {
+    "question": "What does the woman imply when she says, \"We need them for a wedding centerpiece order tomorrow\"?",
+    "question_ja": "女性が「明日の結婚式の卓上装花の注文に必要なんです」と言う際、何をほのめかしていますか。",
+    "choices": [
+     "The roses can be used in place of the lilies.",
+     "The wedding order has to be canceled.",
+     "The next delivery should come in the morning.",
+     "The matter needs to be resolved quickly."
+    ],
+    "choices_ja": [
+     "ユリの代わりにバラを使うことができる。",
+     "結婚式の注文を取り消さなければならない。",
+     "次の配達は午前中に来るべきだ。",
+     "この件は早く解決する必要がある。"
+    ],
+    "answer": 3,
+    "explanation_ja": "ユリがしおれていると伝えた直後の発言。明日使うため、急いで対応してほしいという含意で、男性は今日2時までに届けると申し出ている。"
+   },
+   {
     "question": "What does the man offer to do today?",
     "question_ja": "男性は今日、何をすると申し出ていますか。",
     "choices": [
@@ -14182,24 +14200,6 @@
     ],
     "answer": 0,
     "explanation_ja": "男性は「今日2時までに新鮮な白いユリをドライバーに届けさせる」と申し出ている。"
-   },
-   {
-    "question": "What does the man ask the woman to send?",
-    "question_ja": "男性は女性に何を送るよう頼んでいますか。",
-    "choices": [
-     "A copy of the delivery receipt",
-     "A photo of the wilted lilies",
-     "A list of tomorrow's orders",
-     "A signed return form"
-    ],
-    "choices_ja": [
-     "配達伝票の写し",
-     "しおれたユリの写真",
-     "明日の注文一覧",
-     "署名入りの返品用紙"
-    ],
-    "answer": 1,
-    "explanation_ja": "男性は「品質記録用に写真を1枚メッセージで送ってほしい（text a quick photo for our quality log）」と頼んでいる。"
    }
   ]
  },
@@ -14268,22 +14268,22 @@
     "explanation_ja": "女性は「今朝6時に仕分け拠点に着いたが、午前の配送トラックに間に合わなかった（missed the morning route truck）」と説明している。"
    },
    {
-    "question": "Why won't the afternoon delivery work for the man?",
-    "question_ja": "午後の配達が男性にとって都合が悪いのはなぜですか。",
+    "question": "What does the man imply when he says, \"our clinic closes at five\"?",
+    "question_ja": "男性が「クリニックが5時に閉まる」と言う際、何をほのめかしていますか。",
     "choices": [
-     "It requires an extra express fee.",
-     "His clinic closes before the van arrives.",
-     "No one is allowed to sign for packages after noon.",
-     "He needs the pouches before three o'clock."
+     "His staff will be too busy to collect the box.",
+     "The clinic has recently changed its hours.",
+     "No one would be there to accept the package.",
+     "He would prefer a delivery the next morning."
     ],
     "choices_ja": [
-     "追加の速達料金がかかるから。",
-     "バンが到着する前にクリニックが閉まるから。",
-     "正午以降は荷物の受け取り署名ができないから。",
-     "3時前にパウチが必要だから。"
+     "スタッフは忙しくて箱を取りに行けない。",
+     "クリニックは最近診療時間を変更した。",
+     "荷物を受け取る人がいない。",
+     "翌朝の配達のほうがよい。"
     ],
-    "answer": 1,
-    "explanation_ja": "午後のバンの到着は5時半ごろの見込みだが、クリニックは5時に閉まるため受け取れない。"
+    "answer": 2,
+    "explanation_ja": "配達が5時半ごろになると聞いての発言。閉まった後に届いても受け取れないという含意で、代わりにスタッフが拠点へ取りに行けるか尋ねている。"
    },
    {
     "question": "What will the woman do next?",
@@ -14374,22 +14374,22 @@
     "explanation_ja": "男性1が「全粒粉ではなくダークライ麦粉が6袋届いた」と報告している。"
    },
    {
-    "question": "How does the woman propose handling the baking schedule?",
-    "question_ja": "女性は焼き上げのスケジュールをどう調整すると提案していますか。",
+    "question": "What does the first man imply when he says, \"I didn't notice until I pulled the plastic wrap off the pallet\"?",
+    "question_ja": "1人目の男性が「パレットのラップを剥がすまで気づかなかったんだ」と言う際、何をほのめかしていますか。",
     "choices": [
-     "Cancel the sandwich loaves for today",
-     "Use dark rye flour for the loaves",
-     "Bake other items first and delay the loaves",
-     "Buy whole wheat flour at a nearby grocery"
+     "The mistake was found after the driver had left.",
+     "The flour was damaged because of poor packaging.",
+     "The bags had been left in the wrong storage area.",
+     "The delivery came while he was out of the bakery."
     ],
     "choices_ja": [
-     "今日のサンドイッチ用食パンを中止する",
-     "食パンにダークライ麦粉を使う",
-     "他の商品を先に焼き、食パンを遅らせる",
-     "近くの食料品店で全粒粉を買う"
+     "間違いに気づいたのは、ドライバーが出た後だった。",
+     "梱包が悪かったせいで小麦粉が傷んだ。",
+     "袋が違う保管場所に置かれていた。",
+     "彼がパン店を留守にしている間に配達が来た。"
     ],
-    "answer": 2,
-    "explanation_ja": "女性は「先にサワードウとシナモンロールを焼いて、サンドイッチ用食パンを2時にずらせる」と提案している。"
+    "answer": 0,
+    "explanation_ja": "「ドライバーはもう行ってしまったか」という質問に「うん（Yeah）」と答えた後の発言。間違いに気づくのが遅れ、その場でドライバーに伝えられなかったという含意。"
    },
    {
     "question": "What will the second man do next?",
@@ -14458,22 +14458,22 @@
   "translation_ja": "女性：カップのサンプルを持ってきてくれてありがとう、レオ。うちのカフェでは来月からアイスドリンクをすべて堆肥化可能なカップに切り替えたいの。／男性：喜んで。こちらの16オンスの植物由来カップは湿気にも強く、今お使いのフラット蓋にもぴったり合います。／女性：それは大きな利点ね、余っている蓋を無駄にしたくないから。最小注文数はいくつ？／男性：5ケース、計5,000個です。10ケースご注文いただくと8パーセント割引になります。／女性：裏の倉庫が狭いから10ケースは入らないわ。配達を2回に分けてもらえれば、10ケースの割引価格で買える？／男性：はい、2回とも60日以内の発送であれば可能です。／女性：決まりね。更新した見積書を送ってくれれば、今日の午後に署名するわ。",
   "questions": [
    {
-    "question": "What feature of the new cups pleases the woman?",
-    "question_ja": "新しいカップのどの点を女性は喜んでいますか。",
+    "question": "What does the woman imply when she says, \"I'd hate to waste our leftover lids\"?",
+    "question_ja": "女性が「余っている蓋を無駄にしたくない」と言う際、何をほのめかしていますか。",
     "choices": [
-     "They are compatible with her current lids.",
-     "They come printed with her cafe's logo.",
-     "They cost less than plastic cups.",
-     "They can be used for hot coffee as well."
+     "She wants the supplier to take the lids back.",
+     "She regrets ordering cups without any lids.",
+     "She intends to use the lids she already has.",
+     "She doubts that the lids are compostable."
     ],
     "choices_ja": [
-     "今使っている蓋に合うこと。",
-     "カフェのロゴが印刷されていること。",
-     "プラスチックカップより安いこと。",
-     "ホットコーヒーにも使えること。"
+     "業者に蓋を引き取ってほしい。",
+     "蓋なしでカップを注文したことを後悔している。",
+     "すでに持っている蓋を使うつもりである。",
+     "蓋が堆肥化可能かどうか疑っている。"
     ],
-    "answer": 0,
-    "explanation_ja": "今使っているフラット蓋に合うと聞き、女性は「余っている蓋を無駄にせずに済むので大きな利点」と喜んでいる。"
+    "answer": 2,
+    "explanation_ja": "新しいカップが今使っているフラット蓋に合うと聞き、「大きな利点（a huge plus）」と喜んでの発言。手元に残っている蓋をそのまま使うつもりだという含意。"
    },
    {
     "question": "Why does the woman ask for split deliveries?",
@@ -14499,13 +14499,13 @@
     "choices": [
      "Payment must be made in full today.",
      "The cafe must sign a two-year contract.",
-     "The order must include matching straws.",
+     "All ten cases must be stored at the cafe.",
      "Both deliveries must ship within sixty days."
     ],
     "choices_ja": [
      "本日全額支払うこと。",
      "2年契約を結ぶこと。",
-     "対応するストローも注文に含めること。",
+     "10ケースすべてをカフェで保管すること。",
      "2回の配送がいずれも60日以内に発送されること。"
     ],
     "answer": 3,
@@ -14578,22 +14578,22 @@
     "explanation_ja": "男性は、普段は路面電車が便利だが「今週は線路の補修で運休している（it isn't running this week）」と述べ、シャトルバスを案内している。"
    },
    {
-    "question": "Why will the woman take the later shuttle?",
-    "question_ja": "女性が遅いほうのシャトルバスに乗るのはなぜですか。",
+    "question": "What does the woman imply when she says, \"A walk sounds lovely\"?",
+    "question_ja": "女性が「散歩もいいですね」と言う際、何をほのめかしていますか。",
     "choices": [
-     "She has a call in the morning.",
-     "The earlier shuttle is fully booked.",
-     "She wants to have breakfast first.",
-     "The museum opens at noon on weekdays."
+     "She would rather go to the museum on foot.",
+     "She may not take the last shuttle back.",
+     "She hopes to go outside before her video call.",
+     "She wants to join a guided tour of the river."
     ],
     "choices_ja": [
-     "午前中にビデオ会議があるから。",
-     "早いほうの便が満席だから。",
-     "先に朝食をとりたいから。",
-     "博物館が平日は正午に開館するから。"
+     "博物館へは歩いて行くほうがよい。",
+     "帰りは最終のシャトルバスに乗らないかもしれない。",
+     "ビデオ会議の前に外へ出たいと思っている。",
+     "川のガイド付きツアーに参加したい。"
     ],
-    "answer": 0,
-    "explanation_ja": "女性は「11時までビデオ会議があるので、1時の便にします（I have a video call until eleven）」と言っている。"
+    "answer": 1,
+    "explanation_ja": "帰りの方法を尋ね、「最終のシャトルは4時発で、もっと長くいたいなら川沿いを歩いて30分ほど」と聞いての発言。最終便に乗らず、歩いて帰るかもしれないという含意。行きは1時のシャトルに乗ると言っている。"
    },
    {
     "question": "How can the woman get a discount at the museum?",
@@ -14680,6 +14680,24 @@
     "explanation_ja": "女性は「7時ではなく6時30分に到着する（arriving at six-thirty instead of seven）」と報告している。"
    },
    {
+    "question": "What does the man imply about the new arrival time?",
+    "question_ja": "男性は新しい到着時刻について何をほのめかしていますか。",
+    "choices": [
+     "It will require a change to the soup.",
+     "It should have been reported a day earlier.",
+     "It means the guests will have to wait for appetizers.",
+     "It will not cause problems for the kitchen."
+    ],
+    "choices_ja": [
+     "スープを変更する必要が出てくる。",
+     "1日前に知らせてもらうべきだった。",
+     "客は前菜が出るまで待たなければならない。",
+     "厨房にとって問題にはならない。"
+    ],
+    "answer": 3,
+    "explanation_ja": "男性は30分早まると聞き、「スープとサラダは間に合うし、着席されたらすぐ前菜を出せる（we can start the appetizers as soon as they sit down）」と述べている。厨房は早い到着にも対応できるという含意。"
+   },
+   {
     "question": "How will the chef accommodate the guest with an allergy?",
     "question_ja": "料理長はアレルギーのある客にどのように対応しますか。",
     "choices": [
@@ -14696,24 +14714,6 @@
     ],
     "answer": 0,
     "explanation_ja": "料理長はエビのコロッケの代わりにマッシュルームのコロッケを別の作業台できれいな器具を使って用意すると言っている。"
-   },
-   {
-    "question": "What will the woman write on the kitchen ticket?",
-    "question_ja": "女性はキッチン伝票に何を記入しますか。",
-    "choices": [
-     "The group's beverage preferences",
-     "The time the speeches will begin",
-     "The seat number of the guest with an allergy",
-     "The names of the two assigned servers"
-    ],
-    "choices_ja": [
-     "団体の飲み物の好み",
-     "スピーチが始まる時刻",
-     "アレルギーのある客の席番号",
-     "担当スタッフ2名の名前"
-    ],
-    "answer": 2,
-    "explanation_ja": "女性は最後に「着席されたらすぐキッチン伝票に席番号を記入する」と言っている。"
    }
   ]
  },
@@ -14774,34 +14774,34 @@
      "A guest booked the wrong dates online.",
      "A room extension was not updated in the system.",
      "The Bridal Suite is undergoing repairs.",
-     "Two families shared the same last name."
+     "The reservation system was shut down overnight."
     ],
     "choices_ja": [
      "宿泊客がオンラインで誤った日付を予約した。",
      "延泊の手続きがシステムに反映されなかった。",
      "ブライダルスイートが修理中だった。",
-     "2つの家族が同じ名字だった。"
+     "予約システムが夜間に停止していた。"
     ],
     "answer": 1,
     "explanation_ja": "女性2は「電話で延泊された際、担当者がオンラインカレンダーの同期を忘れたのだと思う（the agent probably forgot to sync the online calendar）」と推測している。"
    },
    {
-    "question": "Why will the staff keep the Wilsons in the Bridal Suite?",
-    "question_ja": "スタッフがウィルソン一家をブライダルスイートのままにするのはなぜですか。",
+    "question": "What does the man imply when he says, \"it's actually larger\"?",
+    "question_ja": "男性が「実はあちらの方が広い」と言う際、何をほのめかしていますか。",
     "choices": [
-     "They are VIP loyalty members.",
-     "They paid a higher nightly rate.",
-     "They have already settled into the room.",
-     "They requested a lower floor."
+     "The room is meant for groups of guests.",
+     "The Wilsons should be moved to that room.",
+     "The Martins will have to pay a higher rate.",
+     "The room would be a good alternative."
     ],
     "choices_ja": [
-     "VIP会員だから。",
-     "より高い宿泊料金を支払ったから。",
-     "すでに部屋で荷物を解いて落ち着いているから。",
-     "低層階を希望したから。"
+     "その部屋は団体客向けである。",
+     "ウィルソン様にその部屋へ移っていただくべきだ。",
+     "マーティン様により高い料金を払っていただくことになる。",
+     "その部屋はよい代わりになる。"
     ],
-    "answer": 2,
-    "explanation_ja": "女性1は「ウィルソン様はすでに荷物を解いている（already unpacked in the suite）ので移動をお願いすべきではない」と言っている。"
+    "answer": 3,
+    "explanation_ja": "他に空いている部屋を聞かれ、ペントハウス・テラススイートを挙げての発言。ブライダルスイートより広いので、代わりの部屋としてふさわしいという含意。直後にマーティン様を同じ料金で案内することになった。"
    },
    {
     "question": "What will Paula do before 4:00 P.M.?",
@@ -14888,22 +14888,22 @@
     "explanation_ja": "女性は「もしその朝に雨が降ったらどうなりますか（What happens if it rains that morning?）」と尋ねている。"
    },
    {
-    "question": "What is required to reserve May 18?",
-    "question_ja": "5月18日を予約するには何が必要ですか。",
+    "question": "What does the woman mean when she says, \"Sounds very fair\"?",
+    "question_ja": "女性が「とても良心的ですね」と言う際、何を意味していますか。",
     "choices": [
-     "Full payment one week ahead",
-     "A guest list of thirty names",
-     "A signed catering contract today",
-     "A partial payment in advance"
+     "She expects the weather to be good that day.",
+     "She thinks the patio is a suitable size.",
+     "She finds the price and terms acceptable.",
+     "She believes all guests should share the cost."
     ],
     "choices_ja": [
-     "1週間前の全額支払い",
-     "30名の招待客名簿",
-     "本日のケータリング契約書への署名",
-     "代金の一部の前払い"
+     "当日は天気がよいだろうと思っている。",
+     "パティオはちょうどよい広さだと思っている。",
+     "料金と条件は納得できるものだと思っている。",
+     "招待客全員で費用を分担すべきだと考えている。"
     ],
-    "answer": 3,
-    "explanation_ja": "男性は「日程を確定するには20パーセントの予約金をお願いしている（ask for a twenty-percent deposit）」と述べており、代金の一部の前払いに当たる。"
+    "answer": 2,
+    "explanation_ja": "1人32ドルで飲み物込み、予約金は20パーセントという説明を聞いた直後の発言。fair はここでは「（料金や条件が）妥当な」という意味で、天気のことではない。"
    },
    {
     "question": "What does the woman ask the man to give her?",
@@ -14990,22 +14990,22 @@
     "explanation_ja": "女性は天井照明がずっとちらついており、かすかなうなり音もしていると報告している。"
    },
    {
-    "question": "Why does the woman ask the man to come after 5:00 P.M.?",
-    "question_ja": "女性が男性に午後5時以降に来るよう頼むのはなぜですか。",
+    "question": "What does the woman imply when she says, \"Our payroll computers are on that same circuit\"?",
+    "question_ja": "女性が「給与計算用のパソコンが同じ回路につながっている」と言う際、何をほのめかしていますか。",
     "choices": [
-     "Accounting computers would lose power.",
-     "A client meeting is taking place in the suite.",
-     "She will be out of the office until five.",
-     "The replacement parts arrive late in the day."
+     "Shutting off the power now would disrupt work.",
+     "The computers are making the light flicker.",
+     "Some of the computers also need to be repaired.",
+     "The payroll has already been completed for today."
     ],
     "choices_ja": [
-     "経理のパソコンの電源が落ちてしまうから。",
-     "経理室で顧客との会議が行われているから。",
-     "5時まで彼女が外出しているから。",
-     "交換部品が夕方に届くから。"
+     "今電源を切ると仕事に支障が出る。",
+     "パソコンが照明のちらつきの原因である。",
+     "パソコンの何台かも修理が必要である。",
+     "今日の給与計算はすでに終わっている。"
     ],
     "answer": 0,
-    "explanation_ja": "ブレーカーを落とす必要があると言われ、女性は「給与計算用のパソコンが同じ回路につながっている（on that same circuit）」と理由を述べている。"
+    "explanation_ja": "交換の間ブレーカーを落とすと言われ、「5時以降まで待ってもらえますか」と頼んだ理由。今電源を切るとパソコンが使えず、業務に支障が出るという含意。"
    },
    {
     "question": "When will Keith perform the repair?",
@@ -15092,22 +15092,22 @@
     "explanation_ja": "女性は「大きなファイルをアップロードするたびに共有ネットワークドライブが切断される」と報告している。"
    },
    {
-    "question": "What does the man say caused the problem?",
-    "question_ja": "男性はこの問題の原因は何だと言っていますか。",
+    "question": "What does the woman imply when she says, \"We have a magazine deadline at four\"?",
+    "question_ja": "女性が「4時に雑誌の締切がある」と言う際、何をほのめかしていますか。",
     "choices": [
-     "A loose network cable",
-     "Insufficient storage space",
-     "A damaged server hard drive",
-     "Outdated firmware on a network switch"
+     "The update should be done after work.",
+     "The problem must be fixed soon.",
+     "The layouts have already been submitted.",
+     "The designers need faster computers."
     ],
     "choices_ja": [
-     "緩んだネットワークケーブル",
-     "保存容量の不足",
-     "故障したサーバーのハードドライブ",
-     "ネットワークスイッチの古いファームウェア"
+     "更新は終業後に行うべきだ。",
+     "問題は早く解決されなければならない。",
+     "レイアウトはすでに提出してある。",
+     "デザイナーたちにはもっと速いパソコンが必要だ。"
     ],
-    "answer": 3,
-    "explanation_ja": "男性はログを見て「3階のスイッチだけ昨夜の更新が漏れていて、ファームウェアが古いまま」と特定している。"
+    "answer": 1,
+    "explanation_ja": "「直すのにどれくらいかかる？」と尋ねた直後の発言。4時の締切に間に合うよう、早く直してほしいという含意。"
    },
    {
     "question": "What will the woman tell her coworkers to do before noon?",
@@ -15212,22 +15212,22 @@
     "explanation_ja": "女性は「今は予備のマシンでミルクを温めている（We're steaming milk on our backup machine for now）」と述べている。"
    },
    {
-    "question": "What does Ray say he already has in his van?",
-    "question_ja": "レイはバンの中にすでに何があると言っていますか。",
+    "question": "What does the man imply when he says, \"I have two of those in my van\"?",
+    "question_ja": "男性が「バンに予備を2つ積んでいますよ」と言う際、何をほのめかしていますか。",
     "choices": [
-     "A loaner espresso machine",
-     "Replacement valve gaskets",
-     "A new boiler tank",
-     "Extra milk pitchers"
+     "He can lend the cafe another machine.",
+     "He has fixed this machine twice before.",
+     "He thinks the backup machine also needs work.",
+     "He can do the repair without ordering a part."
     ],
     "choices_ja": [
-     "貸出用のエスプレッソマシン",
-     "交換用のバルブガスケット",
-     "新しいボイラータンク",
-     "予備のミルクピッチャー"
+     "カフェに別のマシンを貸すことができる。",
+     "以前このマシンを2回修理したことがある。",
+     "予備のマシンも修理が必要だと考えている。",
+     "部品を取り寄せずに修理できる。"
     ],
-    "answer": 1,
-    "explanation_ja": "レイは「スチームバルブのガスケットの摩耗だろう、バンに2つ積んでいる」と答えている。"
+    "answer": 3,
+    "explanation_ja": "ガスケットの摩耗が原因だろうと述べた直後の発言。those は交換用のガスケットを指し、手元に部品があるので取り寄せずにすぐ直せるという含意。"
    }
   ]
  },
@@ -15282,40 +15282,40 @@
   "translation_ja": "男性1：みんな聞いてくれ、3番積み込み口のコンベアベルトが30分ほど前に止まってしまった。／女性：まずいわね。地域店舗向けの注文を引き取る貨物トラックが2時に2台到着するのよ。／男性2：モーター収納部を点検したよ。駆動ベルトが真っ二つに切れていて、工具室に予備のベルトの在庫がないんだ。／男性1：部品業者はどれくらい早く届けられる？／男性2：もう電話したよ。宅配便が倉庫からベルトを2本運んでいて、4時30分ごろ着く予定だ。／女性：それなら、2時のトラックが遅れないように、2番積み込み口で手動パレットジャッキを使って午後のパレットを動かしましょう。／男性1：いい案だ。梱包担当から2人応援を呼んで2番口の積み込みを手伝わせるよ。",
   "questions": [
    {
+    "question": "What does the woman imply when she says, \"We have two freight trucks arriving at two o'clock\"?",
+    "question_ja": "女性が「貨物トラックが2時に2台到着する」と言う際、何をほのめかしていますか。",
+    "choices": [
+     "The breakdown could delay some shipments.",
+     "The trucks are bringing the replacement parts.",
+     "The trucks were sent to the wrong loading bay.",
+     "The store orders were packed ahead of schedule."
+    ],
+    "choices_ja": [
+     "故障で出荷が遅れるおそれがある。",
+     "トラックが交換部品を運んでくる。",
+     "トラックが違う積み込み口に回された。",
+     "店舗向けの注文品は予定より早く梱包された。"
+    ],
+    "answer": 0,
+    "explanation_ja": "コンベアベルトが止まったと聞き、「まずいわね（Not good）」と言った後の発言。このままでは2時に来るトラックへの積み込みが遅れるおそれがあるという含意。"
+   },
+   {
     "question": "Why can't the conveyor belt be repaired immediately?",
     "question_ja": "コンベアベルトをすぐに修理できないのはなぜですか。",
     "choices": [
      "The mechanic is out sick today.",
      "There are no spare drive belts on site.",
      "The power supply to bay three is shut off.",
-     "The motor housing is locked."
+     "The parts supplier could not be reached."
     ],
     "choices_ja": [
      "整備士が今日病欠しているから。",
      "現場に予備の駆動ベルトがないから。",
      "3番積み込み口への電力供給が止まっているから。",
-     "モーター収納部に鍵がかかっているから。"
+     "部品業者に連絡がつかなかったから。"
     ],
     "answer": 1,
     "explanation_ja": "男性2が「駆動ベルトが切れていて、工具室に予備のベルトがない（we're out of spare belts in the tool crib）」と説明している。"
-   },
-   {
-    "question": "When are the replacement parts expected to arrive?",
-    "question_ja": "交換部品はいつ到着する見込みですか。",
-    "choices": [
-     "At 2:00 P.M.",
-     "At 3:00 P.M.",
-     "Tomorrow morning",
-     "Around 4:30 P.M."
-    ],
-    "choices_ja": [
-     "午後2時",
-     "午後3時",
-     "明日の朝",
-     "午後4時30分ごろ"
-    ],
-    "answer": 3,
-    "explanation_ja": "男性2が「宅配便が4時30分ごろ到着する予定（arriving around four-thirty）」と述べている。"
    },
    {
     "question": "What will the first man do to keep the trucks on schedule?",
@@ -15384,24 +15384,6 @@
   "translation_ja": "女性：レッドファーン家電修理サービス、ウェンディです。ご用件をお伺いします。／男性：こんにちはウェンディさん、衣類乾燥機が温まることは温まるのですが、昨夜からドラムが回らなくなってしまって。／女性：それはたいていドラムベルトの切れかローラーの摩耗ですね。メーカーと型番はお手元にありますか。／男性：はい、ノルディックの型番D-480です。ドアの内側のシールから書き留めておきました。／女性：ありがとうございます、当社の技術者はノルディック製乾燥機用のベルトをトラックに積んでいます。木曜日の1時から4時の枠に空きがございます。／男性：木曜の午後で大丈夫です。出張費はおいくらですか。／女性：点検料が75ドルですが、そのまま修理をご依頼いただければ、その全額を最終請求額に充当いたします。",
   "questions": [
    {
-    "question": "What problem is the man having with his dryer?",
-    "question_ja": "男性の乾燥機にはどのような問題が起きていますか。",
-    "choices": [
-     "The door will not stay shut.",
-     "It does not produce any heat.",
-     "It leaks water onto the floor.",
-     "The drum no longer turns."
-    ],
-    "choices_ja": [
-     "ドアが閉まったままにならない。",
-     "まったく温まらない。",
-     "床に水漏れしている。",
-     "ドラムが回らなくなった。"
-    ],
-    "answer": 3,
-    "explanation_ja": "男性は「温まることは温まるが、昨夜からドラムが回らなくなった（the drum stopped spinning）」と述べている。"
-   },
-   {
     "question": "Why does the woman mention the technicians' trucks?",
     "question_ja": "女性が技術者のトラックについて触れるのはなぜですか。",
     "choices": [
@@ -15418,6 +15400,24 @@
     ],
     "answer": 1,
     "explanation_ja": "女性は「当社の技術者はノルディック製乾燥機用のベルトをトラックに積んでいる」と部品がすでにあることを伝えている。"
+   },
+   {
+    "question": "What will most likely happen on Thursday?",
+    "question_ja": "木曜日に何が起こると考えられますか。",
+    "choices": [
+     "A technician will visit the man's home.",
+     "A new dryer will be delivered to the man.",
+     "The man will pick up a belt at the shop.",
+     "The woman will call with a cost estimate."
+    ],
+    "choices_ja": [
+     "技術者が男性の家を訪れる。",
+     "男性に新しい乾燥機が届けられる。",
+     "男性が店でベルトを受け取る。",
+     "女性が費用の見積もりを電話で伝える。"
+    ],
+    "answer": 0,
+    "explanation_ja": "女性が木曜日の1時から4時の枠を案内し、男性が「木曜の午後で大丈夫です（Thursday afternoon works）」と答えている。その時間に技術者が乾燥機を見に来ると考えられる。"
    },
    {
     "question": "What does the woman say about the 75-dollar fee?",
@@ -15486,22 +15486,22 @@
   "translation_ja": "男性：それで、サプライチェーン・アナリスト職の最終候補2人についてどう思った？／女性：2人とも面接は良かったわ。ソニアは倉庫の需要予測の経験が5年あって、デイビッドはデータベースのスキルがより高いの。／男性：それは迷うね。取引先の雑然とした表計算データを素早く整理できる人が本当に必要なんだ。／女性：最終決定を下す前に、2人とも45分ほどの短い表計算課題に取り組んでもらうのはどう？／男性：いい考えだね、もちろん機密情報ではなく、サンプルの在庫データを使ってね。／女性：そうね。今日の午後に模擬データセットを作って、明日の朝に人事部から送ってもらうよう頼むわ。／男性：いいね、金曜日に一緒に結果を確認しよう。",
   "questions": [
    {
-    "question": "Why is it difficult for the speakers to choose between the finalists?",
-    "question_ja": "話し手たちが最終候補者から選ぶのを難しく感じているのはなぜですか。",
+    "question": "Why does the man say, \"That makes it tough\"?",
+    "question_ja": "男性はなぜ「それは迷うね」と言っていますか。",
     "choices": [
-     "Neither candidate has worked with inventory data.",
-     "Both candidates asked for a higher salary.",
-     "One candidate may accept another job offer.",
-     "Each candidate brings a different strength."
+     "The job is harder than the finalists expected.",
+     "Neither finalist did well in the interview.",
+     "Each finalist has a different advantage.",
+     "The spreadsheet exercise was too difficult."
     ],
     "choices_ja": [
-     "どちらの候補者も在庫データを扱ったことがないから。",
-     "両候補者ともより高い給与を求めたから。",
-     "1人の候補者が他社の内定を受けるかもしれないから。",
-     "それぞれの候補者が異なる強みを持っているから。"
+     "仕事は最終候補者が思っていたより大変だ。",
+     "どちらの最終候補者も面接の出来がよくなかった。",
+     "最終候補者にはそれぞれ違う長所がある。",
+     "表計算の課題が難しすぎた。"
     ],
-    "answer": 3,
-    "explanation_ja": "ソニアは倉庫の需要予測経験、デイビッドはデータベーススキルと、それぞれ異なる強みがあるため迷っている。"
+    "answer": 2,
+    "explanation_ja": "ソニアは倉庫の需要予測の経験、デイビッドはデータベースのスキルが強みだと聞いての発言。どちらにも違う長所があり、1人に決めるのが難しいから。"
    },
    {
     "question": "What do the speakers decide to do next?",
@@ -15588,22 +15588,22 @@
   "translation_ja": "女性：こんにちはアンドレ、月曜日から始まる3人の夏季インターンをあなたが監督することになったので、受け入れチェックリストを確認しましょう。／男性：わかりました。パソコンとセキュリティバッジはもう手配済みですか。／女性：IT部門がすでにパソコンの設定を終えていて、バッジは午前9時のオリエンテーション写真撮影の直後に印刷されます。／男性：よかった。各インターンに自分のチームからピアメンターを割り当てた方がいいでしょうか。／女性：ええ、去年の夏はとてもうまくいったわ。ただ、インターンの最初の2週間にメンターが休暇を取っていないか確認してね。／男性：なるほど、メンターを選ぶ前に、今日チームの休暇カレンダーを確認します。／女性：ありがとう。ウェルカムフォルダに入れたいので、木曜日までに組み合わせを送ってね。",
   "questions": [
    {
-    "question": "When will the interns' badges be printed?",
-    "question_ja": "インターンのバッジはいつ印刷されますか。",
+    "question": "What is suggested about assigning peer mentors?",
+    "question_ja": "ピアメンターを付けることについて何が示唆されていますか。",
     "choices": [
-     "On Thursday afternoon",
-     "At the end of their first week",
-     "Over the weekend",
-     "After a photo is taken"
+     "It was requested by the interns.",
+     "It has been done before.",
+     "It is handled by the IT department.",
+     "It will replace the orientation."
     ],
     "choices_ja": [
-     "木曜日の午後",
-     "最初の週の終わり",
-     "週末の間",
-     "写真撮影の後"
+     "インターンから要望があった。",
+     "以前にも行われたことがある。",
+     "IT部門が担当している。",
+     "オリエンテーションの代わりになる。"
     ],
-    "answer": 3,
-    "explanation_ja": "女性は「午前9時のオリエンテーション写真撮影の直後に印刷される（right after their orientation photo）」と説明している。"
+    "answer": 1,
+    "explanation_ja": "メンターを付けるべきか聞かれた女性が「去年の夏はとてもうまくいったわ（that worked really well last summer）」と答えており、以前にも行われたと分かる。"
    },
    {
     "question": "What does the woman advise the man to check before choosing mentors?",
@@ -15690,6 +15690,24 @@
   "translation_ja": "男性：こんにちはカミーユ、少し時間ある？会社の学費補助制度について聞きたくて。／女性：もちろん。学位課程を考えているの、それとも専門資格の講座？／男性：リッジビュー・カレッジの夜間プロジェクト管理資格講座だよ。9月開講で費用は1,200ドルなんだ。／女性：うちの規定では、勤続1年以上であれば業務関連の講座に対して年間1,500ドルまで補助されるわ。／男性：3月で丸2年経ったよ。申し込んだ後に領収書を出せばいいのかな？／女性：ほぼそうだけど、受講登録の前に上司の署名をもらった承認申請書が必要で、講座終了後に最終成績表を提出してもらうの。／男性：聞いておいてよかった。今日、人事ポータルから申請書をダウンロードするよ。",
   "questions": [
    {
+    "question": "What is suggested about the certificate program?",
+    "question_ja": "その資格講座について何が示唆されていますか。",
+    "choices": [
+     "It is taught by the company's managers.",
+     "It meets during regular business hours.",
+     "Its full cost could be reimbursed.",
+     "It takes two years to complete."
+    ],
+    "choices_ja": [
+     "会社の管理職が教えている。",
+     "通常の勤務時間中に行われる。",
+     "費用の全額が払い戻される可能性がある。",
+     "修了までに2年かかる。"
+    ],
+    "answer": 2,
+    "explanation_ja": "費用は1,200ドルで、会社の規定では仕事に関連する講座に年間1,500ドルまで支給される。上限の範囲内なので、全額が払い戻される可能性がある。"
+   },
+   {
     "question": "Why does the man qualify for the tuition benefit?",
     "question_ja": "男性が学費補助の対象になるのはなぜですか。",
     "choices": [
@@ -15724,24 +15742,6 @@
     ],
     "answer": 3,
     "explanation_ja": "女性は「受講登録の前に上司の署名をもらった承認申請書が必要」と説明している。"
-   },
-   {
-    "question": "What document will the man need to submit after completing the course?",
-    "question_ja": "男性は講座修了後にどの書類を提出する必要がありますか。",
-    "choices": [
-     "A syllabus from the instructor",
-     "His final grade report",
-     "A copy of his attendance sheet",
-     "A summary of what he learned"
-    ],
-    "choices_ja": [
-     "講師からのシラバス",
-     "最終成績表",
-     "出席表の写し",
-     "学習内容の要約"
-    ],
-    "answer": 1,
-    "explanation_ja": "女性は「講座終了後に最終成績表を送る（send us your final grade report once the course ends）」と述べている。"
    }
   ]
  },
@@ -15802,13 +15802,13 @@
      "To let students submit resumes digitally",
      "To direct visitors to booth forty-two",
      "To collect feedback on the giveaways",
-     "To share the company's parking pass"
+     "To give students a map of the career fair"
     ],
     "choices_ja": [
      "学生がデジタルで履歴書を提出できるようにするため",
      "来場者を42番ブースへ案内するため",
      "ノベルティの感想を集めるため",
-     "会社の駐車券を共有するため"
+     "学生に就職説明会の会場図を提供するため"
     ],
     "answer": 0,
     "explanation_ja": "男性は「紙の履歴書を集める代わりに、学生が直接アップロードできるようQRコード付きサインを用意した」と説明している。"
@@ -15832,22 +15832,22 @@
     "explanation_ja": "女性1は「業者の印刷が遅れてしまった（The vendor had a printing delay）」ため代わりにトートバッグを持って行くと述べている。"
    },
    {
-    "question": "When will Sarah work at the booth?",
-    "question_ja": "サラはいつブースを担当しますか。",
+    "question": "What does the man imply when he says, \"Tote bags are actually easier for students to carry around the fair\"?",
+    "question_ja": "男性が「トートバッグの方が説明会を歩き回る学生にはむしろ持ちやすいよ」と言う際、何をほのめかしていますか。",
     "choices": [
-     "From 9:00 A.M. to noon",
-     "From noon to 3:00 P.M.",
-     "From 3:00 P.M. to 5:00 P.M.",
-     "All day on Thursday"
+     "The water bottles should be handed out later.",
+     "The replacement giveaway is a good choice.",
+     "The students should bring their own bags.",
+     "The booth is too far from the main entrance."
     ],
     "choices_ja": [
-     "午前9時から正午まで",
-     "正午から午後3時まで",
-     "午後3時から午後5時まで",
-     "木曜日の終日"
+     "水筒は後で配るべきだ。",
+     "代わりの配布品はよい選択である。",
+     "学生は自分のバッグを持ってくるべきだ。",
+     "ブースが正面入口から遠すぎる。"
     ],
     "answer": 1,
-    "explanation_ja": "女性2が「サラ、正午から3時までの午後シフトをお願いできる？（can you take the afternoon shift from noon to three?）」と頼み、サラ（女性1）が了承している。"
+    "explanation_ja": "水筒の代わりにトートバッグを持って行くと聞いての発言。actually を使い、代わりの品のほうがむしろ学生に都合がよいと伝えている。"
    }
   ]
  },
@@ -15898,24 +15898,6 @@
   "translation_ja": "女性：こんにちはニール、フランクが来月退職することになったから、彼のシニア品質検査官のポストを埋めないとね。／男性：そうですね。すぐに外部の求人サイトに掲載しましょうか。／女性：実は社内規定で、シニア職はまず10営業日間、社内公募に出す必要があるの。／男性：そうでした、うっかりするところでした。現場にはすでに検査機器を熟知している優秀な若手検査官が2人いますね。／女性：社内登用なら研修期間も半分で済むわ。最新の安全資格要件を入れた社内公募の原稿を作ってくれる？／男性：承知しました、明日までに社内イントラネットに掲載できるよう、正午前に原稿をお送りします。／女性：ありがとう、ニール。掲載できたら知らせてね。",
   "questions": [
    {
-    "question": "Why is the quality-inspector position opening up?",
-    "question_ja": "品質検査官のポストが空くのはなぜですか。",
-    "choices": [
-     "A new factory line is opening.",
-     "An employee is retiring next month.",
-     "The current inspector was promoted.",
-     "The department is expanding its night shift."
-    ],
-    "choices_ja": [
-     "新しい工場ラインが開設されるから。",
-     "社員が来月退職するから。",
-     "現在の検査官が昇進したから。",
-     "部署が夜勤を拡大しているから。"
-    ],
-    "answer": 1,
-    "explanation_ja": "女性は冒頭で「フランクが来月退職する（Frank is retiring next month）」ためポストを埋める必要があると述べている。"
-   },
-   {
     "question": "Why won't the job be advertised externally right away?",
     "question_ja": "この求人がすぐに外部公開されないのはなぜですか。",
     "choices": [
@@ -15932,6 +15914,24 @@
     ],
     "answer": 2,
     "explanation_ja": "女性は「社内規定でシニア職はまず10営業日間、社内公募に出す必要がある」と説明している。"
+   },
+   {
+    "question": "What does the man imply when he says, \"We do have two strong junior inspectors on the floor\"?",
+    "question_ja": "男性が「優秀な若手検査官が2人いますね」と言う際、何をほのめかしていますか。",
+    "choices": [
+     "A current employee might be right for the job.",
+     "The junior staff need more equipment training.",
+     "The opening should go on job boards right away.",
+     "The company has too many quality inspectors."
+    ],
+    "choices_ja": [
+     "現在の社員がその仕事に適しているかもしれない。",
+     "若手社員には機器の研修がもっと必要だ。",
+     "求人はすぐに求人サイトに載せるべきだ。",
+     "会社には品質検査官が多すぎる。"
+    ],
+    "answer": 0,
+    "explanation_ja": "社内公募を先に行う規定を聞いての発言で、2人はすでに検査機器を知っていると続けている。社内に適任者がいそうだという含意で、女性も「内部昇進（Promoting from within）」の利点を挙げている。"
    },
    {
     "question": "What does the woman ask Neil to include in the draft listing?",
@@ -15998,22 +15998,22 @@
     "explanation_ja": "話し手は「梱包台に放置せず、1番積み込み口横の青い充電ラックに戻す」よう指示している。"
    },
    {
-    "question": "Why is the new procedure being introduced?",
-    "question_ja": "新しい手順が導入されるのはなぜですか。",
+    "question": "What is suggested about the barcode scanners?",
+    "question_ja": "バーコードスキャナーについて何が示唆されていますか。",
     "choices": [
-     "The night shift needs fully charged batteries.",
-     "Several scanners were misplaced last week.",
-     "The packing tables are being replaced.",
-     "The warehouse is installing new racks."
+     "They were purchased recently.",
+     "They are shared by two shifts.",
+     "They need new batteries.",
+     "They are hard to carry around."
     ],
     "choices_ja": [
-     "夜勤チームが満充電のバッテリーを必要としているから。",
-     "先週スキャナーが何台か紛失したから。",
-     "梱包台が交換されるから。",
-     "倉庫に新しいラックを設置するから。"
+     "最近購入された。",
+     "2つのシフトで共用されている。",
+     "新しい電池が必要である。",
+     "持ち運びにくい。"
     ],
-    "answer": 0,
-    "explanation_ja": "「午後10時に夜勤チームが満充電で使えるように（so the night crew has full batteries at ten o'clock）」と理由を述べている。"
+    "answer": 1,
+    "explanation_ja": "日勤の終わりに充電ラックへ戻すのは、「夜勤チームが満充電で使えるように（so the night crew has full batteries）」するため。つまり、同じスキャナーを日勤と夜勤の両方が使っているとわかる。新しいのは手順であり、スキャナーではない。"
    },
    {
     "question": "What will happen on Friday morning?",
@@ -16098,22 +16098,22 @@
     "explanation_ja": "「午後4時30分から6時30分まで20分間隔（every twenty minutes）」と述べている。"
    },
    {
-    "question": "When will normal pickup resume?",
-    "question_ja": "通常の乗り場での乗降はいつ再開しますか。",
+    "question": "What is suggested about the road work?",
+    "question_ja": "道路工事について何が示唆されていますか。",
     "choices": [
-     "Friday morning",
-     "Thursday afternoon",
-     "Next Monday",
-     "This evening"
+     "It will be done only at night.",
+     "It has been delayed by bad weather.",
+     "It should be finished in two days.",
+     "It will make the evening shuttles run late."
     ],
     "choices_ja": [
-     "金曜日の朝",
-     "木曜日の午後",
-     "来週の月曜日",
-     "今夜"
+     "夜間だけ行われる。",
+     "悪天候で遅れている。",
+     "2日間で終わる見込みである。",
+     "夕方のシャトルバスに遅れが出る。"
     ],
-    "answer": 0,
-    "explanation_ja": "「北側玄関での通常乗降は金曜日の朝から再開する（resume Friday morning）」と伝えている。"
+    "answer": 2,
+    "explanation_ja": "工事は「明日と木曜日（tomorrow and Thursday）」で、「金曜日の朝には通常の乗り場に戻る」と述べているので、2日間で終わる見込みだとわかる。夕方の出発時刻は変わらない（remain the same）。"
    }
   ]
  },
@@ -16180,22 +16180,22 @@
     "explanation_ja": "「リストレストやモニター台が必要な方は無料で申し込める」と述べている。"
    },
    {
-    "question": "Why should interested employees sign up by Monday at noon?",
-    "question_ja": "参加希望の社員が月曜日の正午までに申し込むべきなのはなぜですか。",
+    "question": "Why does the speaker say, \"Spaces are limited to forty people\"?",
+    "question_ja": "話し手が「Spaces are limited to forty people」と言うのはなぜですか。",
     "choices": [
-     "The intranet will close for maintenance.",
-     "The supply form expires on Tuesday.",
-     "The therapist only visits once a year.",
-     "Only forty appointment slots are available."
+     "To explain why some requests were refused",
+     "To encourage employees to act quickly",
+     "To ask managers to select participants",
+     "To apologize for the size of a meeting room"
     ],
     "choices_ja": [
-     "イントラネットがメンテナンスで閉じるから。",
-     "備品申請フォームが火曜日に期限切れになるから。",
-     "理学療法士の訪問は年1回だけだから。",
-     "予約枠が40名分しかないから。"
+     "一部の申し込みが断られた理由を説明するため",
+     "社員に早めの行動を促すため",
+     "管理職に参加者を選ぶよう頼むため",
+     "会議室の狭さを詫びるため"
     ],
-    "answer": 3,
-    "explanation_ja": "「定員は40名に限られているため（Spaces are limited to forty people）、月曜正午までに申し込むよう」促している。"
+    "answer": 1,
+    "explanation_ja": "直後に「ですから月曜日の正午までに申し込んでください（so please sign up on the intranet by Monday at noon）」と続けている。定員を伝えて、早めの申し込みを促す意図である。"
    }
   ]
  },
@@ -16262,22 +16262,22 @@
     "explanation_ja": "「塗装作業が10日まで終わらない（the painters won't be finished until the tenth）」ため、1日には入居できないと説明している。"
    },
    {
-    "question": "What should Ms. Ferreira do if she wants the apartment?",
-    "question_ja": "フェレイラさんは、アパートを借りたい場合どうすべきですか。",
+    "question": "Why does the speaker say, \"Another couple is coming to see the apartment tomorrow morning\"?",
+    "question_ja": "話し手が「Another couple is coming to see the apartment tomorrow morning」と言うのはなぜですか。",
     "choices": [
-     "Visit it again tomorrow morning",
-     "Return a call this evening",
-     "Send a copy of her identification",
-     "Sign a contract online"
+     "To explain why the painting is late",
+     "To encourage a prompt decision",
+     "To propose a different viewing time",
+     "To recommend sharing the rent"
     ],
     "choices_ja": [
-     "明日の朝もう一度見に行く",
-     "今夕、折り返し電話をする",
-     "身分証明書の写しを送る",
-     "オンラインで契約書に署名する"
+     "塗装が遅れている理由を説明するため",
+     "早めの決断を促すため",
+     "別の内見時間を提案するため",
+     "家賃の分担を勧めるため"
     ],
     "answer": 1,
-    "explanation_ja": "「引き続きご希望でしたら、今夜6時までに折り返しお電話ください（please call me back by six o'clock this evening）」と頼んでいる。"
+    "explanation_ja": "直後に「借りたい場合は今夜6時までに電話をください。そうすれば取り置きします（I'll hold it for you）」と続けている。ほかにも希望者がいると伝え、早く決めるよう促している。"
    }
   ]
  },
@@ -16326,22 +16326,22 @@
     "explanation_ja": "「今週木曜日の役員昼食会」について「午前11時30分に9階会議室へお届けする」と述べている。"
    },
    {
-    "question": "What does the speaker need by 5:00 P.M. today?",
-    "question_ja": "話し手は本日の午後5時までに何を必要としていますか。",
+    "question": "What does the speaker imply when she says, \"so our kitchen can order fresh produce\"?",
+    "question_ja": "話し手が「so our kitchen can order fresh produce」と言うとき、何を示唆していますか。",
     "choices": [
-     "The final number of guests",
-     "The conference room key",
-     "A deposit payment",
-     "A revised menu selection"
+     "The number of guests affects what is bought.",
+     "The kitchen has run out of vegetables.",
+     "The menu has been changed since last week.",
+     "The ingredients must be paid for in advance."
     ],
     "choices_ja": [
-     "最終的な出席人数",
-     "会議室の鍵",
-     "予約金の支払い",
-     "変更後のメニュー選択"
+     "出席人数によって仕入れの内容が変わる。",
+     "厨房の野菜が切れてしまった。",
+     "先週からメニューが変更された。",
+     "食材の代金は前払いが必要である。"
     ],
     "answer": 0,
-    "explanation_ja": "「最終人数を本日の午後5時までにお知らせいただく必要がある（need your final headcount by five o'clock today）」と言っている。"
+    "explanation_ja": "「本日5時までに最終人数が必要（we need your final headcount by five o'clock today）」という依頼の理由として述べている。人数が決まらないと、食材をどれだけ仕入れるか決められないという意味である。"
    },
    {
     "question": "What information was missing from the order form?",
@@ -16390,22 +16390,22 @@
   "translation_ja": "こんにちはリンドホルム様、ピアノ調律師のグラハム・ホリスです。今週水曜日の午後1時にご自宅で予定している調律の件でお電話しました。地元の高校でコンサートグランドピアノの弦が切れてしまい、水曜日の夜の演奏会で使うため、当日の昼にそちらへ立ち寄らなければなりません。ご自宅での調律を代わりに午後2時30分へ後ろ倒しにすることは可能でしょうか。午後のご都合が合わなければ、木曜日の午前9時30分も空いております。555-0164までメッセージかお電話をお願いいたします。",
   "questions": [
    {
-    "question": "Why does Mr. Hollis need to adjust Wednesday's schedule?",
-    "question_ja": "ホリス氏が水曜日の予定を調整する必要があるのはなぜですか。",
+    "question": "What does the speaker imply when he says, \"I have to stop by there at lunchtime that day\"?",
+    "question_ja": "話し手が「I have to stop by there at lunchtime that day」と言うとき、何を示唆していますか。",
     "choices": [
-     "His car needs an urgent repair.",
-     "A school piano requires an emergency fix.",
-     "He has to attend a music recital.",
-     "His tuning tools were delayed in shipping."
+     "He is planning to attend the school's recital.",
+     "He cannot keep the original appointment time.",
+     "He would like to have lunch with a colleague.",
+     "He needs to borrow some tools from the school."
     ],
     "choices_ja": [
-     "自分の車に緊急の修理が必要だから。",
-     "学校のピアノに緊急修理が必要になったから。",
-     "音楽の演奏会に出席しなければならないから。",
-     "調律用具の配送が遅れたから。"
+     "学校の演奏会に出席する予定である。",
+     "当初の予約時間を守れない。",
+     "同僚と昼食をとりたい。",
+     "学校から道具を借りる必要がある。"
     ],
     "answer": 1,
-    "explanation_ja": "高校のピアノの弦が切れ、水曜日の夜の演奏会までに直す必要があると説明している。"
+    "explanation_ja": "水曜日の1時に調律の予約があるが、同じ日の昼に高校のピアノを直しに行くことになった。直後に「2時30分に遅らせてもらえますか」と頼んでいるので、1時には行けないことを示している。"
    },
    {
     "question": "What new time on Wednesday does the speaker propose?",
@@ -16490,22 +16490,22 @@
     "explanation_ja": "「屋外ガーデンパビリオンにて（in the outdoor garden pavilion）」開催すると案内している。"
    },
    {
-    "question": "How long will the session last?",
-    "question_ja": "実演会はどのくらいの長さですか。",
+    "question": "Who is the demonstration most likely intended for?",
+    "question_ja": "この実演会は、どのような人を対象にしていると考えられますか。",
     "choices": [
-     "Fifteen minutes",
-     "Twenty minutes",
-     "Thirty minutes",
-     "One hour"
+     "People repairing leaky roofs",
+     "People painting interior walls",
+     "People starting a vegetable garden",
+     "People refinishing old decks"
     ],
     "choices_ja": [
-     "15分",
-     "20分",
-     "30分",
-     "1時間"
+     "雨漏りする屋根を修理する人",
+     "室内の壁を塗る人",
+     "家庭菜園を始める人",
+     "古いデッキの塗り直しをする人"
     ],
-    "answer": 2,
-    "explanation_ja": "「30分間の実演（the thirty-minute session）」と明言している。"
+    "answer": 3,
+    "explanation_ja": "木製デッキの着色（staining wooden decks）の実演で、「傷んだ板の下地処理（prep weathered boards）」や防水剤の選び方を学べると言っている。古くなったデッキを手入れする人が対象だと考えられる。"
    },
    {
     "question": "What will attendees receive?",
@@ -16560,13 +16560,13 @@
      "To say the store is closing soon",
      "To announce a weekend art workshop",
      "To introduce a new loyalty program",
-     "To ask shoppers to move their cars"
+     "To explain a change in business hours"
     ],
     "choices_ja": [
      "まもなく閉店すると伝えるため",
      "週末のアート講座を案内するため",
      "新しいポイント制度を紹介するため",
-     "客に車の移動をお願いするため"
+     "営業時間の変更を説明するため"
     ],
     "answer": 0,
     "explanation_ja": "「15分後の午後8時に閉店する」と閉店間近であることを知らせる放送である。"
@@ -16590,22 +16590,22 @@
     "explanation_ja": "「張りキャンバスのお得用パック全品でポイント2倍を獲得できるのは本日が最終日」と述べている。"
    },
    {
-    "question": "What is stated about the framing counter?",
-    "question_ja": "額装カウンターについて何が述べられていますか。",
+    "question": "What does the speaker imply when he says, \"it will reopen tomorrow morning at nine-thirty\"?",
+    "question_ja": "話し手が「it will reopen tomorrow morning at nine-thirty」と言うとき、何を示唆していますか。",
     "choices": [
-     "It is moving to the second floor.",
-     "It is only open on weekends.",
-     "It offers express service until eight.",
-     "It is already closed for the night."
+     "The whole store will open late tomorrow.",
+     "The framing staff are on a short break.",
+     "The double-point offer will be repeated.",
+     "Custom mat cutting is not available tonight."
     ],
     "choices_ja": [
-     "2階へ移転する。",
-     "週末のみ営業している。",
-     "8時まで特急仕上げを受け付けている。",
-     "本日の営業はすでに終了している。"
+     "明日は店全体の開店が遅くなる。",
+     "額装の担当者は短い休憩中である。",
+     "ポイント2倍の特典がまた行われる。",
+     "今夜はマットの特注カットができない。"
     ],
     "answer": 3,
-    "explanation_ja": "「額装カウンターの本日の営業はすでに終了している（has already closed for the evening）」と説明している。"
+    "explanation_ja": "額装カウンターは「今夜の営業をすでに終えた（has already closed for the evening）」と述べた後の発言である。マットのカットを頼みたい客は、明日以降に来る必要があることを示している。"
    }
   ]
  },
@@ -16636,22 +16636,22 @@
   "translation_ja": "オーチャード・バスケット・マーケットへようこそ！ベーカリーのオーブンから、焼きたてのローズマリー・サワードウパンが今ちょうど焼き上がり、奥のカウンターで1個5ドルにて温かいまま販売しております。また3番通路では、ソラノ・グローブズの担当者が午後4時まで、コールドプレス・オリーブオイルとバルサミコ酢の無料試食会を行っております。なお、当店の駐車場をご利用の方は、お会計の際に駐車券にスタンプをお受けいただくと、1時間無料になります。どうぞごゆっくりお買い物をお楽しみください。",
   "questions": [
    {
-    "question": "Where can shoppers buy the freshly baked bread?",
-    "question_ja": "焼きたてのパンはどこで買えますか。",
+    "question": "What is suggested about Orchard Basket Market?",
+    "question_ja": "オーチャード・バスケット・マーケットについて何が示唆されていますか。",
     "choices": [
-     "At the back counter",
-     "In aisle three",
-     "Near the main entrance",
-     "At the checkout lanes"
+     "It bakes bread on the premises.",
+     "It produces its own olive oil.",
+     "It closes at four o'clock today.",
+     "It has recently opened a garage."
     ],
     "choices_ja": [
-     "奥のカウンター",
-     "3番通路",
-     "正面玄関の近く",
-     "レジの列"
+     "店内でパンを焼いている。",
+     "自社でオリーブオイルを製造している。",
+     "今日は4時に閉店する。",
+     "最近、駐車場を新設した。"
     ],
     "answer": 0,
-    "explanation_ja": "「奥のカウンターで1個5ドルにて温かいまま販売している（available warm at the back counter）」と案内している。"
+    "explanation_ja": "「当店のベーカリーのオーブンで、ちょうどパンが焼き上がった（Our bakery ovens just finished a fresh batch）」と言っているので、店内でパンを焼いているとわかる。4時に終わるのは試食であり、オリーブオイルは別の会社の商品である。"
    },
    {
     "question": "What is happening in aisle three until 4:00 P.M.?",
@@ -16718,22 +16718,22 @@
   "translation_ja": "8番ゲートにてカルガリー行き314便のご搭乗をお待ちのお客様にお知らせします。本日の便は満席のため、機内頭上の収納棚のスペースが大変限られております。キャスター付きの機内持ち込み手荷物をお持ちのお客様は、ゲートカウンターにて無料でお預けいただけるようご協力をお願いしております。今お荷物をお預けいただいた方は、グループ2と一緒に優先搭乗していただけます。タグを付ける前に、予備のバッテリーやお薬は必ずお取り出しください。一般搭乗は10分後に開始いたします。",
   "questions": [
    {
-    "question": "Why is the airline asking passengers to check carry-on bags at the gate?",
-    "question_ja": "航空会社がゲートで機内持ち込み手荷物を預けるよう依頼しているのはなぜですか。",
+    "question": "What does the speaker imply when he says, \"overhead bin space will be very limited\"?",
+    "question_ja": "話し手が「overhead bin space will be very limited」と言うとき、何を示唆していますか。",
     "choices": [
-     "The flight is full and bin space is tight.",
-     "A new weight limit took effect today.",
-     "The plane was switched to a smaller aircraft.",
-     "Security screening is taking longer than usual."
+     "Some bags may not fit in the cabin.",
+     "The aircraft is smaller than planned.",
+     "Heavier bags will cost extra today.",
+     "Passengers should board immediately."
     ],
     "choices_ja": [
-     "満席で頭上の収納棚のスペースが限られているから。",
-     "新しい重量制限が本日から適用されたから。",
-     "より小型の機体に変更されたから。",
-     "保安検査が通常より長引いているから。"
+     "一部の荷物は客室に収まらないかもしれない。",
+     "機体が予定より小さい。",
+     "今日は重い荷物に追加料金がかかる。",
+     "乗客はすぐに搭乗すべきである。"
     ],
     "answer": 0,
-    "explanation_ja": "「本日の便は満席のため、頭上の収納棚のスペースが非常に限られている」と理由を説明している。"
+    "explanation_ja": "直後に、キャスター付きの手荷物をゲートで無料で預けるよう頼んでいる。満席のため、すべての手荷物は棚に入らないおそれがあることを示している。"
    },
    {
     "question": "What incentive is offered to passengers who check their bags now?",
@@ -16818,24 +16818,6 @@
     "explanation_ja": "「通常の8両ではなく5両のみ（only five cars instead of the usual eight）」なので、いつもより短い編成である。"
    },
    {
-    "question": "Why were the rear cars removed?",
-    "question_ja": "後方の車両が切り離されたのはなぜですか。",
-    "choices": [
-     "They were needed on another line.",
-     "There was a heating problem.",
-     "Few tickets had been sold.",
-     "They were damaged in a storm."
-    ],
-    "choices_ja": [
-     "別の路線で必要だったから。",
-     "暖房に不具合があったから。",
-     "切符があまり売れなかったから。",
-     "嵐で損傷したから。"
-    ],
-    "answer": 1,
-    "explanation_ja": "「暖房の不具合のため、後方の3両を切り離した（because of a heating problem）」と説明している。"
-   },
-   {
     "question": "What should a passenger with a reserved seat in Car Seven do?",
     "question_ja": "7号車の座席を予約している乗客は何をすべきですか。",
     "choices": [
@@ -16852,6 +16834,24 @@
     ],
     "answer": 0,
     "explanation_ja": "6〜8号車の座席指定券を持つ人は「ホーム入口の係員に券を見せてください（show it to the staff member at the platform gate）」と案内されている。普通列車を勧められているのは、座席指定のない乗客である。"
+   },
+   {
+    "question": "What does the speaker imply when she says, \"Passengers without reservations may find the four forty local train less crowded\"?",
+    "question_ja": "話し手が「Passengers without reservations may find the four forty local train less crowded」と言うとき、何を示唆していますか。",
+    "choices": [
+     "The local train will reach Burlington first.",
+     "The express is running fifteen minutes late.",
+     "The local train accepts reservations only.",
+     "The express is likely to be very full."
+    ],
+    "choices_ja": [
+     "普通列車のほうが先にバーリントンに着く。",
+     "急行は15分遅れている。",
+     "普通列車は予約客しか乗れない。",
+     "急行はかなり混み合いそうだ。"
+    ],
+    "answer": 3,
+    "explanation_ja": "急行は8両から5両に減り、6〜8号車の予約客もほかの車両に移る。予約のない人に「普通列車のほうが空いているかもしれない」と言うことで、急行が混雑しそうだと示している。"
    }
   ]
  },
@@ -16918,22 +16918,22 @@
     "explanation_ja": "「ゴルフバッグやベビーカーなどの大型手荷物は税関出口の横（beside the customs exit）で受け取れる」と説明している。"
    },
    {
-    "question": "How often does the express coach to downtown depart?",
-    "question_ja": "市内中心部行きの急行バスはどのくらいの間隔で出発しますか。",
+    "question": "What is suggested about the express airport coach?",
+    "question_ja": "急行の空港バスについて何が示唆されていますか。",
     "choices": [
-     "Every fifteen minutes",
-     "Every twenty minutes",
-     "Every thirty minutes",
-     "Every forty-five minutes"
+     "It is operated by a hotel group.",
+     "It must be reserved a day ahead.",
+     "Passengers need a ticket to ride it.",
+     "It does not accept large luggage."
     ],
     "choices_ja": [
-     "15分ごと",
-     "20分ごと",
-     "30分ごと",
-     "45分ごと"
+     "ホテルグループが運行している。",
+     "前日までに予約が必要である。",
+     "乗るには乗車券が必要である。",
+     "大きな荷物は持ち込めない。"
     ],
-    "answer": 0,
-    "explanation_ja": "「B出口のすぐ外から15分間隔（every fifteen minutes）で運行している」と述べている。"
+    "answer": 2,
+    "explanation_ja": "バスの案内に続けて「券売機は外貨両替所の隣にある（Ticket machines are located next to the currency exchange booth）」と述べているので、乗車券を買う必要があるとわかる。"
    }
   ]
  },
@@ -16964,22 +16964,22 @@
   "translation_ja": "皆さんおはようございます、ウィットモア織物工場博物館へようこそ。私はガイドのブレンダで、これから1時間、19世紀の織布フロアをご案内します。当時の木製階段はかなり狭いため、片手は手すりに添えていただき、大きなバックパックは出発前にチケットカウンター裏の無料ロッカーにお預けください。11時15分には、熟練の織物職人が復元された機械織機を動かして10分間の実演を行います。見学後は、再利用できるよう、青いツアーバッジを出口横の箱にお入れください。",
   "questions": [
    {
-    "question": "What are visitors asked to do before the tour begins?",
-    "question_ja": "来館者はツアーが始まる前に何をするよう求められていますか。",
+    "question": "Why does the speaker say, \"the original wooden staircases are quite narrow\"?",
+    "question_ja": "話し手が「the original wooden staircases are quite narrow」と言うのはなぜですか。",
     "choices": [
-     "Put on protective earplugs",
-     "Place large bags in free lockers",
-     "Sign a safety waiver at the desk",
-     "Turn off their camera flashes"
+     "To give a reason for some safety requests",
+     "To announce a plan to renovate the building",
+     "To recommend that visitors use the elevator",
+     "To apologize for limiting the size of the tour"
     ],
     "choices_ja": [
-     "保護用の耳栓を着ける",
-     "大きなバッグを無料ロッカーに預ける",
-     "受付で安全同意書に署名する",
-     "カメラのフラッシュをオフにする"
+     "安全のためのお願いの理由を伝えるため",
+     "建物の改修計画を知らせるため",
+     "エレベーターの利用を勧めるため",
+     "ツアーの人数制限を詫びるため"
     ],
-    "answer": 1,
-    "explanation_ja": "「出発前に大きなバックパックをチケットカウンター裏の無料ロッカーに預けてください」と依頼している。"
+    "answer": 0,
+    "explanation_ja": "Because に続く部分で、そのあと「手すりに片手を添え、大きなバックパックはロッカーに預けてください」と頼んでいる。階段が狭いことは、安全のためのお願いの理由である。"
    },
    {
     "question": "What is scheduled for 11:15?",
@@ -17046,22 +17046,22 @@
   "translation_ja": "ファーンブルック植物温室へようこそ。熱帯ガラスドームに入る前に、内部の湿度は80パーセント以上に保たれているため、カメラのレンズや眼鏡が1〜2分ほど曇る場合がありますのでご注意ください。石畳の小道に沿って巨大な竹の林を抜け、最後にラン・パビリオンへ向かい、そちらでは午後2時に主任植物学者が希少な高山ランについて短い解説を行います。一部の植物には刺激性の樹液がありますので、舗装された通路から外れず、葉には触れないでください。見学後は、スイレン池を見渡すテラスカフェで冷たいお飲み物や焼き菓子をお楽しみいただけます。",
   "questions": [
    {
-    "question": "What does the speaker warn visitors about inside the glass dome?",
-    "question_ja": "話し手はガラスドーム内について来園者に何を注意していますか。",
+    "question": "Why does the speaker say, \"camera lenses and eyeglasses may fog up for a minute or two\"?",
+    "question_ja": "話し手が「camera lenses and eyeglasses may fog up for a minute or two」と言うのはなぜですか。",
     "choices": [
-     "High humidity may temporarily fog lenses.",
-     "The stone paths are currently under repair.",
-     "The temperature drops sharply near the pond.",
-     "Photography is strictly prohibited."
+     "To prepare visitors for a minor inconvenience",
+     "To discourage visitors from taking pictures",
+     "To explain why the dome is opening late",
+     "To advise visitors to clean their equipment"
     ],
     "choices_ja": [
-     "高い湿度でレンズが一時的に曇ることがある。",
-     "石畳の小道が現在補修中である。",
-     "池の近くでは気温が急激に下がる。",
-     "写真撮影が厳しく禁止されている。"
+     "来園者にちょっとした不便を前もって知らせるため",
+     "来園者に写真撮影を控えさせるため",
+     "ドームの開場が遅れている理由を説明するため",
+     "来園者に機材の掃除を勧めるため"
     ],
     "answer": 0,
-    "explanation_ja": "「内部の湿度は80%以上に保たれており、カメラのレンズや眼鏡が1〜2分曇る場合がある」と注意している。"
+    "explanation_ja": "ドームに入る前に、湿度が高いのでレンズや眼鏡が「1、2分曇るかもしれない」と知らせている。すぐに収まる小さな不便を前もって伝える意図で、撮影を控えるようには言っていない。"
    },
    {
     "question": "Why should visitors avoid touching the plants?",
@@ -17164,22 +17164,22 @@
     "explanation_ja": "「着岸したら40分間の自由時間がある（you'll have forty minutes ashore）」と述べている。"
    },
    {
-    "question": "What do two short blasts of the horn signal?",
-    "question_ja": "汽笛が短く2回鳴るのは何の合図ですか。",
+    "question": "What does the speaker imply when she says, \"We leave five minutes later\"?",
+    "question_ja": "話し手が「We leave five minutes later」と言うとき、何を示唆していますか。",
     "choices": [
-     "Seals have been spotted near the boat.",
-     "Hot apple cider is ready in the cabin.",
-     "The lantern room is closing for lunch.",
-     "The boat will leave in five minutes."
+     "The return trip will take a little longer.",
+     "The boat is running behind schedule.",
+     "There is time to visit the lantern room again.",
+     "Slow passengers could be left behind."
     ],
     "choices_ja": [
-     "船の近くでアザラシが見つかった。",
-     "船室で温かいアップルサイダーの準備ができた。",
-     "灯室が昼休みで閉まる。",
-     "船が5分後に出発する。"
+     "帰りの船は少し時間が長くかかる。",
+     "船は予定より遅れている。",
+     "もう一度灯室を見に行く時間がある。",
+     "ゆっくりしている乗客は置いていかれるかもしれない。"
     ],
     "answer": 3,
-    "explanation_ja": "「汽笛が短く2回鳴ったら桟橋へ戻ってください。その5分後に出発します（We leave five minutes later）」と案内している。"
+    "explanation_ja": "「汽笛が短く2回鳴ったら、すぐに桟橋へ戻ってください（please return to the pier right away）」の直後の発言である。5分後には船が出るので、急いで戻らないと乗り遅れるという意味である。"
    }
   ]
  },
@@ -17228,22 +17228,22 @@
     "explanation_ja": "「市営の通勤用駐車場3か所に太陽光パネル付きの屋根を設置する案を全会一致で承認した」と報じている。"
    },
    {
-    "question": "What is mentioned about the new charging stations?",
-    "question_ja": "新設される充電スタンドについて何が述べられていますか。",
+    "question": "What is suggested about the city's plan?",
+    "question_ja": "市の計画について何が示唆されていますか。",
     "choices": [
-     "They will be reserved for city employees.",
-     "They will require a monthly subscription.",
-     "They will open before July.",
-     "They will not carry an extra parking fee."
+     "It was first proposed by library staff.",
+     "It will make commuter parking more expensive.",
+     "It is expected to be completed in July.",
+     "No council member voted against it."
     ],
     "choices_ja": [
-     "市職員専用になる。",
-     "月額制の契約が必要になる。",
-     "7月より前に稼働を開始する。",
-     "追加の駐車料金はかからない。"
+     "最初に提案したのは図書館の職員だった。",
+     "通勤用駐車場の料金が上がる。",
+     "7月に完了する見込みである。",
+     "反対票を投じた議員はいなかった。"
     ],
     "answer": 3,
-    "explanation_ja": "「追加の駐車料金なしで利用できる充電スタンドが20基新設される（drivers won't pay any extra parking fee）」と述べている。"
+    "explanation_ja": "「市議会は全会一致で可決した（voted unanimously）」と報じているので、反対票はなかったとわかる。7月は工事が始まる月で、完了は11月下旬の見込みである。"
    },
    {
     "question": "How will the city minimize disruption during construction?",
@@ -17310,22 +17310,22 @@
     "explanation_ja": "「濃い海霧がベイビュー・ハイウェイ沿いに立ち込めており（Thick marine fog has settled）」と伝えている。"
    },
    {
-    "question": "When is the morning visibility expected to improve?",
-    "question_ja": "朝の視界はいつごろ改善する見込みですか。",
+    "question": "What does the speaker imply when she says, \"The fog is expected to burn off by ten a.m.\"?",
+    "question_ja": "話し手が「The fog is expected to burn off by ten a.m.」と言うとき、何を示唆していますか。",
     "choices": [
-     "By 8:00 A.M.",
-     "By 10:00 A.M.",
-     "By 3:00 P.M.",
-     "By 5:00 P.M."
+     "The highway will be closed until ten.",
+     "Temperatures will drop after sunrise.",
+     "Driving should be easier by late morning.",
+     "Another storm will arrive before noon."
     ],
     "choices_ja": [
-     "午前8時まで",
-     "午前10時まで",
-     "午後3時まで",
-     "午後5時まで"
+     "高速道路は10時まで通行止めになる。",
+     "日の出後に気温が下がる。",
+     "昼前には運転しやすくなるはずだ。",
+     "正午前に別の嵐が来る。"
     ],
-    "answer": 1,
-    "explanation_ja": "「霧は午前10時までに晴れる見込み（expected to burn off by ten a.m.）」と報じている。"
+    "answer": 2,
+    "explanation_ja": "霧のため視界が悪く、通勤に20分余分にみるよう呼びかけた後の発言である。霧が10時までに晴れれば視界が戻り、運転しやすくなることを示している。通行止めとは言っていない。"
    },
    {
     "question": "Who is specifically cautioned about conditions between 3:00 and 5:00 P.M.?",
@@ -17410,22 +17410,22 @@
     "explanation_ja": "「内陸の農場から貨物船までの輸送時間をほぼ丸1日短縮する」と利点を述べている。"
    },
    {
-    "question": "What begins this Friday?",
-    "question_ja": "今週金曜日に何が始まりますか。",
+    "question": "What is suggested about the jobs at the new depot?",
+    "question_ja": "新しい倉庫での仕事について何が示唆されていますか。",
     "choices": [
-     "Construction of the container terminal",
-     "Shipments of autumn fruit",
-     "Public tours of the robotics lab",
-     "Job applications for the first training group"
+     "Most of them are part-time.",
+     "Experience at a port is required.",
+     "All of them will be filled by Friday.",
+     "Training will be provided."
     ],
     "choices_ja": [
-     "コンテナターミナルの建設",
-     "秋の果物の出荷",
-     "ロボット研究所の一般見学",
-     "第1期研修生の求人応募受付"
+     "ほとんどがパートタイムである。",
+     "港での勤務経験が必要である。",
+     "金曜日までにすべて採用が決まる。",
+     "研修が用意される。"
     ],
     "answer": 3,
-    "explanation_ja": "「第1期研修生の募集は今週金曜日に採用ページで始まる」と報じている。"
+    "explanation_ja": "「第1期の研修グループ（the first training cohort）への応募が今週金曜日に始まる」と述べているので、研修があるとわかる。仕事は80名分の正社員職（full-time jobs）で、金曜日は応募の開始日である。"
    }
   ]
  },
@@ -17456,24 +17456,6 @@
   "translation_ja": "長い仕事の後に料理する気力はないけれど、脂っこいテイクアウトには飽きていませんか？地元のシェフが渓谷地域の新鮮な農産物で作る、週1回お届けの食事サービス、ハースストーン・キッチンをご紹介します。毎週日曜日、スープ、ローストした穀物ボウル、季節のメイン料理など、温めるだけの食事6食を、返却式の保冷バッグに入れて玄関先までお届けします。次回の配達時に先週のバッグを外に出しておくだけです。ワンクリックでいつでも休止やスキップが可能。10月15日までに当社ウェブサイトでコード「Autumn」を入力すると、初回配達が25パーセントオフになります。",
   "questions": [
    {
-    "question": "What is being advertised?",
-    "question_ja": "何が宣伝されていますか。",
-    "choices": [
-     "A neighborhood sit-down restaurant",
-     "A weekly prepared-meal delivery service",
-     "A cookbook of quick soup recipes",
-     "A farmers' market subscription"
-    ],
-    "choices_ja": [
-     "近所の着席型レストラン",
-     "週次の調理済み食事宅配サービス",
-     "手軽なスープレシピの料理本",
-     "ファーマーズマーケットの定期便"
-    ],
-    "answer": 1,
-    "explanation_ja": "毎週日曜日に温めるだけの食事を玄関先へ届ける週次ミールサービス（weekly meal service）の広告である。"
-   },
-   {
     "question": "What should customers do with the cooler bags?",
     "question_ja": "利用客は保冷バッグをどうすべきですか。",
     "choices": [
@@ -17490,6 +17472,24 @@
     ],
     "answer": 2,
     "explanation_ja": "「次回の配達時に先週のバッグを外に出しておくだけ（leave last week's bag outside when we drop off your next box）」と説明している。"
+   },
+   {
+    "question": "What does the speaker imply when she says, \"You can pause or skip any week with one click\"?",
+    "question_ja": "話し手が「You can pause or skip any week with one click」と言うとき、何を示唆していますか。",
+    "choices": [
+     "The website was redesigned.",
+     "The service is flexible.",
+     "Deliveries are sometimes late.",
+     "Meals can be returned for a refund."
+    ],
+    "choices_ja": [
+     "ウェブサイトが作り直された。",
+     "サービスは融通が利く。",
+     "配達は遅れることがある。",
+     "食事は返品して返金を受けられる。"
+    ],
+    "answer": 1,
+    "explanation_ja": "毎週日曜日に届く宅配サービスだが、好きな週に簡単に休止できると言っている。利用者の都合に合わせられる、融通の利くサービスだと示している。"
    },
    {
     "question": "How can listeners receive a 25-percent discount?",
@@ -17538,6 +17538,24 @@
   "translation_ja": "混み合ったカフェよりも静かに集中できる場所が必要ですか？フリーランスやリモートチーム、音声クリエイター向けに設計されたダウンタウン最新のコワーキング拠点、ルームワークス・コレクティブをご紹介します。日当たりのよいデスクや高速光回線、飲み放題のエスプレッソに加え、放送用マイクとミキサーを備えた防音ポッドキャストブース2室を完備しています。長期契約不要の柔軟な1日パスは25ドルから。ぜひ空間をご覧ください。今週金曜日の10時から4時まで無料見学会を開催し、見学された方全員に1日無料パスを進呈します。",
   "questions": [
    {
+    "question": "What does the speaker imply when he says, \"Need a quieter place to focus than a crowded coffee shop\"?",
+    "question_ja": "話し手が「Need a quieter place to focus than a crowded coffee shop」と言うとき、何を示唆していますか。",
+    "choices": [
+     "Loomworks is located next to a cafe.",
+     "Coffee shops are not ideal for working.",
+     "Several downtown cafes have closed.",
+     "Loomworks serves better coffee than cafes."
+    ],
+    "choices_ja": [
+     "ルームワークスはカフェの隣にある。",
+     "喫茶店は仕事をするのに最適ではない。",
+     "中心街のカフェが何軒か閉店した。",
+     "ルームワークスのコーヒーはカフェよりおいしい。"
+    ],
+    "answer": 1,
+    "explanation_ja": "「混んだ喫茶店より静かに集中できる場所が必要ですか」と問いかけ、続けてコワーキング施設を紹介している。喫茶店は仕事に集中するには向かないと示している。"
+   },
+   {
     "question": "What special facility does Loomworks Collective offer?",
     "question_ja": "ルームワークス・コレクティブはどのような特別な設備を備えていますか。",
     "choices": [
@@ -17554,24 +17572,6 @@
     ],
     "answer": 3,
     "explanation_ja": "「放送用マイクとミキサーを備えた防音ポッドキャストブース2室を完備している」と紹介している。"
-   },
-   {
-    "question": "What is the starting price of a day pass?",
-    "question_ja": "1日パスはいくらからですか。",
-    "choices": [
-     "Ten dollars",
-     "Fifteen dollars",
-     "Twenty-five dollars",
-     "Forty dollars"
-    ],
-    "choices_ja": [
-     "10ドル",
-     "15ドル",
-     "25ドル",
-     "40ドル"
-    ],
-    "answer": 2,
-    "explanation_ja": "「柔軟な1日パスは25ドルから（start at twenty-five dollars）」と述べている。"
    },
    {
     "question": "What will visitors receive at Friday's open house?",
@@ -17656,22 +17656,22 @@
     "explanation_ja": "「どの自転車にも安全ヘルメットと頑丈な鍵が付く（comes with a safety helmet and a sturdy lock）」と述べている。"
    },
    {
-    "question": "What does the speaker say about test rides?",
-    "question_ja": "話し手は試乗について何と言っていますか。",
+    "question": "What does the speaker imply when she says, \"Just bring a photo ID and wear closed-toe shoes\"?",
+    "question_ja": "話し手が「Just bring a photo ID and wear closed-toe shoes」と言うとき、何を示唆していますか。",
     "choices": [
-     "They are only offered on Saturday morning.",
-     "They require a refundable deposit.",
-     "They do not require an appointment.",
-     "They take place on a nearby bike trail."
+     "Little preparation is needed.",
+     "Shoes can be borrowed at the shop.",
+     "Helmets must be bought separately.",
+     "The track is only for experienced riders."
     ],
     "choices_ja": [
-     "土曜日の午前中のみ実施される。",
-     "返金可能な保証金が必要である。",
-     "予約は不要である。",
-     "近くのサイクリングロードで行われる。"
+     "準備はほとんどいらない。",
+     "店で靴を借りられる。",
+     "ヘルメットは別に買う必要がある。",
+     "試乗コースは経験者専用である。"
     ],
-    "answer": 2,
-    "explanation_ja": "「試乗の予約は不要（There's no need to make an appointment for a test ride）」と言っている。試乗の場所は店舗裏の駐車場である。"
+    "answer": 0,
+    "explanation_ja": "「試乗の予約は不要（There's no need to make an appointment）」の直後の発言である。写真付き身分証とつま先の隠れる靴だけでよい、つまり気軽に試乗できるという意味である。"
    }
   ]
  },
@@ -17720,22 +17720,22 @@
     "explanation_ja": "「小型ドローンを使って老朽化したトンネルのひび割れを見つける会社（uses small drones to find cracks in aging tunnels）」と紹介している。橋の点検は、会社を設立する前の仕事である。"
    },
    {
-    "question": "What advantage of the company's method is mentioned?",
-    "question_ja": "この会社の方法のどのような利点が述べられていますか。",
+    "question": "What does the speaker imply when he says, \"If you've ever been stuck in tunnel traffic, you'll want to hear this\"?",
+    "question_ja": "話し手が「If you've ever been stuck in tunnel traffic, you'll want to hear this」と言うとき、何を示唆していますか。",
     "choices": [
-     "It uses less electricity.",
-     "It saves a lot of time.",
-     "It works well in heavy rain.",
-     "It requires no trained staff."
+     "Some guests were late because of traffic.",
+     "Ms. Cole's work could reduce traffic delays.",
+     "A nearby tunnel will be closed after the talk.",
+     "Ms. Cole will recommend a different route."
     ],
     "choices_ja": [
-     "電力の消費が少ない。",
-     "時間を大幅に節約できる。",
-     "大雨でも問題なく使える。",
-     "訓練を受けた職員がいらない。"
+     "渋滞のために遅れた来場者がいた。",
+     "コールさんの仕事は交通の遅れを減らす可能性がある。",
+     "講演の後、近くのトンネルが閉鎖される。",
+     "コールさんは別のルートを勧める予定である。"
     ],
     "answer": 1,
-    "explanation_ja": "「以前は作業班が2週間かけていた点検を一晩で終えられる（check in one night what used to take a crew two weeks）」と述べている。"
+    "explanation_ja": "直前に、2週間かかっていたトンネルの点検が一晩で済むと紹介している。点検が短くなれば渋滞も減るので、渋滞に困った経験のある人には関心のある話だという意味である。"
    },
    {
     "question": "What can listeners do after the talk?",
@@ -17820,22 +17820,22 @@
     "explanation_ja": "「60名以上の若手パン職人を育てた有給見習い制度（a paid apprenticeship program）」と紹介している。"
    },
    {
-    "question": "What will happen immediately after Mr. Takahashi's remarks?",
-    "question_ja": "タカハシ氏のスピーチの直後に何が行われますか。",
+    "question": "What will probably happen next?",
+    "question_ja": "次に何が起こると考えられますか。",
     "choices": [
-     "A tour of the five bakeries",
-     "A panel discussion with farmers",
-     "A bread-tasting contest",
-     "A banquet dinner"
+     "A meal will be served to the guests.",
+     "Mr. Takahashi will give a speech.",
+     "Some young bakers will be introduced.",
+     "The award winner will be announced."
     ],
     "choices_ja": [
-     "5店舗のベーカリー見学",
-     "農家とのパネル討論",
-     "パンの試食コンテスト",
-     "晩餐会の食事"
+     "来場者に食事が出される。",
+     "タカハシ氏がスピーチをする。",
+     "若手パン職人たちが紹介される。",
+     "受賞者が発表される。"
     ],
-    "answer": 3,
-    "explanation_ja": "「タカハシ氏のお話が終わり次第、食事をお出しします（dinner will be served as soon as he finishes）」と述べている。"
+    "answer": 1,
+    "explanation_ja": "「タカハシ氏がこれから少しお話しします（will now share a few words）」と述べている。食事が出るのはその話が終わってからで、受賞者はすでに発表されている。"
    }
   ]
  },
@@ -17865,6 +17865,24 @@
   ],
   "translation_ja": "コーヒーブレイクからおかえりなさい。デジタル製品シンポジウムの次のワークショップは、クリアパス・メディアの主任アクセシビリティ・デザイナーであるエレナ・ノヴァク氏が担当します。エレナ氏は過去10年間、交通機関や公立病院のモバイルアプリ再設計を支援し、スクリーンリーダーに頼る利用者や患者が迷わず操作できるようにしてきました。本日はよくある5つの画面設計ミスを解説し、改善前後のライブ実演を行います。印刷されたチェックリストは後方ドア横のテーブルに積んでありますし、スライド資料は今夜シンポジウムのポータルに掲載されます。エレナ・ノヴァク氏をお迎えください。",
   "questions": [
+   {
+    "question": "What is suggested about the symposium?",
+    "question_ja": "シンポジウムについて何が示唆されていますか。",
+    "choices": [
+     "It is being held at a hospital.",
+     "It takes place every month.",
+     "It is being broadcast online.",
+     "It was already under way before this workshop."
+    ],
+    "choices_ja": [
+     "病院で開催されている。",
+     "毎月開催されている。",
+     "オンラインで中継されている。",
+     "このワークショップより前にすでに始まっていた。"
+    ],
+    "answer": 3,
+    "explanation_ja": "「休憩からお帰りなさい（Welcome back from the coffee break）」「次のワークショップ（Our next workshop）」と言っているので、シンポジウムはすでに始まっていたとわかる。病院は、ノヴァク氏がアプリの改善を手伝った相手である。"
+   },
    {
     "question": "What does Elena Novak specialize in?",
     "question_ja": "エレナ・ノヴァク氏の専門は何ですか。",
@@ -17900,24 +17918,6 @@
     ],
     "answer": 2,
     "explanation_ja": "「よくある5つの設計ミスを解説し、改善前後のライブ実演を行う（show live before-and-after demos）」と述べている。"
-   },
-   {
-    "question": "Where can attendees find the printed checklists?",
-    "question_ja": "参加者は印刷されたチェックリストをどこで入手できますか。",
-    "choices": [
-     "Inside their welcome folders",
-     "At the coffee break counter",
-     "From Elena after the session",
-     "On the table near the back doors"
-    ],
-    "choices_ja": [
-     "ウェルカムフォルダの中",
-     "コーヒーブレイクのカウンター",
-     "セッション後にエレナ氏から",
-     "後方ドア横のテーブルの上"
-    ],
-    "answer": 3,
-    "explanation_ja": "「印刷されたチェックリストは後方ドア横のテーブルに積んであります（on the table by the rear doors）」と案内している。"
    }
   ]
  },
@@ -17966,22 +17966,22 @@
     "explanation_ja": "「シフト開始の20分前にボランティア休憩室で受け取る（twenty minutes before your shift）」と指示している。"
    },
    {
-    "question": "What should a docent do if they do not know the answer to a visitor's question?",
-    "question_ja": "来館者の質問の答えがわからない場合、解説員はどうすべきですか。",
+    "question": "What does the speaker imply when she says, \"never guess\"?",
+    "question_ja": "話し手が「never guess」と言うとき、何を示唆していますか。",
     "choices": [
-     "Look it up on their phone immediately",
-     "Direct the visitor to the gift shop",
-     "Record the question on a card for the curators",
-     "Ask another tour group for help"
+     "Artwork prices should not be discussed.",
+     "Guides must memorize the whole collection.",
+     "Giving wrong information should be avoided.",
+     "Visitors rarely ask difficult questions."
     ],
     "choices_ja": [
-     "すぐに自分のスマートフォンで調べる",
-     "来館者をミュージアムショップへ案内する",
-     "学芸員向けにカードへ質問を書き留める",
-     "別のツアーグループに助けを求める"
+     "作品の価格を話題にすべきではない。",
+     "解説員は全作品を暗記しなければならない。",
+     "誤った情報を伝えることは避けるべきである。",
+     "来館者が難しい質問をすることはめったにない。"
     ],
     "answer": 2,
-    "explanation_ja": "「決して推測せず、学芸員が正確な回答をメールできるよう質問カードに書き留める」と指示している。"
+    "explanation_ja": "よくわからない作品について聞かれた場合の指示である。直後に、学芸員が「正確な回答（an accurate answer）」を送れるよう質問をカードに書くよう言っており、間違ったことを伝えないようにという意味である。"
    },
    {
     "question": "How should docents report a flashing red humidity gauge?",
@@ -18030,22 +18030,22 @@
   "translation_ja": "季節任用レンジャーの皆さん、おはようございます、シルバーリッジ州立公園へようこそ！本日の説明会では、現場通信と登山道記録についてお話しします。毎朝出発する前に、登山口のホワイトボードに氏名を記入し、トランシーバーを通常連絡用のチャンネル2に合わせてください。チャンネル7は医療や火災の緊急時専用です。登山道付近で倒木や大型野生動物を見かけた際は、Park Trackアプリに位置を記録してください。携帯電話の電波が届かなくても、アプリがオフラインで報告を保存し、ビジターセンターに戻ると自動的にアップロードされます。",
   "questions": [
    {
-    "question": "What is Channel Seven on the two-way radio used for?",
-    "question_ja": "トランシーバーのチャンネル7は何のために使われますか。",
+    "question": "What does the speaker imply when he says, \"Channel Seven is reserved strictly for medical or fire emergencies\"?",
+    "question_ja": "話し手が「Channel Seven is reserved strictly for medical or fire emergencies」と言うとき、何を示唆していますか。",
     "choices": [
-     "Daily weather forecasts",
-     "Routine trailhead check-ins",
-     "Medical or fire emergencies only",
-     "Messages from the visitor center"
+     "It can be heard only at the visitor center.",
+     "It is difficult to receive on some trails.",
+     "It should not be used for everyday messages.",
+     "It has been used too often this season."
     ],
     "choices_ja": [
-     "毎日の天気予報",
-     "通常の登山口チェックイン",
-     "医療または火災の緊急時のみ",
-     "ビジターセンターからの連絡"
+     "ビジターセンターでしか聞けない。",
+     "一部の登山道では受信しにくい。",
+     "日常の連絡には使うべきではない。",
+     "今シーズンは使われすぎている。"
     ],
     "answer": 2,
-    "explanation_ja": "「チャンネル7は医療や火災の緊急時専用（reserved strictly for medical or fire emergencies）」と説明している。"
+    "explanation_ja": "直前に、通常の連絡（routine updates）にはチャンネル2を使うよう指示している。チャンネル7は緊急時専用なので、ふだんの連絡には使わないようにという意味である。"
    },
    {
     "question": "What should rangers record in the Park Track app?",
@@ -18130,22 +18130,22 @@
     "explanation_ja": "「個人のクレジットカードの仮押さえを省く前に、必ず会社の署名入り承認書が予約に添付されていることを確認する」と指示している。"
    },
    {
-    "question": "What should staff still offer to guests who use a digital room key?",
-    "question_ja": "デジタルルームキーを使う宿泊客に対しても、スタッフは何を案内すべきですか。",
+    "question": "What does the speaker imply when she says, \"you should still offer a physical key card as a backup\"?",
+    "question_ja": "話し手が「you should still offer a physical key card as a backup」と言うとき、何を示唆していますか。",
     "choices": [
-     "A complimentary late checkout",
-     "A printed map of the hotel",
-     "A backup physical key card",
-     "A portable phone charger"
+     "The mobile app is not available yet.",
+     "Guests are charged for a second key.",
+     "Digital keys may not always work.",
+     "Physical cards will soon be discontinued."
     ],
     "choices_ja": [
-     "無料のレイトチェックアウト",
-     "印刷された館内地図",
-     "予備の物理カードキー",
-     "携帯用のスマホ充電器"
+     "モバイルアプリはまだ利用できない。",
+     "2つ目の鍵は有料である。",
+     "デジタルキーは使えないこともある。",
+     "物理的なカードキーはまもなく廃止される。"
     ],
     "answer": 2,
-    "explanation_ja": "「予備として物理的なカードキーも案内すべき（still offer a physical key card as a backup）」と述べている。"
+    "explanation_ja": "スマートフォンで鍵を受け取れる客にも、予備（backup）としてカードキーを渡すよう指示している。デジタルキーが使えない場合に備えるという意味である。"
    },
    {
     "question": "What should a clerk do if a noise complaint is received after 10:00 P.M.?",
@@ -18194,22 +18194,22 @@
   "translation_ja": "今朝の店舗スタッフ向け復習研修に集まってくれてありがとう。オンライン注文の商品をどの店頭カウンターでも返品できるようになったので、正確な手順を確認しましょう。まず、お客様の確認メールにあるQRコードをスキャンします。紙の納品書はもう不要です。次に、返金処理を完了する前に商品を検品しますが、電子機器は工場出荷時の封が破れていない必要があり、衣料品は元の値札が付いていれば大丈夫です。返金は3営業日以内に元の決済カードへ戻るか、その場で使える店舗ギフトカードを選ぶこともできます。ではデモ用レジで1件練習しましょう。",
   "questions": [
    {
-    "question": "What do customers need to show to start an online return in the store?",
-    "question_ja": "客が店頭でオンライン注文の返品を始めるには何を見せる必要がありますか。",
+    "question": "Who most likely are the listeners?",
+    "question_ja": "聞き手は誰だと考えられますか。",
     "choices": [
-     "The QR code in their confirmation email",
-     "A paper packing slip from the box",
-     "A government-issued photo ID",
-     "The original shipping carton"
+     "Delivery drivers",
+     "Website designers",
+     "Factory inspectors",
+     "Store clerks"
     ],
     "choices_ja": [
-     "確認メール内のQRコード",
-     "箱に入っていた紙の納品書",
-     "公的な写真付き身分証明書",
-     "元の配送用段ボール箱"
+     "配送ドライバー",
+     "ウェブサイトのデザイナー",
+     "工場の検査員",
+     "店舗の販売員"
     ],
-    "answer": 0,
-    "explanation_ja": "「確認メールのQRコードをスキャンする。紙の納品書はもう不要」と説明している。"
+    "answer": 3,
+    "explanation_ja": "店のカウンターでの返品の受け方（QRコードの読み取り、商品の確認、返金）を説明し、最後にデモ用レジ（the demo register）で練習しようと言っているので、店舗の販売員だと考えられる。"
    },
    {
     "question": "What is required to return an electronic item?",
@@ -18276,6 +18276,24 @@
   "translation_ja": "ホライズン市立図書館にお電話いただきありがとうございます。本館の開館時間は月曜から土曜が午前9時から午後8時、日曜が正午から午後5時です。本日の地域イベントやお話会の時間を聞くには1を押してください。14桁の図書館カード番号を使って貸出中の本を延長するには2を押してください。静かな学習室を予約するには3を押してください。北側階段横の屋外返却ポストは24時間ご利用いただけます。開館時間中にレファレンス司書とお話しになる場合は、そのままお待ちください。",
   "questions": [
    {
+    "question": "What is suggested about the library?",
+    "question_ja": "図書館について何が示唆されていますか。",
+    "choices": [
+     "It has more than one location.",
+     "It is closed on Sundays.",
+     "It charges a fee for study rooms.",
+     "It stays open later on Saturdays."
+    ],
+    "choices_ja": [
+     "複数の施設がある。",
+     "日曜日は休館である。",
+     "学習室の利用は有料である。",
+     "土曜日は閉館時間が遅い。"
+    ],
+    "answer": 0,
+    "explanation_ja": "「本館（Our main branch）の開館時間は」と案内しているので、本館以外にも施設があるとわかる。日曜日は正午から5時まで開いており、土曜日の閉館時間は平日と同じ8時である。"
+   },
+   {
     "question": "What does the caller need in order to renew books by phone?",
     "question_ja": "電話で本の貸出延長をするには何が必要ですか。",
     "choices": [
@@ -18292,24 +18310,6 @@
     ],
     "answer": 1,
     "explanation_ja": "「14桁の図書館カード番号を使って貸出中の本を延長するには2を押してください」と案内している。"
-   },
-   {
-    "question": "Which button should a caller press to book a study room?",
-    "question_ja": "学習室を予約するにはどのボタンを押すべきですか。",
-    "choices": [
-     "One",
-     "Two",
-     "Three",
-     "Zero"
-    ],
-    "choices_ja": [
-     "1",
-     "2",
-     "3",
-     "0"
-    ],
-    "answer": 2,
-    "explanation_ja": "「静かな学習室を予約するには3を押してください（press three）」と述べている。"
    },
    {
     "question": "What is available 24 hours a day?",
@@ -18376,6 +18376,24 @@
     "explanation_ja": "「当院は移転する。3月3日からはラーチビルの2階にある（we are moving. Starting on March third, you will find us on the second floor of the Larch Building）」と伝えている。"
    },
    {
+    "question": "What does the speaker imply when he says, \"Until then, all appointments will take place at our current address\"?",
+    "question_ja": "話し手が「Until then, all appointments will take place at our current address」と言うとき、何を示唆していますか。",
+    "choices": [
+     "Appointments may be canceled during the move.",
+     "The date of the move has been pushed back.",
+     "Patients should not go to the new office yet.",
+     "Some services will stay at the old address."
+    ],
+    "choices_ja": [
+     "移転中は予約が取り消されることがある。",
+     "移転の日が延期された。",
+     "患者はまだ新しい場所に行くべきではない。",
+     "一部のサービスは元の住所に残る。"
+    ],
+    "answer": 2,
+    "explanation_ja": "3月3日からの移転を知らせた直後の発言である。それまでの予約は今の場所で行うので、まだ新しい場所には行かないようにという意味である。"
+   },
+   {
     "question": "What can patients get from the website?",
     "question_ja": "患者はウェブサイトから何を入手できますか。",
     "choices": [
@@ -18392,24 +18410,6 @@
     ],
     "answer": 3,
     "explanation_ja": "「運動の説明書をなくした場合は、ウェブサイトからもう一度ダウンロードできる（you can download another copy from our website）」と案内している。"
-   },
-   {
-    "question": "When will callers who leave a message receive a call back?",
-    "question_ja": "メッセージを残した人は、いつ折り返しの電話を受けますか。",
-    "choices": [
-     "The morning of the next business day",
-     "Within two hours of leaving a message",
-     "On the following Saturday afternoon",
-     "Later on the same evening"
-    ],
-    "choices_ja": [
-     "翌営業日の午前中",
-     "メッセージを残してから2時間以内",
-     "次の土曜日の午後",
-     "同じ日の夜"
-    ],
-    "answer": 0,
-    "explanation_ja": "「翌営業日の午前中に折り返しお電話いたします（we will call you back on the morning of the next business day）」と述べている。"
    }
   ]
  },
@@ -18458,22 +18458,22 @@
     "explanation_ja": "「事故の報告や24時間ロードサービスのレッカー要請は1を押してください」と案内している。"
    },
    {
-    "question": "Why are telephone hold times longer than normal today?",
-    "question_ja": "今日、電話の待ち時間が通常より長いのはなぜですか。",
+    "question": "What does the speaker imply when she says, \"our claims line has longer hold times than usual\"?",
+    "question_ja": "話し手が「our claims line has longer hold times than usual」と言うとき、何を示唆していますか。",
     "choices": [
-     "The billing system is undergoing an upgrade.",
-     "A severe hailstorm occurred last night.",
-     "The claims office is closed for a holiday.",
-     "Several phone lines are out of service."
+     "Some of the phone lines are out of order.",
+     "Many customers are reporting damage.",
+     "The claims office is closing early today.",
+     "Tow trucks are taking a long time to arrive."
     ],
     "choices_ja": [
-     "請求システムが更新作業中だから。",
-     "昨夜激しいひょう嵐が起きたから。",
-     "事故対応窓口が祝日で休業しているから。",
-     "複数の電話回線が不通になっているから。"
+     "電話回線の一部が故障している。",
+     "多くの客が被害を報告している。",
+     "保険金請求の窓口は今日早く閉まる。",
+     "レッカー車の到着に時間がかかっている。"
     ],
     "answer": 1,
-    "explanation_ja": "「昨夜の激しいひょう嵐の影響により（Because of last night's severe hailstorm）待ち時間が長くなっている」と説明している。"
+    "explanation_ja": "「昨夜の激しいひょう嵐のため（Because of last night's severe hailstorm）」と理由を述べている。嵐で車に被害を受けた契約者からの電話が増えていることを示している。"
    },
    {
     "question": "How can callers with minor dent damage get faster service?",
@@ -18522,6 +18522,24 @@
   "translation_ja": "年間を通じて沿岸諸島を結ぶベイクレスト・フェリーラインにお電話いただきありがとうございます。毎日の運航時刻と旅客運賃は1を押してください。車両予約の新規申し込み・変更は2を押し、ナンバープレートの番号をお手元にご用意ください。気象注意報や運航遅延の確認は3を押してください。ターミナルの遺失物取扱所は4を押してください。お車でご乗船の方は出航の少なくとも30分前までにチケット窓口で受付をお済ませいただかないと、ご予約枠がキャンセル待ち車両に開放される場合がありますのでご注意ください。ご利用ありがとうございます。",
   "questions": [
    {
+    "question": "What is suggested about Baycrest Ferry Lines?",
+    "question_ja": "ベイクレスト・フェリー・ラインズについて何が示唆されていますか。",
+    "choices": [
+     "It carries passengers only.",
+     "It serves a single island.",
+     "It operates during the winter.",
+     "It has raised its fares."
+    ],
+    "choices_ja": [
+     "乗客だけを運んでいる。",
+     "1つの島だけに就航している。",
+     "冬の間も運航している。",
+     "運賃を値上げした。"
+    ],
+    "answer": 2,
+    "explanation_ja": "「沿岸の島々に年間を通じて運航している（serving the coastal islands year-round）」と述べているので、冬も運航しているとわかる。車両の予約もでき、就航先は複数の島（islands）である。"
+   },
+   {
     "question": "What information should callers have ready before pressing two?",
     "question_ja": "2を押す前にどのような情報を用意しておくべきですか。",
     "choices": [
@@ -18540,36 +18558,18 @@
     "explanation_ja": "「2を押してください。ナンバープレートの番号をお手元にご用意ください（have your license plate number ready）」と案内している。"
    },
    {
-    "question": "Which option provides information about sailing delays?",
-    "question_ja": "運航遅延の情報を確認するにはどの番号を押しますか。",
-    "choices": [
-     "Option one",
-     "Option two",
-     "Option three",
-     "Option four"
-    ],
-    "choices_ja": [
-     "1番",
-     "2番",
-     "3番",
-     "4番"
-    ],
-    "answer": 2,
-    "explanation_ja": "「気象注意報や運航遅延の確認は3を押してください（press three）」と述べている。"
-   },
-   {
     "question": "What happens if a vehicle driver checks in fewer than 30 minutes before departure?",
     "question_ja": "車両の運転手が出航30分前までに受付を済ませなかった場合、どうなる可能性がありますか。",
     "choices": [
      "They must pay a double fare.",
      "Their reserved spot may go to a standby car.",
-     "They must park overnight at the terminal.",
+     "They must rebook by telephone.",
      "Their ticket is automatically refunded."
     ],
     "choices_ja": [
      "運賃が2倍になる。",
      "予約枠がキャンセル待ちの車に回される場合がある。",
-     "ターミナルに一晩駐車しなければならない。",
+     "電話で予約を取り直さなければならない。",
      "乗船券が自動的に払い戻される。"
     ],
     "answer": 1,
@@ -18604,22 +18604,22 @@
   "translation_ja": "オークホロウ動物園にお電話いただきありがとうございます。当園は毎日午前9時から午後6時まで開園しており、最終入園は午後5時15分です。入園料と餌やりの時間は1を押してください。15名様以上の学校・地域団体向けガイドツアーの手配は2を押してください。結婚式やレセプション用の湖畔のパビリオンの貸切に関するお問い合わせは3を押してください。年間パスポートの更新やゲストカードの追加をご希望の会員様は4を押してください（更新は当園のウェブサイトからもいつでも行えます）。この案内をもう一度聞くにはシャープキーを押してください。",
   "questions": [
    {
-    "question": "What is the latest time visitors may enter the zoo?",
-    "question_ja": "来園者が入園できる最終時刻は何時ですか。",
+    "question": "What does the speaker imply when she says, \"with last admission at five-fifteen\"?",
+    "question_ja": "話し手が「with last admission at five-fifteen」と言うとき、何を示唆していますか。",
     "choices": [
-     "5:00 P.M.",
-     "5:15 P.M.",
-     "5:30 P.M.",
-     "6:00 P.M."
+     "Visitors cannot enter at 5:30.",
+     "The exits are locked at 5:15.",
+     "Tickets cost less after 5:15.",
+     "The last tour starts at 5:15."
     ],
     "choices_ja": [
-     "午後5時",
-     "午後5時15分",
-     "午後5時30分",
-     "午後6時"
+     "5時30分には入園できない。",
+     "5時15分に出口が施錠される。",
+     "5時15分以降は入園料が安くなる。",
+     "最後のツアーは5時15分に始まる。"
     ],
-    "answer": 1,
-    "explanation_ja": "「最終入園は午後5時15分（last admission at five-fifteen）」と明言している。"
+    "answer": 0,
+    "explanation_ja": "閉園は6時だが、最終入園は5時15分である。開園時間中でも、5時15分を過ぎると入園できないことを示している。"
    },
    {
     "question": "Who should press two?",
@@ -18645,13 +18645,13 @@
     "choices": [
      "Reserve the lakeside pavilion",
      "Download a guided audio tour",
-     "Purchase animal food",
+     "Book a tour for a school group",
      "Renew their passes"
     ],
     "choices_ja": [
      "湖畔のパビリオンを予約する",
      "音声ガイドツアーをダウンロードする",
-     "動物の餌を購入する",
+     "学校団体のツアーを予約する",
      "年間パスポートを更新する"
     ],
     "answer": 3,
