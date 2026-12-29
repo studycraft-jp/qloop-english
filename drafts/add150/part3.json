@@ -47,13 +47,13 @@
     "questions": [
       {
         "choices": [
-          "A surface finish selection",
+          "A selection of tile finishes",
           "A price sheet audit",
           "A photography room inspection",
           "A tile shipping demonstration"
         ],
         "choices_ja": [
-          "表面仕上げの選定",
+          "タイルの仕上げの選定",
           "価格表の監査",
           "撮影室の点検",
           "タイルの発送実演"
@@ -78,8 +78,8 @@
         ],
         "answer": 1,
         "explanation_ja": "天井の照明で青色が灰色っぽく見えると聞き、小型ランプで本来の色を確認できるようにしようとしています。",
-        "question": "Why does the speaker say, \"Then let's give them a fair shot.\"?",
-        "question_ja": "話し手はなぜ「じゃあ、公平に見てもらいましょう」と言いますか。"
+        "question": "Why does the man say, \"Then let's give them a fair shot.\"?",
+        "question_ja": "男性はなぜ「じゃあ、公平に見てもらいましょう」と言いますか。"
       },
       {
         "choices": [
@@ -89,7 +89,7 @@
           "In the photography room"
         ],
         "choices_ja": [
-          "水を流す鉢のそば",
+          "流しのそば",
           "机の引き出しの中",
           "見本を置いた壁際",
           "撮影室の中"
@@ -134,7 +134,7 @@
       },
       {
         "s": 0,
-        "text": "The clock's on your side."
+        "text": "Time's on your side."
       },
       {
         "s": 1,
@@ -142,22 +142,22 @@
       },
       {
         "s": 0,
-        "text": "That's just when we'll play last week's recordings. The next batch closes tomorrow at noon."
+        "text": "That's just when we'll play last week's recordings. Submissions for the next show close tomorrow at noon."
       }
     ],
-    "translation_ja": "男性：ヴェルナー・ラジオです。番組プロデューサーです。リスナーの録音募集についてですか。／女性：はい。父が初めての仕事について話すところを録音しましたが、署名を頼むのを忘れました。／男性：お父様はお近くにいますか。この通話でご本人の同意を録音できます。それでご本人がよければ、スタジオに署名入りの用紙を出す必要はありません。／女性：散歩に出ています。それに、私はあと数分で仕事に出ます。／男性：まだ時間はありますよ。／女性：あら、今日の放送が始まるまでに全部必要だと思っていました。／男性：今日流すのは先週の録音です。次の募集の締め切りは明日の正午です。",
+    "translation_ja": "男性：ヴェルノー・ラジオです。番組プロデューサーです。リスナーの録音募集についてですか。／女性：はい。父が初めての仕事について話すところを録音しましたが、署名を頼むのを忘れました。／男性：お父様はお近くにいますか。この通話でご本人の同意を録音できます。それでご本人がよければ、スタジオに署名入りの用紙を出す必要はありません。／女性：散歩に出ています。それに、私はあと数分で仕事に出ます。／男性：まだ時間はありますよ。／女性：あら、今日の放送が始まるまでに全部必要だと思っていました。／男性：今日流すのは先週の録音です。次の放送分の締め切りは明日の正午です。",
     "questions": [
       {
         "choices": [
           "A person contributing audio",
           "A presenter hosting today's show",
-          "A producer picking recordings",
+          "A producer choosing clips",
           "A station employee leaving work"
         ],
         "choices_ja": [
           "音声素材を提供する人",
           "今日の番組を担当する司会者",
-          "放送する録音を選ぶプロデューサー",
+          "録音を選ぶプロデューサー",
           "退勤する放送局員"
         ],
         "answer": 0,
@@ -169,30 +169,30 @@
         "choices": [
           "Her father should shorten his walk.",
           "She can obtain consent later.",
-          "The show will start later than planned.",
+          "The show will start late.",
           "Last week's recordings have been withdrawn."
         ],
         "choices_ja": [
           "父親は散歩を早めに切り上げたほうがいい。",
           "後で同意を取っても間に合う。",
-          "番組は予定より遅く始まる。",
+          "番組は遅れて始まる。",
           "先週の録音は取り下げられた。"
         ],
         "answer": 1,
         "explanation_ja": "今日の放送と今回の募集の締め切りは別で、今回の締め切りは翌日の正午です。",
-        "question": "What does the man mean when he says, \"The clock's on your side.\"?",
+        "question": "What does the man mean when he says, \"Time's on your side.\"?",
         "question_ja": "男性は「まだ時間はありますよ」と言って何を伝えていますか。"
       },
       {
         "choices": [
           "Broadcast the father's first interview",
-          "Play back the father's story",
+          "Replay an old show",
           "Change the next recording deadline",
           "Capture verbal consent"
         ],
         "choices_ja": [
           "父親の初回インタビューを放送する",
-          "父親の話の録音を再生する",
+          "過去の放送を再生する",
           "次回の録音募集の締め切りを変更する",
           "口頭での同意を録音する"
         ],
@@ -274,15 +274,15 @@
       {
         "choices": [
           "To check for a glare problem",
-          "To suggest changing the opening hours",
-          "To find a place for the cream paper packs",
-          "To decide when to visit the sidewalk cafe"
+          "To recommend a blind",
+          "To find out if the paper will fade",
+          "To estimate how warm the shop gets"
         ],
         "choices_ja": [
           "反射で見づらくなるか確かめるため",
-          "営業時間の変更を勧めるため",
-          "クリーム色の紙の置き場を探すため",
-          "歩道沿いのカフェに行く時間を決めるため"
+          "ブラインドを勧めるため",
+          "紙が色あせるか確かめるため",
+          "店内がどのくらい暑くなるか見積もるため"
         ],
         "answer": 0,
         "explanation_ja": "窓に直射日光が当たる場合、銀色の紙が光を反射して文字が見づらくなることを実演しています。",
@@ -326,11 +326,11 @@
     "lines": [
       {
         "s": 0,
-        "text": "These sample cases have to be upright at all times. Will they fit on the coach to our next site?"
+        "text": "These sample cases have to be upright at all times. Can we take them on the train to our next site?"
       },
       {
         "s": 1,
-        "text": "Only if they can go on the overhead rack. The driver stacks everything in the hold on its side."
+        "text": "Only if they can go on the overhead rack. The staff stack everything in the luggage car on its side."
       },
       {
         "s": 0,
@@ -353,7 +353,7 @@
         "text": "That's worth it. Our demonstration doesn't start until well after lunch anyway."
       }
     ],
-    "translation_ja": "男性：この見本箱は常に立てておく必要があります。次の訪問先に向かう長距離バスに載りますか。／女性：頭上の棚に置ける場合だけですね。運転手は荷物室ではすべて横倒しにして積むので。／男性：これは私のスーツケースより背が高いです。やめておきます。中身の一部がこぼれるかもしれませんから。／女性：中庭から小型の乗り合いバンが出ます。各列に大きな荷物用のスペースがありますよ。／男性：それだとどのくらい余計にかかりますか。／女性：20分ほどです。船着き場に停まりますが、乗り換えはありません。／男性：それなら乗る価値はありますね。実演は昼食が終わってずいぶん後に始まりますし。",
+    "translation_ja": "男性：この見本箱は常に立てておく必要があります。次の訪問先まで電車で運べますか。／女性：頭上の棚に置ける場合だけですね。係員は荷物車ではすべて横倒しにして積むので。／男性：これは私のスーツケースより背が高いです。やめておきます。中身の一部がこぼれるかもしれませんから。／女性：中庭から小型の乗り合いバンが出ます。各列に大きな荷物用のスペースがありますよ。／男性：それだとどのくらい余計にかかりますか。／女性：20分ほどです。船着き場に停まりますが、乗り換えはありません。／男性：それなら乗る価値はありますね。実演は昼食が終わってずいぶん後に始まりますし。",
     "questions": [
       {
         "choices": [
@@ -376,33 +376,33 @@
       {
         "choices": [
           "The cases might tip over.",
-          "The coach reaches the docks after lunch.",
-          "The driver will charge for his suitcase.",
-          "The van has no room for bulky bags."
+          "The train reaches the docks after lunch.",
+          "The staff will charge for his suitcase.",
+          "The van is already full."
         ],
         "choices_ja": [
           "箱が倒れるおそれがあるから。",
-          "バスが昼食後に船着き場に着くから。",
-          "運転手がスーツケースの料金を取るから。",
-          "バンに大きなかばんを置く場所がないから。"
+          "電車が昼食後に船着き場に着くから。",
+          "係員がスーツケースの料金を取るから。",
+          "バンがすでに満席だから。"
         ],
         "answer": 0,
-        "explanation_ja": "見本箱は立てたままにする必要があります。頭上棚には載せにくい大きさで、荷物室では横倒しにされて中身がこぼれるおそれがあります。",
+        "explanation_ja": "見本箱は立てたままにする必要があります。頭上棚には載せにくい大きさで、荷物車では横倒しにされて中身がこぼれるおそれがあります。",
         "question": "Why does the man say, \"I wouldn't try it.\"?",
         "question_ja": "男性はなぜ「やめておきます」と言いますか。"
       },
       {
         "choices": [
-          "It requires a stop at the docks.",
+          "It begins before lunch.",
           "It includes a vehicle change at lunch.",
           "It gives him no time to load cases.",
-          "It can absorb a short delay."
+          "It allows extra travel time."
         ],
         "choices_ja": [
-          "船着き場での停車が欠かせない。",
+          "昼食前に始まる。",
           "昼食時に乗り換える予定がある。",
           "箱を積む時間がまったくない。",
-          "短い遅れなら予定に影響しない。"
+          "移動時間が延びても差し支えない。"
         ],
         "answer": 3,
         "explanation_ja": "バンで20分余計にかかっても、実演は昼食よりかなり後なので問題ないと判断しています。",
@@ -479,13 +479,13 @@
         "choices": [
           "To prevent a sudden descent",
           "To expose the middle height mark",
-          "To read the label on the toolbox",
+          "To read a warning label",
           "To find the cord below the bench"
         ],
         "choices_ja": [
           "天板が急に下がるのを防ぐため",
           "真ん中の高さの目盛りを見えるようにするため",
-          "工具箱のラベルを読むため",
+          "注意ラベルを読むため",
           "作業台の下のひもを見つけるため"
         ],
         "answer": 0,
@@ -496,13 +496,13 @@
       {
         "choices": [
           "Put the toolbox back on top.",
-          "Remove the handle from the bench.",
+          "Remove the handle.",
           "Place the pin beside the middle mark.",
           "Reset the bench height."
         ],
         "choices_ja": [
           "工具箱を天板に戻す。",
-          "作業台からハンドルを外す。",
+          "ハンドルを外す。",
           "真ん中の目盛りのそばにピンを置く。",
           "作業台の高さを元に戻す。"
         ],
@@ -602,13 +602,13 @@
       {
         "choices": [
           "A separate corridor for visitors",
-          "A cabinet for displaying jars",
+          "A set of empty shelves",
           "An area for changing shoes",
           "A place to wash utensils"
         ],
         "choices_ja": [
           "来場者用の専用廊下",
-          "瓶を陳列する戸棚",
+          "空いている棚",
           "靴を履き替える場所",
           "用具を洗う場所"
         ],
@@ -656,14 +656,14 @@
       },
       {
         "s": 1,
-        "text": "Fine, but don't lean the boxes upright. The corners can bend under their own weight."
+        "text": "Fine, but don't stand the boxes on end. The corners can bend under their own weight."
       },
       {
         "s": 0,
         "text": "We can clear a patch of floor fairly quickly."
       }
     ],
-    "translation_ja": "男性：納品伝票にこの吸音パネルは2日間包装したままにするようにとあります。合っていますか。運転手はその点が分からなかったようです。／女性：はい。パネルが取り付け先の部屋と同じ温度になるまで時間が必要です。／男性：ここに置いておくつもりでした。今は舞台の周りにほとんど空きがないんです。／女性：舞台裏に、暖房の設定温度が同じ場所はありますか。／男性：衣装室なら使えます。ラックにはすべてキャスターが付いています。／女性：いいですね。ただ、箱を立てかけないでください。重みで角が曲がることがあります。／男性：すぐに床の一部を空けられます。",
+    "translation_ja": "男性：納品伝票にこの吸音パネルは2日間包装したままにするようにとあります。合っていますか。運転手はその点が分からなかったようです。／女性：はい。パネルが取り付け先の部屋と同じ温度になるまで時間が必要です。／男性：ここに置いておくつもりでした。今は舞台の周りにほとんど空きがないんです。／女性：舞台裏に、暖房の設定温度が同じ場所はありますか。／男性：衣装室なら使えます。ラックにはすべてキャスターが付いています。／女性：いいですね。ただ、箱を縦に立てて置かないでください。重みで角が曲がることがあります。／男性：すぐに床の一部を空けられます。",
     "questions": [
       {
         "choices": [
@@ -703,19 +703,19 @@
       },
       {
         "choices": [
-          "They should be unwrapped immediately.",
+          "They can be opened now.",
           "They should be laid flat.",
           "They should be stacked on the racks.",
           "They should be heated above room temperature."
         ],
         "choices_ja": [
-          "すぐに包装を開けるべきだ。",
+          "もう開けてよい。",
           "平らに置くべきだ。",
           "ラックに積み上げるべきだ。",
           "室温より高い温度まで温めるべきだ。"
         ],
         "answer": 1,
-        "explanation_ja": "立てかけると重みで角が曲がるので、床に寝かせて置く必要があります。",
+        "explanation_ja": "立てて置くと重みで角が曲がるので、床に寝かせて置く必要があります。",
         "question": "What does the woman say about the boxes?",
         "question_ja": "女性は箱について何と言っていますか。"
       }
@@ -788,13 +788,13 @@
       {
         "choices": [
           "It replaces the breakfast voucher.",
-          "It serves a different kind of toast.",
+          "It serves hot breakfasts.",
           "It offers a quicker option.",
           "It takes orders for the coach passengers only."
         ],
         "choices_ja": [
           "朝食券の代わりになるから。",
-          "別の種類のトーストを出すから。",
+          "温かい朝食を出すから。",
           "より早く受け取れる方法だから。",
           "バス利用客だけの注文を受けるから。"
         ],
@@ -907,13 +907,13 @@
       },
       {
         "choices": [
-          "The counter is ready for painting.",
+          "The paint is now dry.",
           "The stamp is usable again.",
           "The month wheel needs replacing.",
           "The receipts require another ink pad."
         ],
         "choices_ja": [
-          "カウンターは塗装の準備ができた。",
+          "塗料はもう乾いた。",
           "日付印はまた使える。",
           "月の輪を交換する必要がある。",
           "領収書には別のインクパッドが必要だ。"
@@ -969,20 +969,20 @@
         "text": "That'll work. They can both decide what to offer from the same starting point."
       }
     ],
-    "translation_ja": "男性：面接委員はどちらの応募者も好評価でした。片方が有利にならないように実技課題を頼むにはどうしましょう。／女性：同じ顧客の苦情に書面で回答してもらえます。ただ、架空の商品を使うといいですね。／男性：自社の商品の一つではだめですか。／女性：応募者の一人はすでにうちの商品を販売しています。問題を見抜いて、普段の対応方針も分かるでしょう。／男性：確かに。紙に書かれた情報からどう判断するかを見ましょう。／女性：苦情文の上に返品方針を短く印刷できますよ。2行もあれば十分でしょう。／男性：いいですね。二人とも同じ前提で何を提案するか決められます。",
+    "translation_ja": "男性：面接委員はどちらの応募者も気に入っていました。片方が有利にならないように実技課題を頼むにはどうしましょう。／女性：同じ顧客の苦情に、書面で回答してもらうのはどうでしょう。ただ、私なら架空の商品にします。／男性：自社の商品の一つではだめですか。／女性：応募者の一人はすでにうちの商品を販売しています。問題を見抜いて、普段の対応方針も分かるでしょう。／男性：確かに。紙に書かれた情報からどう判断するかを見ましょう。／女性：苦情文の上に返品方針を短く印刷できますよ。2行もあれば十分でしょう。／男性：いいですね。二人とも同じ前提で何を提案するか決められます。",
     "questions": [
       {
         "choices": [
           "A practical hiring exercise",
           "A new returns policy for customers",
           "A written guide to the product collection",
-          "A survey for the interview panel"
+          "A survey for interviewers"
         ],
         "choices_ja": [
           "採用のための実技課題",
           "顧客向けの新しい返品方針",
           "商品一覧の案内書",
-          "面接委員向けのアンケート"
+          "面接担当者向けのアンケート"
         ],
         "answer": 0,
         "explanation_ja": "応募者が苦情に回答する実技課題を計画しています。",
@@ -991,16 +991,16 @@
       },
       {
         "choices": [
-          "To teach applicants the company's usual sales policy",
+          "To keep details of the collection confidential",
           "To remove the benefit of prior experience",
-          "To introduce a new line before printing the collection",
-          "To respond to a real customer complaint in writing"
+          "To avoid offending a current customer",
+          "To answer a real customer complaint"
         ],
         "choices_ja": [
-          "応募者に通常の販売方針を教えるため",
+          "商品の詳細を社外に出さないため",
           "過去の経験による有利さをなくすため",
-          "商品一覧を印刷する前に新商品を紹介するため",
-          "実際の顧客の苦情に書面で答えるため"
+          "今の顧客の気分を害さないため",
+          "実際の顧客の苦情に答えるため"
         ],
         "answer": 1,
         "explanation_ja": "片方は自社商品の販売経験があり、自社商品を使うとその知識が回答に有利に働くからです。",
@@ -1012,13 +1012,13 @@
           "A list of the panel's favorite candidates",
           "A copy of each applicant's sales record",
           "Guidelines for accepting returns",
-          "A response prepared by the customer"
+          "A reply from the customer"
         ],
         "choices_ja": [
           "面接委員のお気に入りの候補者一覧",
           "応募者それぞれの販売記録の写し",
           "返品を受け付ける際の基準",
-          "顧客が用意した回答"
+          "顧客からの返信"
         ],
         "answer": 2,
         "explanation_ja": "女性は苦情文の上に返品方針を短く印刷する案を出し、男性が同意しています。",
@@ -1052,7 +1052,7 @@
       },
       {
         "s": 0,
-        "text": "That's better, but I don't want the trainees to stop listening while they search through twenty orders on the screen."
+        "text": "That's better, but I don't want the trainees to stop listening while they search through twenty orders."
       },
       {
         "s": 1,
@@ -1071,20 +1071,20 @@
         "text": "Let's try that with the afternoon group and see how many corrections they need."
       }
     ],
-    "translation_ja": "男性：注文票の顧客名を私が読み上げると、半数が通話メモでつづりを間違えます。／女性：代わりに画面に注文番号を出したらどうですか。各自の控えで名前を確認できます。／男性：そのほうがいいですが、研修生が画面上の20件の注文を探す間、話を聞かなくなるのは困ります。／女性：取り上げる注文だけを配り、読み上げる順に並べておけます。／男性：じゃあ、私が間を置いたらページをめくるだけですか。／女性：そのとおりです。探し物競争をする必要はありません。／男性：午後のグループで試して、どれくらい訂正が必要か見てみましょう。",
+    "translation_ja": "男性：注文票の顧客名を私が読み上げると、半数が通話メモでつづりを間違えます。／女性：代わりに画面に注文番号を出したらどうですか。各自の控えで名前を確認できます。／男性：そのほうがいいですが、研修生が20件の注文の中から探す間、話を聞かなくなるのは困ります。／女性：取り上げる注文だけを配り、読み上げる順に並べておけます。／男性：じゃあ、私が間を置いたらページをめくるだけですか。／女性：そのとおりです。宝探しをさせる必要はありません。／男性：午後のグループで試して、どれくらい訂正が必要か見てみましょう。",
     "questions": [
       {
         "choices": [
           "Order numbers disappear from the display.",
           "Names are transcribed incorrectly.",
           "Clients do not receive the order sheets.",
-          "The afternoon group's copies are missing."
+          "Some order sheets are missing."
         ],
         "choices_ja": [
           "画面から注文番号が消える。",
           "名前の書き取りに誤りがある。",
           "顧客に注文票が届かない。",
-          "午後のグループの控えが見当たらない。"
+          "注文票が何枚か見当たらない。"
         ],
         "answer": 1,
         "explanation_ja": "顧客名を読み上げると、通話メモに誤ったつづりで書き取る人がいると言っています。",
@@ -1093,21 +1093,21 @@
       },
       {
         "choices": [
-          "She wants trainees to do a different game in the afternoon.",
-          "She thinks the clients need to search for their own orders.",
+          "She wants the trainees to play a game.",
+          "She thinks the trainees already know the orders.",
           "She wants the records to be easy to find.",
           "She wants the copies put away before people start listening."
         ],
         "choices_ja": [
-          "午後は研修生に別のゲームをさせたいから。",
-          "顧客自身に注文を探してもらう必要があると思うから。",
+          "研修生にゲームをさせたいから。",
+          "研修生はもう注文の内容を知っていると思うから。",
           "資料をすぐ確認できるようにしたいから。",
           "話を聞き始める前に控えを片付けてほしいから。"
         ],
         "answer": 2,
         "explanation_ja": "手元資料を話の順に並べ、20件から探して聞き逃すことが起きないようにしたいという意味です。",
-        "question": "Why does the speaker say, \"We don't need a scavenger hunt.\"?",
-        "question_ja": "話し手はなぜ「探し物競争をする必要はありません」と言いますか。"
+        "question": "Why does the woman say, \"We don't need a scavenger hunt.\"?",
+        "question_ja": "女性はなぜ「宝探しをさせる必要はありません」と言いますか。"
       },
       {
         "choices": [
@@ -1195,34 +1195,34 @@
       },
       {
         "choices": [
-          "It was tied to a moving boat.",
-          "It was lowered onto the bridge deck.",
-          "It was secured from below.",
-          "It was held in place by a long boat hook."
+          "It is tied to a boat.",
+          "It is resting on the bridge deck.",
+          "It is secured from below.",
+          "It is held by a long boat hook."
         ],
         "choices_ja": [
-          "動いている船につながれている。",
-          "橋の床に下ろされた。",
+          "船につながれている。",
+          "橋の床に載っている。",
           "下側から固定されている。",
           "長いボートフックで押さえられている。"
         ],
         "answer": 2,
         "explanation_ja": "樽の下に鎖があり、流れで回っても同じ支柱のそばから離れません。",
-        "question": "How was the barrel kept in place?",
+        "question": "How is the barrel kept in place?",
         "question_ja": "樽はどうやってその場に留められていますか。"
       },
       {
         "choices": [
           "The barrel is probably there on purpose.",
-          "The barrel is full of spare boat parts.",
-          "The crew stores old rope in the barrel.",
-          "The barrel measures the depth of the lock."
+          "The barrel fell off one of the crew's boats.",
+          "The crew has been searching for the barrel.",
+          "The man should bring the barrel to the office."
         ],
         "choices_ja": [
           "樽はおそらく意図的に置かれたものだ。",
-          "樽には船の予備部品が詰まっている。",
-          "作業員は樽に古いロープを保管する。",
-          "樽は閘門の深さを計るために使う。"
+          "樽は作業員の船から落ちたものだ。",
+          "作業員は樽をずっと探していた。",
+          "男性は樽を事務所に届けたほうがいい。"
         ],
         "answer": 0,
         "explanation_ja": "樽は動いても同じ場所に戻り、下に鎖があります。作業員が修理場所の目印として意図的に置いたと伝えています。",
@@ -1248,11 +1248,11 @@
     "lines": [
       {
         "s": 0,
-        "text": "I need a set of numbered compartments for the tiny parts we use to put model airplanes together at our club."
+        "text": "I need a box with numbered compartments for the tiny parts we use to put model airplanes together at our club."
       },
       {
         "s": 1,
-        "text": "The compartments on this shelf are all the same size. Do you carry the box to meetings?"
+        "text": "The boxes on this shelf all have equal compartments. Do you take your box to meetings?"
       },
       {
         "s": 0,
@@ -1275,20 +1275,20 @@
         "text": "I'll take the one with twelve compartments, then."
       }
     ],
-    "translation_ja": "女性：クラブで模型飛行機を組み立てるのに使う極小部品を入れる、番号付きの区画が欲しいんです。／男性：この棚の区画はすべて同じ大きさです。箱を集まりに持っていきますか。／女性：毎週です。車のトランクに平らに置きますが、段差を通ると部品が跳ねるようです。／男性：このうちの一つを開けてみてください。上の縁が、ふたの内側にぴったり合うようになっています。／女性：ああ、それならネジが隣の区画に移らないんですね。仕分けの手間がずいぶん省けます。／男性：はい、番号は箱に成形されています。トランクでこすれても消えません。／女性：では区画が12個のものをください。",
+    "translation_ja": "女性：クラブで模型飛行機を組み立てるのに使う極小部品を入れる、番号付きの仕切り箱が欲しいんです。／男性：この棚の箱は、どれも仕切りの大きさがそろっています。お使いの箱は集まりに持っていきますか。／女性：毎週です。車のトランクに平らに置きますが、段差を通ると部品が跳ねるようです。／男性：このうちの一つを開けてみてください。上の縁が、ふたの内側にぴったり合うようになっています。／女性：ああ、それならネジが隣の区画に移らないんですね。仕分けの手間がずいぶん省けます。／男性：はい、番号は箱に成形されています。トランクでこすれても消えません。／女性：では区画が12個のものをください。",
     "questions": [
       {
         "choices": [
           "A worker at a storage-supply shop",
           "The club's model airplane instructor",
           "A mechanic repairing the woman's car",
-          "A driver delivering supplies to the club"
+          "A driver delivering supplies"
         ],
         "choices_ja": [
           "収納用品店の店員",
           "模型飛行機クラブの指導者",
           "女性の車を修理する整備士",
-          "クラブに用品を届ける運転手"
+          "用品を届ける運転手"
         ],
         "answer": 0,
         "explanation_ja": "棚の商品を手に取って構造を説明し、購入を手助けしている店員です。",
@@ -1299,13 +1299,13 @@
         "choices": [
           "It lets several boxes fit across her trunk.",
           "It separates the contents in transit.",
-          "It makes the lid easy to remove in the shop.",
+          "It makes the lid easy to remove.",
           "It allows a screw to be stored across two drawers."
         ],
         "choices_ja": [
           "トランクに箱が横にいくつも載る。",
           "運搬中に中身が混ざらない。",
-          "店内でふたを簡単に外せる。",
+          "ふたを外しやすくする。",
           "ネジを2つの引き出しにまたがって収納できる。"
         ],
         "answer": 1,
@@ -1385,13 +1385,13 @@
     "questions": [
       {
         "choices": [
-          "Which bus shelter needs repair",
+          "Which shelter to repair",
           "Where to take their clients for lunch",
           "How to reach a work location",
           "How to build a new entrance near the wall"
         ],
         "choices_ja": [
-          "どの停留所の待合所を修理するか",
+          "どの待合所を修理するか",
           "顧客をどこへ昼食に連れていくか",
           "作業現場にどう行くか",
           "塀の近くに新しい入口をどう造るか"
@@ -1405,19 +1405,19 @@
         "choices": [
           "It is inside the hillside work site.",
           "It has a bus that turns around at lunchtime.",
-          "It is half an hour nearer to town on foot.",
+          "It is closer to the center of town.",
           "They can avoid waiting for the bus to turn back."
         ],
         "choices_ja": [
           "丘の作業現場の敷地内にあるから。",
           "昼食時に折り返すバスがあるから。",
-          "町まで徒歩で30分近いから。",
+          "町の中心部により近いから。",
           "バスが折り返すまで待たずに済むから。"
         ],
         "answer": 3,
         "explanation_ja": "待合所の近くには上りでも停まり、そこから現場まで徒歩10分です。現場の停留所に行くため折り返しを待つよりも早いと判断しました。",
-        "question": "Why does the speaker say, \"Then that's our stop.\"?",
-        "question_ja": "話し手はなぜ「じゃあ、そこですね」と言いますか。"
+        "question": "Why does the man say, \"Then that's our stop.\"?",
+        "question_ja": "男性はなぜ「じゃあ、そこですね」と言いますか。"
       },
       {
         "choices": [
@@ -1456,7 +1456,7 @@
     "lines": [
       {
         "s": 0,
-        "text": "Why are there three bins next to the library scanner? I thought we put all the documents back in the same tray."
+        "text": "Why are there three trays next to the library scanner? I thought we put all the documents back in the same tray."
       },
       {
         "s": 1,
@@ -1483,7 +1483,7 @@
         "text": "All right. I'll use the tray with the orange tape on top."
       }
     ],
-    "translation_ja": "女性：図書館のスキャナーの横に箱が3つあるのはなぜですか。資料は全部同じトレーに戻すのだと思っていました。／男性：それは通常のページの話です。今日は他の機関からの借用品を読み取るので、トレーで資料を分けています。／女性：私のカートのファイルにはオレンジの印がありますが機関名はありません。どのトレーを使うかどう判断するんですか。／男性：取っ手のテープを見てください。各トレーは両端に同じ色が付いています。／女性：なるほど。ただ、片方の取っ手にテープが2層貼ってあります。／男性：一番上の色に従ってください。昨日は別の資料群にも同じトレーを使いました。／女性：分かりました。一番上にオレンジのテープがあるトレーを使います。",
+    "translation_ja": "女性：図書館のスキャナーの横にトレーが3つあるのはなぜですか。資料は全部同じトレーに戻すのだと思っていました。／男性：それは通常のページの話です。今日は他の機関からの借用品を読み取るので、トレーで資料を分けています。／女性：私のカートのファイルにはオレンジの印がありますが機関名はありません。どのトレーを使うかどう判断するんですか。／男性：取っ手のテープを見てください。各トレーは両端に同じ色が付いています。／女性：なるほど。ただ、片方の取っ手にテープが2層貼ってあります。／男性：一番上の色に従ってください。昨日は別の資料群にも同じトレーを使いました。／女性：分かりました。一番上にオレンジのテープがあるトレーを使います。",
     "questions": [
       {
         "choices": [
@@ -1508,13 +1508,13 @@
           "Read the full institution name on the cart.",
           "Match the visible color coding.",
           "Check the scanner's display for a folder number.",
-          "Count the layers on each of the handles."
+          "Count the layers of tape."
         ],
         "choices_ja": [
           "カートの機関名の正式表記を読む。",
           "見える色分けを照合する。",
           "スキャナーの画面でファイル番号を確認する。",
-          "各取っ手のテープの層を数える。"
+          "テープの層を数える。"
         ],
         "answer": 1,
         "explanation_ja": "ファイルとトレーの一番上のテープの色を合わせます。",
@@ -1526,13 +1526,13 @@
           "They will be returned to the lending institutions.",
           "They are provided by the owner of each folder.",
           "They can be labeled on only one end.",
-          "They are used for different groups of items."
+          "They were used for another collection yesterday."
         ],
         "choices_ja": [
           "貸出元の機関に返却する。",
           "各ファイルの所有者が用意した。",
           "片方の端にしかラベルを付けられない。",
-          "別々の資料群にも使い回している。"
+          "昨日は別の資料群に使われた。"
         ],
         "answer": 3,
         "explanation_ja": "昨日は別の資料群に同じトレーを使用したと言っています。",
@@ -1607,13 +1607,13 @@
       },
       {
         "choices": [
-          "Perform a repair at the table.",
+          "Repair it at the table.",
           "Replace it with a practice piece.",
           "Mark it with a demonstrator's name badge.",
           "Record the reported fault."
         ],
         "choices_ja": [
-          "作業台で修理を行う。",
+          "作業台で修理する。",
           "練習用の品と交換する。",
           "実演役の名札で目印を付ける。",
           "聞いた不具合を記録する。"
@@ -1676,7 +1676,7 @@
       },
       {
         "s": 0,
-        "text": "We don't need to remove them one by one. Look, the fasteners come off in strips of ten."
+        "text": "We don't need to remove them one by one. Look, the hooks come off in strips of ten."
       },
       {
         "s": 1,
@@ -1691,7 +1691,7 @@
         "text": "Use the deep ones by the packing bench."
       }
     ],
-    "translation_ja": "女性：仕入先によると陳列用フックが再利用できる板に取り付けて届くそうです。次の納品まで板を保管する必要がありますか。／男性1：今日、運転手が持ち帰れない場合だけです。フック同士がこすれないよう、板に間隔を空けて固定しています。／男性2：運転手が待っている間に全部外せますか。注文したフックは60個あります。／女性：一つずつ外す必要はありません。ほら、固定具は10個ずつ帯で外れます。／男性1：では先に帯の下にトレーを置いてください。そうしないとフックがカウンターに落ちます。／男性2：分かりました。浅すぎなければトレーは6枚で足りますね。／女性：梱包台のそばにある深いものを使ってください。",
+    "translation_ja": "女性：仕入先によると陳列用フックが再利用できる板に取り付けて届くそうです。次の納品まで板を保管する必要がありますか。／男性1：今日、運転手が持ち帰れない場合だけです。フック同士がこすれないよう、板に間隔を空けて固定しています。／男性2：運転手が待っている間に全部外せますか。注文したフックは60個あります。／女性：一つずつ外す必要はありません。ほら、フックは10個つながったまま外せます。／男性1：では先に10個のまとまりごとに、下へトレーを置いてください。そうしないとフックがカウンターに落ちます。／男性2：分かりました。浅すぎなければトレーは6つで足りますね。／女性：梱包台のそばにある深いものを使ってください。",
     "questions": [
       {
         "choices": [
@@ -1713,19 +1713,19 @@
       },
       {
         "choices": [
-          "Replace a group of damaged hooks.",
+          "Replace some damaged hooks.",
           "Bring six deeper trays from the supplier.",
           "Remove the counter beside the packing bench.",
           "Take the reusable holder back."
         ],
         "choices_ja": [
-          "傷ついたフックをまとめて交換する。",
-          "仕入先から深めのトレーを6枚持ってくる。",
+          "傷ついたフックを一部交換する。",
+          "仕入先から深めのトレーを6つ持ってくる。",
           "梱包台のそばのカウンターを撤去する。",
           "再利用できる台を回収する。"
         ],
         "answer": 3,
-        "explanation_ja": "フックを車の到着時に外し終えれば、運転手は板をその場で持ち帰れます。",
+        "explanation_ja": "運転手が待っている間にフックを外し終えれば、板をその場で持ち帰ってもらえます。",
         "question": "What may the driver be able to do today?",
         "question_ja": "運転手は今日何ができる可能性がありますか。"
       },
@@ -1743,9 +1743,9 @@
           "1個ずつ外す必要があるフックは6個だけだから。"
         ],
         "answer": 2,
-        "explanation_ja": "60個のフックは10個ずつの帯で外せます。60÷10で6組になり、各帯に1枚ずつなら6枚です。",
+        "explanation_ja": "60個のフックは10個ずつまとめて外せます。60÷10で6組になり、1組にトレー1つなら6つで足ります。",
         "question": "Why are six trays expected to be enough?",
-        "question_ja": "トレーはなぜ6枚で足りる見込みなのですか。"
+        "question_ja": "トレーはなぜ6つで足りる見込みなのですか。"
       }
     ]
   },
@@ -1793,20 +1793,20 @@
         "text": "Thanks. We'll keep the recording short, just one minute or so."
       }
     ],
-    "translation_ja": "男性：同僚と夕食中に発表の確認をしたいのですが、短い録音を再生できる席はありますか。／女性：通常はイヤホンをご利用いただいています。お二人とも聞く必要があれば、中庭近くに仕切られた席があります。／男性：それがよさそうですね。その席にはコンセントがありますか。／女性：ベンチの後ろに一つあります。ただ、そこまで届かせるにはケーブルをテーブルの下に通すことになるかもしれません。／男性：大丈夫です。かばんに長いケーブルがあります。／女性：給仕係に頼んで、コンセントのそばのベンチを片付けておきます。クッションが後ろへずり落ちやすいので。／男性：ありがとうございます。録音は1分程度で、短く済ませます。",
+    "translation_ja": "男性：同僚と夕食中に発表の確認をしたいのですが、短い録音を再生できる席はありますか。／女性：通常はヘッドホンをご利用いただいています。お二人とも聞く必要があれば、中庭近くに仕切られた席があります。／男性：それがよさそうですね。その席にはコンセントがありますか。／女性：ベンチの後ろに一つあります。ただ、そこまで届かせるにはケーブルをテーブルの下に通すことになるかもしれません。／男性：大丈夫です。かばんに長いケーブルがあります。／女性：給仕係に頼んで、コンセントのそばのベンチを片付けておきます。クッションが後ろへずり落ちやすいので。／男性：ありがとうございます。録音は1分程度で、短く済ませます。",
     "questions": [
       {
         "choices": [
           "A waiter who can record his presentation",
           "A place to play audio while dining",
           "A table close to another large group's table",
-          "A cable for the restaurant headphones"
+          "A cable for his headphones"
         ],
         "choices_ja": [
           "発表を録音してくれる給仕係",
           "食事中に音声を再生できる場所",
           "別の大人数グループの席に近いテーブル",
-          "店のイヤホンに使えるケーブル"
+          "ヘッドホン用のケーブル"
         ],
         "answer": 1,
         "explanation_ja": "夕食中に同僚と録音を聞いて発表を確認したいので、場所を尋ねています。",
@@ -1833,13 +1833,13 @@
       },
       {
         "choices": [
-          "Bring two pairs of headphones to the table.",
+          "Bring two pairs of headphones.",
           "Play the first minute of the presentation.",
           "Make the outlet area accessible.",
           "Remove the bench from the private alcove."
         ],
         "choices_ja": [
-          "2組のイヤホンをテーブルに持ってくる。",
+          "ヘッドホンを2組持ってくる。",
           "発表の冒頭1分を再生する。",
           "コンセント付近を使いやすくする。",
           "仕切り席からベンチを撤去する。"
@@ -1888,25 +1888,25 @@
       },
       {
         "s": 1,
-        "text": "You could put a smaller piece above that joint. See how only the lowest strip is wet?"
+        "text": "You could put up a smaller piece that stops above the wet part. See? Only the lowest strip is damp."
       },
       {
         "s": 0,
         "text": "I can trim the picture without losing any of the lettering."
       }
     ],
-    "translation_ja": "男性：この窓のフィルムは毎晩はがれます。朝早く来るといつもこの角が浮いた状態です。／女性：日中のもう少し遅い時間に押さえれば、その角はくっついたままですか。／男性：はい、店を閉めるまでは。誰かがブラインドで引っかけているのかと思いました。／女性：裏に水滴があります。このガラスは暖房が切れると冷えるんです。／男性：濡れてもくっつく種類のフィルムはありますか。／女性：あの継ぎ目より上に小さいフィルムを貼れます。一番下の帯状の部分だけ濡れているでしょう。／男性：文字を残したままで絵柄を切り詰められます。",
+    "translation_ja": "男性：この窓のフィルムは毎晩はがれます。朝早く来るといつもこの角が浮いた状態です。／女性：日中のもう少し遅い時間に押さえれば、その角はくっついたままですか。／男性：はい、店を閉めるまでは。誰かがブラインドで引っかけているのかと思いました。／女性：裏に水滴があります。このガラスは暖房が切れると冷えるんです。／男性：濡れてもくっつく種類のフィルムはありますか。／女性：濡れる所より上で終わる、小さめのフィルムを貼るといいですよ。ほら、濡れているのは一番下だけです。／男性：文字を残したままで絵柄を切り詰められます。",
     "questions": [
       {
         "choices": [
-          "A window covering is coming unstuck.",
-          "The blinds do not close in the evening.",
+          "An adhesive sheet is coming unstuck.",
+          "The blinds do not close at night.",
           "The heating will not switch on in the morning.",
           "A pane cracked behind the display lettering."
         ],
         "choices_ja": [
-          "窓の貼り材がはがれかける。",
-          "夕方にブラインドが閉まらない。",
+          "貼ってあるフィルムがはがれかけている。",
+          "夜にブラインドが閉まらない。",
           "朝に暖房が入らない。",
           "展示文字の裏で窓ガラスが割れた。"
         ],
@@ -1936,18 +1936,18 @@
       {
         "choices": [
           "Turn the shop heat off during the day.",
-          "Replace the lowest strip of glass.",
+          "Replace the lowest pane.",
           "Reduce the size of the graphic.",
           "Remove the lettering from the film."
         ],
         "choices_ja": [
           "昼間も店の暖房を切る。",
-          "一番下の帯状のガラスを交換する。",
+          "一番下のガラスを交換する。",
           "貼る絵柄を小さくする。",
           "フィルムから文字を取り除く。"
         ],
         "answer": 2,
-        "explanation_ja": "女性が継ぎ目の上に小さく貼るよう提案し、男性は文字を残して絵を切り詰められると述べました。",
+        "explanation_ja": "女性が濡れる所より上に小さめのフィルムを貼るよう提案し、男性は文字を残して絵を切り詰められると述べました。",
         "question": "How will the man most likely deal with the problem?",
         "question_ja": "男性はおそらくどう対処しますか。"
       }
@@ -2019,13 +2019,13 @@
       },
       {
         "choices": [
-          "The office will handle only routine filing.",
+          "Only routine filing will be done.",
           "The latest products will not be discussed.",
           "Certain figures must remain private.",
           "Last month's contracts will still be unsigned."
         ],
         "choices_ja": [
-          "その日は通常の書類整理しか行わない。",
+          "普段の書類整理しか行わない。",
           "最新製品の話し合いが行われない。",
           "一部の金額は機密扱いにする必要がある。",
           "先月の契約はまだ署名されていない。"
@@ -2039,13 +2039,13 @@
         "choices": [
           "Keep the original grid open during the shadowing.",
           "Teach from the previous month's signed contracts only.",
-          "Hide the new product names from the supervisors.",
+          "Hide the names of the products.",
           "Make a version with the prices removed."
         ],
         "choices_ja": [
           "見学中に元の表を開いたままにする。",
           "先月締結した契約だけを使って教える。",
-          "新製品の名称を監督者から隠す。",
+          "製品の名前を隠す。",
           "価格を取り除いた版を作る。"
         ],
         "answer": 3,
@@ -2092,7 +2092,7 @@
       },
       {
         "s": 1,
-        "text": "We can put up a sign showing where customers can check securely at home."
+        "text": "We can put up a sign showing how customers can check securely from home."
       },
       {
         "s": 0,
@@ -2104,13 +2104,13 @@
       {
         "choices": [
           "How to install a screen on the street",
-          "How to assign shifts at the service desk",
+          "How to staff the service desk",
           "How to communicate payment status",
           "How to issue new customer reference numbers"
         ],
         "choices_ja": [
           "通りに画面をどう設置するか",
-          "窓口の勤務をどう割り当てるか",
+          "窓口に人をどう配置するか",
           "支払い状況をどう知らせるか",
           "顧客に新しい参照番号をどう発行するか"
         ],
@@ -2123,32 +2123,32 @@
         "choices": [
           "Customers will stop asking about cleared payments immediately.",
           "The service desk will have to rewrite all reference numbers.",
-          "The screen isn't bright enough to read from the street.",
+          "The screen is too dim to read from outside.",
           "Shortened codes could leave customers confused."
         ],
         "choices_ja": [
           "顧客が支払い確定についてすぐ質問しなくなるから。",
           "窓口がすべての参照番号を書き換えることになるから。",
-          "通りから画面を読むには明るさが足りないから。",
+          "画面が暗くて外から読めないから。",
           "番号を短くすると顧客が判別できないことがあるから。"
         ],
         "answer": 3,
         "explanation_ja": "末尾2桁が同じ参照番号があるため、画面に出してもどれが自分のものか迷うと判断しました。",
-        "question": "Why does the speaker say, \"So we'd just trade one question for another.\"?",
-        "question_ja": "話し手はなぜ「それでは、質問が別の質問に変わるだけですね」と言いますか。"
+        "question": "Why does the woman say, \"So we'd just trade one question for another.\"?",
+        "question_ja": "女性はなぜ「それでは、質問が別の質問に変わるだけですね」と言いますか。"
       },
       {
         "choices": [
           "A list of recently cleared customer payments",
           "Instructions for changing a reference number",
-          "A way to check from elsewhere privately",
-          "The afternoon hours of every service desk"
+          "A way to check privately from home",
+          "The service desk's opening hours"
         ],
         "choices_ja": [
           "最近確定した顧客の支払い一覧",
           "参照番号を変更する手順",
-          "別の場所から個別に確認できる方法",
-          "各窓口の午後の営業時間"
+          "自宅から個別に確認できる方法",
+          "窓口の受付時間"
         ],
         "answer": 2,
         "explanation_ja": "個別記録は出さず、自宅で安全に支払い状況を確認する手段を掲示する案が出ています。",
@@ -2194,14 +2194,14 @@
       },
       {
         "s": 1,
-        "text": "You might want to stand near the far fence. It gives you a much lower angle than standing at the foot of the tower."
+        "text": "You might want to stand near the far fence. You won't have to look up as steeply as you would at the foot of the tower."
       },
       {
         "s": 0,
         "text": "Great, I'll stick with the yard."
       }
     ],
-    "translation_ja": "男性：チケット窓口ですか。今週末、職人が古い時計の文字盤を交換するところを見る券を手に入れました。／女性：はい。庭から見るか、塔内の見学窓から見るかはお決まりですか。／男性：券には庭とありますが、窓に変えられますか。真下から見上げるより正面を見たいのです。／女性：実は窓は時計の裏側に面しています。歯車を新しい軸につなぐ作業が見えます。／男性：ああ、なら庭のほうが私にはいいですね。／女性：奥の柵の近くに立つといいですよ。塔の真下に立つより低い角度で見られます。／男性：分かりました。庭のままにします。",
+    "translation_ja": "男性：チケット窓口ですか。今週末、職人が古い時計の文字盤を交換するところを見る券を手に入れました。／女性：はい。庭から見るか、塔内の見学窓から見るかはお決まりですか。／男性：券には庭とありますが、窓に変えられますか。真下から見上げるより正面を見たいのです。／女性：実は窓は時計の裏側に面しています。歯車を新しい軸につなぐ作業が見えます。／男性：ああ、なら庭のほうが私にはいいですね。／女性：奥の柵の近くに立つといいですよ。塔の真下に立つときほど、急な角度で見上げなくて済みます。／男性：分かりました。庭のままにします。",
     "questions": [
       {
         "choices": [
@@ -2223,13 +2223,13 @@
       },
       {
         "choices": [
-          "A closer view of the far fence",
+          "The front of the clock",
           "Workers painting the face from below",
           "The builders lowering the tower clock to the ground",
           "Work on the rear mechanism"
         ],
         "choices_ja": [
-          "奥の柵を近くから見た様子",
+          "時計の正面",
           "真下から文字盤を塗る職人",
           "塔の時計を地上に下ろす職人",
           "裏側の機構の作業"
@@ -2241,19 +2241,19 @@
       },
       {
         "choices": [
-          "Getting a different pass at the fence",
+          "Getting a different pass",
           "Observing from farther away",
           "Standing directly beneath the tower",
           "Watching the clock from the stairs inside"
         ],
         "choices_ja": [
-          "柵のところで別の券を受け取ること",
+          "別の券を受け取ること",
           "少し離れた場所から見学すること",
           "塔の真下に立つこと",
           "中の階段から時計を見ること"
         ],
         "answer": 1,
-        "explanation_ja": "塔の足元より奥の柵のそばのほうが低い角度から見られると勧めています。",
+        "explanation_ja": "奥の柵のそばなら、塔の足元ほど急な角度で見上げずに済むと勧めています。",
         "question": "What does the woman suggest?",
         "question_ja": "女性は何を勧めますか。"
       }
@@ -2307,13 +2307,13 @@
     "questions": [
       {
         "choices": [
-          "He cannot store bottles near a desk.",
+          "He cannot use his desk.",
           "He cannot drill into the walls.",
           "He cannot move the desk from his previous home.",
           "He cannot carry a heavy shelf back from the shop."
         ],
         "choices_ja": [
-          "机のそばに瓶を保管できない。",
+          "机を使えない。",
           "壁に穴を開けられない。",
           "以前の家から机を運べない。",
           "重い棚を店から持ち帰れない。"
@@ -2433,13 +2433,13 @@
         "choices": [
           "A host must come to admit them.",
           "They must print their badges at the airport.",
-          "They have to rebook their morning flight.",
+          "They must register online.",
           "They must get a kit from the bag counter."
         ],
         "choices_ja": [
           "主催者の出迎えが必要だ。",
           "空港で名札を印刷しなければならない。",
-          "朝の便を取り直さなければならない。",
+          "オンラインで受付を済ませなければならない。",
           "手荷物カウンターから機材を入手しなければならない。"
         ],
         "answer": 0,
@@ -2449,13 +2449,13 @@
       },
       {
         "choices": [
-          "Send it ahead on the evening flight.",
+          "Send it ahead by courier.",
           "Use a temporary storage service.",
           "Ask the event host to join them for lunch.",
           "Leave it at the airport's unstaffed entrance."
         ],
         "choices_ja": [
-          "夕方の便で先に機材を送る。",
+          "宅配便で先に送る。",
           "一時預かりのサービスを利用する。",
           "催事の主催者に昼食に来てもらう。",
           "空港の無人入口に置いていく。"
@@ -2484,7 +2484,7 @@
     "lines": [
       {
         "s": 0,
-        "text": "The side door on the practice pitch closes by itself, but the closer makes it slam during the children's sessions outside."
+        "text": "The side door in the sports hall is supposed to close gently, but it slams during the children's practice sessions."
       },
       {
         "s": 1,
@@ -2492,7 +2492,7 @@
       },
       {
         "s": 0,
-        "text": "Yes, the stop is there, and it works when the main doors are open."
+        "text": "Yes, the stop is there, and the door closes quietly when the main doors are open."
       },
       {
         "s": 1,
@@ -2511,56 +2511,56 @@
         "text": "I'll move the cabinet before the afternoon session starts."
       }
     ],
-    "translation_ja": "男性：練習場の横のドアは自動で閉まりますが、外で子どもたちが練習するときに、閉扉装置で勢いよく閉まります。／女性：枠にゴム製の緩衝材が残っているか確認しましたか。閉まりきる手前で衝撃を和らげるはずです。／男性：はい、付いています。正面のドアが開いているときは機能します。／女性：それなら話が違います。正面のドアが閉まっていると換気扇で空気の流れが生じるのでしょう。／男性：練習中は正面ドアの上の通気口を開けておけますか。／女性：装置を交換する前に試しましょう。通気口のハンドルは背の高い戸棚の後ろです。／男性：午後の練習が始まる前に戸棚を動かします。",
+    "translation_ja": "男性：体育館の横のドアは静かに閉まるはずなのに、子どもたちの練習中は勢いよく閉まります。／女性：枠にゴム製の緩衝材が残っているか確認しましたか。閉まりきる手前で衝撃を和らげるはずです。／男性：はい、付いています。正面のドアが開いているときは静かに閉まります。／女性：それなら話が違います。正面のドアが閉まっていると換気扇で空気の流れが生じるのでしょう。／男性：練習中は正面ドアの上の通気口を開けておけますか。／女性：装置を交換する前に試しましょう。通気口のハンドルは背の高い戸棚の後ろです。／男性：午後の練習が始まる前に戸棚を動かします。",
     "questions": [
       {
         "choices": [
           "The main doors fail to open from inside.",
-          "A cabinet blocks access to the pitch.",
-          "An entrance makes a loud impact.",
-          "A rubber strip has come off the door."
+          "A cabinet blocks access to the hall.",
+          "A door closes too forcefully.",
+          "The rubber stop is missing."
         ],
         "choices_ja": [
           "正面ドアが内側から開かない。",
-          "戸棚が練習場への通行をふさいでいる。",
+          "戸棚が体育館への通行をふさいでいる。",
           "出入口のドアが勢いよく閉まる。",
-          "ドアのゴムが外れている。"
+          "ゴムの緩衝材がなくなっている。"
         ],
         "answer": 2,
-        "explanation_ja": "自動で閉まる横のドアが大きな衝撃で閉まると言っています。",
+        "explanation_ja": "静かに閉まるはずの横のドアが、練習中は勢いよく閉まると言っています。",
         "question": "What problem does the man mention?",
         "question_ja": "男性はどんな問題について話しますか。"
       },
       {
         "choices": [
           "The cabinet is taller than the main door.",
-          "The children's outdoor session has changed times.",
+          "The children's session has changed times.",
           "The existing cushion seems to work in some conditions.",
           "The vent handle was installed on the wrong frame."
         ],
         "choices_ja": [
           "戸棚が正面ドアより高いから。",
-          "子どもの屋外練習の時間が変更されたから。",
+          "子どもの練習の時間が変更されたから。",
           "条件によっては緩衝材が機能しているから。",
           "通気口のハンドルが誤った枠に付いているから。"
         ],
         "answer": 2,
         "explanation_ja": "正面ドアが開くと衝撃が和らぐため、緩衝材の故障よりも、正面ドアが閉まっているときの換気による空気の流れを疑いました。",
-        "question": "Why does the speaker say, \"That changes things.\"?",
-        "question_ja": "話し手はなぜ「それなら話が違います」と言いますか。"
+        "question": "Why does the woman say, \"That changes things.\"?",
+        "question_ja": "女性はなぜ「それなら話が違います」と言いますか。"
       },
       {
         "choices": [
           "Test a different airflow path.",
           "Install a new door closer.",
           "Add another rubber stop to the frame.",
-          "Move the practice session indoors."
+          "Move the practice session outdoors."
         ],
         "choices_ja": [
           "空気の流れる経路を変えて試す。",
           "新しい閉扉装置を取り付ける。",
           "枠にもう一つ緩衝材を付ける。",
-          "練習を屋内に移す。"
+          "練習を屋外に移す。"
         ],
         "answer": 0,
         "explanation_ja": "装置を交換する前に正面ドア上の通気口を開けます。",
@@ -2586,11 +2586,11 @@
     "lines": [
       {
         "s": 0,
-        "text": "I counted the ballot slips before the audience arrived. We have a stack of ninety, plus a packet of twenty printed on orange paper."
+        "text": "I counted the ballot slips this morning. We have a stack of ninety, plus a packet of twenty printed on orange paper."
       },
       {
         "s": 1,
-        "text": "The orange ones are for entries that the schools submitted as teams. Each team can vote once as a group."
+        "text": "The orange ones are for the school teams. Each team votes once as a group."
       },
       {
         "s": 0,
@@ -2613,7 +2613,7 @@
         "text": "That keeps the totals separate."
       }
     ],
-    "translation_ja": "女性：観客が来る前に投票用紙を数えました。90枚の束と、オレンジ色の紙に印刷された20枚の袋があります。／男性：オレンジは学校がチームで応募した作品向けです。各チームはグループで1票を投じられます。／女性：では、椅子を数えるとき、個々の学生は観客定員に含まれますか。／男性：含まれます。投票用紙1枚と椅子1脚は同じではありません。チームで来る全員の人数を数える必要があります。／女性：では、受付担当者にはチーム数と人数の両方が必要ですね。／男性：そのとおりです。入場用紙の下に、それぞれの合計を書く別の欄を作ります。／女性：そうすれば2種類の集計が混ざらずに済みます。",
+    "translation_ja": "女性：今朝、投票用紙を数えました。90枚の束と、オレンジ色の紙に印刷された20枚入りの包みがあります。／男性：オレンジは学校のチーム用です。各チームはグループで1票を投じます。／女性：では、椅子を数えるとき、個々の学生は観客定員に含まれますか。／男性：含まれます。投票用紙1枚と椅子1脚は同じではありません。チームで来る全員の人数を数える必要があります。／女性：では、受付担当者にはチーム数と人数の両方が必要ですね。／男性：そのとおりです。入場用紙の下に、それぞれの合計を書く別の欄を作ります。／女性：そうすれば2種類の集計が混ざらずに済みます。",
     "questions": [
       {
         "choices": [
@@ -2636,20 +2636,20 @@
       {
         "choices": [
           "One group vote can represent several attendees.",
-          "Some chairs are missing their orange entry sheets.",
-          "The school teams must stand for the whole show.",
-          "People cannot cast a ballot while sitting down."
+          "Every visitor will receive a separate ballot.",
+          "More ballots need to be printed.",
+          "There are not enough chairs for the teams."
         ],
         "choices_ja": [
           "グループの1票が複数の来場者を代表するから。",
-          "投票用のオレンジの紙がない椅子があるから。",
-          "学校のチームは催しの間ずっと立つから。",
-          "座ったまま投票できないから。"
+          "来場者全員に投票用紙を1枚ずつ配るから。",
+          "投票用紙の追加印刷が必要だから。",
+          "チーム用の椅子が足りないから。"
         ],
         "answer": 0,
         "explanation_ja": "学校チームには1票だけでも、座席は来場した各メンバーに必要です。",
-        "question": "Why does the speaker say, \"A ballot doesn't stand for a chair.\"?",
-        "question_ja": "話し手はなぜ「投票用紙1枚と椅子1脚は同じではありません」と言いますか。"
+        "question": "Why does the man say, \"A ballot doesn't stand for a chair.\"?",
+        "question_ja": "男性はなぜ「投票用紙1枚と椅子1脚は同じではありません」と言いますか。"
       },
       {
         "choices": [
@@ -2659,7 +2659,7 @@
           "The total supply of chairs"
         ],
         "choices_ja": [
-          "チーム用投票票の色",
+          "チーム用投票用紙の色",
           "入場受付で使う記入用紙",
           "観客の定員",
           "椅子の総数"
@@ -2688,7 +2688,7 @@
     "lines": [
       {
         "s": 0,
-        "text": "Are you ready for the shipment of blue sample bottles? The carrier's note says they travel in one long line."
+        "text": "Are you ready for the shipment of blue sample bottles? The client's note says they should be packed in one long row."
       },
       {
         "s": 1,
@@ -2715,7 +2715,7 @@
         "text": "I'll bring the numbered dividers over to the bench."
       }
     ],
-    "translation_ja": "男性：青い見本用ボトルの出荷は準備できましたか。運送業者の指示では一列に長く並べて運ぶそうです。／女性：標準の箱は正方形です。2箱にできますが、番号付きの一続きの見本を途中で分けることになります。／男性：顧客は箱に入ったままボトルを比較する必要があります。余った段ボールで長い箱を作れますか。／女性：はい。ただし継ぎ目はボトルの真下に置きたくありません。底が厚くて、下の部分が重いので。／男性：旧型の箱で使った平らな補強材があります。それを底の全長にわたって入れられます。／女性：いいですね。まず1箱、空のボトルで試してみます。／男性：番号付きの仕切りを作業台に持ってきます。",
+    "translation_ja": "男性：青い見本用ボトルの出荷は準備できましたか。顧客のメモには、長い一列に並べて梱包するようにとあります。／女性：標準の箱は正方形です。2箱にできますが、番号付きの一続きの見本を途中で分けることになります。／男性：顧客は箱に入ったままボトルを比較する必要があります。余った段ボールで長い箱を作れますか。／女性：はい。ただし継ぎ目はボトルの真下に置きたくありません。底が厚くて、下の部分が重いので。／男性：旧型の箱で使った平らな補強材があります。それを底の全長にわたって入れられます。／女性：いいですね。まず1箱、空のボトルで試してみます。／男性：番号付きの仕切りを作業台に持ってきます。",
     "questions": [
       {
         "choices": [
@@ -2755,16 +2755,16 @@
       },
       {
         "choices": [
-          "A bottle set from the previous order",
+          "A set of bottles",
           "The carrier's original shipping label",
           "A square carton returned by the client",
-          "A support component"
+          "A flat support piece"
         ],
         "choices_ja": [
-          "前の注文のボトル一式",
+          "ボトル一式",
           "運送業者の元の送り状",
           "顧客が返却した正方形の箱",
-          "箱を支える補強部品"
+          "平らな補強材"
         ],
         "answer": 3,
         "explanation_ja": "旧型の箱用の平らな補強材を新しい箱の底に入れます。",
@@ -2840,13 +2840,13 @@
       {
         "choices": [
           "Hold it unopened for specific requests.",
-          "Return it to the bakery without its paper.",
+          "Return it to the bakery.",
           "Put it in the same spot as both other baskets.",
           "Set out one of its rolls for guests to sample."
         ],
         "choices_ja": [
           "要望があったときのため未開封で取っておく。",
-          "紙を外してパン工房へ返す。",
+          "パン工房へ返す。",
           "他のかご2つと同じ場所に並べる。",
           "中のパンを1個出して客に試食してもらう。"
         ],
@@ -2857,21 +2857,21 @@
       },
       {
         "choices": [
-          "The tongs from one of the open baskets",
+          "Tongs from the buffet",
           "The product name on the bakery's paper",
           "A clean cloth on the side counter",
           "Separate, clean utensils"
         ],
         "choices_ja": [
-          "開封したかごの片方のトング",
+          "ビュッフェのトング",
           "パン工房の紙にある品名",
           "脇のカウンター上の清潔な布",
           "ほかと分けた清潔な取り分け用具"
         ],
         "answer": 3,
         "explanation_ja": "取り置いたかごを開ける際は清潔な給仕用具を使い、客席へ直接運びます。",
-        "question": "What does the man say they will use when serving from that basket?",
-        "question_ja": "男性はそのかごから提供する際に何を使うと言っていますか。"
+        "question": "What does the man say they will use when serving from the wrapped basket?",
+        "question_ja": "男性は包装したかごから提供する際に何を使うと言っていますか。"
       }
     ]
   },
@@ -2946,13 +2946,13 @@
       {
         "choices": [
           "A swinging length of cord",
-          "A loose strap on the front handle",
+          "A loose front handle",
           "A piece of the classroom floor",
           "The position of the projector's lens"
         ],
         "choices_ja": [
           "揺れるコードの一部分",
-          "前の取っ手の緩んだベルト",
+          "緩んだ前の取っ手",
           "教室の床材の破片",
           "プロジェクターのレンズの位置"
         ],
@@ -2965,13 +2965,13 @@
         "choices": [
           "The rear wheels are fitted with wider tires.",
           "The plug is disconnected before each trip.",
-          "The narrow wheel is removed from the cart.",
+          "The narrow wheel is taken off.",
           "The wire is secured out of the way."
         ],
         "choices_ja": [
           "後ろの車輪に幅広いタイヤを付ける。",
           "移動のたびにプラグを抜く。",
-          "細い車輪を台車から取り外す。",
+          "細い車輪を取り外す。",
           "コードが邪魔にならない位置に固定される。"
         ],
         "answer": 3,
@@ -3048,13 +3048,13 @@
       {
         "choices": [
           "The changing rooms would be needed more often.",
-          "Discussion of the lifting policy would end too soon.",
+          "The policy review would end too soon.",
           "The committee's membership would have to double.",
           "Continuity in the discussions could be lost."
         ],
         "choices_ja": [
           "更衣室をもっと頻繁に使う必要が出る。",
-          "持ち上げ方の方針についての討議が早く終わりすぎる。",
+          "方針の見直しが早く終わりすぎる。",
           "委員の数を倍にしなければならなくなる。",
           "議論の継続性が失われるおそれがある。"
         ],
@@ -3068,18 +3068,18 @@
           "Meet both groups on discussion days.",
           "Take over scheduling for all supervisors.",
           "Stop working the morning shift for a month.",
-          "Attend meetings only on alternate months."
+          "Attend every other meeting."
         ],
         "choices_ja": [
           "討議のある日に両班と話せるようにする。",
           "監督者全員の予定調整を引き継ぐ。",
           "午前の勤務を1か月間やめる。",
-          "会議には隔月で出席する。"
+          "1回おきに会議に出席する。"
         ],
         "answer": 0,
         "explanation_ja": "会議日に両方のシフトの時間に重なるように勤務し、両班と意見交換する案です。",
         "question": "What arrangement is proposed for the selected person?",
-        "question_ja": "選ばれた人にはどのような勤務形態が提案されますか。"
+        "question_ja": "選ばれた人について、どのような案が出ていますか。"
       }
     ]
   },
@@ -3104,7 +3104,7 @@
       },
       {
         "s": 1,
-        "text": "Yes, but the notice is meant for team leads. The mug stands for your team on the board when we vote."
+        "text": "Yes, but the notice is meant for team leads. The mug stands for your team on the table when we vote."
       },
       {
         "s": 0,
@@ -3127,23 +3127,23 @@
         "text": "I'll take the green one, then. It has a thick base, too."
       }
     ],
-    "translation_ja": "男性：休憩室の新しい掲示を見ましたか。週の会議に各班がマグカップを持参するよう書いてあります。／女性：はい。ただ、班長向けです。投票するときにマグを盤に置いて、班の目印にします。／男性：そうなんですね。戸棚を空にして、シフト全員分を持っていこうとしていました。／女性：一つで十分です。ラベルを読まなくても部屋の反対側から見分けられるものを選んでください。／男性：緑のは大きな白い持ち手です。ほかの班はああいうのを使っていません。／女性：それならいいですね。壊れやすいものはそのまま置いておいてください。／男性：では緑を持っていきます。底も厚いですし。",
+    "translation_ja": "男性：休憩室の新しい掲示を見ましたか。週の会議に各班がマグカップを持参するよう書いてあります。／女性：はい。ただ、班長向けです。投票するときにマグを机に置いて、班の目印にします。／男性：そうなんですね。戸棚を空にして、シフト全員分を持っていこうとしていました。／女性：一つで十分です。ラベルを読まなくても部屋の反対側から見分けられるものを選んでください。／男性：緑のは大きな白い持ち手です。ほかの班はああいうのを使っていません。／女性：それならいいですね。壊れやすいものはそのまま置いておいてください。／男性：では緑を持っていきます。底も厚いですし。",
     "questions": [
       {
         "choices": [
           "To replace drinks containers in the cabinet",
           "To mark which shift should take a break",
-          "To provide refreshments for everyone at work",
+          "To serve drinks at the meeting",
           "To represent their groups at a vote"
         ],
         "choices_ja": [
           "戸棚の飲料容器を交換するため",
           "休憩を取るシフトを示すため",
-          "職場の全員に飲み物を出すため",
+          "会議で飲み物を出すため",
           "投票時の班の目印にするため"
         ],
         "answer": 3,
-        "explanation_ja": "投票時に盤にマグを置いて、どの班か示します。",
+        "explanation_ja": "投票時に机にマグを置いて、どの班か示します。",
         "question": "Why do the team leads need mugs?",
         "question_ja": "班長たちはなぜマグカップを必要としますか。"
       },
@@ -3162,8 +3162,8 @@
         ],
         "answer": 2,
         "explanation_ja": "持参の目的は班員の飲み物ではなく各班の目印なので、一人一つではなく一班一つで足ります。",
-        "question": "Why does the speaker say, \"One is plenty.\"?",
-        "question_ja": "話し手はなぜ「一つで十分です」と言いますか。"
+        "question": "Why does the woman say, \"One is plenty.\"?",
+        "question_ja": "女性はなぜ「一つで十分です」と言いますか。"
       },
       {
         "choices": [
@@ -3357,13 +3357,13 @@
       },
       {
         "choices": [
-          "The soft bristles may be hard to wash.",
+          "The soft bristles may wear out.",
           "The rubber edge will not fit the handle.",
           "The brush must be held upright to unlock the head.",
           "Hard parts can also contact the tile."
         ],
         "choices_ja": [
-          "柔らかい毛は洗いにくいかもしれない。",
+          "柔らかい毛はすり減るかもしれない。",
           "ゴムの縁は柄に合わない。",
           "頭を外すにはブラシを立てなければならない。",
           "硬い部品がタイルに当たることもある。"
@@ -3388,8 +3388,8 @@
         ],
         "answer": 0,
         "explanation_ja": "2つのつまみを押すとスライドして外れると店員が言っています。",
-        "question": "How is the final brush head removed?",
-        "question_ja": "最後に見たブラシの頭はどう外しますか。"
+        "question": "How is the recommended brush's head removed?",
+        "question_ja": "勧められたブラシの頭はどう外しますか。"
       }
     ]
   },
@@ -3444,13 +3444,13 @@
           "It determines the key collection point.",
           "It changes which cabin the visitors will stay in.",
           "It tells the bus driver where to pick up their bags.",
-          "It determines how much the path map costs."
+          "It affects the price of the cabin."
         ],
         "choices_ja": [
           "鍵を受け取る場所がそれで決まるから。",
           "宿泊する小屋が変わるから。",
           "運転手に荷物の集荷場所を知らせるため。",
-          "地図の代金がそれで決まるから。"
+          "小屋の料金が変わるから。"
         ],
         "answer": 0,
         "explanation_ja": "選んだ入口にある暗証番号付きの箱に小屋の鍵を入れるためです。",
@@ -3460,13 +3460,13 @@
       {
         "choices": [
           "The northern trail is longer than the route map shows.",
-          "Access hours affect the choice more than the walk.",
+          "They will arrive before that entrance opens.",
           "The bus has enough room for all the bags.",
           "The cabin key could be delivered after midday."
         ],
         "choices_ja": [
           "北側の道が地図の表示より長い。",
-          "歩く距離より利用可能時間が選択を左右する。",
+          "その入口が開く前に着いてしまう。",
           "バスには荷物を全て置く空間がある。",
           "小屋の鍵は正午以降に届けられる。"
         ],
@@ -3477,13 +3477,13 @@
       },
       {
         "choices": [
-          "On a cart from the lodging office",
+          "On a borrowed cart",
           "On the bus to the north entrance",
           "In a bag worn on his back",
           "In a box left outside the cabin"
         ],
         "choices_ja": [
-          "宿泊窓口のカートに載せて",
+          "借りたカートに載せて",
           "北側入口行きのバスに載せて",
           "背負うかばんに入れて",
           "小屋の外に置かれた箱に入れて"
@@ -3543,13 +3543,13 @@
     "questions": [
       {
         "choices": [
-          "The floor is still being painted near the door.",
+          "The floor was painted recently.",
           "The table has to be moved to a different floor.",
           "The room has no space for sewing equipment.",
           "The space must be emptied regularly."
         ],
         "choices_ja": [
-          "ドア付近の床をまだ塗っているから。",
+          "床を最近塗ったばかりだから。",
           "机を別の階に移さなければならないから。",
           "部屋に裁縫用具の置き場がないから。",
           "定期的に部屋の物を出す必要があるから。"
@@ -3562,13 +3562,13 @@
       {
         "choices": [
           "It is held down with a floor lock.",
-          "It has a longer lever than the others.",
+          "It has a longer lever.",
           "It is in a drawer beside the door.",
           "It has no caster attached."
         ],
         "choices_ja": [
           "床の固定装置で留められている。",
-          "ほかよりレバーが長い。",
+          "レバーが長い。",
           "ドア脇の引き出しに入っている。",
           "キャスターが付いていない。"
         ],
@@ -3650,13 +3650,13 @@
       {
         "choices": [
           "Keeping the program from blowing off the table",
-          "Finding enough reeds for each audience member",
+          "Finding enough reeds for everyone",
           "Making a process visible to spectators",
           "Making the finished basket stay tightly closed"
         ],
         "choices_ja": [
           "プログラムが机から飛ばされないようにすること",
-          "観客全員分のアシを確保すること",
+          "全員分のアシを用意すること",
           "観客から工程が見えるようにすること",
           "完成したかごがきちんと閉まるようにすること"
         ],
@@ -3687,13 +3687,13 @@
         "choices": [
           "The first row will be woven after the audience leaves.",
           "The two hands are moving in the same direction.",
-          "The relevant distinction is vertical.",
+          "Up and down will still look the same.",
           "The program shows the mirror from the correct side."
         ],
         "choices_ja": [
           "最初の段は観客が帰ってから編むから。",
           "両手が同じ向きに動くから。",
-          "重要なのは上下の区別だから。",
+          "上下の見え方は変わらないから。",
           "プログラムに鏡の正しい側が示されているから。"
         ],
         "answer": 2,
@@ -3751,13 +3751,13 @@
     "questions": [
       {
         "choices": [
-          "A grouped shipment with identified contents",
+          "A shipment of samples for several customers",
           "A list of employees at the mailing service",
           "A set of tracking labels for different envelopes",
           "An order for new windowed pockets"
         ],
         "choices_ja": [
-          "中身を識別できる一括発送品",
+          "複数の顧客に渡る見本の発送品",
           "発送業者の従業員一覧",
           "別々の封筒用の追跡ラベル一式",
           "窓付きポケットの新規注文"
@@ -3830,7 +3830,7 @@
       },
       {
         "s": 0,
-        "text": "I tried that, but it barely reaches. There are two hooks missing in the middle."
+        "text": "I tried that, but it barely reaches. It's too short to stay tucked in."
       },
       {
         "s": 1,
@@ -3838,7 +3838,7 @@
       },
       {
         "s": 0,
-        "text": "Could I pick up the right one here? I can hang it myself."
+        "text": "Could I pick up the right one at the front desk? I can hang it myself."
       },
       {
         "s": 1,
@@ -3849,7 +3849,7 @@
         "text": "Thanks. I'll go downstairs now, then."
       }
     ],
-    "translation_ja": "男性：部屋のシャワーについて手伝っていただけますか。カーテンを端まで引いても外側の床まで水が出ます。／女性：カーテンの下端は受け皿の内側に垂れていますか。中に入れられるよう、下の縫い目に重りが入っています。／男性：そうしましたが、かろうじて届くくらいです。中央にフックが2つありません。／女性：それなら、浴槽用の短いカーテンが付いているのでしょう。／男性：ここで正しい長さのものを受け取れますか。自分で掛けられます。／女性：朝食中に客室係が取り付けられます。お客様がレールに手を伸ばす必要はありません。／男性：ありがとうございます。では今から下へ行きます。",
+    "translation_ja": "男性：部屋のシャワーについて手伝っていただけますか。カーテンを端まで引いても外側の床まで水が出ます。／女性：カーテンの下端は受け皿の内側に垂れていますか。中に入れられるよう、下の縫い目に重りが入っています。／男性：そうしましたが、かろうじて届くくらいです。短すぎて、中に入れてもすぐ出てしまいます。／女性：それなら、浴槽用の短いカーテンが付いているのでしょう。／男性：フロントで正しい長さのものを受け取れますか。自分で掛けられます。／女性：朝食中に客室係が取り付けられます。お客様がレールに手を伸ばす必要はありません。／男性：ありがとうございます。では今から下へ行きます。",
     "questions": [
       {
         "question": "What does the man report?",
@@ -3891,14 +3891,14 @@
         "question": "What will happen while the man has breakfast?",
         "question_ja": "男性が朝食を取る間に何が行われますか。",
         "choices": [
-          "Staff can install a replacement.",
-          "The man will move to a different room.",
+          "Staff will install a replacement.",
+          "The man will change rooms.",
           "The desk clerk will repair the bathtub.",
           "A courier will deliver a new floor tray."
         ],
         "choices_ja": [
-          "客室係が交換品を取り付けられる。",
-          "男性は別の部屋に移る。",
+          "客室係が交換品を取り付ける。",
+          "男性が部屋を移る。",
           "フロント係が浴槽を修理する。",
           "配達員が新しい受け皿を届ける。"
         ],
@@ -3963,7 +3963,7 @@
         "choices_ja": [
           "荷物用投入口のパネルが枠から外れた。",
           "工具箱が投入口を開ける邪魔をしている。",
-          "日が進むと閉め具が掛けづらくなる。",
+          "時間がたつと留め具が掛けづらくなる。",
           "留め具の調整ねじがなくなっている。"
         ],
         "answer": 2,
@@ -4076,13 +4076,13 @@
       {
         "choices": [
           "Blank fields will prompt direct measuring.",
-          "The apprentice should cut an empty space into the shelf.",
+          "The apprentice will learn best with room to work.",
           "The workpiece needs to be stored in a larger area.",
           "The saw should be used before filling in the drawing."
         ],
         "choices_ja": [
           "空欄にすることで自分で実際に測るよう促せる。",
-          "見習いが棚に空いた部分を切り抜いたほうがいい。",
+          "広い作業場所があれば見習いはよく学べる。",
           "加工する材料を広い場所に置く必要がある。",
           "図に書き込む前にのこぎりを使うべきだ。"
         ],
@@ -4093,16 +4093,16 @@
       },
       {
         "choices": [
-          "As soon as the low shelf is cut apart",
+          "After the wood is cut",
           "Before any cutting begins",
           "After the saw is locked away for the day",
-          "When the printed drawing is returned to the publisher"
+          "When the shelf is being installed"
         ],
         "choices_ja": [
-          "低い棚を切り離した直後",
+          "木材を切った後",
           "切断作業を始める前",
           "その日、のこぎりを施錠保管した後",
-          "印刷図面を出版社に返す時"
+          "棚を取り付けるとき"
         ],
         "answer": 1,
         "explanation_ja": "見習いがのこぎりに触る前に寸法を確認できると言っています。",
@@ -4128,7 +4128,7 @@
     "lines": [
       {
         "s": 0,
-        "text": "We're mixing the two weekly packing totals on the staff board. One column counts cases, and the other counts the items inside them."
+        "text": "People keep mixing up the two weekly packing totals on the staff board. One column counts cases, and the other counts the items inside them."
       },
       {
         "s": 1,
@@ -4155,20 +4155,20 @@
         "text": "I'll try it on tomorrow's entries before we redo the old board."
       }
     ],
-    "translation_ja": "男性：社員用の掲示板で梱包の週計2つを混同しています。片方の欄は箱数、もう片方は中に入った品数です。／女性：箱数の欄を外せませんか。梱包班は目標に届いたか品数で判断します。／男性：積み込み班は今もトラックの空間をどれほど確保するか箱数で判断します。／女性：では見出しをもっと分かりやすくしなければ。今は両方に単に「合計」とあります。／男性：数字の横にも単位を書けますね。／女性：伝言に1行だけ写すときにも役立ちますね。／男性：古い掲示板を直し直す前に明日の記録で試します。",
+    "translation_ja": "男性：社員用の掲示板にある2つの梱包の週計を、みんなが取り違えています。片方の欄は箱数、もう片方は中に入った品数です。／女性：箱数の欄を外せませんか。梱包班は目標に届いたか品数で判断します。／男性：積み込み班は今もトラックの空間をどれほど確保するか箱数で判断します。／女性：では見出しをもっと分かりやすくしなければ。今は両方に単に「合計」とあります。／男性：数字の横にも単位を書けますね。／女性：伝言に1行だけ写すときにも役立ちますね。／男性：古い掲示板を作り直す前に明日の記録で試します。",
     "questions": [
       {
         "choices": [
           "Confusion between two measures",
           "Too little room inside every truck",
           "An incorrect goal for the packing crew",
-          "Cases removed from the loading area"
+          "Cases missing from a truck"
         ],
         "choices_ja": [
           "2種類の集計の混同",
           "すべてのトラックの空間不足",
           "梱包班の誤った目標",
-          "積み込み場から撤去された箱"
+          "トラックからなくなった箱"
         ],
         "answer": 0,
         "explanation_ja": "箱の個数と中の品の数を、同じ見出しのため取り違えています。",
@@ -4177,21 +4177,21 @@
       },
       {
         "choices": [
-          "The staff board must show when messages are copied.",
-          "The loading crew needs to change its weekly goal.",
-          "The packing team should add more items to each case.",
+          "The board needs additional columns.",
+          "The headings should be printed in much larger letters.",
+          "The case column should be moved to another board.",
           "Both counts are needed but must be distinguishable."
         ],
         "choices_ja": [
-          "社員用掲示板で伝言を写した時刻を示す必要があるから。",
-          "積み込み班が週ごとの目標を変える必要があるから。",
-          "梱包班が1箱につきさらに品物を入れるべきだから。",
-          "2つの数値は両方必要で、見分けられるようにすべきだから。"
+          "掲示板にもっと欄が必要だ。",
+          "見出しをもっと大きな文字で印刷すべきだ。",
+          "箱数の欄を別の掲示板に移すべきだ。",
+          "2つの数値は両方必要で、見分けられるようにすべきだ。"
         ],
         "answer": 3,
         "explanation_ja": "積み込み班には箱数、梱包班には品数が必要なので、どちらも残して意味を明確にする必要があります。",
-        "question": "Why does the speaker say, \"Then the heading has to do more work.\"?",
-        "question_ja": "話し手はなぜ「では見出しをもっと分かりやすくしなければ」と言いますか。"
+        "question": "What does the woman mean when she says, \"Then the heading has to do more work.\"?",
+        "question_ja": "女性は「では見出しをもっと分かりやすくしなければ」と言って何を伝えていますか。"
       },
       {
         "choices": [
@@ -4257,7 +4257,7 @@
         "text": "Only at the records counter, but you'll be able to photograph it there."
       }
     ],
-    "translation_ja": "女性：不動産記録窓口です。どの区画についてのお問い合わせですか。／男性：製粉所の庭の古い図面の写しを見ています。壁で終わる道が描いてありますが、実際には門があったのでしょうか。／女性：下の端の近くの改訂版を示す文字を読めますか。製粉所が使われた最後の年に道が変わりました。／男性：Bとあります。壁に開口部は描かれていません。／女性：その写しは壁に開口部を作る前のものです。図面Cには門があります。／男性：その版はオンラインで見られますか。／女性：記録窓口だけですが、そこで撮影できます。",
+    "translation_ja": "女性：不動産記録窓口です。どの区画についてのお問い合わせですか。／男性：製粉所の敷地の古い図面の写しを見ています。壁で終わる道が描いてありますが、実際には門があったのでしょうか。／女性：下の端の近くの改訂版を示す文字を読めますか。製粉所が使われた最後の年に道が変わりました。／男性：Bとあります。壁に開口部は描かれていません。／女性：その写しは壁に開口部を作る前のものです。図面Cには門があります。／男性：その版はオンラインで見られますか。／女性：記録窓口だけですが、そこで撮影できます。",
     "questions": [
       {
         "choices": [
@@ -4282,13 +4282,13 @@
           "It shows the yard after the mill was removed.",
           "It predates a change to the wall.",
           "It was revised after Plan C was photographed.",
-          "It can only be read at the records counter."
+          "It can only be seen in person."
         ],
         "choices_ja": [
-          "製粉所の撤去後の庭を示している。",
+          "製粉所の撤去後の敷地を示している。",
           "壁に変更を加える前の版である。",
           "図面Cの撮影後に改訂された。",
-          "記録窓口でしか閲覧できない。"
+          "窓口でしか見られない。"
         ],
         "answer": 1,
         "explanation_ja": "壁に開口部を作る前に出た図面だと説明しています。",
@@ -4442,7 +4442,7 @@
       },
       {
         "s": 1,
-        "text": "Is there a limit of one case per passenger? There are three of us traveling."
+        "text": "I thought the limit was one case per passenger. There are three of us traveling."
       },
       {
         "s": 2,
@@ -4465,12 +4465,12 @@
         "text": "Good. We need the cases as soon as we get there."
       }
     ],
-    "translation_ja": "女性：海岸経由の長距離バスの座席代は払いましたが、予約サイトでは展示資材の箱を3個登録できません。2個目までしか登録できません。／男性1：乗客1人につき1個という制限ですか。私たちは3人で行きますよ。／男性2：人数でなく予約単位です。追加の箱を持ち込む仕事の団体は、あちらの荷物窓口を使えます。／女性：箱は別のバスで届くのでしょうか。／男性2：出発の15分前までに読み取っておけば、皆さんと同じ便に載ります。／男性1：出発は10時40分です。10時25分までに箱の読み取りを済ませる時間は十分ありますね。／女性：よかった。到着したらすぐ箱が要ります。",
+    "translation_ja": "女性：海岸経由の長距離バスの座席代は払いましたが、予約サイトでは展示資材の箱を3個登録できません。2個目までしか登録できません。／男性1：乗客1人につき1個までだと思っていました。私たちは3人で行きますよ。／男性2：人数でなく予約単位です。追加の箱を持ち込む仕事の団体は、あちらの荷物窓口を使えます。／女性：箱は別のバスで届くのでしょうか。／男性2：出発の15分前までに読み取っておけば、皆さんと同じ便に載ります。／男性1：出発は10時40分です。10時25分までに箱の読み取りを済ませる時間は十分ありますね。／女性：よかった。到着したらすぐ箱が要ります。",
     "questions": [
       {
         "choices": [
           "The coastal coach has already left without them.",
-          "A booking cannot include all the baggage online.",
+          "The website will not accept all of the baggage.",
           "Seats for three people were booked on different buses.",
           "Display materials have already been sent by freight."
         ],
@@ -4489,13 +4489,13 @@
         "choices": [
           "Cancel the existing coach seats.",
           "Book every case under one passenger's name.",
-          "Use the counter for goods.",
+          "Take the cases to a separate counter.",
           "Take a bus that leaves at a different time."
         ],
         "choices_ja": [
           "取得済みの座席を取り消す。",
           "すべての箱を1人の名義で登録する。",
-          "貨物を扱う窓口を使う。",
+          "箱を別の窓口に持っていく。",
           "別の時刻に出発するバスに乗る。"
         ],
         "answer": 2,
@@ -4540,7 +4540,7 @@
     "lines": [
       {
         "s": 0,
-        "text": "I tried to use the shared locker in the practice center, but the lid won't stay open while I move the music stand."
+        "text": "I tried to use the shared storage chest in the practice center, but the lid won't stay open while I move the music stand."
       },
       {
         "s": 1,
@@ -4567,7 +4567,7 @@
         "text": "I can put the stand on the bench while I do that."
       }
     ],
-    "translation_ja": "女性：練習センターの共用ロッカーを使おうとしましたが、譜面台を動かしているとふたが開いたままになりません。／男性：勝手に開いたままになるものではありません。左側から起こす支え棒があります。／女性：見えました。ゴムキャップの付いた部品ですか。／男性：はい。金属が滑らないよう、キャップをふたの四角い台に当てます。／女性：ふたを少し持ち上げれば外れるのですか。／男性：そうです。棒を外す前に譜面台を出してください。そうすれば両手でふたを下ろせます。／女性：その間、譜面台は長机に置けますね。",
+    "translation_ja": "女性：練習センターの共用の収納箱を使おうとしましたが、譜面台を動かしているとふたが開いたままになりません。／男性：勝手に開いたままになるものではありません。左側から起こす支え棒があります。／女性：見えました。ゴムキャップの付いた部品ですか。／男性：はい。金属が滑らないよう、キャップをふたの四角い台に当てます。／女性：ふたを少し持ち上げれば外れるのですか。／男性：そうです。棒を外す前に譜面台を出してください。そうすれば両手でふたを下ろせます。／女性：その間、譜面台はベンチに置けますね。",
     "questions": [
       {
         "choices": [
@@ -4578,12 +4578,12 @@
         ],
         "choices_ja": [
           "利用中にふたを上げたままにすること",
-          "練習センターから長机を運び出すこと",
+          "練習センターからベンチを運び出すこと",
           "曲がった譜面台を修理すること",
           "共用施設の左のドアを開くこと"
         ],
         "answer": 0,
-        "explanation_ja": "譜面台を取り出す間、ロッカーのふたを開いたまま固定したいのです。",
+        "explanation_ja": "譜面台を取り出す間、収納箱のふたを開いたまま固定したいのです。",
         "question": "What assistance does the woman need?",
         "question_ja": "女性はどんな手助けを求めていますか。"
       },
@@ -4592,13 +4592,13 @@
           "On a designated patch on the cover",
           "Beside the square leg of the bench",
           "Inside the rubber part of the stand",
-          "Against the locker floor near the left wall"
+          "Against the floor of the chest"
         ],
         "choices_ja": [
           "ふたの上の指定された当て面",
-          "長机の四角い脚の横",
+          "ベンチの四角い脚の横",
           "譜面台のゴム部品の中",
-          "左壁近くのロッカー床"
+          "収納箱の底"
         ],
         "answer": 0,
         "explanation_ja": "キャップをふたにある四角い台に当てます。",
@@ -4646,7 +4646,7 @@
       },
       {
         "s": 1,
-        "text": "We can hand each person a small sheet. Do we need to put their names on it? That would also be easier to mark."
+        "text": "We can hand each person a small sheet. Do we need to put their names on it? That would also make the sheets easier to mark."
       },
       {
         "s": 0,
@@ -4693,13 +4693,13 @@
         "choices": [
           "Big teams have to start the round later.",
           "Early arrivals can register for the final round alone.",
-          "A group score will depend on average performance.",
+          "Teams of different sizes will be judged fairly.",
           "The desk will hand sheets to the largest group first."
         ],
         "choices_ja": [
           "大人数チームはラウンドを遅く始めなければならない。",
           "早く来た人は最終ラウンドに一人で登録できる。",
-          "チーム得点は平均点で決まる。",
+          "人数の違うチームも公平に評価される。",
           "採点係が最大のグループに最初に用紙を渡す。"
         ],
         "answer": 2,
@@ -4709,13 +4709,13 @@
       },
       {
         "choices": [
-          "The pencil boxes by the exit",
+          "The pencils on each table",
           "The names on the registration list",
           "The seats allocated before the quiz",
           "The answer sheets handed in"
         ],
         "choices_ja": [
-          "出口脇の鉛筆の箱",
+          "各テーブルの鉛筆",
           "登録用紙にある氏名",
           "クイズ開始前に割り当てた席",
           "提出された回答用紙"
@@ -4752,7 +4752,7 @@
       },
       {
         "s": 1,
-        "text": "I checked the bases. The bowls are identical, but theirs have a raised ring near the middle."
+        "text": "I checked the bases. The boxes look identical, but theirs have a raised ring near the middle."
       },
       {
         "s": 2,
@@ -4780,13 +4780,13 @@
       {
         "choices": [
           "The driver delivered all meals a day late.",
-          "Some containers came from the wrong owner.",
+          "Some containers belonged to another business.",
           "A carrier was returned with a broken door.",
           "The restaurant received only eight new meals."
         ],
         "choices_ja": [
           "運転手は食事をすべて1日遅く届けた。",
-          "別の所有者の容器が一部返された。",
+          "よその店の容器が一部混ざっていた。",
           "扉が壊れた運搬かごが返された。",
           "レストランには新しい食事が8つしか届かなかった。"
         ],
@@ -4882,13 +4882,13 @@
       {
         "choices": [
           "His companion plans to draw the scenery.",
-          "He wants to read the tide chart during lunch.",
+          "He wants to check the tide chart.",
           "A coat rack must be available at the table.",
           "His guest has reserved the restaurant platform."
         ],
         "choices_ja": [
           "同行者が景色を描くつもりだから。",
-          "昼食中に潮位表を読みたいから。",
+          "潮位表を確認したいから。",
           "席にコート掛けが付いている必要があるから。",
           "同行者が高くなっている場所を予約したから。"
         ],
@@ -4972,7 +4972,7 @@
       },
       {
         "s": 1,
-        "text": "Then the scale is fine. Put it here until the vent is redirected."
+        "text": "Then the scale is fine. Keep it here until the vent is redirected."
       },
       {
         "s": 0,
@@ -5019,13 +5019,13 @@
       },
       {
         "choices": [
-          "It will be sent away for a battery change.",
+          "It will be sent away for repair.",
           "It will stay in the alternative location.",
           "Its plate will be removed and weighed again.",
           "It will be kept next to the vent with a heavier tray."
         ],
         "choices_ja": [
-          "電池交換のために外部へ送る。",
+          "修理に出される。",
           "別の場所に置いておく。",
           "計量皿を取り外してもう一度量る。",
           "重いトレーを載せて通気口の横に置く。"
@@ -5103,31 +5103,31 @@
       },
       {
         "choices": [
-          "A simulated transaction slip",
-          "The day's real sales proceeds",
-          "Coins kept for training",
-          "Notes stored in a practice drawer"
+          "That day's earnings",
+          "Money kept for training",
+          "Receipts from morning customers",
+          "Goods left on the stalls"
         ],
         "choices_ja": [
-          "模擬取引票",
-          "その日の実際の売上金",
-          "研修用の硬貨",
-          "練習用引き出しの紙幣"
+          "その日の売上金",
+          "研修用に取ってあるお金",
+          "朝の客のレシート",
+          "屋台に残った商品"
         ],
         "answer": 1,
-        "explanation_ja": "実際の売上金ではなく、研修用の現金と模擬レシートを使います。",
-        "question": "What does the woman NOT expect the candidate to use?",
-        "question_ja": "女性が応募者に使わせる予定がないものはどれですか。"
+        "explanation_ja": "女性は実際の売上金ではなく、研修用の硬貨と紙幣が入った練習用の引き出しを使うよう提案しています。",
+        "question": "What will the candidate count during the trial?",
+        "question_ja": "応募者は試用中に何を数えますか。"
       },
       {
         "choices": [
-          "Wait for the interviewer to count the money.",
+          "Wait while the money is counted.",
           "Replace the previous shift's training receipt.",
           "Describe the reasoning for each action.",
           "Lock all the morning stalls before trading begins."
         ],
         "choices_ja": [
-          "面接担当者が金額を数えるまで待つ。",
+          "お金が数えられるのを待つ。",
           "前シフトの研修用レシートを取り替える。",
           "行動ごとに判断の理由を述べる。",
           "営業前に朝市の屋台全部を施錠する。"

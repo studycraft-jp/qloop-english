@@ -24,13 +24,13 @@
       {
         "choices": [
           "Lab workers printing new case stickers",
-          "Clients selecting a model from photos",
+          "Clients choosing a model",
           "Staff documenting test products",
           "Handle suppliers sorting their orders"
         ],
         "choices_ja": [
           "ケース用の新しいシールを印刷する試験室の職員",
-          "写真で型式を選ぶ顧客",
+          "型式を選ぶ顧客",
           "試験用製品を記録する社員",
           "注文を仕分ける取っ手の納入業者"
         ],
@@ -41,20 +41,20 @@
       },
       {
         "choices": [
-          "The lab needs a larger sticker for each case.",
+          "The lab is out of stickers.",
           "New cases do not have handles for the cards.",
           "Teams must photograph every sticker separately.",
           "Labels may refer to a different item."
         ],
         "choices_ja": [
-          "試験室が各ケースにより大きなシールを必要としているから。",
+          "試験室のシールが切れているから。",
           "新しいケースにはカードを付ける取っ手がないから。",
           "各チームが各シールを個別に撮影しなければならないから。",
           "ラベルが別の品を指すことがあるから。"
         ],
         "answer": 3,
         "explanation_ja": "ケースは再利用されることがあり、シールのコードが中の試作品と一致しない場合があります。",
-        "question": "Why does the speaker say, \"The sticker isn't always the whole story.\"?",
+        "question": "Why does the speaker say, \"The sticker isn't always the whole story\"?",
         "question_ja": "話し手はなぜ「シールだけでは分からないこともあります」と言いますか。"
       },
       {
@@ -62,13 +62,13 @@
           "Put the photo in another shared folder.",
           "Enter the code from an earlier model.",
           "Tie a second card to the case handle.",
-          "Hold back the image."
+          "Keep the image out of the shared area."
         ],
         "choices_ja": [
           "別の共有フォルダーに写真を入れる。",
           "以前の型式のコードを入力する。",
           "ケースの取っ手に2枚目のカードを結ぶ。",
-          "写真の共有を見合わせる。"
+          "写真を共有の場所に入れないでおく。"
         ],
         "answer": 3,
         "explanation_ja": "試験室が型式を特定するまで、写真を自分のフォルダーに残すよう求めています。",
@@ -90,7 +90,7 @@
     "lines": [
       {
         "s": 0,
-        "text": "Hi, this is the accountant from Norvekin Audio. Thanks for offering to buy our old mixing desk. Before you send the deposit, I need to clear something up about the photos you saw. The wooden stand in those pictures is attached to the floor of our studio."
+        "text": "Hi, this is the accountant from Norvekin Audio. Thanks for offering to buy our old mixing desk. Before you send the deposit, I want to clear something up about the photos you saw. The wooden stand in those pictures is attached to the floor of our studio."
       },
       {
         "s": 0,
@@ -119,31 +119,31 @@
       },
       {
         "choices": [
-          "The drawing gives conflicting measurements for the table.",
-          "The studio needs to order another wooden stand.",
-          "The buyer should check that the setup will fit.",
-          "The desk is too heavy to lift off its base."
+          "The manual lists the size of an older model.",
+          "The deposit depends on the size of the desk.",
+          "The desk needs clear space underneath.",
+          "The photos make the desk look smaller than it is."
         ],
         "choices_ja": [
-          "図面のテーブル寸法の記載が矛盾しているから。",
-          "スタジオは別の木製の台を発注する必要があるから。",
-          "買い手は設置に必要な寸法を確認すべきだから。",
-          "卓は重すぎて台から外せないから。"
+          "取扱説明書に載っているのは旧型の寸法である。",
+          "手付金の額は卓の大きさで決まる。",
+          "卓の下に空間が必要である。",
+          "写真では卓が実際より小さく見える。"
         ],
         "answer": 2,
-        "explanation_ja": "台は付属せず、底面にケーブルを差すので、設置場所に必要な空間があるか事前に確認してほしいという意味です。",
-        "question": "Why does the speaker say, \"You might want to measure twice.\"?",
-        "question_ja": "話し手はなぜ「寸法は念入りに確認したほうがいいですよ」と言いますか。"
+        "explanation_ja": "底面にケーブルを差すので普通のテーブルには水平に置けません。下に必要な空間があるか、設置場所の寸法を確かめるよう促しています。",
+        "question": "What does the speaker imply when he says, \"You might want to measure twice\"?",
+        "question_ja": "話し手が「寸法は念入りに確認したほうがいいですよ」と言うとき、何を示唆していますか。"
       },
       {
         "choices": [
-          "It must be ordered separately online.",
+          "It must be ordered online.",
           "It contains an installation diagram.",
           "It includes recent photos of the studio.",
           "It shows how to detach the wooden stand from the floor."
         ],
         "choices_ja": [
-          "別途オンラインで注文する必要があります。",
+          "オンラインで注文する必要があります。",
           "設置に役立つ図が載っています。",
           "スタジオの最近の写真が載っています。",
           "木製の台を床から取り外す方法が載っています。"
@@ -180,13 +180,13 @@
       {
         "choices": [
           "Shoppers looking for a serial number label",
-          "Staff organizing the battery inventory",
+          "Staff counting batteries",
           "Photographers renting lenses for the day",
           "Customers exchanging used gear"
         ],
         "choices_ja": [
           "製造番号のラベルを探している客",
-          "バッテリーの在庫を整理するスタッフ",
+          "バッテリーを数えるスタッフ",
           "その日だけレンズを借りる撮影者",
           "中古機材を下取りに出す客"
         ],
@@ -216,13 +216,13 @@
       {
         "choices": [
           "Lenses for all of the older models",
-          "Replacement serial number stickers",
+          "Serial number stickers",
           "Ready-to-use power sources",
           "Brochures listing the used equipment"
         ],
         "choices_ja": [
           "全旧型機種に対応するレンズ",
-          "交換用の製造番号シール",
+          "製造番号のシール",
           "すぐに使える電源",
           "中古機材の一覧パンフレット"
         ],
@@ -253,7 +253,7 @@
         "text": "Look for the green stripe across the top. If you bought several tickets together, slide to the next one after each person passes through. A staff member at the wide gate will help if you need to hand your phone back to someone. Please keep the lane clear for passengers behind you."
       }
     ],
-    "translation_ja": "本日の空港急行でデジタル乗車券をご利用のお客様は、改札に到着する前に乗車券そのものを表示してください。購入時の領収書を載せた白いページはほとんど同じに見えますが、そちらのコードは払い戻し用です。改札機では読み取れません。\n\n上部に緑色の帯がある画面をお探しください。乗車券をまとめて購入した場合は、お一人が通るたびにスライドして次の券を表示してください。後ろの方にスマートフォンを渡す必要がある場合は、幅の広い改札にいる係員がお手伝いします。後続のお客様のため通路を空けておいてください。",
+    "translation_ja": "本日の空港急行でデジタル乗車券をご利用のお客様は、改札に到着する前に乗車券そのものを表示してください。購入時の領収書を載せた白いページはほとんど同じに見えますが、そちらのコードは払い戻し用です。改札機では読み取れません。\n\n上部の緑色の帯を探してください。乗車券をまとめて購入した場合は、お一人が通るたびにスライドして次の券を表示してください。後ろの方にスマートフォンを渡す必要がある場合は、幅の広い改札にいる係員がお手伝いします。後続のお客様のため通路を空けておいてください。",
     "questions": [
       {
         "choices": [
@@ -288,18 +288,18 @@
         ],
         "answer": 1,
         "explanation_ja": "領収書画面は改札で使えず、緑の帯で乗車券の画面を見分けられます。",
-        "question": "Why does the speaker say, \"Look for the green stripe across the top.\"?",
-        "question_ja": "話し手はなぜ「上部に緑色の帯がある画面をお探しください」と言いますか。"
+        "question": "Why does the speaker say, \"Look for the green stripe across the top\"?",
+        "question_ja": "話し手はなぜ「上部の緑色の帯を探してください」と言いますか。"
       },
       {
         "choices": [
-          "On board the airport express",
+          "On board the express",
           "At the window that issues refunds",
           "At the broad entry lane",
           "At the end of the ticket line"
         ],
         "choices_ja": [
-          "空港急行の車内",
+          "急行の車内",
           "払い戻し窓口",
           "幅の広い改札口",
           "切符購入の列の最後尾"
@@ -324,14 +324,14 @@
     "lines": [
       {
         "s": 0,
-        "text": "We're about to walk onto the old flood platform. Stop at the first metal post and look at the rings cut into it. Our town used those marks to compare water levels long before anyone had instruments that sent readings to an office. The marks on the newer post are in centimeters."
+        "text": "We're about to walk onto the old flood-watching platform. Stop at the first metal post and look at the rings cut into it. Our town used those marks to compare water levels long before anyone had instruments that sent readings to an office. The marks on the newer post are in centimeters."
       },
       {
         "s": 0,
-        "text": "Take the numbers with a grain of salt. The old marks show how far the water rose above the lower steps, and two of those steps are now under a layer of gravel. When we get back to the entrance, you'll see a picture taken before that layer was added."
+        "text": "Take those old readings with a grain of salt. The old marks show how far the water rose above the lower steps, and two of those steps are now under a layer of gravel. When we get back to the entrance, you'll see a picture taken before that layer was added."
       }
     ],
-    "translation_ja": "これから古い洪水観測台に上がります。最初の金属の支柱で止まり、刻まれた輪を見てください。この町では、観測値を事務所に送る機器ができるずっと前から、あの印で水位を比較していました。新しいほうの支柱にはセンチメートルの目盛りがあります。\n\n数値はそのまま受け取らないでください。古い印は下の段からどれだけ水位が上がったかを示すもので、そのうち2段は今は砂利の下にあります。入口に戻ったら、砂利を敷く前に撮られた写真が見られます。",
+    "translation_ja": "これから古い洪水観測台に上がります。最初の金属の支柱で止まり、刻まれた輪を見てください。この町では、観測値を事務所に送る機器ができるずっと前から、あの印で水位を比較していました。新しいほうの支柱にはセンチメートルの目盛りがあります。\n\n昔の測定値はうのみにしないでください。古い印は下の段からどれだけ水位が上がったかを示すもので、そのうち2段は今は砂利の下にあります。入口に戻ったら、砂利を敷く前に撮られた写真が見られます。",
     "questions": [
       {
         "choices": [
@@ -366,8 +366,8 @@
         ],
         "answer": 0,
         "explanation_ja": "古い印は下の段からの水位を示しますが、そのうち2段が砂利の下にあり、今見える段からは正しく読み取れません。",
-        "question": "Why does the speaker say, \"Take the numbers with a grain of salt.\"?",
-        "question_ja": "話し手はなぜ「数値はそのまま受け取らないでください」と言いますか。"
+        "question": "Why does the speaker say, \"Take those old readings with a grain of salt\"?",
+        "question_ja": "話し手はなぜ「昔の測定値はうのみにしないでください」と言いますか。"
       },
       {
         "choices": [
@@ -413,13 +413,13 @@
     "questions": [
       {
         "choices": [
-          "A shortage of trucks at a depot",
+          "A shortage of trucks",
           "A change to disposal billing",
           "A new entrance for commercial vehicles",
           "A program to collect old mattresses at home"
         ],
         "choices_ja": [
-          "処理場のトラック不足",
+          "トラックの不足",
           "廃棄物処理の料金計算の変更",
           "業者の車用の新しい入口",
           "家庭で古いマットレスを回収する制度"
@@ -455,7 +455,7 @@
           "The public scales stopped working for a month."
         ],
         "choices_ja": [
-          "処理場の別の入口で機器が試験導入された。",
+          "処理場の別の場所で機器が試験導入された。",
           "マットレスの処理料金が12ドルに上がった。",
           "処理場が業務用トラックを1台追加購入した。",
           "一般利用者用の計量器が1か月間故障した。"
@@ -492,13 +492,13 @@
       {
         "choices": [
           "A clearance sale on jackets and backpacks",
-          "A brand of fabric tape for tents",
+          "A brand of fabric tape",
           "A service for fixing fasteners",
           "A class on replacing sleeping bag linings"
         ],
         "choices_ja": [
           "上着とリュックの在庫一掃セール",
-          "テント用の布テープのブランド",
+          "布テープのブランド",
           "留め具の修理サービス",
           "寝袋の裏地を取り替える講座"
         ],
@@ -509,34 +509,34 @@
       },
       {
         "choices": [
-          "Customers should remove the slider before visiting.",
-          "Loose pulls are covered by a manufacturer's warranty.",
-          "The fabric tape needs replacing on every jacket.",
-          "A minor repair may solve the problem."
+          "Stuck teeth can often be loosened at home.",
+          "Most damage comes from misuse.",
+          "The fabric usually wears out before the zipper.",
+          "A quick, minor repair may be enough."
         ],
         "choices_ja": [
-          "来店前に客がスライダーを外すべきだから。",
-          "緩んだ引き手はメーカー保証の対象だから。",
-          "すべての上着で布テープを取り替える必要があるから。",
-          "簡単な修理で不具合が解消する場合があるから。"
+          "動かないかみ合わせ部分は自宅で直せることが多い。",
+          "傷みの大半は誤った使い方が原因である。",
+          "たいていファスナーより先に生地が傷む。",
+          "短時間の簡単な修理で済む場合がある。"
         ],
         "answer": 3,
-        "explanation_ja": "開いてしまうファスナーでも、全体の交換ではなくスライダーの交換だけで済む場合があります。",
-        "question": "Why does the speaker say, \"The whole zipper may not be the problem.\"?",
-        "question_ja": "話し手はなぜ「ファスナー全体が悪いとは限りません」と言いますか。"
+        "explanation_ja": "開いてしまうファスナーでも、全体の交換ではなくスライダーの交換だけで済むことが多く、その場で取り付けられると説明しています。",
+        "question": "What does the speaker imply when he says, \"The whole zipper may not be the problem\"?",
+        "question_ja": "話し手が「ファスナー全体が悪いとは限りません」と言うとき、何を示唆していますか。"
       },
       {
         "choices": [
-          "A cost estimate",
+          "An estimate of the cost",
           "A demonstration on a new backpack",
           "A temporary replacement sleeping bag",
-          "A printed guide to the teeth and slider"
+          "A guide to zipper care"
         ],
         "choices_ja": [
-          "費用の提示",
+          "費用の見積もり",
           "新しいリュックでの実演",
           "一時的な代わりの寝袋",
-          "かみ合わせ部分とスライダーの説明書"
+          "ファスナーの手入れの手引き"
         ],
         "answer": 0,
         "explanation_ja": "作業の種類にかかわらず、始める前に料金を伝えると言っています。",
@@ -570,13 +570,13 @@
       {
         "choices": [
           "Introducing a guest contributor",
-          "Opening a new shop on the street",
+          "Opening a new shop",
           "Collecting cards from the audience",
           "Explaining how to apply for archive funding"
         ],
         "choices_ja": [
-          "ゲストの活動を紹介して話を引き継ぐ",
-          "通りに新しい店を開く",
+          "協力者であるゲストを紹介する",
+          "新しい店を開く",
           "聴衆からカードを回収する",
           "資料館への助成金の申請方法を説明する"
         ],
@@ -587,13 +587,13 @@
       },
       {
         "choices": [
-          "Take new pictures of the audience's chairs.",
+          "Take new pictures of the street.",
           "Rent the empty shop to the archive permanently.",
           "Temporarily share personal photographs.",
           "Label the cards with the names of local families."
         ],
         "choices_ja": [
-          "聴衆の椅子の新しい写真を撮ってほしい。",
+          "通りの写真を新しく撮ってほしい。",
           "空き店舗を資料館に恒久的に貸してほしい。",
           "個人の写真を一時的に貸してほしい。",
           "地元の家族の名前をカードに書いてほしい。"
@@ -605,13 +605,13 @@
       },
       {
         "choices": [
-          "Where the pictures were taken",
+          "The places in the photos",
           "When the images were taken",
           "Which chair the speaker will use",
           "How to reach the neighborhood archive"
         ],
         "choices_ja": [
-          "写真が撮られた場所",
+          "写真に写った場所",
           "写真が撮られた時期",
           "話し手が座る椅子",
           "地区の資料館への行き方"
@@ -684,13 +684,13 @@
       {
         "choices": [
           "Whether the leaves have stopped dripping",
-          "Whether the wall is blocking the wind",
+          "Whether the wind is blocked",
           "Whether the opening is horizontal",
           "Whether the readings match in all three spots"
         ],
         "choices_ja": [
           "葉からしずくが落ちなくなったかどうか",
-          "壁が風を遮っているかどうか",
+          "風が遮られているかどうか",
           "開口部が水平かどうか",
           "3か所すべての測定値が一致しているかどうか"
         ],
@@ -718,26 +718,26 @@
       },
       {
         "s": 0,
-        "text": "The calendar can change things. Items needed for the beginner class may have to come back sooner than usual. If the due date doesn't give you enough time, press two instead of one to cancel. A volunteer at the desk can show you other patterns for the same kind of garment."
+        "text": "Don't count on the usual loan period. Items needed for the beginner class may have to come back sooner. If the due date doesn't give you enough time, press two instead of one to cancel. A volunteer at the desk can show you other patterns for the same kind of garment."
       }
     ],
-    "translation_ja": "ナヴェリクス型紙図書館の自動貸出電話です。無人の棚から裁縫用の型紙を借りるには、題名の横に印刷された6桁の番号を入力してください。続いて会員番号を入力してください。システムが返却期限を読み上げます。了承して貸し出しを登録するには、1を押してください。\n\n予定表によって変わることがあります。初級講座で使用するものは通常より早く返していただく場合があります。返却までの日数が足りなければ、1の代わりに2を押して取り消してください。窓口のボランティアが、同じ種類の服を作る別の型紙をご案内します。",
+    "translation_ja": "ナヴェリクス型紙図書館の自動貸出電話です。無人の棚から裁縫用の型紙を借りるには、題名の横に印刷された6桁の番号を入力してください。続いて会員番号を入力してください。システムが返却期限を読み上げます。了承して貸し出しを登録するには、1を押してください。\n\nいつもの貸出期間どおりとは限りません。初級講座で使用するものは早めに返していただく場合があります。返却までの日数が足りなければ、1の代わりに2を押して取り消してください。窓口のボランティアが、同じ種類の服を作る別の型紙をご案内します。",
     "questions": [
       {
         "choices": [
           "Replace their existing member number.",
-          "Check out an item remotely.",
+          "Check out an item without staff help.",
           "Order a new pattern in a custom size.",
           "Register as a volunteer for a beginners' class."
         ],
         "choices_ja": [
           "現在の会員番号を変更する。",
-          "窓口に行かずに貸出手続きをする。",
+          "係員の手を借りずに貸出手続きをする。",
           "特注サイズの新しい型紙を注文する。",
           "初級講座のボランティアに登録する。"
         ],
         "answer": 1,
-        "explanation_ja": "窓口に行かずに、型紙の番号と会員番号を入力して型紙を借りられます。",
+        "explanation_ja": "無人の棚の型紙を、番号と会員番号を電話で入力するだけで借りられます。",
         "question": "What can callers do on this line?",
         "question_ja": "この電話で利用者は何ができますか。"
       },
@@ -745,19 +745,19 @@
         "choices": [
           "The desk only lends garments on selected dates.",
           "The volunteer has to reschedule a class.",
-          "The reference number changes every calendar month.",
+          "Member numbers have to be renewed every month.",
           "A teaching schedule can shorten a loan."
         ],
         "choices_ja": [
           "窓口が指定日にのみ服を貸し出すから。",
           "ボランティアが講座の日程を変更する必要があるから。",
-          "参照番号が毎月変わるから。",
+          "会員番号を毎月更新する必要があるから。",
           "講座の日程によって貸出期間が短くなるから。"
         ],
         "answer": 3,
         "explanation_ja": "初級講座で使う型紙は、通常より期限を早めて返却してもらうことがあるためです。",
-        "question": "Why does the speaker say, \"The calendar can change things.\"?",
-        "question_ja": "話し手はなぜ「予定表によって変わることがあります」と言いますか。"
+        "question": "Why does the speaker say, \"Don't count on the usual loan period\"?",
+        "question_ja": "話し手はなぜ「いつもの貸出期間どおりとは限りません」と言いますか。"
       },
       {
         "choices": [
@@ -796,22 +796,22 @@
       },
       {
         "s": 0,
-        "text": "Back to back doesn't always mean back to back. If pigments need flushing from that machine, leave a gap for the technician. Use the estimate on the setup card, which is clipped to the control panel. Don't charge that time to either customer; record it under preparation."
+        "text": "Don't schedule the shifts too tightly. If pigments need flushing from that machine, leave a gap for the technician. Use the estimate on the setup card, which is clipped to the control panel. Don't charge that time to either customer; record it under preparation."
       }
     ],
-    "translation_ja": "生産カレンダーに時間を入力する皆さんにお知らせです。顧客の作業に機械を予約した場合は、2番目のシフトを追加する前に機械名の横の小さな欄を確認してください。その欄で、次の班が機械をすぐに使えるか分かります。\n\n時間が続いていても、そのまま続けて使えるとは限りません。機械の中の顔料を洗い流す必要があれば、技術者のために間隔を空けてください。操作盤に留めた準備カードの見積時間を使います。その時間はどちらの顧客にも請求せず、準備として記録してください。",
+    "translation_ja": "生産カレンダーに時間を入力する皆さんにお知らせです。顧客の作業に機械を予約した場合は、2番目のシフトを追加する前に機械名の横の小さな欄を確認してください。その欄で、次の班が機械をすぐに使えるか分かります。\n\nシフトの予定を詰めすぎないでください。機械の中の顔料を洗い流す必要があれば、技術者のために間隔を空けてください。操作盤に留めた準備カードの見積時間を使います。その時間はどちらの顧客にも請求せず、準備として記録してください。",
     "questions": [
       {
         "choices": [
           "Technicians making new control panels",
           "Trainers preparing the second crew",
-          "Customers checking pigment samples",
+          "Customers checking samples",
           "Staff scheduling equipment use"
         ],
         "choices_ja": [
           "新しい操作盤を作る技術者",
           "次の班の研修を準備する指導員",
-          "顔料の見本を確認する顧客",
+          "見本を確認する顧客",
           "機械の利用予定を組む社員"
         ],
         "answer": 3,
@@ -821,21 +821,21 @@
       },
       {
         "choices": [
-          "The next crew sometimes uses a different calendar.",
-          "Customers can request two production shifts at once.",
+          "Crews often forget to read the setup card.",
+          "Customers sometimes cancel their orders at the last minute.",
           "Some jobs require cleaning time in between.",
-          "Technicians should wait until the control panel is replaced."
+          "The control panels are about to be replaced."
         ],
         "choices_ja": [
-          "次の班が別のカレンダーを使うことがあるから。",
-          "顧客が生産シフトを2つ同時に頼めるから。",
+          "班が準備カードを読み忘れることが多いから。",
+          "顧客が直前に注文を取り消すことがあるから。",
           "作業によっては間に洗浄時間が必要だから。",
-          "技術者は操作盤が交換されるまで待つべきだから。"
+          "操作盤が間もなく交換されるから。"
         ],
         "answer": 2,
-        "explanation_ja": "前の作業の顔料を洗い流す場合は、前後の作業の間に保守時間が必要です。",
-        "question": "Why does the speaker say, \"Back to back doesn't always mean back to back.\"?",
-        "question_ja": "話し手はなぜ「時間が続いていても、そのまま続けて使えるとは限りません」と言いますか。"
+        "explanation_ja": "機械に残った顔料を洗い流す必要がある場合、次の作業との間に洗浄の時間を空けなければなりません。",
+        "question": "Why does the speaker say, \"Don't schedule the shifts too tightly\"?",
+        "question_ja": "話し手はなぜ「シフトの予定を詰めすぎないでください」と言いますか。"
       },
       {
         "choices": [
@@ -870,14 +870,14 @@
     "lines": [
       {
         "s": 0,
-        "text": "Hello, this is the agent at Zorvaven Exchange calling about the old concert tickets you brought in. We can tell where most of them were issued. The pale red one is trickier, because it only shows part of the venue's name. Our reference book lists two halls that used that exact border."
+        "text": "Hello, I'm calling from Zorvaven Exchange about the old concert tickets you brought in. We can tell where most of them were issued. The pale red one is trickier, because it only shows part of the venue's name. Our reference book lists two halls that used that exact border."
       },
       {
         "s": 0,
-        "text": "The date on the back is another clue. If you still have the notebook you found it in, look for a name beside the date on the ticket. Some collectors write the name of the performer instead of the hall, and that would be enough for us to identify it."
+        "text": "The date on the back is another clue. If you still have the notebook you found it in, find that same date in it and see if there's a name beside it. Some collectors write the name of the performer instead of the hall, and that would be enough for us to identify it."
       }
     ],
-    "translation_ja": "こんにちは、ゾルヴァヴェン鑑定所の担当者です。お持ち込みになった古いコンサート券についてお電話しました。大半はどこで発行されたか分かります。薄い赤の券だけは会場名の一部しかなく、判定が難しいです。資料によると、全く同じ縁取りを使っていた会場が2か所あります。\n\n裏面にある日付がもう一つの手掛かりです。券が挟まっていた手帳がまだあれば、券の日付の横に名前がないか見てください。収集家の中には会場名ではなく演奏者名を書く人もいて、その名前だけで会場を特定できます。",
+    "translation_ja": "こんにちは、ゾルヴァヴェン鑑定所です。お持ち込みになった古いコンサート券についてお電話しました。大半はどこで発行されたか分かります。薄い赤の券だけは会場名の一部しかなく、判定が難しいです。資料によると、全く同じ縁取りを使っていた会場が2か所あります。\n\n裏面にある日付がもう一つの手掛かりです。券が挟まっていた手帳がまだあれば、その中で同じ日付を探し、横に名前がないか見てください。収集家の中には会場名ではなく演奏者名を書く人もいて、その名前だけで会場を特定できます。",
     "questions": [
       {
         "choices": [
@@ -899,15 +899,15 @@
       },
       {
         "choices": [
-          "Part of the border had been painted red.",
+          "It had been painted over.",
           "More than one place used the design.",
-          "The agent has no book of hall designs.",
+          "The exchange has no book of hall designs.",
           "The border only shows the name of a performer."
         ],
         "choices_ja": [
-          "縁取りの一部が赤く塗られていたから。",
+          "上から塗られていたから。",
           "複数の会場が同じデザインを使っていたから。",
-          "担当者が会場のデザイン資料を持っていないから。",
+          "鑑定所が会場のデザイン資料を持っていないから。",
           "縁取りには演奏者名しかないから。"
         ],
         "answer": 1,
@@ -929,7 +929,7 @@
           "書き残した記録に特定の手掛かりがないか調べる。"
         ],
         "answer": 3,
-        "explanation_ja": "券が挟まっていた手帳で、その券の日付の近くに演奏者名などがないか確認するよう頼んでいます。",
+        "explanation_ja": "券が挟まっていた手帳で、券と同じ日付の横に演奏者名などがないか確認するよう頼んでいます。",
         "question": "What does the speaker ask the listener to do?",
         "question_ja": "話し手は聞き手に何をするよう求めていますか。"
       }
@@ -983,28 +983,28 @@
           "Opening the tiny windows makes the blends weaker."
         ],
         "choices_ja": [
-          "見た目が似ていても異なる風味の場合があるから。",
-          "見本板に新しい袋を載せるだけの強度がないから。",
-          "店員がすべての袋を量り直す必要があるから。",
-          "小窓を開けるとブレンドの風味が弱くなるから。"
+          "見た目が似ていても風味が異なる場合がある。",
+          "見本板に新しい袋を載せるだけの強度がない。",
+          "店員がすべての袋を量り直す必要がある。",
+          "小窓を開けるとブレンドの風味が弱くなる。"
         ],
         "answer": 0,
         "explanation_ja": "同じように見える粒でも味が異なるので、見た目から風味を判断できないことを伝えています。",
-        "question": "Why does the speaker say, \"The board is about size, not strength.\"?",
-        "question_ja": "話し手はなぜ「見本板で分かるのは粒の大きさで、風味の強さではありません」と言いますか。"
+        "question": "What does the speaker mean when he says, \"The board is about size, not strength\"?",
+        "question_ja": "話し手が「見本板で分かるのは粒の大きさで、風味の強さではありません」と言うとき、何を意味していますか。"
       },
       {
         "choices": [
           "An unopened bag of the closest blend",
           "A purchase receipt from a different shop",
           "A sample from the sealed board",
-          "Cooking instructions"
+          "The instructions for their dish"
         ],
         "choices_ja": [
           "最も似たブレンドの未開封の袋",
           "別の店での購入レシート",
           "密閉された板から取った見本",
-          "料理のレシピ"
+          "料理の作り方を書いたもの"
         ],
         "answer": 3,
         "explanation_ja": "いつもの材料の代わりを選ぶ際は、レシピを見せるよう勧めています。",
@@ -1026,26 +1026,26 @@
     "lines": [
       {
         "s": 0,
-        "text": "Passengers on the last service to Ristaven, please note that the quiet car is the fourth car this evening. It is usually the second one, but tonight's train has been turned around to bring a different cab into use. Each platform sign still displays the order in which the cars normally appear."
+        "text": "Passengers on the last service to Ristaven, please note that the quiet car is the fourth car this evening. It is usually the second one, but tonight's train is facing the other way, so its cars are in the reverse order. The platform signs still show the order in which the cars normally appear."
       },
       {
         "s": 0,
-        "text": "Use your ears as well as your eyes. An attendant will call out the locations of the doors once the train stops. Please wait behind the band on the floor until that call. Passengers with seats reserved in the quiet car should keep their reservations as issued."
+        "text": "Use your ears as well as your eyes. An attendant will call out the locations of the doors once the train stops. Please wait behind the yellow line until that call. If you have a seat reserved in the quiet car, your reservation is still valid."
       }
     ],
-    "translation_ja": "リスタヴェン行き最終列車をご利用のお客様、今晩の静音車両は4両目です。通常は2両目ですが、今晩は別の運転台を使うため編成の向きが逆になっています。ホームの表示板は通常の車両の並びを表示したままです。\n\n表示だけでなく、係員の声にも注意してください。列車が止まると係員がドアの位置を声で案内します。それまでは床の帯の後ろでお待ちください。静音車両の指定席は発行時のままご利用いただけます。",
+    "translation_ja": "リスタヴェン行き最終列車をご利用のお客様、今晩の静音車両は4両目です。通常は2両目ですが、今晩は列車の向きが逆で、車両の並びも逆になっています。ホームの表示板は通常の車両の並びを表示したままです。\n\n表示だけでなく、係員の声にも注意してください。列車が止まると係員がドアの位置を声で案内します。それまでは黄色い線の後ろでお待ちください。静音車両の指定席の予約は、そのままご利用いただけます。",
     "questions": [
       {
         "choices": [
           "The order of the coaches",
           "The location of the platform signs",
-          "The method for reserving seats",
+          "The booking method",
           "The destination of the evening train"
         ],
         "choices_ja": [
           "車両の並び順",
           "ホームの表示板の位置",
-          "指定席の予約方法",
+          "予約の方法",
           "晩の列車の行き先"
         ],
         "answer": 0,
@@ -1061,14 +1061,14 @@
           "An attendant will read passengers' ticket numbers."
         ],
         "choices_ja": [
-          "床の帯が塗装で消えているから。",
+          "床の線が塗りつぶされているから。",
           "表示された並びが今回の列車と合わないから。",
           "静音車両は口頭で予約する必要があるから。",
           "係員が乗客の切符番号を読み上げるから。"
         ],
         "answer": 1,
         "explanation_ja": "ホーム表示は通常どおりで当日の車両順とは異なり、停車後に係員がドアの場所を案内します。",
-        "question": "Why does the speaker say, \"Use your ears as well as your eyes.\"?",
+        "question": "Why does the speaker say, \"Use your ears as well as your eyes\"?",
         "question_ja": "話し手はなぜ「表示だけでなく、係員の声にも注意してください」と言いますか。"
       },
       {
@@ -1111,7 +1111,7 @@
         "text": "This small version tells only half the story. From here you can see where the ropes went, but not how the crew tied them from the deck. At the next display we'll stand at deck height next to a full-size section of rail."
       }
     ],
-    "translation_ja": "上階の船首像を見に行く前に、この船の模型の横にある小さな穴に注目してください。傷ではありません。展示班は、乗組員が予備のロープを手すりに通した箇所を示すために穴を使っています。実際の船では、太い輪にしたロープが通るほど大きな穴でした。\n\nこの小さな模型で分かるのは一部だけです。ここからはどこにロープを通したかは見えますが、甲板からどう結び付けたかは分かりません。次の展示では等身大の手すりの隣に、甲板と同じ高さで立てます。",
+    "translation_ja": "上階の船首像を見に行く前に、この船の模型の側面にある小さな穴に注目してください。傷ではありません。展示班は、乗組員が予備のロープを手すりに通した箇所を示すために穴を使っています。実際の船では、太い輪にしたロープが通るほど大きな穴でした。\n\nこの小さな模型で分かるのは一部だけです。ここからはどこにロープを通したかは見えますが、甲板からどう結び付けたかは分かりません。次の展示では実物大の手すりの隣に、甲板と同じ高さで立てます。",
     "questions": [
       {
         "choices": [
@@ -1127,7 +1127,7 @@
           "小さな模型キットを売る店"
         ],
         "answer": 1,
-        "explanation_ja": "船の模型と本物大の手すり、船首像を展示する施設での解説です。",
+        "explanation_ja": "船の模型と実物大の手すり、船首像を展示する施設での解説です。",
         "question": "Where most likely is the talk taking place?",
         "question_ja": "この説明はおそらくどこで行われていますか。"
       },
@@ -1146,24 +1146,24 @@
         ],
         "answer": 2,
         "explanation_ja": "模型はロープを通した穴の位置を示しますが、甲板からの結び方までは分かりません。",
-        "question": "Why does the speaker say, \"This small version tells only half the story.\"?",
+        "question": "Why does the speaker say, \"This small version tells only half the story\"?",
         "question_ja": "話し手はなぜ「この小さな模型で分かるのは一部だけです」と言いますか。"
       },
       {
         "choices": [
           "It is built at the actual scale.",
-          "It has no openings for spare rope.",
+          "It has no rope openings.",
           "It is displayed below the height of the deck.",
           "It was taken from a modern passenger ship."
         ],
         "choices_ja": [
           "実物と同じ大きさで造られている。",
-          "予備ロープを通す穴がない。",
+          "ロープを通す穴がない。",
           "甲板の高さより低く展示されている。",
           "現代の客船から取り外したものだ。"
         ],
         "answer": 0,
-        "explanation_ja": "次の展示には本物大の手すりがあり、甲板と同じ高さから見られます。",
+        "explanation_ja": "次の展示には実物大の手すりがあり、甲板と同じ高さから見られます。",
         "question": "What is different about the next section of rail?",
         "question_ja": "次の手すりの展示は何が違いますか。"
       }
@@ -1182,14 +1182,14 @@
     "lines": [
       {
         "s": 0,
-        "text": "A regional forecast update for those expecting to see the meteor shower tonight. The earlier estimate had clouds breaking just before midnight, but the new forecast shows a gap beginning around ten. That gap will reach the northern edge of the valley first. Towns near the river may still be under cloud for another hour."
+        "text": "Here's a regional forecast update for anyone hoping to see the meteor shower tonight. The earlier estimate had clouds breaking just before midnight, but the new forecast shows a gap beginning around ten. That gap will reach the northern edge of the valley first. Towns near the river may still be under cloud for another hour."
       },
       {
         "s": 0,
-        "text": "Don't rush out at the first glimpse of stars. Your eyes will need time to get used to the dark, and if you stand right beside a street lamp, you may miss the fainter streaks. A place with a clear view away from direct light is best."
+        "text": "Don't expect to see much right away. Your eyes will need time to get used to the dark, and if you stand right beside a street lamp, you may miss the fainter streaks. A place with a clear view away from direct light is best."
       }
     ],
-    "translation_ja": "今夜の流星群をご覧になる方へ、この地域の予報を更新します。前の予想では雲が切れるのは深夜0時直前でしたが、新しい予報では10時ごろから雲が切れ始めます。まず谷の北端から晴れ間が広がります。川沿いの町では、もう1時間ほど曇りが続くかもしれません。\n\n星が見え始めても慌てて飛び出さないでください。目が暗さに慣れるまで時間がかかりますし、街灯のすぐ横では光の弱い流星を見逃すかもしれません。明かりが直接当たらず、見晴らしの良い場所が最適です。",
+    "translation_ja": "今夜の流星群をご覧になる方へ、この地域の予報を更新します。前の予想では雲が切れるのは深夜0時直前でしたが、新しい予報では10時ごろから雲が切れ始めます。まず谷の北端から晴れ間が広がります。川沿いの町では、もう1時間ほど曇りが続くかもしれません。\n\n外に出てすぐにたくさん見えるとは思わないでください。目が暗さに慣れるまで時間がかかりますし、街灯のすぐ横では光の弱い流星を見逃すかもしれません。明かりが直接当たらず、見晴らしの良い場所が最適です。",
     "questions": [
       {
         "choices": [
@@ -1224,21 +1224,21 @@
         ],
         "answer": 1,
         "explanation_ja": "晴れ間が最初に近づくのは谷の北端です。",
-        "question": "Where will the gap in the clouds reach first?",
-        "question_ja": "最初に雲の切れ間が達するのはどこですか。"
+        "question": "Which area will the gap in the clouds reach first?",
+        "question_ja": "雲の切れ間が最初に達するのはどの地域ですか。"
       },
       {
         "choices": [
           "Following the forecast from a riverside building",
           "Waiting next to a lamp until midnight",
           "Finding a darker viewing area",
-          "Going outdoors immediately when any star appears"
+          "Bringing a flashlight"
         ],
         "choices_ja": [
           "川沿いの建物で予報を追うこと",
           "深夜0時まで街灯の横で待つこと",
           "周囲の明かりが少ない観察場所を探すこと",
-          "星が一つでも見えたらすぐ外へ出ること"
+          "懐中電灯を持っていくこと"
         ],
         "answer": 2,
         "explanation_ja": "街灯などの光が直接当たらず、視界が開けた場所が最適だと述べています。",
@@ -1274,13 +1274,13 @@
           "Repairing warped wooden frames",
           "A photo service for mirrors and frames",
           "Replacement tape for paper templates",
-          "Custom glass shaping"
+          "Custom cutting of mirror glass"
         ],
         "choices_ja": [
           "反った木枠の修理",
           "鏡と額の撮影サービス",
           "紙型に使う交換用テープ",
-          "ガラスの特注加工"
+          "鏡のガラスの特注加工"
         ],
         "answer": 3,
         "explanation_ja": "既存の枠に合わせた実寸型で、新しい鏡を切り出すサービスです。",
@@ -1289,20 +1289,20 @@
       },
       {
         "choices": [
-          "The shop checks customer photos against its own frames.",
+          "The shop has no tools for measuring frames.",
           "Small details affect whether the replacement fits.",
-          "Customers cut their own mirrors at the shop.",
-          "The paper will not hold tape near a curved section."
+          "Corners are easily damaged while a frame is being carried.",
+          "The paper template tends to tear at the corners."
         ],
         "choices_ja": [
-          "店が客の写真と店の額を比較するから。",
+          "店に額を測る道具がないから。",
           "ごく細かな形状が交換品の収まりに影響するから。",
-          "来店客が店で自分で鏡を切るから。",
-          "曲線部分では紙にテープが付かないから。"
+          "額を運ぶ間に角が傷みやすいから。",
+          "紙型は角の部分が破れやすいから。"
         ],
         "answer": 1,
         "explanation_ja": "写真では分からない小さな曲線が、鏡を額にはめる際に問題になる場合があります。",
-        "question": "Why does the speaker say, \"Check the corners before you come in.\"?",
+        "question": "Why does the speaker say, \"Check the corners before you come in\"?",
         "question_ja": "話し手はなぜ「ご来店前に角を確認してください」と言いますか。"
       },
       {
@@ -1345,7 +1345,7 @@
         "text": "You'll see the original drawing at the end, but we've put a different picture on your program. It shows the same street from above. Try to imagine the street at your own eye level as she explains where the boards were originally placed."
       }
     ],
-    "translation_ja": "次のゲストは、車いすに座った目の高さから描いた図を提出したことをきっかけに、この町のデザイン講演会にお招きしました。案内が歩道に面していても、見づらいことがある理由を示す図でした。彼女のチームは高さを変えて1か月写真を撮り、市の掲示板の新設位置を提案しました。\n\n元の図は最後にご覧いただきますが、プログラムには別の写真を載せました。同じ通りを上から見たものです。掲示板が元はどこにあったか彼女が説明する間、ご自身の目の高さから見た通りを想像してみてください。",
+    "translation_ja": "次のゲストをこの町のデザイン講演会にお招きしたのは、車いすに座った目の高さから描いた図を提出してくださったのがきっかけです。案内が歩道に面していても、見づらいことがある理由を示す図でした。彼女のチームは高さを変えて1か月写真を撮り、市の掲示板の新しい位置を提案しました。\n\n元の図は最後にご覧いただきますが、プログラムには別の写真を載せました。同じ通りを上から見たものです。掲示板が元はどこにあったか彼女が説明する間、ご自身の目の高さから見た通りを想像してみてください。",
     "questions": [
       {
         "choices": [
@@ -1385,14 +1385,14 @@
       },
       {
         "choices": [
-          "The first drawing the speaker submitted",
-          "A close-up of the revised boards' fasteners",
+          "The original drawing by the presenter",
+          "A close-up of a notice board",
           "An elevated view of the street",
           "A street-level board at wheelchair height"
         ],
         "choices_ja": [
-          "講演者が最初に提出した図",
-          "改修した掲示板の固定具の拡大写真",
+          "発表者が描いた元の図",
+          "掲示板の拡大写真",
           "通りを上から見た写真",
           "車いすと同じ高さにある通りの掲示板"
         ],
@@ -1435,7 +1435,7 @@
         "choices_ja": [
           "布の山を5分で完全に乾かす。",
           "客室から布を回収する。",
-          "布に折り跡を付けずにたたむ。",
+          "折り跡をできるだけ付けずに布をたたむ。",
           "斜めの作業台で湿ったリネンにアイロンをかける。"
         ],
         "answer": 2,
@@ -1446,13 +1446,13 @@
       {
         "choices": [
           "They require less space on the top bar.",
-          "They stay dry for more than five minutes.",
+          "They dry completely within five minutes.",
           "They have already been compared with the bench cloth.",
           "Fine lines are easier to see on them."
         ],
         "choices_ja": [
           "上の棒で取るスペースが少ないから。",
-          "5分以上乾いたままだから。",
+          "5分以内に完全に乾くから。",
           "作業台の布とすでに比較済みだから。",
           "小さな折り筋を見つけやすいから。"
         ],
@@ -1465,13 +1465,13 @@
         "choices": [
           "An untouched cloth from the dry pile",
           "A sample stored for longer than an hour",
-          "A cloth taken from a lower rack bar",
+          "A cloth from a lower bar",
           "A linen folded on a level surface"
         ],
         "choices_ja": [
           "触っていない乾いた山の布",
           "1時間以上保管した見本",
-          "ラックの下の棒から外した布",
+          "下の棒から外した布",
           "平らな場所の上でたたんだリネン"
         ],
         "answer": 3,
@@ -1576,21 +1576,21 @@
       },
       {
         "s": 0,
-        "text": "The plain pad isn't a record. If a candidate wants to take their sketch with them, let them do so after you have written down what they explained. If they leave it, put it in the locked recycling bin with any spare sheets containing their name. Use a clean pad for the next person."
+        "text": "The plain pad isn't a record. If a candidate wants to take their sketch with them, let them do so after you have written down what they explained. If they leave it, put it in the locked recycling bin with any other sheets that have their name on them. Use a clean pad for the next person."
       }
     ],
-    "translation_ja": "面接ブースの机になぜ用紙が2冊あるのか、何人かから質問を受けました。開場前に説明します。罫線入りは皆さんのメモ用で、無地は課題の回答を図にしたい応募者用です。\n\n無地の用紙は記録として残すものではありません。応募者が下絵を持ち帰りたい場合は、その人が説明した内容を書き留めてから渡してください。置いていった場合は、氏名が書いてある予備用紙と一緒に施錠された再資源化箱に入れます。次の人には新しい用紙を使ってください。",
+    "translation_ja": "面接ブースの机になぜ用紙が2冊あるのか、何人かから質問を受けました。受付を始める前に説明します。罫線入りは皆さんのメモ用で、無地は課題の回答を図にしたい応募者用です。\n\n無地の用紙は記録として残すものではありません。応募者がスケッチを持ち帰りたい場合は、その人が説明した内容を書き留めてから渡してください。置いていった場合は、氏名が書いてあるほかの用紙と一緒に施錠されたリサイクル回収箱に入れます。次の人には新しい用紙を使ってください。",
     "questions": [
       {
         "choices": [
           "People assessing job applicants",
           "Staff emptying the recycling bins",
-          "People waiting to be interviewed",
+          "People awaiting interviews",
           "Workers building interview booths"
         ],
         "choices_ja": [
           "応募者を評価する担当者",
-          "再資源化箱を空にする職員",
+          "リサイクル回収箱を空にする職員",
           "面接を待つ応募者",
           "面接ブースを設営する作業員"
         ],
@@ -1607,14 +1607,14 @@
           "Applicants must put all answers on lined paper."
         ],
         "choices_ja": [
-          "内容を控えた後に下絵を保管する必要はないから。",
+          "内容を控えた後にスケッチを保管する必要はないから。",
           "面接メモから応募者の説明を省くべきだから。",
-          "再資源化箱は未使用の無地用紙専用だから。",
+          "リサイクル回収箱は未使用の無地用紙専用だから。",
           "応募者はすべての回答を罫線入り用紙に書く必要があるから。"
         ],
         "answer": 0,
-        "explanation_ja": "応募者の説明を書き留めれば、下絵自体は応募者に渡すか処分してよいと示しています。",
-        "question": "Why does the speaker say, \"The plain pad isn't a record.\"?",
+        "explanation_ja": "応募者の説明を書き留めれば、スケッチ自体は応募者に渡すか処分してよいと示しています。",
+        "question": "Why does the speaker say, \"The plain pad isn't a record\"?",
         "question_ja": "話し手はなぜ「無地の用紙は記録として残すものではありません」と言いますか。"
       },
       {
@@ -1622,13 +1622,13 @@
           "A copy of the previous sketch",
           "Fresh paper for drawing",
           "A list of names from the lined pad",
-          "A key to the recycling bin"
+          "The recycling bin key"
         ],
         "choices_ja": [
-          "前の人が描いた下絵の写し",
+          "前の人が描いたスケッチの写し",
           "図を描くための新しい用紙",
           "罫線入り用紙に記された氏名一覧",
-          "再資源化箱の鍵"
+          "リサイクル回収箱の鍵"
         ],
         "answer": 1,
         "explanation_ja": "次の応募者には何も書かれていない用紙を出すよう指示しています。",
@@ -1657,7 +1657,7 @@
         "text": "There's one catch. The ladder won't reach from your doorway, because there are steps directly underneath. I'd like to put its feet in the level space outside the shop next door. I need their manager's permission before I can begin. Could you let me know when that manager is usually there?"
       }
     ],
-    "translation_ja": "こんにちは、ソルヴェク看板工事の技術者です。突き出し看板を固定している金具を確認しました。腕金の一つが曲がっていますが、壁のアンカーと看板本体には問題ありません。看板を外す時間は数分で、腕金を交換できます。\n\n一つだけ問題があります。看板の真下に段差があるので、お店の入口からははしごが届きません。隣のお店の前の平らな場所にはしごの脚を置きたいです。作業を始める前にそちらの店長の許可が必要です。その店長はたいていいつ店にいるか教えていただけますか。",
+    "translation_ja": "こんにちは、ソルヴェク看板工事の技術者です。突き出し看板を固定している金具を確認しました。腕金の一つが曲がっていますが、壁のアンカーと看板本体には問題ありません。看板を外すのはほんの数分で、腕金を交換できます。\n\n一つだけ問題があります。看板の真下に階段があるので、お店の入口からははしごが届きません。隣のお店の前の平らな場所にはしごの脚を置きたいです。作業を始める前にそちらの店長の許可が必要です。その店長はたいていいつ店にいるか教えていただけますか。",
     "questions": [
       {
         "choices": [
@@ -1682,17 +1682,17 @@
           "The sign has to come down for an entire day.",
           "Access depends on another shop's approval.",
           "The wall anchors cannot be reached from any ladder.",
-          "The correct replacement arm is no longer available."
+          "The new arm is not in stock yet."
         ],
         "choices_ja": [
           "看板を一日中外しておく必要があるから。",
           "作業場所への立入りに隣店の許可が要るから。",
           "どのはしごでも壁のアンカーまで届かないから。",
-          "適切な交換用腕金が手に入らないから。"
+          "新しい腕金の在庫がまだないから。"
         ],
         "answer": 1,
         "explanation_ja": "階段を避けて隣店の前にはしごを置く必要があり、その店の許可が要るという条件を切り出しています。",
-        "question": "Why does the speaker say, \"There's one catch.\"?",
+        "question": "Why does the speaker say, \"There's one catch\"?",
         "question_ja": "話し手はなぜ「一つだけ問題があります」と言いますか。"
       },
       {
@@ -1703,7 +1703,7 @@
           "Which bracket arm the shop wants to order"
         ],
         "choices_ja": [
-          "看板の下に段が何段あるか",
+          "看板の下に階段が何段あるか",
           "看板を最初に付けた時期",
           "隣の店長がいついるか",
           "店がどの腕金を注文したいか"
@@ -1741,14 +1741,14 @@
         "choices": [
           "At a shop that mixes coatings",
           "In a laboratory that tests glass bottles",
-          "At a potter's demonstration studio",
-          "In a manufacturer's staff kitchen"
+          "At a pottery studio",
+          "At a showroom for bathroom tiles"
         ],
         "choices_ja": [
           "塗料を調合する店",
           "ガラス瓶を試験する研究所",
-          "陶芸実演の工房",
-          "メーカーの社員用給湯室"
+          "陶芸の工房",
+          "浴室タイルのショールーム"
         ],
         "answer": 0,
         "explanation_ja": "客が塗料を選び、調色カウンターで持ち帰り見本も受け取れる店です。",
@@ -1765,12 +1765,12 @@
         "choices_ja": [
           "調色カウンターの場所が分かりづらいから。",
           "試験容器を開けるために客が列に並ぶから。",
-          "分かれている状態で必要な情報が伝わるから。",
+          "分かれて見えることで役立つ情報が伝わるから。",
           "透明な側面で容器の傷が分かるから。"
         ],
         "answer": 2,
         "explanation_ja": "境目が見えることで、ベースに対して少量の着色材しか必要ないことが分かるためです。",
-        "question": "Why does the speaker say, \"The line is the point.\"?",
+        "question": "Why does the speaker say, \"The line is the point\"?",
         "question_ja": "話し手はなぜ「境目を見ていただくのが目的です」と言いますか。"
       },
       {
@@ -1806,7 +1806,7 @@
     "lines": [
       {
         "s": 0,
-        "text": "Attention at Runavel Airport. If you received a slip with the word “counter” at the self-service kiosk, please keep it. It isn't a boarding pass. For a small number of passengers, the kiosk reverses the two parts of a compound surname. We need to confirm the spelling before printing a pass."
+        "text": "Attention, Runavel Airport passengers. If you received a slip with the word \"counter\" at the self-service kiosk, please keep it. It isn't a boarding pass. For a small number of passengers, the kiosk reverses the two parts of a compound surname. We need to confirm the spelling before printing a pass."
       },
       {
         "s": 0,
@@ -1819,13 +1819,13 @@
         "choices": [
           "People already waiting for luggage at baggage claim",
           "Travelers referred by a check-in machine",
-          "Anyone who has lost a printed boarding pass",
+          "Anyone who has lost a boarding pass",
           "Agents replacing the green security signs"
         ],
         "choices_ja": [
           "手荷物受取所で荷物を待っている人",
           "搭乗手続き端末から窓口を案内された旅行者",
-          "発行された搭乗券をなくした人",
+          "搭乗券をなくした人",
           "保安区画の緑の標識を交換する係員"
         ],
         "answer": 1,
@@ -1838,16 +1838,16 @@
           "The green sign becomes unreadable during check-in.",
           "It issues a separate baggage tag for each hand item.",
           "It sends every customer to the wrong terminal.",
-          "A passenger's name may be stored incorrectly."
+          "A passenger's name may be processed incorrectly."
         ],
         "choices_ja": [
           "搭乗手続き中に緑色の表示が読めなくなる。",
           "手回り品ごとに手荷物タグが発行される。",
           "全員を誤ったターミナルへ案内してしまう。",
-          "乗客の氏名が誤って保存される場合がある。"
+          "乗客の氏名が誤って処理される場合がある。"
         ],
         "answer": 3,
-        "explanation_ja": "一部の複合姓で端末が2つの部分を逆順に保存する場合があると説明しています。",
+        "explanation_ja": "一部の複合姓で、端末が2つの部分を逆順にしてしまう場合があると説明しています。",
         "question": "What problem can occur at the kiosk?",
         "question_ja": "端末でどんな問題が起きることがありますか。"
       },
@@ -1895,13 +1895,13 @@
     "questions": [
       {
         "choices": [
-          "Staff who repaired the gallery windows",
+          "Window repair workers",
           "Customers ordering full-sized frames",
           "People learning the trade",
           "Specialists testing the longest production thread"
         ],
         "choices_ja": [
-          "展示施設の窓を修理する作業員",
+          "窓を修理する作業員",
           "本番サイズの枠を注文する客",
           "技術を習い始めた人",
           "製作用の最長の糸を試験する専門家"
@@ -1913,33 +1913,33 @@
       },
       {
         "choices": [
-          "A reduced size made corrections easier.",
-          "A full-sized cloth needed fewer colors to weave.",
-          "The long frames could also be moved to a window.",
-          "The shelf cannot support the small frame."
+          "Mistakes were easier to correct on a small frame.",
+          "Small frames used up much less of the colored thread.",
+          "Large frames took up too much space in the room.",
+          "Cloth from small frames sold for higher prices."
         ],
         "choices_ja": [
-          "小さいほうが間違いを直しやすかったから。",
-          "本番サイズの布には色数が少なくてよかったから。",
-          "長い枠も窓辺に移せたから。",
-          "小さい枠でも棚では支えられないから。"
+          "小さい枠のほうが間違いを直しやすかったから。",
+          "小さい枠のほうが色糸の使用量がずっと少なかったから。",
+          "大きい枠は部屋で場所を取りすぎたから。",
+          "小さい枠で織った布のほうが高く売れたから。"
         ],
         "answer": 0,
         "explanation_ja": "小さな枠は見習いが失敗した箇所を早くほどける利点がありました。",
-        "question": "Why does the speaker say, \"Bigger isn't always better.\"?",
+        "question": "Why does the speaker say, \"Bigger isn't always better\"?",
         "question_ja": "話し手はなぜ「大きければいいとは限りません」と言いますか。"
       },
       {
         "choices": [
           "The largest frame in the production room",
           "A sample with a corrected section",
-          "The window the apprentices moved to",
+          "The apprentices' window",
           "A collection of unused colored thread"
         ],
         "choices_ja": [
           "製作室で最も大きい枠",
           "一部を織り直した見本",
-          "見習いが枠を移動した先の窓",
+          "見習いが使った窓",
           "未使用の色糸のコレクション"
         ],
         "answer": 1,
@@ -1974,13 +1974,13 @@
       {
         "choices": [
           "When particular areas are swept",
-          "What types of mechanical sweepers are used",
+          "What machines are used",
           "Where queues can form near schools",
           "How many buses run during the morning"
         ],
         "choices_ja": [
           "特定の区域を清掃する時刻",
-          "使う機械清掃車の種類",
+          "使われる機械",
           "学校付近で列を作れる場所",
           "朝に運行するバスの台数"
         ],
@@ -1994,13 +1994,13 @@
           "The time of cleaning at the town's bus stops",
           "The order in which all streets are cleaned",
           "The number of cleaning rounds",
-          "The amount of litter dropped beside the stops"
+          "The amount of litter"
         ],
         "choices_ja": [
           "町のバス停付近を清掃する時刻",
           "すべての通りを清掃する順番",
           "清掃の巡回回数",
-          "バス停のそばに落ちるごみの量"
+          "ごみの量"
         ],
         "answer": 2,
         "explanation_ja": "同じ経路の順番を変えただけで、追加の巡回は行っていません。",
@@ -2009,13 +2009,13 @@
       },
       {
         "choices": [
-          "Before the early buses run tomorrow",
+          "Early tomorrow morning",
           "Once the cleaning crews have ordered new machines",
           "When students resume school",
           "After the department moves the affected bus stops"
         ],
         "choices_ja": [
-          "明日早朝のバスが走る前",
+          "明日の早朝",
           "清掃班が新しい機械を発注したとき",
           "学校が再開するとき",
           "該当のバス停を部署が移した後"
@@ -2040,25 +2040,25 @@
     "lines": [
       {
         "s": 0,
-        "text": "If your balcony door handle rattles when the door is open, Selvarick Fittings has a new clip that holds the handle in place. It attaches to the handle without any screws, and can be moved to a second door when the season changes. Bring a photo of your handle so we can check its width."
+        "text": "If your balcony door handle rattles when the door is open, Selvarick Fittings has a new clip that holds the handle in place. It attaches to the handle without any screws, and can be moved to a second door when the season changes."
       },
       {
         "s": 0,
-        "text": "That's as far as it goes. You still need to close the door and use your regular lock when you leave. We can fit the clip on our demonstration handle first, so you can try taking it off before buying it."
+        "text": "That's as far as it goes. You still need to close the door and use your regular lock when you leave. We can fit the clip on our demonstration handle first, so you can try taking it off before buying it. Measure your handle and bring us its width so we can find the right size."
       }
     ],
-    "translation_ja": "ベランダのドアを開けたとき取っ手がガタガタ鳴る方へ。セルヴァリック金具店に、取っ手を固定する新しいクリップがあります。ねじなしで取っ手に装着でき、季節が変わったら別のドアに移せます。取っ手の幅を確認するため、写真をお持ちください。\n\nできることはそこまでです。お出かけの際は、これまでどおりドアを閉めて鍵を掛けてください。店の実演用の取っ手にクリップを取り付けるので、購入前にご自身で外してみることもできます。",
+    "translation_ja": "ベランダのドアを開けたとき取っ手がガタガタ鳴る方へ。セルヴァリック金具店に、取っ手を固定する新しいクリップがあります。ねじなしで取っ手に装着でき、季節が変わったら別のドアに移せます。\n\nできることはそこまでです。お出かけの際は、これまでどおりドアを閉めて鍵を掛けてください。店の実演用の取っ手にクリップを取り付けるので、購入前にご自身で外してみることもできます。合うサイズを選べるよう、取っ手の幅を測ってお越しください。",
     "questions": [
       {
         "choices": [
-          "Lock a balcony door while it stays open",
-          "Replace a worn screw in a door handle",
+          "Stop a balcony door from being opened",
+          "Replace a worn screw",
           "Keep the entire balcony warmer in winter",
           "Reduce movement that causes noise"
         ],
         "choices_ja": [
-          "ベランダのドアを開けたまま施錠する。",
-          "ドアの取っ手の傷んだねじを交換する。",
+          "ベランダのドアが開かないようにする。",
+          "傷んだねじを交換する。",
           "冬にベランダ全体を暖かく保つ。",
           "音の原因となるがたつきを抑える。"
         ],
@@ -2069,21 +2069,21 @@
       },
       {
         "choices": [
-          "Customers need to buy another lock from the store.",
-          "The clip cannot secure the home when occupants leave.",
-          "The demonstration handle will be locked in place.",
-          "The regular lock must be replaced before using the clip."
+          "The clip cannot be moved to a second door.",
+          "The clip does not take the place of a lock.",
+          "The clip fits only one width of handle.",
+          "The clip cannot be removed once it is attached."
         ],
         "choices_ja": [
-          "客は店で別の鍵を買わなければならないから。",
-          "外出時に家を施錠する機能はないから。",
-          "実演用の取っ手は鍵で固定されるから。",
-          "クリップの使用前に従来の鍵を交換しなければならないから。"
+          "クリップは別のドアに移せない。",
+          "クリップは鍵の代わりにはならない。",
+          "クリップが合う取っ手の幅は1種類だけである。",
+          "クリップは一度付けると外せない。"
         ],
         "answer": 1,
         "explanation_ja": "外出時はクリップで代用できず、ドアを閉めて普段の鍵を使うよう伝えています。",
-        "question": "Why does the speaker say, \"That's as far as it goes.\"?",
-        "question_ja": "話し手はなぜ「できることはそこまでです」と言いますか。"
+        "question": "What does the speaker mean when she says, \"That's as far as it goes\"?",
+        "question_ja": "話し手が「できることはそこまでです」と言うとき、何を意味していますか。"
       },
       {
         "choices": [
@@ -2099,7 +2099,7 @@
           "店内で取り外しを試す。"
         ],
         "answer": 3,
-        "explanation_ja": "実演用の取っ手に装着したクリップをご自身で外して試せます。",
+        "explanation_ja": "実演用の取っ手に装着したクリップを自分で外してみることができます。",
         "question": "What can customers do before buying the clip?",
         "question_ja": "客はクリップを買う前に何ができますか。"
       }
@@ -2125,7 +2125,7 @@
         "text": "The demonstration uses two small wooden models. One looks balanced, but don't cast your vote yet. The models are light enough to turn around, and our guest will invite you to handle them once she finishes the introduction. Please leave them on the table until then."
       }
     ],
-    "translation_ja": "多くの人は公共の像の台座のそばを通っても、上の重さをどう支える設計か考えることはありません。次の講演者はこうした台座を手掛けています。正面からは真ん中に見える支えでも、側面から見ると中央をずらす必要がある理由を示します。\n\n実演では小さな木製模型を2つ使います。一つはつり合っているように見えますが、どちらか決めるのはお待ちください。どちらも回せる軽さです。ゲストの導入が終わったら手に取るよう案内します。それまでは机の上に置いておいてください。",
+    "translation_ja": "多くの人は公共の像の台座のそばを通っても、上の重さをどう支える設計か考えることはありません。次の講演者はこうした台座を手掛けています。正面からは真ん中に見える支えでも、側面から見ると中央をずらす必要がある理由を示します。\n\n実演では小さな木製模型を2つ使います。一つはつり合っているように見えますが、どちらか決めるのはお待ちください。どちらも回せる軽さです。ゲストが前置きの説明を終えたら、手に取るよう案内します。それまでは机の上に置いておいてください。",
     "questions": [
       {
         "choices": [
@@ -2147,37 +2147,37 @@
       },
       {
         "choices": [
-          "Another angle may change the audience's judgment.",
-          "The vote will choose which speaker goes next.",
-          "The light in the room will be switched off soon.",
-          "Only guests at the front can vote during the introduction."
+          "The view from another side may differ.",
+          "A third model has yet to be shown.",
+          "The guest will explain the voting rules first.",
+          "The models have not been completely assembled."
         ],
         "choices_ja": [
-          "違う角度から見ると聴衆の判断が変わり得るから。",
-          "投票で次の講演者を選ぶから。",
-          "間もなく会場の明かりが消えるから。",
-          "導入中は前列の来客だけ投票できるから。"
+          "別の側から見ると違って見えるかもしれない。",
+          "3つ目の模型がまだ出されていない。",
+          "先にゲストが投票の規則を説明する。",
+          "模型がまだ完全に組み立てられていない。"
         ],
         "answer": 0,
-        "explanation_ja": "正面で均等に見えても側面で違う場合があるため、一方の見た目だけで決めず、回して確認できる段階まで待つよう促しています。",
-        "question": "Why does the speaker say, \"One looks balanced, but don't cast your vote yet.\"?",
-        "question_ja": "話し手はなぜ「一つはつり合っているように見えますが、どちらか決めるのはお待ちください」と言いますか。"
+        "explanation_ja": "正面でつり合って見えても側面からは違う場合があるため、一方の見た目だけで決めず、手に取って回せるまで待つよう促しています。",
+        "question": "What does the speaker mean when he says, \"don't cast your vote yet\"?",
+        "question_ja": "話し手が「どちらか決めるのはお待ちください」と言うとき、何を意味していますか。"
       },
       {
         "choices": [
           "Design a new base during the introduction.",
-          "Take a wooden model away from the event.",
+          "Take a model home.",
           "Move one of the public statues to the table.",
           "Examine the scale objects by hand."
         ],
         "choices_ja": [
-          "導入中に新しい台座を設計する。",
-          "木製模型を催しから持ち帰る。",
+          "前置きの説明の間に新しい台座を設計する。",
+          "模型を持ち帰る。",
           "公共の像の一つを机の上に移す。",
           "模型を手に取って調べる。"
         ],
         "answer": 3,
-        "explanation_ja": "講演者の導入が終わったら、2つの模型を手に取って回せます。",
+        "explanation_ja": "ゲストが前置きの説明を終えたら、2つの模型を手に取って回せます。",
         "question": "What can listeners do later?",
         "question_ja": "聞き手は後で何ができますか。"
       }
@@ -2196,14 +2196,14 @@
     "lines": [
       {
         "s": 0,
-        "text": "In today's finishing lesson, we'll practice cleaning the edge of a print without removing the marks that tell us how it was made. Those marks are shallow impressions. Turn the print slightly and the lamp will bring their shadows into view. Start by holding the sheet at a slight angle under the lamp."
+        "text": "In today's finishing lesson, we'll practice cleaning the edge of a print without removing the marks that tell us how it was made. Those marks are shallow impressions, so they can be hard to see. Start by holding the sheet at a slight angle under the lamp. The light will bring their shadows into view."
       },
       {
         "s": 0,
         "text": "Once you've spotted the marks, lay a narrow strip of clean paper over them. Brush away from that strip, rather than toward it. If the strip moves, stop and reposition it before you continue. We'll compare the protected areas after everyone finishes."
       }
     ],
-    "translation_ja": "今日の仕上げ実習では、作り方を示す跡を消さずに版画の縁を清掃する練習をします。こうした跡は浅いくぼみです。版画を少し傾けると照明でその影が見えるようになります。最初は照明の下で紙をわずかに傾けて持ちましょう。\n\n跡を見つけたら、その上に細長い清潔な紙を載せます。紙のほうへ払うのではなく、紙から離れる方向へ払ってください。紙が動いたらいったん手を止め、位置を戻してから続けます。全員の作業が終わったら、保護した箇所を見比べます。",
+    "translation_ja": "今日の仕上げ実習では、作り方を示す跡を消さずに版画の縁を清掃する練習をします。こうした跡は浅いくぼみなので、見えにくいことがあります。まず照明の下で紙をわずかに傾けて持ちましょう。光でくぼみの影が見えるようになります。\n\n跡を見つけたら、その上に細長い清潔な紙を載せます。紙のほうへ払うのではなく、紙から離れる方向へ払ってください。紙が動いたらいったん手を止め、位置を戻してから続けます。全員の作業が終わったら、保護した箇所を見比べます。",
     "questions": [
       {
         "choices": [
@@ -2225,13 +2225,13 @@
       },
       {
         "choices": [
-          "To make the edge curl away from the lamp",
+          "To keep the edge from curling",
           "To slide a second print under the workbench",
           "To remove the paper strip as quickly as possible",
           "To make subtle details easier to spot"
         ],
         "choices_ja": [
-          "縁が照明と反対に反るようにするため",
+          "縁が反らないようにするため",
           "別の版画を作業台の下へ滑り込ませるため",
           "紙の細片をできる限り早く外すため",
           "かすかな跡を見つけやすくするため"
@@ -2243,16 +2243,16 @@
       },
       {
         "choices": [
-          "Brush toward the protected area.",
+          "Hold it down and keep brushing.",
           "Pause and put it back in place.",
-          "Set the lamp at the end of the bench.",
-          "Replace the print with a blank sheet."
+          "Swap it for a wider strip.",
+          "Show the print to the instructor."
         ],
         "choices_ja": [
-          "保護した箇所に向かって払う。",
+          "押さえたまま払い続ける。",
           "手を止め、元の位置に戻す。",
-          "照明を作業台の端に置く。",
-          "版画を無地の紙に取り替える。"
+          "もっと幅の広い紙に替える。",
+          "版画を講師に見せる。"
         ],
         "answer": 1,
         "explanation_ja": "紙がずれた場合は作業を停止して保護用の紙を正しい位置に直します。",
@@ -2274,14 +2274,14 @@
     "lines": [
       {
         "s": 0,
-        "text": "Thank you for calling the public repair voucher line. If you recently submitted a voucher and want to check whether it arrived, press one. The status may still say “received” even after a technician has started the work. Technicians update the status only when they close a job."
+        "text": "Thank you for calling the city repair request line. If you recently submitted a request and want to check whether it arrived, press one. The status may still say \"received\" even after a technician has started the work. Technicians update the status only when they close a job."
       },
       {
         "s": 0,
-        "text": "If you were asked for a different contact number, press two to add it without submitting another voucher. Use the same voucher code you entered originally. The new number goes on the existing repair record. If you no longer have that code, stay on the line and wait for an agent."
+        "text": "If you were asked for a different contact number, press two to add it without submitting another request. Use the same request code you entered originally. The new number goes on the existing repair record. If you no longer have that code, stay on the line and wait for an agent."
       }
     ],
-    "translation_ja": "公共の修理券案内にお電話いただき、ありがとうございます。最近修理券を提出し、届いたか確かめたい方は1を押してください。技術者が作業を始めても、表示が「受付済み」のままの場合があります。技術者が状況を更新するのは作業が終わった時点だけです。\n\n別の連絡先番号を求められた場合は、修理券を再提出せず、2を押して番号を追加できます。最初と同じ修理券コードをお使いください。既存の修理記録に新しい番号を書き加えます。そのコードがお手元にない場合は、電話を切らずに係員をお待ちください。",
+    "translation_ja": "市の修理依頼窓口にお電話いただき、ありがとうございます。最近修理依頼を提出し、届いたか確かめたい方は1を押してください。技術者が作業を始めても、表示が「受付済み」のままの場合があります。技術者が状況を更新するのは作業が終わった時点だけです。\n\n別の連絡先番号を求められた場合は、修理依頼を再提出せず、2を押して番号を追加できます。最初と同じ修理依頼コードをお使いください。既存の修理記録に新しい番号を書き加えます。そのコードがお手元にない場合は、電話を切らずに係員をお待ちください。",
     "questions": [
       {
         "choices": [
@@ -2297,39 +2297,39 @@
           "すべての作業について技術者の連絡先"
         ],
         "answer": 1,
-        "explanation_ja": "修理券が届いたか確認したい人には1を押すよう案内しています。",
-        "question": "What kind of follow-up does pressing one provide?",
-        "question_ja": "1を押すとどんな確認ができますか。"
+        "explanation_ja": "修理依頼が届いたか確認したい人には1を押すよう案内しています。",
+        "question": "What can callers get by pressing one?",
+        "question_ja": "1を押すと何が得られますか。"
       },
       {
         "choices": [
           "The repair has been closed by the technician.",
-          "A second voucher needs to be submitted.",
+          "A second request needs to be submitted.",
           "The assignment may already be underway.",
           "The contact number has been removed from the record."
         ],
         "choices_ja": [
           "技術者が作業を終了している。",
-          "別の修理券を提出する必要がある。",
+          "別の修理依頼を提出する必要がある。",
           "作業がすでに進行中の場合がある。",
           "記録から連絡先番号が削除された。"
         ],
         "answer": 2,
         "explanation_ja": "技術者は完了時に状況を変えるため、すでに作業を始めていても「受付済み」と表示され得ます。",
-        "question": "What is suggested about a “received” status?",
+        "question": "What is suggested about a \"received\" status?",
         "question_ja": "「受付済み」という表示について何が示唆されますか。"
       },
       {
         "choices": [
-          "Submit a fresh voucher with a different code.",
+          "Submit a fresh request with a different code.",
           "Remain connected for personal assistance.",
-          "Press two to obtain a technician's number.",
+          "Press two to get a new code.",
           "Close the repair record from the telephone menu."
         ],
         "choices_ja": [
-          "別のコードで修理券を再提出する。",
+          "別のコードで修理依頼を再提出する。",
           "電話を切らず係員の対応を待つ。",
-          "2を押して技術者の番号を得る。",
+          "2を押して新しいコードを得る。",
           "電話のメニューで修理記録を終了する。"
         ],
         "answer": 1,
@@ -2352,7 +2352,7 @@
     "lines": [
       {
         "s": 0,
-        "text": "This is a reminder for everyone drawing samples from the test line. From today, take your sample after the material passes the cooling wheel. We previously took it above the wheel, but the samples were still changing shape by the time they reached the inspection bench."
+        "text": "This is a reminder for everyone drawing samples from the test line. From today, take your sample after the material passes the cooling wheel. We used to take it before the wheel, but the samples were still changing shape by the time they reached the inspection bench."
       },
       {
         "s": 0,
@@ -2363,7 +2363,7 @@
     "questions": [
       {
         "choices": [
-          "The sheet used for recording the time",
+          "The sheet for recording times",
           "The usual point for taking specimens",
           "The temperature at the inspection bench",
           "The type of container used at every station"
@@ -2399,7 +2399,7 @@
       },
       {
         "choices": [
-          "A different inspection bench",
+          "A different bench",
           "A tag with two times on it",
           "A letter on its bag",
           "A mark on the cooling wheel"
@@ -2412,8 +2412,8 @@
         ],
         "answer": 2,
         "explanation_ja": "旧位置で取った試料の袋にはEと書くよう求めています。",
-        "question": "What distinguishes an early sample during the trial?",
-        "question_ja": "試験期間中、早い位置の試料はどう見分けられますか。"
+        "question": "What will identify an early sample this week?",
+        "question_ja": "今週、早い位置で取った試料は何で見分けられますか。"
       }
     ]
   },
@@ -2434,10 +2434,10 @@
       },
       {
         "s": 0,
-        "text": "Let's give it time to show up. A change to the confirmation would also change the amount listed on your payment slip. We want to let the credit post first. If the revised balance is missing when the statement arrives, please call the bookkeeping desk and mention the booth number."
+        "text": "Let's hold off on changing that. A change to the confirmation would also change the amount listed on your payment slip. We want to let the credit post first. If the revised balance is missing when the statement arrives, please call the bookkeeping desk and mention the booth number."
       }
     ],
-    "translation_ja": "こんにちは。テルヴァネル展示サービスの経理担当です。ブース代の未使用分を新しい展示に充当するご依頼についてお電話しました。会計責任者が振替を承認しました。次の明細に反映されますが、今朝お送りした確認書には従来の合計額が載っています。\n\n反映されるまで待ちましょう。確認書を変更すると、払込票に記された額も変わります。先に充当分を計上させたいのです。明細書が届いても修正された残額が載っていない場合は、経理窓口へ電話してブース番号をお伝えください。",
+    "translation_ja": "こんにちは。テルヴァネル展示サービスの経理担当です。ブース代の未使用分を新しい展示に充当するご依頼についてお電話しました。会計責任者が振替を承認しました。次の明細に反映されますが、今朝お送りした確認書には変更前の合計額が載っています。\n\nその変更は少し待ちましょう。確認書を変更すると、払込票に記された額も変わります。先に充当分を計上させたいのです。明細書が届いても修正された残額が載っていない場合は、経理窓口へ電話してブース番号をお伝えください。",
     "questions": [
       {
         "choices": [
@@ -2453,37 +2453,37 @@
           "古い展示の代金を二重に払うこと"
         ],
         "answer": 2,
-        "explanation_ja": "従来のブース料金の未使用分を新しい展示に振り替えることが承認されました。",
+        "explanation_ja": "ブース代の未使用分を新しい展示に振り替えることが承認されました。",
         "question": "What has been approved?",
         "question_ja": "何が承認されましたか。"
       },
       {
         "choices": [
-          "The booth number cannot be used for the new display.",
-          "The credit needs to be entered before the amount is changed.",
-          "The amount on the next statement has already been corrected.",
-          "The treasurer decided to cancel the original transfer."
+          "The treasurer has to sign the confirmation first.",
+          "A credit should be recorded beforehand.",
+          "The cost of the new display may go up.",
+          "The payment slip has already been mailed."
         ],
         "choices_ja": [
-          "ブース番号が新しい展示には使えないから。",
-          "金額を変更する前に充当分を記録する必要があるから。",
-          "次の明細の額はすでに修正されたから。",
-          "会計責任者が最初の振替を取り消したから。"
+          "先に会計責任者が確認書に署名する必要があるから。",
+          "その前に充当分を記録しておくべきだから。",
+          "新しい展示の費用が上がるかもしれないから。",
+          "払込票をすでに郵送したから。"
         ],
         "answer": 1,
-        "explanation_ja": "先に充当を計上しないと、確認書の変更が払込票の金額にも影響するためです。",
-        "question": "Why does the speaker say, \"Let's give it time to show up.\"?",
-        "question_ja": "話し手はなぜ「反映されるまで待ちましょう」と言いますか。"
+        "explanation_ja": "確認書を変更すると払込票の金額も変わるため、先に充当分を計上させたいと説明しています。",
+        "question": "Why does the speaker say, \"Let's hold off on changing that\"?",
+        "question_ja": "話し手はなぜ「その変更は少し待ちましょう」と言いますか。"
       },
       {
         "choices": [
-          "As soon as the morning confirmation arrives",
+          "When the confirmation arrives",
           "If the bill doesn't reflect the change",
           "Before the treasurer looks at the transfer request",
           "If they want to keep the old total permanently"
         ],
         "choices_ja": [
-          "朝の確認書が届き次第",
+          "確認書が届いたとき",
           "請求明細に変更が反映されていない場合",
           "会計責任者が振替依頼を見る前",
           "元の合計額を恒久的に維持したい場合"
@@ -2515,19 +2515,19 @@
         "text": "Please don't force a pole that won't stand straight. Lay it on the counter if the rubber cover won't go into a cup. Some poles still have the wide covers used in the snow display, and a member of staff can change those for you."
       }
     ],
-    "translation_ja": "ヴェンラレク・スポーツ用品店のお客様、見本の歩行用ポールは持ち手を上にしてスタンドにお戻しください。階段脇の旧型スタンドは上下が逆でしたが、新しいものは底に深い受けがあります。ゴムカバーをすり減らさずに先端を支えます。\n\nまっすぐ立たないポールを無理に入れないでください。ゴムカバーが受けに入らなければカウンターに置いてください。雪用展示で使う幅広のカバーが付いたままのポールもあり、スタッフが取り替えられます。",
+    "translation_ja": "ヴェンラレク・スポーツ用品店のお客様、見本のウォーキングポールは持ち手を上にしてスタンドにお戻しください。階段脇の旧型スタンドは上下が逆でしたが、新しいものは底に深い受けがあります。ゴムカバーをすり減らさずに先端を支えます。\n\nまっすぐ立たないポールを無理に入れないでください。ゴムカバーが受けに入らなければカウンターに置いてください。雪用展示で使う幅広のカバーが付いたままのポールもあり、スタッフが取り替えられます。",
     "questions": [
       {
         "choices": [
           "Return them handle-end up.",
           "Remove every rubber cover before returning them.",
-          "Put them beside the stairway stand.",
+          "Leave them by the stairs.",
           "Bring one sample at a time to the checkout clerk."
         ],
         "choices_ja": [
           "持ち手を上にして戻す。",
           "ゴムカバーをすべて外してから戻す。",
-          "階段脇のスタンドの隣に置く。",
+          "階段のそばに置く。",
           "レジ係に見本を1本ずつ持っていく。"
         ],
         "answer": 0,
@@ -2537,13 +2537,13 @@
       },
       {
         "choices": [
-          "Its grip has been damaged by the stairway.",
+          "Its grip may be damaged.",
           "Its length has changed in the snow display.",
           "Its label may be attached to the rubber handle.",
           "Its tip covering may be too broad."
         ],
         "choices_ja": [
-          "階段で持ち手が傷んでいるから。",
+          "持ち手が傷んでいることがあるから。",
           "雪用展示で長さが変わったから。",
           "ラベルがゴムの持ち手に付いているから。",
           "先端カバーの幅が広すぎることがあるから。"
@@ -2555,13 +2555,13 @@
       },
       {
         "choices": [
-          "In the old stairway stand",
-          "On the service surface",
+          "In the old stand",
+          "On a store counter",
           "Under the display of snow equipment",
           "Beside the rubber covers in the base cups"
         ],
         "choices_ja": [
-          "階段脇の古いスタンド",
+          "古いスタンド",
           "カウンターの上",
           "雪用具展示の下",
           "底の受けのゴムカバーのそば"
@@ -2590,21 +2590,21 @@
       },
       {
         "s": 0,
-        "text": "Don't go by what you can see. Check the little screen above the rail before you roll your bicycle into a gap. If you don't have a bicycle reservation, wait at the door until the attendant tells you where to go. It may show a reservation even if no bicycle is there."
+        "text": "Don't go by what you can see. Check the little screen above the rail before you roll your bicycle into a gap. It may show a reservation even if no bicycle is there. If you don't have a bicycle reservation, wait at the door until the attendant tells you where to go."
       }
     ],
-    "translation_ja": "セルメレク駅をご利用のお客様へ。次の列車の自転車用スペースは、すべて下のレールに新しい固定方式を備えています。車両に入る際は前輪を床に置いたままにしてください。そのあと後輪を黄色い棒の間に入れます。係員が自転車ごとの位置を確認します。\n\n見た目だけで判断しないでください。自転車を入れる前に、レールの上の小さな画面を確認してください。自転車用区画の予約がなければ、係員が案内するまでドアの所でお待ちください。自転車が置かれていなくても予約が表示されることがあります。",
+    "translation_ja": "セルメレク駅をご利用のお客様へ。次の列車の自転車用スペースは、すべて下のレールに新しい固定方式を備えています。車両に入る際は前輪を床に置いたままにしてください。そのあと後輪を黄色い棒の間に入れます。係員が自転車ごとの位置を確認します。\n\n見た目だけで判断しないでください。自転車を入れる前に、レールの上の小さな画面を確認してください。自転車が置かれていなくても予約が表示されることがあります。自転車用区画の予約がなければ、係員が案内するまでドアの所でお待ちください。",
     "questions": [
       {
         "choices": [
           "People returning rented bikes outside the station",
-          "Staff replacing the yellow platform bars",
+          "Staff replacing the bars",
           "Customers buying tickets for a later train",
           "Passengers bringing cycles aboard"
         ],
         "choices_ja": [
           "駅の外でレンタサイクルを返す人",
-          "ホームの黄色い棒を交換する職員",
+          "棒を交換する職員",
           "後の列車の乗車券を買う客",
           "自転車を車内に持ち込む乗客"
         ],
@@ -2616,24 +2616,24 @@
       {
         "choices": [
           "An unused slot may be assigned to someone.",
-          "Yellow bars have been reserved for staff bicycles.",
+          "Yellow bars are for staff bicycles.",
           "The screen will stay blank until the train leaves.",
           "Passengers must leave the carriage to make a reservation."
         ],
         "choices_ja": [
-          "使われていない区画も予約済みの場合があるから。",
-          "黄色い棒は職員の自転車用に確保されているから。",
-          "列車が出発するまで画面に何も出ないから。",
-          "予約のために乗客が車両を出る必要があるから。"
+          "使われていない区画も予約済みの場合がある。",
+          "黄色い棒は職員の自転車用である。",
+          "列車が出発するまで画面に何も出ない。",
+          "予約するには乗客が車両を出る必要がある。"
         ],
         "answer": 0,
         "explanation_ja": "現時点で自転車が置かれていなくても予約済みの場合があり、画面で確認するよう促しています。",
-        "question": "Why does the speaker say, \"Don't go by what you can see.\"?",
-        "question_ja": "話し手はなぜ「見た目だけで判断しないでください」と言いますか。"
+        "question": "What does the speaker imply when she says, \"Don't go by what you can see\"?",
+        "question_ja": "話し手が「見た目だけで判断しないでください」と言うとき、何を示唆していますか。"
       },
       {
         "choices": [
-          "The tire pressure on each bicycle",
+          "Each bicycle's tire pressure",
           "The booking information on every passenger's ticket",
           "How each cycle has been placed",
           "Whether the train can depart with the carriage door open"
@@ -2664,25 +2664,25 @@
     "lines": [
       {
         "s": 0,
-        "text": "You can see the original canal route through this glass floor. The dark strip on the left shows where boats once entered the basin. We installed a second strip across it to show the foot crossing that appeared after the water was drained. The strips are made of the same stone, so color won't tell you which is older."
+        "text": "You can see the original canal route through this glass floor. The strip on the left shows where boats once entered the basin. We installed a second strip across it to show the foot crossing that appeared after the water was drained. The strips are made of the same stone, so color won't tell you which is older."
       },
       {
         "s": 0,
-        "text": "Look at which edge continues underneath the other. The exhibit uses that overlap to show which route came first. In the next room, we'll look at an old plan from before either of these stone outlines was installed. Please keep the center panel clear."
+        "text": "Look at which edge continues underneath the other. The exhibit uses that overlap to show which route came first. In the next room, we'll look at an old plan drawn before the water was drained. Please keep the center panel clear."
       }
     ],
-    "translation_ja": "このガラスの床を通して昔の水路が見られます。左の濃い帯は船が水域に入った場所です。その上を横切るように、排水後にできた歩行者用の通路を示す帯を付けました。帯は同じ石でできていて、色ではどちらが古いか分かりません。\n\nどちらの縁がもう一方の下に続いているかを見てください。この重なりでどちらの経路が先にできたか示す展示です。次の部屋では、この2つの石の輪郭を設ける前の古い図面を見ます。中央のガラス板の上は空けておいてください。",
+    "translation_ja": "このガラスの床を通して昔の水路が見られます。左の帯は船が水域に入った場所です。その上を横切るように、排水後にできた歩行者用の通路を示す帯を付けました。帯は同じ石でできていて、色ではどちらが古いか分かりません。\n\nどちらの縁がもう一方の下に続いているかを見てください。この重なりでどちらの経路が先にできたか示す展示です。次の部屋では、水が抜かれる前に描かれた古い図面を見ます。中央のガラス板の上は空けておいてください。",
     "questions": [
       {
         "choices": [
           "An additional dock for large boats",
-          "The source of the stone in the floor",
+          "The source of the stone",
           "A route for people on foot",
           "The route by which the basin was drained"
         ],
         "choices_ja": [
           "大型船用の追加の船着き場",
-          "床石の産地",
+          "石の産地",
           "歩行者の通路",
           "水域の排水に使った経路"
         ],
@@ -2723,7 +2723,7 @@
           "来館者が歩ける目印付きのガラス板"
         ],
         "answer": 0,
-        "explanation_ja": "来館者は石の帯を取り付ける前に作られた古い図面を次の部屋で見ます。",
+        "explanation_ja": "次の部屋では、水が抜かれる前に描かれた古い図面を見ると言っています。",
         "question": "What is in the next room?",
         "question_ja": "次の部屋には何がありますか。"
       }
@@ -2771,21 +2771,21 @@
       },
       {
         "choices": [
-          "An indoor waiting area can be enlarged.",
+          "There will be room to line up inside.",
           "The teaching room can fit a larger water supply.",
           "The tool cabinet will open earlier each day.",
           "Loaned tools can be cleaned outdoors in the rain."
         ],
         "choices_ja": [
-          "室内で待機できる場所が広がる。",
+          "屋内に並べる場所ができる。",
           "教室に大きな給水設備が収まる。",
           "工具棚が毎日早く開くようになる。",
           "貸出工具を屋外の雨で洗える。"
         ],
         "answer": 0,
         "explanation_ja": "空いたところを使って雨の日に屋内で列を作れます。",
-        "question": "What benefit will the move provide near the entrance?",
-        "question_ja": "移設で入口付近にはどんな利点がありますか。"
+        "question": "What benefit is the move expected to provide?",
+        "question_ja": "移設によってどんな利点が見込まれていますか。"
       },
       {
         "choices": [
@@ -2824,10 +2824,10 @@
       },
       {
         "s": 0,
-        "text": "Carry it like a tray. The cover stops the pieces bouncing out during a short move, but it isn't designed to grip them against gravity. You can slip the pad under most couches if you lower it evenly and leave the handles flat."
+        "text": "Carry it like a tray. The cover stops the pieces bouncing out during a short move, but it won't hold them in place if the pad tips. You can slip the pad under most couches if you lower it evenly and leave the handles flat."
       }
     ],
-    "translation_ja": "食卓を1週間占領せずにパズルを広げる場所が欲しい方へ。テッセルヴォーン・ボードでは、浅い縁と滑らかなカバーの付いた台を作っています。食卓を使うときは台にカバーを載せ、2つを一緒に運んでください。途中のパズルは中に残ります。\n\nお盆のように運んでください。短い移動ならピースが飛び出るのをカバーが防ぎますが、重力に逆らって固定するものではありません。水平に下ろし、取っ手を倒せば多くのソファの下に入れられます。",
+    "translation_ja": "食卓を1週間占領せずにパズルを広げる場所が欲しい方へ。テッセルヴォーン・ボードでは、浅い縁と滑らかなカバーの付いた台を作っています。食卓を使うときは台にカバーを載せ、2つを一緒に運んでください。途中のパズルは中に残ります。\n\nお盆のように運んでください。短い移動ならピースが飛び出るのをカバーが防ぎますが、台が傾くとピースを押さえておけません。水平に下ろし、取っ手を倒せば多くのソファの下に入れられます。",
     "questions": [
       {
         "choices": [
@@ -2849,20 +2849,20 @@
       },
       {
         "choices": [
-          "The cover is meant to hold drinking glasses.",
-          "The table cannot support it if the handles are flat.",
-          "The pad's rim must face down when lifted.",
-          "Tilting it may disturb the arrangement inside."
+          "The pad is too heavy to lift with one hand.",
+          "The handles are only for hanging it up.",
+          "The rim could scratch the dining table.",
+          "The cover does not hold the pieces tightly."
         ],
         "choices_ja": [
-          "カバーに飲み物のグラスを置くためのものだから。",
-          "持ち手を倒すと食卓が支えられないから。",
-          "持ち上げるとき台の縁を下に向ける必要があるから。",
-          "傾けると中の配置が崩れることがあるから。"
+          "台は片手で持ち上げるには重すぎるから。",
+          "取っ手は掛けておくためだけのものだから。",
+          "縁で食卓に傷が付くことがあるから。",
+          "カバーはピースをしっかり固定しないから。"
         ],
         "answer": 3,
-        "explanation_ja": "カバーは飛び出しを抑えますが、傾けたときに重力で動くピースを固定する機能はありません。",
-        "question": "Why does the speaker say, \"Carry it like a tray.\"?",
+        "explanation_ja": "カバーは飛び出しを防ぎますが、台が傾くとピースを押さえておけないので、水平に運ぶよう伝えています。",
+        "question": "Why does the speaker say, \"Carry it like a tray\"?",
         "question_ja": "話し手はなぜ「お盆のように運んでください」と言いますか。"
       },
       {
@@ -2989,13 +2989,13 @@
         "choices": [
           "Staff accepting deliveries",
           "Employees packing parcels for shipment",
-          "Couriers learning to drive a trolley",
+          "Couriers using trolleys",
           "Customers collecting orders from the counter"
         ],
         "choices_ja": [
           "荷物を受け取る担当者",
           "発送に向けて荷物を梱包する社員",
-          "台車の動かし方を学ぶ配達員",
+          "台車を使う配達員",
           "窓口で注文品を引き取る顧客"
         ],
         "answer": 0,
@@ -3007,7 +3007,7 @@
         "choices": [
           "Sending the courier a second shipping label",
           "Protecting the surface of the trolley from scratches",
-          "Capturing package information without lifting it",
+          "Capturing package information without lifting the parcel",
           "Measuring whether a parcel fits on the counter"
         ],
         "choices_ja": [
@@ -3032,7 +3032,7 @@
           "受付台の読み取り機器の裏",
           "元の荷物の側面",
           "台車の平らな板の下",
-          "その日の分を整理する封筒の中"
+          "その日の配達記録と同じ場所"
         ],
         "answer": 3,
         "explanation_ja": "読み取り後は、その日の到着分を入れる封筒に控えを入れます。",
@@ -3058,10 +3058,10 @@
       },
       {
         "s": 0,
-        "text": "Ready isn't always ready to take. Please wait for the system to say the whole job can be collected unless you specifically requested separate pickups. If you need to collect only the finished files today, press four to discuss that with the print desk."
+        "text": "Don't set off just yet. Please come in only after the system says the whole job can be collected, unless you specifically requested separate pickups. If you need to collect only the finished files today, press four to discuss that with the print desk."
       }
     ],
-    "translation_ja": "ナーヴェセル印刷窓口です。注文の進み具合を聞くには、受取票の下半分の番号を入力してください。複数のファイルをまとめて送った方には、注文の一部だけができていると案内する場合があります。一部のファイルに特別な製本指定があるとこうなります。\n\n仕上がったからといって、いつも引き取れるとは限りません。個別の引き取りを指定していなければ、注文全体が受け取れるという案内をお待ちください。今日中にできた分だけ回収したい場合は、4を押して印刷窓口とご相談ください。",
+    "translation_ja": "ナーヴェセル印刷窓口です。注文の進み具合を聞くには、受取票の下半分の番号を入力してください。複数のファイルをまとめて送った方には、注文の一部だけができていると案内する場合があります。一部のファイルに特別な製本指定があるとこうなります。\n\nまだお出かけにならないでください。個別の引き取りを指定した場合を除き、注文全体が受け取れると案内されてからお越しください。今日中にできた分だけ回収したい場合は、4を押して印刷窓口とご相談ください。",
     "questions": [
       {
         "choices": [
@@ -3096,8 +3096,8 @@
         ],
         "answer": 1,
         "explanation_ja": "分割受取を指定していなければ、全体がそろうまで受取案内が出ません。",
-        "question": "Why does the speaker say, \"Ready isn't always ready to take.\"?",
-        "question_ja": "話し手はなぜ「仕上がったからといって、いつも引き取れるとは限りません」と言いますか。"
+        "question": "Why does the speaker say, \"Don't set off just yet\"?",
+        "question_ja": "話し手はなぜ「まだお出かけにならないでください」と言いますか。"
       },
       {
         "choices": [
@@ -3136,10 +3136,10 @@
       },
       {
         "s": 0,
-        "text": "The clips don't need to come off all at once. If a binder still holds sheets that aren't in the archive, leave the sheets clipped together. We'll remove the clip after someone checks the entry. Put that binder in the drawer marked Pending instead of on a sorting cart."
+        "text": "The clips don't need to come off all at once. If a binder still holds sheets that aren't in the archive, leave the sheets clipped together. We'll remove the clip after someone checks the archive record. Put that binder in the drawer marked Pending instead of on a sorting cart."
       }
     ],
-    "translation_ja": "今日、文書室の片付けをする皆さん、茶色のバインダーの金属クリップは取っておいてください。新しいつり下げ式ファイルには使いませんが、来館者センター向けに作っている展示板に合います。仕分けカートごとにばらの部品用の容器を置きます。\n\nクリップを一斉に外す必要はありません。まだ保管登録のない書類が入ったバインダーは、書類を留めたままにしてください。記録を確認してからクリップを外します。そのバインダーは仕分けカートには載せず、保留と書かれた引き出しに置いてください。",
+    "translation_ja": "今日、文書室の片付けをする皆さん、茶色のバインダーの金属クリップは取っておいてください。新しいつり下げ式ファイルには使いませんが、来館者センター向けに作っている展示板に合います。仕分けカートごとにばらの部品用の容器を置きます。\n\nクリップを一斉に外す必要はありません。まだ保管登録のない書類が入ったバインダーは、書類を留めたままにしてください。保管記録を確認してからクリップを外します。そのバインダーは仕分けカートには載せず、保留と書かれた引き出しに置いてください。",
     "questions": [
       {
         "choices": [
@@ -3150,7 +3150,7 @@
         ],
         "choices_ja": [
           "つり下げ式ファイルに必要だから。",
-          "別の展示に使えるから。",
+          "新しい展示に使えるから。",
           "仕分けカートを確認した時刻を示すから。",
           "バインダーの業者に返却する必要があるから。"
         ],
@@ -3235,7 +3235,7 @@
         "answer": 3,
         "explanation_ja": "実際に屋内レールで留め具を使い、横断幕がしっかり留まることを確認済みです。",
         "question": "What has already been tested?",
-        "question_ja": "何はすでに試しましたか。"
+        "question_ja": "すでに試したのは何ですか。"
       },
       {
         "choices": [
@@ -3245,15 +3245,15 @@
           "The clips won't arrive until the following month."
         ],
         "choices_ja": [
-          "後日の設置でひもが必要になるから。",
-          "公会堂が今週末に屋外レールを移す予定だから。",
-          "来月より前に横断幕を交換しなければならないから。",
-          "留め具は翌月まで届かないから。"
+          "後日の設置でひもが必要になるかもしれない。",
+          "公会堂が今週末に屋外レールを移す予定である。",
+          "来月より前に横断幕を交換しなければならない。",
+          "留め具は翌月まで届かない。"
         ],
         "answer": 0,
         "explanation_ja": "次回屋外で掲示したときに使えるよう、今回使わないひもも付けたままにする考えです。",
-        "question": "Why does the speaker say, \"We're looking beyond this weekend.\"?",
-        "question_ja": "話し手はなぜ「今週末より先のことも考えています」と言いますか。"
+        "question": "What does the speaker imply when he says, \"We're looking beyond this weekend\"?",
+        "question_ja": "話し手が「今週末より先のことも考えています」と言うとき、何を示唆していますか。"
       },
       {
         "choices": [
@@ -3295,7 +3295,7 @@
         "text": "You can hear the signal without boiling any water here in the shop. Press the button on the display card under the black kettle. It plays a sample at normal volume. If you want to compare the actual handles, ask a member of staff to lift the kettles from their bases."
       }
     ],
-    "translation_ja": "小型家電売り場のお客様、現在、同じやかんの2種類を並べて展示しています。黒い取っ手は沸騰すると音で知らせます。灰色の取っ手は音を出さずに電源が切れます。大きさと定格電力は同じです。\n\n店頭では水を沸かさなくても音を聞けます。黒いほうの下にある展示札のボタンを押してください。実際と同じ音量で見本音が流れます。取っ手自体を比較したい方は、スタッフに本体を台から持ち上げるようお申し付けください。",
+    "translation_ja": "小型家電売り場のお客様、現在、同じ電気ケトルの2種類を並べて展示しています。黒い取っ手のほうは沸騰すると音で知らせます。灰色の取っ手のほうは音を出さずに電源が切れます。大きさと定格電力は同じです。\n\n店頭では水を沸かさなくても音を聞けます。黒いほうの下にある展示札のボタンを押してください。実際と同じ音量で見本音が流れます。取っ手自体を比較したい方は、スタッフに本体を台から持ち上げるようお申し付けください。",
     "questions": [
       {
         "choices": [
@@ -3337,19 +3337,19 @@
         "choices": [
           "To see which kettle switches off silently",
           "To check the grips on the products directly",
-          "To find the gray handle's higher power rating",
+          "To check the power rating of each kettle",
           "To operate the sound button on the display card"
         ],
         "choices_ja": [
-          "音を出さず切れる機種を知りたいとき",
-          "製品の持ち手を直接確かめたいとき",
-          "灰色の取っ手の機種の方が高い定格電力を確かめたいとき",
-          "展示札の音のボタンを押したいとき"
+          "音を出さずに切れるのはどちらか知るため",
+          "製品の取っ手を直接確かめるため",
+          "それぞれの定格電力を確認するため",
+          "展示札の音のボタンを押すため"
         ],
         "answer": 1,
         "explanation_ja": "取っ手を実際に比較する場合は、店員に本体を台から外してもらいます。",
-        "question": "When should a shopper ask for assistance?",
-        "question_ja": "客はどんなとき店員に頼むべきですか。"
+        "question": "Why should a shopper ask for assistance?",
+        "question_ja": "客は何のために店員に声をかけるとよいですか。"
       }
     ]
   },
@@ -3366,14 +3366,14 @@
     "lines": [
       {
         "s": 0,
-        "text": "Attention on the north concourse at Tarnarvek Terminal. The shuttle departure screens now list two time columns. The left column shows when the shuttle leaves the curb. The right column shows when the gate to the curb closes. It can close several minutes sooner when baggage needs to be loaded."
+        "text": "Attention on the north concourse at Tarnarvek Terminal. The shuttle departure screens now list two time columns. The left column shows when the shuttle leaves the curb. The right column shows when the gate to the curb closes. When baggage needs to be loaded, that can be several minutes before departure."
       },
       {
         "s": 0,
         "text": "Use the earlier time when you plan your walk from the ticket hall. Even if you can see the shuttle outside after the gate has closed, staff cannot reopen it while loading is in progress. The attendants at the blue kiosk can direct you to the next service."
       }
     ],
-    "translation_ja": "タルナーヴェク・ターミナル北コンコースのお客様へ。シャトルの出発表示には時刻の欄が2つあります。左はシャトルが乗降場所を出る時刻、右は乗降場所に出るゲートが閉まる時刻です。手荷物を積む必要がある場合、数分早く閉まることがあります。\n\n切符売り場から歩く時間を見積もる際は早いほうの時刻をご利用ください。閉門後に外のシャトルが見えても、積み込み作業中は係員が開け直せません。青い案内所の係員が次の便をご案内できます。",
+    "translation_ja": "タルナーヴェク・ターミナル北コンコースのお客様へ。シャトルの出発表示には時刻の欄が2つあります。左はシャトルが乗降場所を出る時刻、右は乗降場所に出るゲートが閉まる時刻です。手荷物を積む必要がある場合は、出発の数分前に閉まることがあります。\n\n切符売り場から歩く時間を見積もる際は早いほうの時刻をご利用ください。閉門後に外のシャトルが見えても、積み込み作業中は係員が開け直せません。青い案内所の係員が次の便をご案内できます。",
     "questions": [
       {
         "choices": [
@@ -3413,16 +3413,16 @@
       },
       {
         "choices": [
-          "Inside the shuttle's baggage compartment",
-          "By the left column of the departure screen only",
-          "At the far curb after the gate has closed",
-          "At the marked information booth"
+          "At a window in the ticket hall",
+          "Beside the departure screens",
+          "At the gate to the curb",
+          "At a blue service booth"
         ],
         "choices_ja": [
-          "シャトルの荷物室内",
-          "出発表示の左欄のそばだけ",
-          "ゲートが閉まった後に遠い方の乗降所で",
-          "目印のある案内所"
+          "切符売り場の窓口",
+          "出発表示の横",
+          "乗降場所に出るゲート",
+          "青い案内所"
         ],
         "answer": 3,
         "explanation_ja": "後の便への案内は青い案内所の係員に頼めます。",
@@ -3444,14 +3444,14 @@
     "lines": [
       {
         "s": 0,
-        "text": "Before crossing this courtyard, please feel the brick at the end of the low wall. Its long grooves were made to help the builders align each course without using a chalk line. The brick is a replica, so you're welcome to touch it. The original bricks in the high wall are softer than they look."
+        "text": "Before crossing this courtyard, please feel the brick at the end of the low wall. Long grooves like these helped the builders align each course without using a chalk line. The brick is a replica, so you're welcome to touch it. The original bricks in the high wall are softer than they look."
       },
       {
         "s": 0,
-        "text": "Match the marks with your fingers, then look across the courtyard. You can just see where a set of grooves continues at the same height in the original wall. We'll walk closer after everyone has tried the replica, but please leave the old surface untouched."
+        "text": "Trace the grooves with your fingers, then look across the courtyard. You can just see where a set of grooves continues at the same height in the original wall. We'll walk closer after everyone has tried the replica, but please leave the old surface untouched."
       }
     ],
-    "translation_ja": "この中庭を渡る前に、低い壁の端にあるレンガに触れてみてください。長い溝は、職人が墨糸を使わずに各段の位置を合わせられるように作られたものです。このレンガは複製なので触って構いません。高い壁の本物のレンガは見た目よりもろいです。\n\n指で印の位置を確かめ、次に中庭の向かいを見てください。本物の壁に同じ高さで溝が続いている箇所がかすかに見えます。全員が複製に触れたら近くまで行きますが、古い壁面には触らないでください。",
+    "translation_ja": "この中庭を渡る前に、低い壁の端にあるレンガに触れてみてください。このような長い溝があったので、職人は墨糸を使わずに各段の位置を合わせられました。このレンガは複製なので触って構いません。高い壁の本物のレンガは見た目よりもろいです。\n\n指で溝をなぞり、次に中庭の向かいを見てください。本物の壁に同じ高さで溝が続いている箇所がかすかに見えます。全員が複製に触れたら近くまで行きますが、古い壁面には触らないでください。",
     "questions": [
       {
         "choices": [
@@ -3474,15 +3474,15 @@
       {
         "choices": [
           "To help keep rows in line",
-          "To make the original bricks softer",
-          "To prevent visitors touching the high wall",
-          "To mark where a route crosses the courtyard"
+          "To let rainwater drain away",
+          "To make each brick lighter",
+          "To decorate the courtyard side"
         ],
         "choices_ja": [
           "段をまっすぐそろえるため",
-          "本物のレンガをやわらかくするため",
-          "来館者が高い壁に触れないようにするため",
-          "中庭を横切る道の場所を示すため"
+          "雨水を逃がすため",
+          "レンガを軽くするため",
+          "中庭側を飾るため"
         ],
         "answer": 0,
         "explanation_ja": "墨糸を使わずにレンガの各段の位置をそろえるためでした。",
@@ -3498,7 +3498,7 @@
         ],
         "choices_ja": [
           "外したレンガを当てて溝を確かめる。",
-          "次の段をチョークで印を付ける。",
+          "次の段にチョークで印を付ける。",
           "触れずに見る。",
           "見学が終わるまで中庭の向こう側にいる。"
         ],
@@ -3526,10 +3526,10 @@
       },
       {
         "s": 0,
-        "text": "The instruments will stay in the room. The cooperative says its goal is to provide a place for a single test before an instructor decides whether a workshop should purchase its own equipment. Groups need to bring any fittings that clip onto their own machines."
+        "text": "The instruments will stay in the room. The cooperative says its goal is to provide a place for a single test before an instructor decides whether a workshop should purchase its own testing instruments. Groups need to bring any fittings that clip onto their own machines."
       }
     ],
-    "translation_ja": "地元の経済ニュースです。ヴァークセレン修理協同組合が共用試験室の利用範囲を広げます。これまで負荷をかけた状態で機器を試せたのは組合員だけでした。今後は平日午後、地元の工房の見習いも指導者と一緒に利用できます。組合に加入する必要はありません。\n\n試験機器は部屋から持ち出せません。協同組合は、工房で専用機器を買うべきか指導者が決める前に、一度試験できる場所を提供することが目的としています。各団体の機械に取り付ける金具は自分たちで持参します。",
+    "translation_ja": "地元の経済ニュースです。ヴァークセレン修理協同組合が共用試験室の利用範囲を広げます。これまで負荷をかけた状態で機器を試せたのは組合員だけでした。今後は平日午後、地元の工房の見習いも指導者と一緒に利用できます。組合に加入する必要はありません。\n\n試験機器は部屋から持ち出せません。協同組合は、工房が自前の試験機器を買うべきか指導者が決める前に、一度試験できる場所を提供することが目的としています。各団体の機械に取り付ける金具は自分たちで持参します。",
     "questions": [
       {
         "choices": [
@@ -3571,13 +3571,13 @@
         "choices": [
           "Attachments for their machines",
           "Equipment for every other workshop",
-          "Extra instruments to leave permanently in the room",
+          "Extra testing instruments",
           "Copies of all current membership applications"
         ],
         "choices_ja": [
           "自分たちの機械への取付部品",
           "ほかの全工房で使う装置",
-          "部屋に常設する追加の試験機器",
+          "追加の試験機器",
           "現在の加入申請書の写し一式"
         ],
         "answer": 0,
@@ -3604,23 +3604,23 @@
       },
       {
         "s": 0,
-        "text": "Keep the sleeve under the pot when you set it down. It catches any loose soil, so there's no need to fold it away at the door. For trial sleeves in two widths, ask our sales desk for the walking pack."
+        "text": "Keep the sleeve under the pot when you set it down. It catches any loose soil, so your customers' floors stay clean. For trial sleeves in two widths, ask our sales desk for the starter pack."
       }
     ],
-    "translation_ja": "徒歩のお客様が植物を持ち帰りやすくする方法をお探しですか。ブリヴェネル運搬用品では、繰り返し使える硬い底を備えた袋を作っています。鉢の縁をつかむ代わりに、底を鉢の下に差し込み、側面を起こします。片手で持ってもひもで底が安定します。\n\n置くときも鉢の下に袋を敷いたままにしてください。こぼれた土を受けるので、ドアのところで袋を畳む必要はありません。幅2種類のお試し品は、営業窓口で徒歩用パックをお申し付けください。",
+    "translation_ja": "徒歩のお客様が植物を持ち帰りやすくする方法をお探しですか。ブリヴェネル運搬用品では、繰り返し使える硬い底を備えた袋を作っています。鉢の縁をつかむ代わりに、底を鉢の下に差し込み、側面を起こします。片手で持ってもひもで底が安定します。\n\n置くときも鉢の下に袋を敷いたままにしてください。こぼれた土を受けるので、お客様のご自宅の床も汚れません。幅2種類のお試し品は、営業窓口でお試しセットをお申し付けください。",
     "questions": [
       {
         "choices": [
           "Customers ordering pots for home delivery",
           "Companies installing doors at garden centers",
           "Businesses selling potted plants",
-          "Groups selling different kinds of garden soil"
+          "Groups selling garden soil"
         ],
         "choices_ja": [
           "宅配で植木鉢を注文する顧客",
           "園芸店にドアを取り付ける会社",
           "鉢植えを販売する店",
-          "各種の園芸用土を販売するグループ"
+          "園芸用土を販売する団体"
         ],
         "answer": 2,
         "explanation_ja": "徒歩で鉢植えを持ち帰る顧客に扱いやすい袋を用意したい販売店に向けた広告です。",
@@ -3630,13 +3630,13 @@
       {
         "choices": [
           "It automatically tightens around any size of pot rim.",
-          "It folds the sleeve away whenever a door opens.",
+          "It lets the sleeve fold flat for storage.",
           "It measures how much soil is inside the pot.",
-          "The base stays stable in one-handed use."
+          "It keeps the base stable in one-handed use."
         ],
         "choices_ja": [
           "どの大きさの鉢の縁も自動で締める。",
-          "ドアが開くたびに袋を自動で畳む。",
+          "袋を平らに畳んでしまえる。",
           "鉢の中に土がどれだけあるか測る。",
           "片手で持っても底が安定する。"
         ],
@@ -3659,9 +3659,9 @@
           "店舗の交換用ドア金具"
         ],
         "answer": 1,
-        "explanation_ja": "幅2種類の試用袋を取り寄せるには徒歩用パックを頼みます。",
-        "question": "What is included in the walking pack?",
-        "question_ja": "徒歩用パックには何が入りますか。"
+        "explanation_ja": "幅2種類の試用袋を取り寄せるにはお試しセットを頼みます。",
+        "question": "What is included in the starter pack?",
+        "question_ja": "お試しセットには何が入りますか。"
       }
     ]
   },
@@ -3678,11 +3678,11 @@
     "lines": [
       {
         "s": 0,
-        "text": "At last year's materials forum, our next guest brought in a raincoat that had split only along the seams. She wanted to know whether the cloth itself had failed or whether the stitching had pulled it apart. Her lab now measures the spacing between stitch holes before making protective clothes."
+        "text": "At last year's materials forum, our next guest brought in a raincoat that had split only along the seams. She wanted to know whether the cloth itself had failed or whether the stitching had pulled it apart. Her lab now measures the spacing between stitch holes before making protective clothing."
       },
       {
         "s": 0,
-        "text": "Pay attention to the gaps, not just the thread. She'll hand around two pieces of the same fabric sewn with the same thread. Please guess which one will separate more easily, then listen for how she tested that idea. You don't have to pull on them yet."
+        "text": "Pay attention to the gaps, not just the thread. She'll pass around two pieces of the same fabric sewn with the same thread. Please guess which one will separate more easily, then listen for how she tested that idea. You don't have to pull on them yet."
       }
     ],
     "translation_ja": "昨年の素材フォーラムで次の登壇者は、縫い目だけが裂けた雨具を持ってきました。布そのものに問題があったのか、縫い方が布を引き裂いたのかを知りたかったのです。彼女の研究所では、今は防護衣を作る前に縫い穴の間隔を測っています。\n\n糸だけでなく穴の間隔にも注目してください。同じ布を同じ糸で縫った2つの見本を回します。どちらが裂けやすそうか推測して、彼女がその仮説をどう検証したかお聞きください。まだ引っ張ってみる必要はありません。",
@@ -3707,21 +3707,21 @@
       },
       {
         "choices": [
-          "The two samples use different kinds of fabric.",
-          "The guest has forgotten to bring some replacement thread.",
-          "The audience must help close gaps in the raincoat.",
+          "One sample was sewn with weaker thread.",
+          "Wide gaps allowed water into the raincoat.",
+          "Some stitches are missing from one of the samples.",
           "Hole spacing may affect seam strength."
         ],
         "choices_ja": [
-          "見本2つの布の種類が異なるから。",
-          "登壇者が交換用の糸を持ってくるのを忘れたから。",
-          "聴衆が雨具の隙間を縫い合わせる必要があるから。",
-          "穴の間隔が縫い目の強さに影響し得るから。"
+          "一方の見本は弱い糸で縫われている。",
+          "広い隙間から雨具に水が入った。",
+          "一方の見本は縫い目の一部が抜けている。",
+          "穴の間隔が縫い目の強さに影響し得る。"
         ],
         "answer": 3,
-        "explanation_ja": "同じ布と糸でも、縫い穴の間隔によって縫い目が裂けやすくなるかを比較するためです。",
-        "question": "Why does the speaker say, \"Pay attention to the gaps, not just the thread.\"?",
-        "question_ja": "話し手はなぜ「糸だけでなく穴の間隔にも注目してください」と言いますか。"
+        "explanation_ja": "同じ布を同じ糸で縫った見本でも裂けやすさが違うと示し、縫い穴の間隔が縫い目の強さに関わることをほのめかしています。",
+        "question": "What does the speaker imply when she says, \"Pay attention to the gaps, not just the thread\"?",
+        "question_ja": "話し手が「糸だけでなく穴の間隔にも注目してください」と言うとき、何を示唆していますか。"
       },
       {
         "choices": [
@@ -3756,14 +3756,14 @@
     "lines": [
       {
         "s": 0,
-        "text": "In today's food counter training, we're going to practice handing out orders with similar names. Calls can be hard to hear when the oven fan is running, so saying the name louder isn't the only answer. Read the small order number next to the customer's name after you repeat it once."
+        "text": "In today's food counter training, we're going to practice handing out orders with similar names. Calls can be hard to hear when the oven fan is running, so don't just say the name louder. Repeat it once, and then read out the small order number printed next to it."
       },
       {
         "s": 0,
         "text": "If two people come over, ask them to check the number on their receipts before either takes the bag. Do not open the sealed bag to identify the food unless you cannot find an order number. The group by the door will try this first."
       }
     ],
-    "translation_ja": "今日の飲食カウンター研修では、似た名前の注文を渡す練習をします。オーブンの送風機が動くと呼び出しが聞こえにくいので、名前を大きな声で言えばいいということではありません。名前を1回繰り返したら、その横にある小さな注文番号も読んでください。\n\n2人が来た場合は、どちらかが袋を持っていく前に、レシートの番号を確認してもらってください。注文番号が見当たらない場合を除き、中身を見分けるために封を開けないでください。最初は入り口の班に試してもらいます。",
+    "translation_ja": "今日の飲食カウンター研修では、似た名前の注文を渡す練習をします。オーブンの送風機が動くと呼び出しが聞こえにくいので、名前を大きな声で言うだけで済ませないでください。1回繰り返してから、その横に印刷された小さな注文番号を読み上げてください。\n\n2人が来た場合は、どちらかが袋を持っていく前に、レシートの番号を確認してもらってください。注文番号が見当たらない場合を除き、中身を見分けるために封を開けないでください。最初は入り口の班に試してもらいます。",
     "questions": [
       {
         "choices": [
@@ -3834,14 +3834,14 @@
     "lines": [
       {
         "s": 0,
-        "text": "You've reached the practice line for the Selvaren home measuring course. To hear a worked example, enter the edition code printed inside the front cover. Then type the example number shown in the gray box. Page numbers won't work here, because one page can contain two examples."
+        "text": "You've reached the practice line for the Selvaren home renovation course. To hear a worked example, enter the edition code printed inside the front cover. Then type the example number shown in the gray box. Page numbers won't work here, because one page can contain two examples."
       },
       {
         "s": 0,
         "text": "After an example plays, press the star key to hear just the final calculation again. Press zero to return to the menu without entering your edition code a second time. If you're following a borrowed book, use the code in that copy, even if your own book has a different cover."
       }
     ],
-    "translation_ja": "セルヴァレン家庭測定講座の練習用自動音声です。解説付きの例題を聞くには、表紙の内側にある版のコードを入力してください。続いて灰色の枠内の例題番号を入力します。1ページに例題が2つ載る場合があるので、ページ番号では利用できません。\n\n再生後、最後の計算だけを聞き直すにはアスタリスクキーを押してください。0を押せば、版のコードを入力し直さずメニューに戻れます。借りた教本を使っている場合は、ご自身の教本と表紙が違っても、手元で使っている本のコードをご使用ください。",
+    "translation_ja": "セルヴァレン住宅リフォーム講座の練習用自動音声です。解説付きの例題を聞くには、表紙の内側にある版のコードを入力してください。続いて灰色の枠内の例題番号を入力します。1ページに例題が2つ載る場合があるので、ページ番号は使えません。\n\n再生後、最後の計算だけを聞き直すにはアスタリスクキーを押してください。0を押せば、版のコードを入力し直さずメニューに戻れます。借りた教本を使っている場合は、ご自身の教本と表紙が違っても、手元で使っている本のコードをご使用ください。",
     "questions": [
       {
         "question": "Which number should callers enter after the edition code?",
@@ -3884,14 +3884,14 @@
         "question_ja": "借りた教材を使う利用者にはどんな指示がありますか。",
         "choices": [
           "Compare the two covers before opening the menu.",
-          "Press zero to register a borrowed copy.",
-          "Follow the version they're studying from.",
+          "Press zero to register it.",
+          "Enter the code found in that copy.",
           "Request a new edition code from the owner."
         ],
         "choices_ja": [
           "メニューを開く前に2冊の表紙を比べる。",
-          "0を押して借りた教本を登録する。",
-          "現在使っている版に従う。",
+          "0を押してその本を登録する。",
+          "その本に載っているコードを入力する。",
           "所有者に新しい版のコードを申請する。"
         ],
         "answer": 2,

@@ -14,7 +14,7 @@
       {
         "choices": [
           "To introduce new leather patterns next month",
-          "To introduce finer-grained waste tracking",
+          "To introduce more detailed waste tracking",
           "To replace the tablet used at the roll rack",
           "To assign someone to remove full sacks"
         ],
@@ -30,13 +30,13 @@
       },
       {
         "choices": [
-          "Move the scale to the cutting template.",
+          "Move the scale.",
           "Transfer the scraps to a full sack.",
           "Save the pattern code on a separate row.",
           "Exclude the tray's weight."
         ],
         "choices_ja": [
-          "はかりを裁断用の型紙まで移動する。",
+          "はかりを移動する。",
           "端材をいっぱいになった袋に移す。",
           "別の行に型のコードを保存する。",
           "トレー自体の重さを差し引く。"
@@ -44,25 +44,25 @@
         "answer": 3,
         "explanation_ja": "トレーを載せてゼロに設定するのは、端材だけの重量を計るためです。",
         "question": "What should a cutter do before placing scraps on the scale?",
-        "evidence": "press the zero button before you add the scraps"
+        "evidence": "Leave the empty tray on it and press the zero button before you add the scraps"
       },
       {
         "choices": [
-          "The layout of shapes on the material",
-          "The color of the replacement roll rack",
-          "The location of the tablet's zero button",
-          "The schedule for collecting full sacks"
+          "It may be revised after the review.",
+          "It is only one month old.",
+          "It is displayed beside the gray scale.",
+          "It was drawn up by the cutting staff."
         ],
         "choices_ja": [
-          "材料の上での形の並べ方",
-          "交換用ロール棚の色",
-          "タブレットのゼロボタンの位置",
-          "いっぱいになった袋を回収する日程"
+          "検討の後で変更されるかもしれない。",
+          "作られてまだ1か月である。",
+          "灰色のはかりの横に掲示されている。",
+          "裁断担当者が作成した。"
         ],
         "answer": 0,
-        "explanation_ja": "幅の広い端材が繰り返し出る型は、パーツの並べ方を変えて効率を上げられるとあります。",
-        "question": "What might the design team change after the trial?",
-        "evidence": "fitting its pieces together differently on the sheet"
+        "explanation_ja": "無駄が多い型は配置を変えてみる可能性があり、検討が終わるまでは今の型紙どおりに切るとあるので、その後に変わる可能性がある。",
+        "question": "What is suggested about the current template?",
+        "evidence": "Keep cutting each shape exactly as shown on the current template until they finish the review"
       }
     ]
   },
@@ -80,13 +80,13 @@
     "questions": [
       {
         "choices": [
-          "Insufficient shade over the chessboard",
+          "A lack of shade in summer",
           "Disturbance to nearby residents",
           "A decline in weekly game participation",
           "Damage to the stone caused by cabinetmakers"
         ],
         "choices_ja": [
-          "チェス盤の上の日陰が不十分なこと",
+          "夏に日陰が足りないこと",
           "近隣住民への騒音",
           "週1回の対局への参加者の減少",
           "家具職人が石を破損したこと"
@@ -98,21 +98,21 @@
       },
       {
         "choices": [
-          "They made the wooden pieces louder.",
-          "They lost their shape in the heat.",
-          "They cost more than moving the games.",
-          "They were damaged while being set into the stone."
+          "rises above",
+          "endures",
+          "argues with",
+          "sits on"
         ],
         "choices_ja": [
-          "木製の駒の音が大きくなったから。",
-          "暑さで変形したから。",
-          "対局を移すより費用がかかったから。",
-          "石にはめ込むときに破損したから。"
+          "〜より高くなる",
+          "〜に耐える",
+          "〜と言い争う",
+          "〜の上に載る"
         ],
         "answer": 1,
-        "explanation_ja": "着色ゴムも音を抑えましたが、暑い時期が続くと反りました。",
-        "question": "Why were rubber samples rejected?",
-        "evidence": "they curled during a long stretch of hot weather"
+        "explanation_ja": "屋外で一季節を通して傷まずにもてば、という文脈なので endures が近い。",
+        "question": "The phrase \"stands up to\" in paragraph 3 is closest in meaning to",
+        "evidence": "If the cork stands up to a full season outdoors"
       },
       {
         "choices": [
@@ -130,7 +130,7 @@
         "answer": 2,
         "explanation_ja": "コルクが屋外で一季節持てば、残りの台にも同じ加工を施す予定です。",
         "question": "What is suggested about the other three tables?",
-        "evidence": "If the cork stands up to a full season outdoors"
+        "evidence": "the town plans to treat the remaining three tables in the same way"
       }
     ]
   },
@@ -141,39 +141,39 @@
       {
         "docType": "メール",
         "title": "下見先で採寸する額の選定",
-        "text": "From: Elvig Torren <elvig@ovranel.example>\nTo: The installation crew\nSubject: Thursday's measuring visit\nThe client has moved the large sketches into the gallery office, so you won't have to go down to the basement to measure them on Thursday. However, the frames are still in storage. The client would like to display the sketches facing the street, where passersby can see them after the gallery closes.\nWe may be able to reuse the existing frames. Please measure their outer edges and compare those dimensions with the width of the ledge inside the window. Even a frame that fits its sketch could be unsuitable if its feet overhang that ledge. Do not measure the ledge with the curtain drawn across it, since the curtain hides the back edge.\nIf the frames are too deep, take the dimensions anyway. Our workshop can make replacements that look like the originals but have a flatter base. The client cares more about matching the old finish than about keeping the old wood.",
-        "translation_ja": "差出人：エルヴィグ・トレン <elvig@ovranel.example>\n宛先：設置班\n件名：木曜日の採寸訪問\n依頼主が大きなスケッチを画廊の事務所に移したので、木曜の採寸で地下まで下りる必要はありません。ただ、額はまだ保管庫にあります。画廊の閉店後も通行人が見られるよう、依頼主は通りに向けてスケッチを展示したいそうです。\n既存の額が再利用できるかもしれません。額の外寸を測り、窓の内側の出っ張り部分の幅と比べてください。スケッチに合う額でも、脚がその出っ張りからはみ出すと使えない場合があります。カーテンを閉じたまま測らないでください。カーテンが奥の端を隠してしまいます。\n額の奥行きが大きすぎても、寸法は測ってください。工房で、元の額と見た目をそろえつつ底を浅くした代替品が作れます。依頼主は古材をそのまま使うことより、従来の仕上げに見た目を合わせることを重視しています。"
+        "text": "From: Elvig Torren <elvig@ovranel.example>\nTo: The installation crew\nSubject: Thursday's measuring visit\nThe client has moved the large sketches into the gallery office, so you won't have to go down to the basement to measure them on Thursday. However, the frames are still in storage. The client would like to display the sketches facing the street, where passersby can see them after the gallery closes.\nWe may be able to reuse the existing frames. Please measure their outer edges and compare those dimensions with the width of the ledge inside the window. Even a frame that fits its sketch could be unsuitable if its feet overhang that ledge. Do not measure the ledge with the curtain drawn across it, since the curtain hides the back edge.\nIf the frames are too deep, take the dimensions anyway. Our workshop can make replacements that look like the originals but have a flatter base. The client cares more about matching the old finish than about keeping the old wood.\nElvig Torren",
+        "translation_ja": "差出人：エルヴィグ・トレン <elvig@ovranel.example>\n宛先：設置班\n件名：木曜日の採寸訪問\n依頼主が大きなスケッチを画廊の事務所に移したので、木曜の採寸で地下まで下りる必要はありません。ただ、額はまだ保管庫にあります。画廊の閉店後も通行人が見られるよう、依頼主は通りに向けてスケッチを展示したいそうです。\n既存の額が再利用できるかもしれません。額の外寸を測り、窓の内側の出っ張り部分の幅と比べてください。スケッチに合う額でも、脚がその出っ張りからはみ出すと使えない場合があります。カーテンを閉じたまま測らないでください。カーテンが奥の端を隠してしまいます。\n額の奥行きが大きすぎても、寸法は測ってください。工房で、元の額と見た目をそろえつつ底を浅くした代替品が作れます。依頼主は古材をそのまま使うことより、従来の仕上げに見た目を合わせることを重視しています。\nエルヴィグ・トレン"
       }
     ],
     "questions": [
       {
         "choices": [
-          "The workshop where frames are made",
-          "The storage area beneath the building",
-          "The gallery's administrative room",
-          "The part of the street facing the window"
+          "They have been sold to a new owner.",
+          "They are too wide for the gallery office.",
+          "They used to be kept in the basement.",
+          "They will be shown without any frames."
         ],
         "choices_ja": [
-          "額を作る工房",
-          "建物の地下にある保管場所",
-          "画廊の事務室",
-          "窓の正面の通り"
+          "新しい持ち主に売られた。",
+          "画廊の事務所に入らない幅である。",
+          "以前は地下に保管されていた。",
+          "額なしで展示される。"
         ],
         "answer": 2,
-        "explanation_ja": "作品は画廊事務所に移動済みなので、そこで採寸します。",
-        "question": "Where should the crew go to measure the drawings?",
-        "evidence": "moved the large sketches into the gallery office"
+        "explanation_ja": "スケッチを事務所へ移したので、採寸のために地下へ下りる必要がなくなったとある。それまでは地下にあったと分かる。",
+        "question": "What is implied about the sketches?",
+        "evidence": "you won't have to go down to the basement to measure them"
       },
       {
         "choices": [
           "It obstructs the full measurement.",
-          "It must match the finish on the old frames.",
+          "It does not match the frames.",
           "It prevents the public from viewing the sketches at closing time.",
           "It is used to cover items carried to the workshop."
         ],
         "choices_ja": [
           "寸法を端まで測る妨げになるから。",
-          "古い額の仕上げと色を合わせる必要があるから。",
+          "額の色と合っていないから。",
           "閉店時に通行人が作品を見られなくなるから。",
           "工房へ運ぶ品を覆うために使うから。"
         ],
@@ -209,21 +209,21 @@
       {
         "docType": "お知らせ",
         "title": "沿岸の石畳の番号の読み方",
-        "text": "How to use the numbered paving stones\nBlack numbers have been added to the paving stones along the shoreline path. They correspond to locations on the maintenance team's map. The path bends repeatedly, which makes descriptions such as “near the second wooden bench” difficult to interpret. If you report a broken railing or uneven stone, tell us the nearest number you can see.\nNumbers are read in the direction of the long promenade, beginning at the sheltered end of the path. They do not indicate a distance. Some stones are much closer together than others because the crew placed them where they would remain visible even when gravel washes onto the path. A small arrow beside each number points toward the sea.\nReports should be made at the path office near the shelter. The office has a map you can consult if the number is hard to read. In your report, also say whether the problem is beside the path or in the walking lane itself.",
-        "translation_ja": "番号付き敷石の使い方\n沿岸の遊歩道の敷石に黒い番号を付けました。維持管理班の地図上の位置に対応しています。この道は何度も曲がるため「2つ目の木製ベンチの近く」といった説明では場所を特定しにくくなります。手すりの破損や敷石の段差を通報する際は、見える範囲で最寄りの番号をお知らせください。\n番号は風の当たりにくい道の端を起点に、長い遊歩道に沿って順に読みます。距離を示す数字ではありません。砂利が道に流れ込んでも見える場所に設置したため、敷石の間隔がほかよりかなり狭い所もあります。番号横の小さな矢印は海を指しています。\n通報は待避所近くの遊歩道事務所で受け付けます。番号が読みづらければ、事務所で地図を確認できます。通報の際は、問題が道の脇にあるのか歩行部分にあるのかもお知らせください。"
+        "text": "How to use the numbered paving stones\nBlack numbers have been added to the paving stones along the shoreline path. They correspond to locations on the maintenance team's map. The path bends repeatedly, which makes descriptions such as “near the second wooden bench” difficult to interpret. If you report a broken railing or uneven stone, tell us the nearest number you can see.\nThe numbers run in order along the promenade, beginning at the end near the shelter. They do not indicate a distance. Some stones are much closer together than others because the crew placed them where they would remain visible even when gravel washes onto the path. A small arrow beside each number points toward the sea.\nReports should be made at the path office near the shelter. The office has a map you can consult if the number is hard to read. In your report, also say whether the problem is beside the path or in the walking lane itself.",
+        "translation_ja": "番号付き敷石の使い方\n沿岸の遊歩道の敷石に黒い番号を付けました。維持管理班の地図上の位置に対応しています。この道は何度も曲がるため「2つ目の木製ベンチの近く」といった説明では場所を特定しにくくなります。手すりの破損や敷石の段差を通報する際は、見える範囲で最寄りの番号をお知らせください。\n番号は待避所に近い端から、遊歩道に沿って順に並んでいます。距離を示す数字ではありません。砂利が道に流れ込んでも見える場所に設置したため、敷石の間隔がほかよりかなり狭い所もあります。番号横の小さな矢印は海を指しています。\n通報は待避所近くの遊歩道事務所で受け付けます。番号が読みづらければ、事務所で地図を確認できます。通報の際は、問題が道の脇にあるのか歩行部分にあるのかもお知らせください。"
       }
     ],
     "questions": [
       {
         "choices": [
           "To measure the length of the promenade",
-          "To identify the size of replacement railings",
+          "To show the age of the stones",
           "To help locate reported defects",
           "To assign each bench a place in the shelter"
         ],
         "choices_ja": [
           "遊歩道の全長を測るため",
-          "交換用手すりの寸法を特定するため",
+          "敷石の古さを示すため",
           "通報された不具合の場所を特定するため",
           "待避所の中で各ベンチの場所を指定するため"
         ],
@@ -235,13 +235,13 @@
       {
         "choices": [
           "It varies by location.",
-          "It was chosen to mark distances at sea.",
+          "It was measured twice.",
           "It is set at equal distances from each bench.",
           "It becomes greater whenever gravel is washed away."
         ],
         "choices_ja": [
           "場所によって異なる。",
-          "海上の距離を示すために決められた。",
+          "2回測定された。",
           "各ベンチから等しい距離に設定されている。",
           "砂利が流されるたびに広がる。"
         ],
@@ -252,21 +252,21 @@
       },
       {
         "choices": [
-          "A list of replacement stones in stock",
-          "A diagram of the area",
-          "A drawing of the broken railing",
-          "A schedule for clearing the gravel"
+          "They will be repainted in another color.",
+          "They may be difficult to make out.",
+          "They are missing from the team's map.",
+          "They show the distance to the shelter."
         ],
         "choices_ja": [
-          "在庫中の交換用敷石の一覧",
-          "周辺の地図",
-          "破損した手すりの図面",
-          "砂利の除去予定表"
+          "別の色で塗り直される。",
+          "見分けにくいことがある。",
+          "作業班の地図に載っていない。",
+          "待避所までの距離を示している。"
         ],
         "answer": 1,
-        "explanation_ja": "番号が読みにくい場合、事務所にある地図を参照できます。",
-        "question": "What may visitors consult at the office?",
-        "evidence": "The office has a map you can consult"
+        "explanation_ja": "番号が読みにくいときは事務所の地図を見られるとあるので、読みにくい番号もあると分かる。",
+        "question": "What is implied about some of the numbers?",
+        "evidence": "The office has a map you can consult if the number is hard to read"
       }
     ]
   },
@@ -284,13 +284,13 @@
     "questions": [
       {
         "choices": [
-          "Both needles fit inside a storage cabinet.",
+          "Both needles glow in the dark.",
           "Temperature is readable at a distance.",
           "The humidity scale is as large as the outside ring.",
           "The device records a new baseline automatically."
         ],
         "choices_ja": [
-          "両方の針が収納棚の中に収まる。",
+          "両方の針が暗い所で光る。",
           "離れていても温度を読み取れる。",
           "湿度の目盛りが外周と同じ大きさである。",
           "機器が基準値を自動で更新する。"
@@ -298,7 +298,7 @@
         "answer": 1,
         "explanation_ja": "一室の反対側からでも暖かすぎるか確認できると言っています。",
         "question": "What does the reviewer like about the product?",
-        "evidence": "whether the air is too warm"
+        "evidence": "From across the room I can see whether the air is too warm"
       },
       {
         "choices": [
@@ -333,7 +333,8 @@
         ],
         "answer": 2,
         "explanation_ja": "湿度の目盛りが小さいため、近くや目の高さで読めない人には別の機種を推奨しています。",
-        "question": "For whom might the reviewed product be less suitable?"
+        "question": "For whom would the product most likely be unsuitable?",
+        "evidence": "choose a model with a separate, larger face"
       }
     ]
   },
@@ -344,7 +345,7 @@
       {
         "docType": "広告",
         "title": "屋根に上らず測る風向調査",
-        "text": "Which way does the wind hit your building?\nAt Derovant Wind Survey, we help shop owners decide where to put a new sign or awning. A sheltered door at noon may be exposed to strong gusts by late afternoon. We place small recorders at two heights and leave them running for seven days. The recorders clamp onto posts or railings, so our staff need no access to the roof.\nOur report uses a drawing of your storefront to show the direction of gusts at each recorder. For an additional charge we can compare the measurements from your current awning with readings from a freestanding test screen. That comparison is only available on sites where the screen can be placed clear of the sidewalk.\nThe survey does not include installation or advice on building permits. Send a photo that shows the front of your building and the edge of the sidewalk. We can usually tell from that image whether your site is suitable for the comparison.",
+        "text": "Which way does the wind hit your building?\nAt Derovant Wind Survey, we help shop owners decide where to put a new sign or awning. A doorway that is sheltered at noon may be exposed to strong gusts by late afternoon. We place small recorders at two heights and leave them running for seven days. The recorders clamp onto posts or railings, so our staff need no access to the roof.\nOur report uses a drawing of your storefront to show the direction of gusts at each recorder. For an additional charge we can compare the measurements from your current awning with readings from a freestanding test screen. That comparison is only available on sites where the screen can be placed clear of the sidewalk.\nThe survey does not include installation or advice on building permits. Send a photo that shows the front of your building and the edge of the sidewalk. We can usually tell from that image whether your site is suitable for the comparison.",
         "translation_ja": "建物に当たる風の向きは？\nデロヴァント風向調査は、新しい看板や日よけの設置場所を決める店舗の皆様をお手伝いします。昼には風の当たらないドアでも、午後遅くに強い突風にさらされることがあります。高さを2段階に分けて小型記録計を設置し、7日間動かします。支柱や手すりに挟んで固定するため、担当者が屋根に上がる必要はありません。\n報告書では店先の図を使って、各記録計の場所で突風が吹く向きを示します。追加料金で、現在の日よけの測定値と自立式の試験用幕を使った測定値を比較できます。この比較は、歩道の邪魔にならずに幕を置ける場所でのみ実施します。\nこの調査には設置工事や建築許可の助言は含みません。建物の正面と歩道の端が写っている写真をお送りください。たいていはその画像で、比較調査に適した場所か判断できます。"
       }
     ],
@@ -368,21 +369,20 @@
       },
       {
         "choices": [
-          "A drawing of the storefront",
-          "A test screen on the roof",
-          "Existing upright supports",
-          "The building's sidewalk permits"
+          "A drawing that shows wind direction",
+          "Measurements taken at two heights",
+          "Guidance on building permits",
+          "Readings from a test screen"
         ],
         "choices_ja": [
-          "店の正面の図",
-          "屋上の試験用幕",
-          "既存の支柱や手すり",
-          "建物の歩道利用許可証"
+          "風向きを示す図",
+          "2つの高さでの測定",
+          "建築許可についての助言",
+          "試験用の幕での測定値"
         ],
         "answer": 2,
-        "explanation_ja": "小型記録計は支柱や手すりに挟んで固定します。",
-        "question": "What can staff use to hold the recorders in place?",
-        "evidence": "clamp onto posts or railings"
+        "explanation_ja": "図、2つの高さでの記録、追加料金での試験用の幕との比較は書かれているが、設置と建築許可の助言は含まれないとある。",
+        "question": "What is NOT provided by Derovant Wind Survey?"
       },
       {
         "choices": [
@@ -431,38 +431,39 @@
         ],
         "answer": 2,
         "explanation_ja": "見本を運んでから窓口に社員証を取りに戻ると、同じ来室でも社員証を再読取しており、そのまま件数にしていたのが問題です。",
-        "question": "What problem does the memo describe?"
+        "question": "What problem does the memo describe?",
+        "evidence": "counting every badge scan as a separate visit"
       },
       {
         "choices": [
-          "All individual card readings",
-          "Only the first reading for each employee each day",
-          "Only visits that involve a large sample",
-          "Every trip from the desk to the lift"
+          "It is expected to show fewer visits.",
+          "It will be issued a week late.",
+          "It will name the people who took samples.",
+          "It will leave out visits for large samples."
         ],
         "choices_ja": [
-          "個々の社員証読み取りすべて",
-          "社員ごとのその日の最初の読み取りだけ",
-          "大型見本の利用を伴う来室だけ",
-          "窓口からエレベーターまでの移動すべて"
+          "訪問の数が減って見える見込みである。",
+          "1週間遅れて発行される。",
+          "見本を持ち出した人の名前が載る。",
+          "大きな見本のための訪問は除かれる。"
         ],
         "answer": 0,
-        "explanation_ja": "利用報告の集計は変わりますが、入室管理システムには個々の読み取りが残ります。",
-        "question": "What will still be captured by the access system?",
-        "evidence": "will continue to record every scan"
+        "explanation_ja": "短い間隔の2回の読み取りを1回と数えるようになり、今月は合計が下がる見込みだと述べている。",
+        "question": "What is implied about this month's report?",
+        "evidence": "The lower total we expect this month"
       },
       {
         "choices": [
           "As two visits within the same shift",
           "As two readings omitted until the next month",
           "As a single visit",
-          "As a sample return without a visit"
+          "As an error"
         ],
         "choices_ja": [
           "同じシフト中の2回の来室として",
           "翌月まで除外される2回の読み取りとして",
           "1回の来室として",
-          "来室を伴わない見本の返却として"
+          "エラーとして"
         ],
         "answer": 2,
         "explanation_ja": "6分は15分以内なので、同じ社員証なら報告では1回と数えます。",
@@ -485,7 +486,7 @@
         "answer": 1,
         "explanation_ja": "切り替え前後の値を同一グラフで示す際は、集計方法の変更を注記します。",
         "question": "What are chart makers asked to add?",
-        "evidence": "add a note under the chart"
+        "evidence": "add a note under the chart to explain the change"
       }
     ]
   },
@@ -496,28 +497,28 @@
       {
         "docType": "手紙",
         "title": "翻訳文を声に出して試す依頼",
-        "text": "Dear Ms. Malverris,\nThank you for translating the captions for the relief panels in our town hall. The labels were written for a reader standing close to the panels. We have since decided that the same text will be used in the recorded guide, and some phrases that look clear on the page are difficult to follow aloud.\nCould you meet with our narrator for one short rehearsal? We are especially concerned about the list in panel four. It contains the names of three similar trades, and the narrator has suggested a pause between each name. We want your opinion on whether the pause would preserve the connection each item has to the sentence before the list.\nThere is no need to revise the printed labels, which have already been mounted. You have our permission to suggest spoken alternatives during the rehearsal. The recording itself will take place later, once we have tested your suggestions with a small group of visitors.",
-        "translation_ja": "マルヴェリス様\n市庁舎にある浮き彫りパネルの解説文を翻訳してくださり、ありがとうございます。解説札はパネルの近くに立つ読者のために書かれています。その後、同じ文章を録音の案内にも使うことになりましたが、紙面では分かりやすく見える言い回しも、読み上げると理解しにくいことがあります。\nナレーターと短いリハーサルを1回していただけますか。特に気になっているのは第4パネルの列挙部分です。似た3つの職種の名前があり、ナレーターは名前の間ごとに間を置く案を出しました。間を置いても、各項目と列挙前の文とのつながりが保たれるか、ご意見を伺いたいです。\nすでに設置した解説札を直す必要はありません。リハーサル中に話し言葉の別案を提案していただいて構いません。本番の録音は、少人数の来館者を対象にその案を試してから後日行います。"
+        "text": "Dear Ms. Malverris,\nThank you for translating the captions for the relief panels in our town hall. The labels were written for a reader standing close to the panels. We have since decided that the same text will be used in the recorded guide, and some phrases that look clear on the page are difficult to follow aloud.\nCould you meet with our narrator for one short rehearsal? We are especially concerned about the list in panel four. It contains the names of three similar trades, and the narrator has suggested a pause between each name. We want your opinion on whether the pause would preserve the connection each item has to the sentence before the list.\nThere is no need to revise the printed labels, which have already been mounted. You have our permission to suggest spoken alternatives during the rehearsal. The recording itself will take place later, once we have tested your suggestions with a small group of visitors.\nSincerely,\nHelen Marsh, Town Hall Visitor Services",
+        "translation_ja": "マルヴェリス様\n市庁舎にある浮き彫りパネルの解説文を翻訳してくださり、ありがとうございます。解説札はパネルの近くに立つ読者のために書かれています。その後、同じ文章を録音の案内にも使うことになりましたが、紙面では分かりやすく見える言い回しも、読み上げると理解しにくいことがあります。\nナレーターと短いリハーサルを1回していただけますか。特に気になっているのは第4パネルの列挙部分です。似た3つの職種の名前があり、ナレーターは名前の間ごとに間を置く案を出しました。間を置いても、各項目と列挙前の文とのつながりが保たれるか、ご意見を伺いたいです。\nすでに設置した解説札を直す必要はありません。リハーサル中に話し言葉の別案を提案していただいて構いません。本番の録音は、少人数の来館者を対象にその案を試してから後日行います。\n敬具\nヘレン・マーシュ、市庁舎来館者サービス"
       }
     ],
     "questions": [
       {
         "choices": [
-          "It will be spoken for visitors to hear.",
-          "It will be carved into the original panels.",
-          "It will be shortened for the printed labels.",
-          "It will be published as a list of local trades."
+          "A translator",
+          "A narrator",
+          "A sculptor",
+          "A tour guide"
         ],
         "choices_ja": [
-          "来館者が聞けるように読み上げる。",
-          "元のパネルに彫り込む。",
-          "解説札に合わせて短縮する。",
-          "地元の職種一覧として出版する。"
+          "翻訳者",
+          "ナレーター",
+          "彫刻家",
+          "ツアーの案内人"
         ],
         "answer": 0,
-        "explanation_ja": "すでに掲示物に使った文章を録音案内にも使う予定です。",
-        "question": "What additional use is planned for the text?",
-        "evidence": "used in the recorded guide"
+        "explanation_ja": "冒頭でパネルの解説文を翻訳したことへのお礼を述べている。",
+        "question": "Who most likely is Ms. Malverris?",
+        "evidence": "Thank you for translating the captions"
       },
       {
         "choices": [
@@ -552,20 +553,20 @@
         ],
         "answer": 2,
         "explanation_ja": "ナレーターと短いリハーサルを1回するよう依頼されています。",
-        "question": "What is the translator asked to attend?",
+        "question": "What is Ms. Malverris asked to attend?",
         "evidence": "meet with our narrator for one short rehearsal"
       },
       {
         "choices": [
           "All of the printed material will be remounted.",
           "The translator will record all three trades alone.",
-          "The panels will be moved away from the town hall.",
+          "The panels will be cleaned.",
           "The wording will be tried with listeners."
         ],
         "choices_ja": [
           "印刷物をすべて取り付け直す。",
           "翻訳者が3つの職種名を単独で録音する。",
-          "パネルを市庁舎の外へ移設する。",
+          "パネルが清掃される。",
           "来館者に聞いてもらい言い回しを試す。"
         ],
         "answer": 3,
@@ -582,14 +583,14 @@
       {
         "docType": "案内",
         "title": "遠隔審査で使えるスキャナー",
-        "text": "Document station reservations\nThere are three devices at the Riveldra Community Office. The Alba station scans pages up to standard letter size and has no microphone. The Brienna station has a microphone and scans letter-size pages. The Colvern station also has a microphone and accepts sheets up to A3.\nAll three stations include a webcam. If you will read private material aloud, request a screen from the attendant. The screens block the view from the waiting area, but voices may still carry across the room. Reservations are for forty minutes, with a clear desk required at the end.",
-        "translation_ja": "書類用機器席の予約\nリヴェルドラ地域事務所には3種類の機器があります。アルバ席はレターサイズまでスキャンでき、マイクはありません。ブリエンナ席はマイクがあり、レターサイズの書類をスキャンできます。コルヴァーン席にもマイクがあり、A3まで取り込めます。\n3席ともウェブカメラがあります。個人的な資料を読み上げる際は、係員に仕切りをお申し付けください。仕切りは待合所からの視線を遮りますが、室内に声が届くことがあります。予約枠は40分で、終了時には机の上を片付けてください。"
+        "text": "Document station reservations\nThere are three devices at the Riveldra Community Office.\n- Alba: scans up to letter size; no microphone\n- Brienna: scans up to letter size; microphone\n- Colvern: scans up to A3; microphone\nAll three stations include a webcam. If you will read private material aloud, request a screen from the attendant. The screens block the view from the waiting area, but voices may still carry across the room. Reservations are for forty minutes, with a clear desk required at the end.",
+        "translation_ja": "書類用機器席の予約\nリヴェルドラ地域事務所には3種類の機器があります。\n・アルバ席：レターサイズまで、マイクなし\n・ブリエンナ席：レターサイズまで、マイクあり\n・コルヴァーン席：A3まで、マイクあり\n3席ともウェブカメラがあります。個人的な資料を読み上げる際は、係員に仕切りをお申し付けください。仕切りは待合所からの視線を遮りますが、室内に声が届くことがあります。予約枠は40分で、終了時には机の上を片付けてください。"
       },
       {
         "docType": "メール",
         "title": "証票を折らずに提出したい",
-        "text": "To: The document station attendant\nSubject: Two requirements for my slot\nI need to speak with the assessor online and upload my training certificate during our call. The certificate is A3, and the assessor specifically asked for a single scan without folds. I have my own webcam, so the station's camera doesn't matter to me.\nI don't need a screen since the certificate can be seen by anyone. Please reserve whichever station meets the requirements at 10:20. If it isn't free, I can make a later call rather than using a different scanner.",
-        "translation_ja": "宛先：書類用機器席の係員\n件名：予約枠についての要件2点\n審査担当者とオンラインで話し、その通話中に研修修了証をアップロードする必要があります。修了証はA3で、審査担当者から折らずに1回でスキャンするよう指定されました。ウェブカメラは持っているので、席のカメラは問いません。\n修了証は誰が見ても構わないので、仕切りは不要です。要件を満たす席を10時20分に予約してください。その席が空いていなければ、別のスキャナーを使うより通話時刻を遅くできます。"
+        "text": "To: The document station attendant\nSubject: Two requirements for my slot\nI need to speak with the assessor online and upload my training certificate during our call. The certificate is A3, and the assessor specifically asked for a single scan without folds. I have my own webcam, so the station's camera doesn't matter to me.\nI don't need a screen since the certificate can be seen by anyone. Please reserve whichever station meets the requirements at 10:20. If it isn't free, I can make a later call rather than using a different scanner.\nMartin Yates",
+        "translation_ja": "宛先：書類用機器席の係員\n件名：予約枠についての要件2点\n審査担当者とオンラインで話し、その通話中に研修修了証をアップロードする必要があります。修了証はA3で、審査担当者から折らずに1回でスキャンするよう指定されました。ウェブカメラは持っているので、席のカメラは問いません。\n修了証は誰が見ても構わないので、仕切りは不要です。要件を満たす席を10時20分に予約してください。その席が空いていなければ、別のスキャナーを使うより通話時刻を遅くできます。\nマーティン・イェーツ"
       }
     ],
     "questions": [
@@ -597,13 +598,13 @@
         "choices": [
           "They cannot be used at a station with a camera.",
           "They have to be cleared from the desk after twenty minutes.",
-          "They interfere with scanning letter-size pages.",
+          "They are too heavy to move.",
           "They do not keep conversations private."
         ],
         "choices_ja": [
           "カメラのある席では使用できない。",
           "20分後には机から片付けなければならない。",
-          "レターサイズの書類のスキャンを妨げる。",
+          "重くて動かせない。",
           "会話が聞こえないようにはできない。"
         ],
         "answer": 3,
@@ -614,7 +615,7 @@
       {
         "choices": [
           "The station called Brienna",
-          "The station called Alba",
+          "The Alba station",
           "The one named Colvern",
           "Any available webcam station"
         ],
@@ -648,10 +649,10 @@
       },
       {
         "choices": [
-          "At ten forty-five",
-          "At eleven o'clock",
-          "At eleven twenty",
-          "At twelve o'clock"
+          "At 10:45",
+          "At 11:00",
+          "At 11:20",
+          "At 12:00"
         ],
         "choices_ja": [
           "10時45分",
@@ -679,8 +680,8 @@
       {
         "docType": "メール",
         "title": "平箱の夜間受け取り依頼",
-        "text": "To: Archive reception\nThe cases for the survey maps are 112 centimeters wide because the maps have to lie flat. The driver expects to arrive at 7:10 P.M. on the agreed weekday, after the public entrance closes. He can park on the street for a few minutes, but the delivery van is too long for the space next to the side gate. Please let the night attendant know. The cases are light enough for two people to lift, and we don't need the archive to provide a cart.",
-        "translation_ja": "宛先：資料館受付\n測量図の箱は図面を平らに収める必要があり、幅は112センチです。運転手は、取り決めた平日の一般用の入口が閉まった後、午後7時10分に着く見込みです。通りには数分停車できますが、車が長すぎて脇門の横のスペースには入りません。夜間係員にお伝えください。箱は2人で持ち上げられる程度の重さで、資料館に台車を用意していただく必要はありません。"
+        "text": "To: Archive reception\nSubject: Evening delivery of map cases\nThe cases for the survey maps are 112 centimeters wide because the maps have to lie flat. The driver expects to arrive at 7:10 P.M. on the agreed weekday, after the public entrance closes. He can park on the street for a few minutes, but the delivery van is too long for the space next to the side gate. Please let the night attendant know. The cases are light enough for two people to lift, and we don't need the archive to provide a cart.\nLaura Finch",
+        "translation_ja": "宛先：資料館受付\n件名：地図用の箱の夜間搬入\n測量図の箱は図面を平らに収める必要があり、幅は112センチです。運転手は、取り決めた平日の一般用の入口が閉まった後、午後7時10分に着く見込みです。通りには数分停車できますが、車が長すぎて脇門の横のスペースには入りません。夜間係員にお伝えください。箱は2人で持ち上げられる程度の重さで、資料館に台車を用意していただく必要はありません。\nローラ・フィンチ"
       },
       {
         "docType": "社内文書",
@@ -692,15 +693,15 @@
     "questions": [
       {
         "choices": [
-          "Use the phone mounted by the entrance.",
+          "Use the telephone at the side gate.",
           "Ring the buzzer connected to the reading room.",
-          "Call the map librarian through reception.",
+          "Call the map librarian.",
           "Wait at the public entrance until it reopens."
         ],
         "choices_ja": [
-          "入口のそばに設置された電話を使う。",
+          "脇門にある電話を使う。",
           "閲覧室につながる呼び鈴を鳴らす。",
-          "受付から地図担当の司書につないでもらう。",
+          "地図担当の司書に電話する。",
           "一般用入口が再開するまで待つ。"
         ],
         "answer": 0,
@@ -710,13 +711,13 @@
       },
       {
         "choices": [
-          "They cannot be lifted without the archive's cart.",
+          "They are too heavy to lift.",
           "The gate stops accepting light loads before 7 P.M.",
           "They are too wide to negotiate the turn.",
           "They must be stored with the gate key in a drawer."
         ],
         "choices_ja": [
-          "資料館の台車がなければ持ち上げられないから。",
+          "重すぎて持ち上げられないから。",
           "午後7時前に脇門で軽量荷物の受付を終了するから。",
           "幅が広すぎて内側の角を曲がれないから。",
           "門の鍵と一緒に引き出しに保管する必要があるから。"
@@ -754,7 +755,7 @@
           "車のために引き戸を開ける前",
           "運転手が門柱の電話から連絡した直後",
           "地図担当司書が箱を開封した後",
-          "荷物を屋内の台に載せてから"
+          "荷物を屋内に置いてから"
         ],
         "answer": 3,
         "explanation_ja": "箱を中の台に載せた後に限り署名を依頼するよう指示しています。",
@@ -787,65 +788,65 @@
     "passages": [
       {
         "docType": "記事",
-        "title": "横開きのふたになった路上回収箱",
-        "text": "A different way to open the depot bins\nThe public battery bins in Orvanel Square used to have lids that opened upward. When the glass shelter went up over the collection point, however, those lids could no longer open all the way. Moving the bins outside the shelter would have exposed the paper labels to rain, so the depot asked a local maker to develop a different lid.\nThe new lid slides sideways and can be opened with one hand. A shallow channel keeps the lid from dropping when it is pulled out. So far, only the battery bin beside the entrance has received one, because workers want to see whether grit collects in the channel during the winter.\nThe shelter already reduces the number of wet labels that need replacing. The depot has added a brush to the cleaning cart so staff can clear the channel without removing the lid. If the trial is successful, the remaining lids will be replaced in the spring.",
-        "translation_ja": "回収箱の新しい開け方\nオルヴァネル広場の家庭用電池の回収箱には、以前、上へ開くふたが付いていた。しかし回収場所にガラス張りの屋根が設置されると、それらのふたは最後まで開かなくなった。箱を屋根の外へ移すと紙のラベルが雨にさらされるため、回収施設は地元の製造業者に別のふたの開発を頼んだ。\n新しいふたは横に滑らせて片手でも開けられる。浅い溝があるので、ふたを引き出しても落ちない。冬に砂粒が溝にたまるか確認したいので、今のところ新しいふたを取り付けたのは入口の隣の回収箱だけだ。\n屋根のおかげで濡れて交換が必要なラベルはすでに減っている。施設は清掃カートにブラシを加え、ふたを外さず溝を掃除できるようにした。試験が成功すれば、春に残りのふたも交換される。"
+        "title": "手狭になった工房を移す照明会社",
+        "text": "Lamp Maker to Leave Downtown Workshop\nCALDERWICK, January 19—Fenlow Lighting, which has made lamps in the center of Calderwick for 41 years, will move to a former cannery on Harbor Road this summer. The company signed a ten-year lease on the building last week.\nThe present workshop occupies three floors, and large pieces have to be carried down a narrow staircase. \"We've turned down orders from restaurants because we couldn't get finished lamps out the door,\" said owner Paula Dresner. The cannery has a loading dock and offers 2,400 square meters on a single floor, twice as much space as the company has now.\nProduction will stop on Friday, July 2, and resume at the cannery on Monday, July 19. All 36 employees will keep their jobs, and the company expects to hire eight more by the end of the year. The ground-floor store will stay at the downtown address. The upper floors will be rented out as offices.",
+        "translation_ja": "照明メーカー、中心部の工房を離れる\n【コールダーウィック、1月19日】コールダーウィックの中心部で41年間ランプを作ってきたフェンロー照明が、この夏、ハーバー通りの元缶詰工場へ移る。同社は先週、この建物を10年間借りる契約を結んだ。\n今の工房は3つの階に分かれ、大きな製品は狭い階段で運び下ろさなければならない。「完成したランプを外に出せないので、レストランからの注文を断ったことがあります」と経営者のポーラ・ドレスナーさんは話す。元缶詰工場には荷物の積み下ろし場があり、1つの階だけで2,400平方メートルと、今の2倍の広さがある。\n生産は7月2日（金）に止まり、7月19日（月）に元缶詰工場で再開する。従業員36人は全員が仕事を続け、同社は年末までにさらに8人を雇う見込みだ。1階の店は中心部の住所に残る。上の階は事務所として貸し出される。"
       }
     ],
     "questions": [
       {
         "choices": [
-          "The depot needed to make the paper labels bigger.",
-          "The old bins could not hold enough batteries.",
-          "The structure overhead limited movement.",
-          "The collection point was moved out into the rain."
+          "It will be torn down this summer.",
+          "It was once used as a cannery.",
+          "Its layout has cost the company business.",
+          "Its loading dock is too small."
         ],
         "choices_ja": [
-          "回収施設が紙のラベルを大きくする必要があったから。",
-          "古い箱に十分な数の電池が入らなかったから。",
-          "頭上の構造物で動かせる範囲が狭くなったから。",
-          "回収場所が雨の当たる所へ移されたから。"
+          "この夏に取り壊される。",
+          "かつて缶詰工場として使われていた。",
+          "建物の造りのせいで会社は仕事を逃してきた。",
+          "荷物の積み下ろし場が小さすぎる。"
         ],
         "answer": 2,
-        "explanation_ja": "屋根が上へ開く従来のふたの動きを遮り、完全に開かなくなりました。",
-        "question": "Why did the depot need a different lid?",
-        "evidence": "those lids could no longer open all the way"
+        "explanation_ja": "狭い階段のために完成品を運び出せず、注文を断ったことがあると経営者が話している。",
+        "question": "What is suggested about Fenlow Lighting's downtown workshop?",
+        "evidence": "We've turned down orders from restaurants because we couldn't get finished lamps out the door"
       },
       {
         "choices": [
-          "A latch that locks from above",
-          "The frame of the glass shelter",
-          "A brush attached to the cleaning cart",
-          "A groove that supports it"
+          "A lease will be signed.",
+          "A downtown store will close.",
+          "New employees will be interviewed.",
+          "Work will begin at a different site."
         ],
         "choices_ja": [
-          "上から掛ける留め金",
-          "ガラス屋根の枠",
-          "清掃カートに付けたブラシ",
-          "ふたを支える溝"
+          "賃貸契約が結ばれる。",
+          "中心部の店が閉まる。",
+          "新しい従業員の面接が行われる。",
+          "別の場所で作業が始まる。"
         ],
         "answer": 3,
-        "explanation_ja": "引き出したふたが落ちないよう、浅い溝で支えています。",
-        "question": "What feature prevents the new lid from falling?",
-        "evidence": "A shallow channel keeps the lid from dropping"
+        "explanation_ja": "生産は7月2日に止まり、7月19日に元缶詰工場で再開する。店は中心部に残る。",
+        "question": "What will happen on July 19?",
+        "evidence": "resume at the cannery on Monday, July 19"
       },
       {
         "choices": [
-          "How often the entrance bin is emptied",
-          "Whether the labels on the remaining bins get wet",
-          "Whether debris builds up in the track",
-          "How frequently the shelter has to be replaced"
+          "attending",
+          "given",
+          "current",
+          "convenient"
         ],
         "choices_ja": [
-          "入口の箱が何回空にされるか",
-          "残りの箱のラベルが濡れるかどうか",
-          "溝に細かいごみがたまるかどうか",
-          "屋根をどの頻度で交換する必要があるか"
+          "出席している",
+          "与えられた",
+          "今の",
+          "便利な"
         ],
         "answer": 2,
-        "explanation_ja": "本格導入前に冬の間、ふたの溝に砂粒がたまるかを観察します。",
-        "question": "What will staff monitor during the winter?",
-        "evidence": "whether grit collects in the channel during the winter"
+        "explanation_ja": "移転前の今の工房を説明する文脈なので current が近い。",
+        "question": "The word \"present\" in paragraph 2 is closest in meaning to",
+        "evidence": "The present workshop occupies three floors"
       }
     ]
   },
@@ -856,7 +857,7 @@
       {
         "docType": "案内",
         "title": "夕暮れ観察会の赤い灯り",
-        "text": "Dusk moth count: Visitor notes\nThe grass terrace at Evrenack Field Station is used for a moth count once each month in the warm season. Visitors can join the count without knowing the names of the species. The volunteer at each sheet will identify the moths as they settle and ask you to record a mark for each example on a numbered form.\nPlease leave your own flashlight switched off after sunset. The station lends lights with red covers so the volunteers can read the tallies without making the moths abandon one sheet for another. If you wish to photograph a specimen, use a phone without a flash and stay outside the thin rope that surrounds each sheet.\nThe count lasts fifty minutes, starting at 8:10 P.M. Participants who need to leave early should hand their forms to the volunteer rather than leaving them on the grass. Please do not write a total at the bottom; counts from the different sheets are combined by the station staff.",
+        "text": "Dusk moth count: Visitor notes\nThe grass terrace at Evrenack Field Station is used for a moth count once each month in the warm season. Visitors can join the count without knowing the names of the species. The volunteer at each sheet will identify the moths as they settle and ask you to make a mark for each one on a numbered form.\nPlease leave your own flashlight switched off after sunset. The station lends lights with red covers so the volunteers can read the tallies without making the moths abandon one sheet for another. If you wish to photograph a specimen, use a phone without a flash and stay outside the thin rope that surrounds each sheet.\nThe count lasts fifty minutes, starting at 8:10 P.M. Participants who need to leave early should hand their forms to the volunteer rather than leaving them on the grass. Please do not write a total at the bottom; counts from the different sheets are combined by the station staff.",
         "translation_ja": "夕暮れのガ観察会：参加者向け\nエヴレナック観測所の芝のテラスでは、暖かい季節に月1回、ガを数えます。種の名前を知らなくても観察に参加できます。各観察シートにいるボランティアが、ガが止まったら種類を識別し、1匹ずつ番号付きの用紙に印を記録するようお願いします。\n日没後は持参した懐中電灯を消してください。観測所では赤いカバーを付けたライトを貸し出します。ボランティアが記録を読み取る際に、ガがあるシートから別のシートに移らないようにするためです。撮影したい場合はスマートフォンのフラッシュを使わず、各シートを囲む細いロープの外にいてください。\n観察は午後8時10分から50分です。途中で退出する場合は参加用紙を芝生に置かず、ボランティアに渡してください。各シートの数を観測所職員が合算するので、下欄に合計を書かないでください。"
       }
     ],
@@ -864,20 +865,20 @@
       {
         "choices": [
           "Help keep a tally.",
-          "Assign a species name to each specimen.",
+          "Name the moths.",
           "Select the location for the observation sheet.",
           "Combine the figures from every numbered form."
         ],
         "choices_ja": [
           "個体数の記録を手伝う。",
-          "各個体の種名を付ける。",
+          "ガの種名を答える。",
           "観察シートの設置場所を選ぶ。",
           "番号付き用紙すべての数を合算する。"
         ],
         "answer": 0,
         "explanation_ja": "種類の識別はボランティアが行い、参加者は見つかったガの数を記録できます。",
         "question": "What can a participant do without specialist knowledge?",
-        "evidence": "ask you to record a mark for each example"
+        "evidence": "ask you to make a mark for each one on a numbered form"
       },
       {
         "choices": [
@@ -899,10 +900,10 @@
       },
       {
         "choices": [
-          "At eight forty in the evening",
-          "At nine in the evening",
-          "At nine ten in the evening",
-          "At ten in the evening"
+          "At 8:40 P.M.",
+          "At 9:00 P.M.",
+          "At 9:10 P.M.",
+          "At 10:00 P.M."
         ],
         "choices_ja": [
           "午後8時40分",
@@ -924,8 +925,8 @@
       {
         "docType": "メール",
         "title": "作業靴の購入前の試着比較",
-        "text": "To: Team leads\nSubject: Wear test for assembly shoes\nTwo suppliers have offered shoes with the same slip rating for the assembly floor. We asked them to send one pair in each size for a short wear test. The shoes won't leave the plant, but testers should wear them for at least one whole shift rather than walking around for a few minutes and returning them.\nThe test focuses on the parts of an ordinary shift that are hardest to reproduce at the store. For example, staff at the small parts station often crouch to replenish the boxes on the bottom shelf. They should make a note if a shoe pinches when they do that, even if it feels fine while they are standing.\nThe purchasing office will compare the comments before ordering. When you collect the sheet from a tester, enter the shoe code printed inside the tongue. The printed codes on the shoe boxes cannot be used because some of the pairs were rearranged after we checked sizes.",
-        "translation_ja": "宛先：各班の責任者\n件名：組立作業用の靴の試用\n2社から、組立現場向けの同じ滑り止め等級の靴の提案を受けました。短期間の試用のため、各サイズにつき1足ずつ送ってもらいます。靴は工場から持ち出しませんが、試す人は数分歩いて返却するのではなく、少なくとも1シフトは通しで履いてください。\n試用では、店頭では再現しにくい普段の勤務中の動きに注目します。例えば、小型部品の担当者は最下段の箱へ部材を補充するためよくしゃがみます。立ったときには問題がなくても、しゃがむと靴がきつい場合は記録してください。\n購買部門は発注前に感想を比較します。試用した人から記録用紙を集める際は、靴のベロの内側に印刷されたコードを記入してください。サイズ確認の後に一部の靴を入れ替えたので、箱にあるコードは使えません。"
+        "text": "To: Team leads\nSubject: Wear test for assembly shoes\nTwo suppliers have offered shoes with the same slip rating for the assembly floor. We asked them to send one pair in each size for a short wear test. The shoes won't leave the plant, but testers should wear them for at least one whole shift rather than walking around for a few minutes and returning them.\nThe test focuses on the parts of an ordinary shift that are hardest to reproduce at the store. For example, staff at the small parts station often crouch to replenish the boxes on the bottom shelf. They should make a note if a shoe pinches when they do that, even if it feels fine while they are standing.\nThe purchasing office will compare the comments before ordering. When you collect the sheet from a tester, enter the shoe code printed inside the tongue. The printed codes on the shoe boxes cannot be used because some of the pairs were rearranged after we checked sizes.\nOwen Barrett, Safety Office",
+        "translation_ja": "宛先：各班の責任者\n件名：組立作業用の靴の試用\n2社から、組立現場向けの同じ滑り止め等級の靴の提案を受けました。短期間の試用のため、各サイズにつき1足ずつ送ってもらいます。靴は工場から持ち出しませんが、試す人は数分歩いて返却するのではなく、少なくとも1シフトは通しで履いてください。\n試用では、店頭では再現しにくい普段の勤務中の動きに注目します。例えば、小型部品の担当者は最下段の箱へ部材を補充するためよくしゃがみます。立ったときには問題がなくても、しゃがむと靴がきつい場合は記録してください。\n購買部門は発注前に感想を比較します。試用した人から記録用紙を集める際は、靴のベロの内側に印刷されたコードを記入してください。サイズ確認の後に一部の靴を入れ替えたので、箱にあるコードは使えません。\nオーウェン・バレット、安全管理室"
       }
     ],
     "questions": [
@@ -962,25 +963,25 @@
         "answer": 2,
         "explanation_ja": "しゃがむ動作をすると、立っているときは快適だった靴でもきつく感じることがあります。",
         "question": "Why is crouching mentioned?",
-        "evidence": "often crouch to replenish the boxes on the bottom shelf"
+        "evidence": "if a shoe pinches when they do that, even if it feels fine while they are standing"
       },
       {
         "choices": [
-          "On each pair's original carton",
-          "On the lowest shelf at the parts station",
-          "On a supplier's shipping invoice",
-          "On the footwear itself"
+          "They will be used to hold small parts.",
+          "They have no codes printed on them.",
+          "They must be sent back to the suppliers.",
+          "They may not match the shoes inside."
         ],
         "choices_ja": [
-          "各足の元の箱",
-          "部品担当の最下段の棚",
-          "仕入先の発送請求書",
-          "靴本体"
+          "小さな部品を入れるのに使われる。",
+          "番号が印刷されていない。",
+          "納入業者に送り返さなければならない。",
+          "中の靴と合っていないことがある。"
         ],
         "answer": 3,
-        "explanation_ja": "靴のベロの内側の印字を読みます。サイズ確認後に靴が入れ替わったため箱の表示は使えません。",
-        "question": "Where should leads look for the identification code?",
-        "evidence": "printed inside the tongue"
+        "explanation_ja": "サイズ確認の後に一部の靴を入れ替えたので箱の番号は使えないとある。箱と中身が合わない場合があると分かる。",
+        "question": "What is implied about the shoe boxes?",
+        "evidence": "some of the pairs were rearranged after we checked sizes"
       }
     ]
   },
@@ -991,20 +992,20 @@
       {
         "docType": "チャット",
         "title": "午前中の催事用電源の調整",
-        "text": "Event team chat\n9:05, Neralin: The customer with the heated sampling stand has arrived. Its cable is much shorter than the one we saw during the demonstration. The only outlet it reaches is already powering the check-in tablets.\n9:07, Velnek: Does the customer need their stand energized before the tasting starts?\n9:08, Neralin: It needs a twelve-minute warm-up. The first visitors are due at 9:40. The customer can keep the serving trays closed while we sort it out, but the surface has to be warm when the lids come off.\n9:10, Ralvey: I can disconnect the tablets. They've been charging since seven and the check-in app works without the cable. We don't need to move the desk or add an extension cord across the aisle.\n9:11, Velnek: Good. Let the customer use the outlet that is already there. Keep their cable against the wall, then we can secure it with the tape in the desk drawer before anyone comes through.",
-        "translation_ja": "催事班のチャット\n9時05分、ネラリン：温め機能のある試食台を使うお客様が到着しました。ケーブルが実演時に見たものよりずっと短いです。届くコンセントは受付のタブレットがすでに使っています。\n9時07分、ヴェルネク：お客様は試食開始前から台に電源を入れる必要がありますか。\n9時08分、ネラリン：予熱に12分かかります。最初の来場者は9時40分に来ます。こちらが手配している間は配膳トレーのふたを閉じておけますが、ふたを外すときに表面が温まっていないといけません。\n9時10分、ラルヴェイ：タブレットのプラグを抜けます。7時から充電済みですし、受付アプリはケーブルなしで動きます。机を動かしたり、通路に延長コードを渡したりする必要はありません。\n9時11分、ヴェルネク：分かりました。お客様にそこにあるコンセントを使ってもらいましょう。ケーブルは壁沿いに置いてください。人が通る前に机の引き出しにあるテープで固定できます。"
+        "text": "Event team chat\n9:05, Neralin: The vendor with the heated sampling stand has arrived. Its cable is much shorter than the one we saw during the demonstration. The only outlet it reaches is already powering the check-in tablets.\n9:07, Velnek: Does the vendor need their stand energized before the tasting starts?\n9:08, Neralin: It needs a twelve-minute warm-up. The first visitors are due at 9:40. The vendor can keep the serving trays closed while we sort it out, but the surface has to be warm when the lids come off.\n9:10, Ralvey: I can disconnect the tablets. They've been charging since seven and the check-in app works without the cable. We don't need to move the desk or add an extension cord across the aisle.\n9:11, Velnek: Good. Let the vendor use the outlet that is already there. Keep their cable against the wall, then we can secure it with the tape in the desk drawer before anyone comes through.",
+        "translation_ja": "催事班のチャット\n9時05分、ネラリン：温め機能のある試食台を使う出展者が到着しました。ケーブルが実演時に見たものよりずっと短いです。届くコンセントは受付のタブレットがすでに使っています。\n9時07分、ヴェルネク：出展者は試食開始前から台に電源を入れる必要がありますか。\n9時08分、ネラリン：予熱に12分かかります。最初の来場者は9時40分に来ます。こちらが手配している間は配膳トレーのふたを閉じておけますが、ふたを外すときに表面が温まっていないといけません。\n9時10分、ラルヴェイ：タブレットのプラグを抜けます。7時から充電済みですし、受付アプリはケーブルなしで動きます。机を動かしたり、通路に延長コードを渡したりする必要はありません。\n9時11分、ヴェルネク：分かりました。出展者にそこにあるコンセントを使ってもらいましょう。ケーブルは壁沿いに置いてください。人が通る前に机の引き出しにあるテープで固定できます。"
       }
     ],
     "questions": [
       {
         "choices": [
-          "The check-in tablets are not charging.",
+          "The tablets are not working.",
           "The sampling stand is not producing heat.",
           "The stand arrived after the first visitors.",
           "A power lead has limited reach."
         ],
         "choices_ja": [
-          "受付用タブレットが充電されていない。",
+          "タブレットが動いていない。",
           "試食台が熱を出さない。",
           "試食台が最初の来場者より遅く到着した。",
           "電源ケーブルが十分に届かない。"
@@ -1034,34 +1035,34 @@
       },
       {
         "choices": [
-          "Move the customer to a different booth.",
-          "Run the tablets on their batteries.",
-          "Stop using the check-in app altogether.",
-          "Run an extension from the opposite side of the aisle."
+          "They should be moved to another desk.",
+          "They have enough power to run unplugged.",
+          "They are not needed for the check-in process.",
+          "They were left charging overnight."
         ],
         "choices_ja": [
-          "お客様を別の区画に移動させる。",
-          "タブレットをバッテリーで作動させる。",
-          "受付アプリの使用を完全に中止する。",
-          "通路の反対側から延長コードを引く。"
+          "別の机に移したほうがよい。",
+          "電源につながなくても動くだけの充電がある。",
+          "受付の作業には必要ない。",
+          "一晩中充電していた。"
         ],
         "answer": 1,
-        "explanation_ja": "タブレットは7時から充電しており、コードを抜いても受付アプリは動きます。",
-        "question": "How will the team free up the socket?",
-        "evidence": "I can disconnect the tablets."
+        "explanation_ja": "7時から充電していて、受付アプリはケーブルなしでも動くので、外してよいと述べている。",
+        "question": "At 9:10, what does Ralvey imply about the tablets?",
+        "evidence": "They've been charging since seven and the check-in app works without the cable."
       },
       {
         "choices": [
           "Keeping the serving trays closed until warm",
           "Attaching a charger to the check-in desk",
           "Holding the lead against the wall",
-          "Marking where the customers should stand"
+          "Marking where the vendors should stand"
         ],
         "choices_ja": [
           "トレーが温まるまでふたを閉めておくこと",
           "受付机へ充電器を取り付けること",
           "ケーブルを壁沿いに固定すること",
-          "お客様が立つ場所に印を付けること"
+          "出展者が立つ場所に印を付けること"
         ],
         "answer": 2,
         "explanation_ja": "通行が始まる前に、壁沿いの電源ケーブルが動かないようにテープで固定します。",
@@ -1085,13 +1086,13 @@
       {
         "choices": [
           "Delivery of blank paper to branch offices",
-          "Classes for improving handwriting",
+          "Handwriting classes",
           "Assembly of a shared greeting",
           "Photo sessions with groups of coworkers"
         ],
         "choices_ja": [
           "支店に無地の紙を届けるサービス",
-          "手書き文字を上達させる講座",
+          "手書き文字の講座",
           "複数人の挨拶を一枚にまとめるサービス",
           "同僚たちを集めた撮影会"
         ],
@@ -1133,25 +1134,24 @@
         "answer": 0,
         "explanation_ja": "注文者が配置を確認し承認する前なら、メッセージの並びを修正できます。",
         "question": "When can the order of contributions be corrected?",
-        "evidence": "We can correct the order of the messages at that point."
+        "evidence": "before you approve it. We can correct the order of the messages at that point."
       },
       {
         "choices": [
-          "Each coworker is sent an individual copy.",
-          "Only the recipient can place the order for shipping.",
-          "Cards are available for collection at the print shop only.",
-          "Each order goes to a single destination."
+          "The original handwriting is kept.",
+          "A preview is provided before printing.",
+          "The card is sent to one address.",
+          "The wide card costs more."
         ],
         "choices_ja": [
-          "同僚一人ずつに複製が送られる。",
-          "受取人だけが発送を依頼できる。",
-          "カードは印刷店でしか受け取れない。",
-          "注文品は一つの宛先に発送される。"
+          "元の手書き文字がそのまま使われる。",
+          "印刷前に確認用の画像が届く。",
+          "カードは1つの宛先に送られる。",
+          "幅広のカードは料金が高い。"
         ],
         "answer": 3,
-        "explanation_ja": "注文者の住所か受取人の住所の一方に送ります。",
-        "question": "What does the company say about delivery?",
-        "evidence": "sent to one address, either yours or the recipient's"
+        "explanation_ja": "手書きの形を変えないこと、確認画像、送り先が1つであることは書かれているが、料金には触れていない。",
+        "question": "What is NOT mentioned about the service?"
       }
     ]
   },
@@ -1161,9 +1161,9 @@
     "passages": [
       {
         "docType": "案内",
-        "title": "試験乾燥室の時間欄と重量欄",
-        "text": "Reading the sample drying board\nAt Colsareth Paper School, each tray in the drying room has a numbered position. For a new sheet, write its tray number on the white board next to the scale. Enter the starting weight on the left and the time on the right. When you return for the second reading, find the same row; a fresh row will make the two readings look as though they came from different sheets.\nRemove your sheet from the drying room only after its weight has stayed the same on two consecutive checks. Do not round weights to the nearest ten grams, because that can make a sheet appear stable while it is still losing water.\nIf you have to leave before you can collect your sheet, put a spare label in the empty slot at the end of the row. The next instructor can use your label to find the tray without guessing which sheets belong to which person.",
-        "translation_ja": "乾燥標本の記録板の読み方\nコルサレス製紙学校では、乾燥室のトレーごとに置き場所の番号があります。新しい紙なら、はかりの横の白板にトレー番号を書き、左に開始時の重量、右に時刻を記入してください。2回目を測るときは同じ行を見つけてください。新しい行に書くと、2つの測定値が別々の紙のものに見えます。\n2回連続の確認で重さが変わらなくなって初めて、紙を乾燥室から出してください。10グラム単位で丸めないでください。まだ水分を失っている途中でも重さが安定したように見えてしまうためです。\n紙を回収する前に帰らなければならないときは、行末の空いた差込口に予備の名札を入れてください。次の指導者が、どの紙が誰の物か推測せずに札を使ってトレーを見つけられます。"
+        "title": "乾燥室の記録板の書き方",
+        "text": "Reading the sample drying board\nAt Colsareth Paper School, each tray in the drying room has a numbered position. For a new sheet, write its tray number on the white board next to the scale. Enter the starting weight on the left and the time on the right. When you return for the second reading, find the same row; a fresh row will make the two readings look as though they came from different sheets.\nRemove your sheet from the drying room only after its weight has stayed the same on two consecutive checks. Do not round weights to the nearest ten grams, because that can make a sheet appear stable while it is still losing water.\nIf you have to leave before you can collect your sheet, write your name and tray number on a spare label and put it in the empty slot at the end of the row. The next instructor can use your label to find the tray without guessing which sheets belong to which person.",
+        "translation_ja": "乾燥標本の記録板の読み方\nコルサレス製紙学校では、乾燥室のトレーごとに置き場所の番号があります。新しい紙なら、はかりの横の白板にトレー番号を書き、左に開始時の重量、右に時刻を記入してください。2回目を測るときは同じ行を見つけてください。新しい行に書くと、2つの測定値が別々の紙のものに見えます。\n2回連続の確認で重さが変わらなくなって初めて、紙を乾燥室から出してください。10グラム単位で丸めないでください。まだ水分を失っている途中でも重さが安定したように見えてしまうためです。\n紙を回収する前に帰らなければならないときは、予備の札に名前とトレー番号を書き、行末の空いた差込口に入れてください。次の指導者が、どの紙が誰の物か推測せずに札を使ってトレーを見つけられます。"
       }
     ],
     "questions": [
@@ -1171,7 +1171,7 @@
         "choices": [
           "The instructor's next collection time",
           "The initial mass of the sheet",
-          "The name of the paper supplier",
+          "The supplier's name",
           "The number of available tray positions"
         ],
         "choices_ja": [
@@ -1188,18 +1188,18 @@
       {
         "choices": [
           "It may conceal continuing moisture loss.",
-          "It may cause the tray to move to a different position.",
-          "It changes the written time by ten minutes.",
-          "It makes the school scale stop working."
+          "It takes instructors longer to check the figures.",
+          "It could be mistaken for a tray number.",
+          "It requires the scale to be reset each time."
         ],
         "choices_ja": [
           "水分が抜け続けていることが数値に表れなくなるから。",
-          "トレーが別の場所に動くおそれがあるから。",
-          "記入した時刻が10分ずれるから。",
-          "学校のはかりが動かなくなるから。"
+          "指導者が数値を確かめるのに時間がかかるから。",
+          "トレーの番号と間違えられるおそれがあるから。",
+          "毎回はかりを設定し直す必要があるから。"
         ],
         "answer": 0,
-        "explanation_ja": "粗く丸めると、水分の減少による小さな重量変化が記録されません。",
+        "explanation_ja": "10グラム単位に丸めると、まだ水分が抜けているのに重さが変わらないように見えてしまうとあります。",
         "question": "Why does the guide caution against rounding?",
         "evidence": "make a sheet appear stable while it is still losing water"
       },
@@ -1207,13 +1207,13 @@
         "choices": [
           "After every line on the board has been filled",
           "When repeated measurements agree",
-          "As soon as the sheet loses ten grams",
+          "When it has lost ten grams",
           "When a different instructor weighs another sheet"
         ],
         "choices_ja": [
           "白板の全行が埋まった後",
           "連続する測定で重量が一致したとき",
-          "紙が10グラム軽くなった直後",
+          "10グラム軽くなったとき",
           "別の指導者が別の紙を量ったとき"
         ],
         "answer": 1,
@@ -1246,66 +1246,65 @@
     "format": "single",
     "passages": [
       {
-        "docType": "社内文書",
-        "title": "在庫を借りるデモ機の返却確認",
-        "text": "Returning a demo handset\nThe display phones used at customer demonstrations are registered in the showroom's account. A demo unit cannot be sold until it is removed from that account. The sales system will show the unit as available once it has been put back on the shelf, but this only confirms its physical return.\nAt closing time, connect every returned unit to the service dock. The screen on the dock shows a list of the units that are still registered. Select each returned unit that appears on the list and choose “release.” A green ring appears around its number when the account has been cleared.\nThe next morning, the floor lead can check the green ring before moving a unit to regular stock. If a unit was returned but has no ring, leave it in the display area and ask the service desk to check the account. A blank space should be left on the sales shelf until that check is complete.",
-        "translation_ja": "実演用端末の返却\n顧客向け実演で使う展示用電話機はショールームのアカウントに登録されています。実演機はそのアカウントから外して初めて販売できます。棚に戻ると販売システムでは在庫ありと表示しますが、それは現物の返却だけを確認したものです。\n閉店時、返ってきた端末をすべて作業用ドックに接続してください。ドックの画面には登録が残る端末の一覧が出ます。一覧のうち返却されている端末を選択し、「登録解除」を選びます。アカウントが解除されると機番の周りに緑の輪が出ます。\n翌朝、売り場責任者は通常在庫へ移す前に緑の輪を確認できます。端末が返っていても輪がないときは展示場所に残し、サービス窓口にアカウントの確認を頼みます。確認が済むまでは販売棚のスペースを空けておいてください。"
+        "docType": "チャット",
+        "title": "会議に忘れた生地見本を列車で届ける",
+        "text": "Nadia Ferrol (8:12 A.M.): Hi, Jonas. I'm on the 8:05 train to Wexcombe, and I've just realized that the fabric samples for the Aldane Hotels meeting are still on my desk.\nJonas Petrik (8:14 A.M.): In the gray case? I can see it from here. When does the meeting start?\nNadia Ferrol (8:15 A.M.): Not until 11:00. Is there any way you could get it to me?\nJonas Petrik (8:17 A.M.): There's a train at 9:05 that gets in at 10:20. I don't have anything on my calendar until two.\nNadia Ferrol (8:18 A.M.): Thank you so much! I'll wait by the east exit of the station. The hotel is only five minutes from there on foot.\nJonas Petrik (8:20 A.M.): Should I bring the new price lists, too? They came back from the printer yesterday.\nNadia Ferrol (8:21 A.M.): Please do. Twenty copies should be plenty. And keep your ticket receipt so the company can pay you back.\nJonas Petrik (8:22 A.M.): Will do. See you at 10:20.",
+        "translation_ja": "ナディア・フェロル（午前8時12分）：おはよう、ヨナス。8時5分発のウェクスコム行きの列車に乗っているんだけど、オルデーン・ホテルズとの会議で使う生地見本を机に置いてきたことに今気づいたの。\nヨナス・ペトリク（午前8時14分）：灰色のケースに入っているもの？ここから見えるよ。会議は何時から？\nナディア・フェロル（午前8時15分）：11時から。何とか届けてもらうことはできる？\nヨナス・ペトリク（午前8時17分）：9時5分発で10時20分に着く列車がある。2時までは何も予定が入っていないよ。\nナディア・フェロル（午前8時18分）：本当にありがとう！駅の東口で待っているね。ホテルはそこから歩いて5分だから。\nヨナス・ペトリク（午前8時20分）：新しい価格表も持っていこうか？昨日、印刷所から届いたんだ。\nナディア・フェロル（午前8時21分）：お願い。20部あれば十分。会社が払い戻せるように、切符の領収書は取っておいてね。\nヨナス・ペトリク（午前8時22分）：了解。10時20分に会おう。"
       }
     ],
     "questions": [
       {
         "choices": [
-          "The customer has reported a problem.",
-          "The showroom account has been cleared.",
-          "The item is back on its shelf.",
-          "The floor lead has moved it to regular stock."
+          "She missed an early train.",
+          "She went to the wrong station.",
+          "She left some items at the office.",
+          "She forgot when a meeting starts."
         ],
         "choices_ja": [
-          "顧客が不具合を報告した。",
-          "ショールームのアカウントから解除された。",
-          "商品が元の棚に戻った。",
-          "売り場責任者が通常在庫へ移した。"
+          "早い列車に乗り遅れた。",
+          "違う駅に行ってしまった。",
+          "職場に物を置いてきた。",
+          "会議が始まる時刻を忘れた。"
         ],
         "answer": 2,
-        "explanation_ja": "販売システムの在庫あり表示は、現物が棚に戻ったことのみを示します。",
-        "question": "What does an available status in the sales system confirm?",
-        "evidence": "this only confirms its physical return"
+        "explanation_ja": "会議で使う生地見本が机に置いたままだと伝えている。",
+        "question": "What problem does Ms. Ferrol mention?",
+        "evidence": "the fabric samples for the Aldane Hotels meeting are still on my desk"
       },
       {
         "choices": [
-          "The device is no longer linked to the account.",
-          "The device is now being used in a customer demo.",
-          "The device has just been moved onto the sales shelf.",
-          "The device needs another inspection by the service desk."
+          "He is able to travel to Wexcombe.",
+          "He would like a meeting to be delayed.",
+          "He has forgotten to enter an appointment.",
+          "He can see the client in the afternoon."
         ],
         "choices_ja": [
-          "端末はアカウントとの紐付けがなくなっている。",
-          "端末は現在顧客向けの実演で使われている。",
-          "端末が販売棚に移されたばかりである。",
-          "端末はサービス窓口で再点検が必要だ。"
+          "ウェクスコムまで行くことができる。",
+          "会議を遅らせてほしい。",
+          "予定を入力し忘れた。",
+          "午後なら顧客に会える。"
         ],
         "answer": 0,
-        "explanation_ja": "機番の周りの緑の輪は登録解除が完了した印です。",
-        "question": "What does a green ring on the dock display confirm?",
-        "evidence": "A green ring appears around its number when the account has been cleared."
+        "explanation_ja": "届けてもらえるかと聞かれ、列車の時刻と、2時まで予定がないことを答えている。自分が届けに行けるという意味である。",
+        "question": "At 8:17 A.M., what does Mr. Petrik imply when he writes, \"I don't have anything on my calendar until two\"?"
       },
       {
         "choices": [
-          "The customer who watched the demonstration",
-          "The employee who built the service dock",
-          "The person who entered the account at the showroom",
-          "The person managing the sales floor"
+          "They contain some errors.",
+          "They were requested by a hotel.",
+          "They are inside the gray case.",
+          "They were printed recently."
         ],
         "choices_ja": [
-          "実演を見た顧客",
-          "作業用ドックを組み立てた従業員",
-          "ショールームでアカウントを入力した人",
-          "売り場を管理する担当者"
+          "誤りがいくつかある。",
+          "ホテルから頼まれたものである。",
+          "灰色のケースに入っている。",
+          "最近印刷された。"
         ],
         "answer": 3,
-        "explanation_ja": "翌朝、売り場責任者が確認してから通常在庫に移せます。",
-        "question": "Who is expected to check before moving a phone to stock?",
-        "evidence": "the floor lead can check the green ring"
+        "explanation_ja": "価格表は昨日、印刷所から届いたとある。ケースに入っているのは生地見本である。",
+        "question": "What is indicated about the price lists?",
+        "evidence": "They came back from the printer yesterday."
       }
     ]
   },
@@ -1322,8 +1321,8 @@
       {
         "docType": "メール",
         "title": "接眼レンズの外径の訂正",
-        "text": "Subject: Updated dimensions for the trial\nThe 15 millimeters on my first slip was the width of the glass in the center. I've now measured the outside of the eyepiece, as you requested, and that measurement is 18 millimeters. The collar of my camera is still 28 millimeters. I don't want to replace the collar for this test.\nPlease have a suitable unit ready for me on Tuesday. I'll bring the corrected slip. I'd like to try the adapter before ordering because our observation club has to agree that the camera can stay steady while we adjust the focus.",
-        "translation_ja": "件名：試用に向けた寸法の更新\n最初の計測票の15ミリは中央のガラスの幅でした。ご指示のとおり接眼レンズ外側を測り直すと18ミリでした。カメラの取付環は引き続き28ミリです。今回は取付環を交換したくありません。\n火曜日に合う試用品をご用意ください。修正済みの計測票を持参します。ピント調整中にカメラがぶれないと観察クラブで確認する必要があるため、購入前に試したいです。"
+        "text": "To: Osvarek Lens Mounts\nSubject: Updated dimensions for the trial\nThe 15 millimeters on my first slip was the width of the glass in the center. I've now measured the outside of the eyepiece, as you requested, and that measurement is 18 millimeters. The collar of my camera is still 28 millimeters. I don't want to replace the collar for this test.\nPlease have a suitable unit ready for me on Tuesday. I'll bring the corrected slip. I'd like to try the adapter before ordering because our observation club has to agree that the camera can stay steady while we adjust the focus.\nDana Kessler",
+        "translation_ja": "宛先：オスヴァレク・レンズマウント\n件名：試用に向けた寸法の更新\n最初の計測票の15ミリは中央のガラスの幅でした。ご指示のとおり接眼レンズ外側を測り直すと18ミリでした。カメラの取付環は引き続き28ミリです。今回は取付環を交換したくありません。\n火曜日に合う試用品をご用意ください。修正済みの計測票を持参します。ピント調整中にカメラがぶれないと観察クラブで確認する必要があるため、購入前に試したいです。\nダナ・ケスラー"
       }
     ],
     "questions": [
@@ -1341,19 +1340,19 @@
           "31ミリの取付環に対応する型ならどれでも"
         ],
         "answer": 2,
-        "explanation_ja": "メールの接眼レンズ外径18ミリと取付環28ミリに合うのは、仕様表ではD18です。",
+        "explanation_ja": "メールの接眼レンズ外径18ミリと取付環28ミリに合うのは、広告の説明ではD18です。C18は31ミリの取付環が必要です。",
         "question": "Which adapter meets the sender's current requirements?"
       },
       {
         "choices": [
           "One week later",
-          "By the end of the same day",
+          "The same day",
           "On the following Thursday",
           "After exactly two weeks"
         ],
         "choices_ja": [
           "1週間後",
-          "同日の終了まで",
+          "同じ日",
           "次の木曜日",
           "ちょうど2週間後"
         ],
@@ -1405,89 +1404,89 @@
     "format": "double",
     "passages": [
       {
-        "docType": "案内",
-        "title": "壁画助成の図案提出方法",
-        "text": "Submitting a mural concept\nThe Velkerran arts committee sends drawings to its reviewers without the artists' names. Submit a single image of the proposed mural, showing where it will sit on the wall. Remove identifiable signatures and studio logos from the image itself. Reviewers see the image, the project title, and a short statement about the design. The contact form stays with the committee office and should include the artist's full name.\nWhen an artist is chosen, the name on the contact form will be included on the public project page. A drawing will not be sent to the panel if a signature can be read on the image.",
-        "translation_ja": "壁画の構想案の提出方法\nヴェルケラン芸術委員会は、審査員に作家名を伏せて図案を送ります。壁のどこに描くかを示す壁画案の画像を1点提出してください。画像そのものから、作家を特定できる署名とスタジオロゴを取り除いてください。審査員が見るのは画像、作品名、デザインに関する短い説明です。連絡先用紙は事務局で保管し、作家の氏名を記入してください。\n作家の採用が決まったら、連絡先用紙の名前を公開企画ページに載せます。画像の署名が判読できる図案は審査員に送りません。"
+        "docType": "記事",
+        "title": "半世紀ぶりに走る古い路面電車",
+        "text": "Old Tram to Carry Passengers Again\nTILWORTH, March 2—A tram that last ran in 1968 will return to Tilworth's Riverside Line on Saturday, April 3. Members of the Tilworth Transport Society spent six years restoring it. The work cost $310,000, most of which came from private donations.\nThe green tram, known as Number 14, has seats for 44 people. It will run on Saturdays and Sundays until the end of October between Mill Square and the Botanical Garden, a trip of about 25 minutes. A round-trip ticket will cost $6, or $4 for residents of Tilworth.\n\"Modern trams are faster, but nobody takes pictures of them,\" said Edwin Marlow, the society's president. He hopes that ticket sales will cover the repair of a second tram, which is still in storage.",
+        "translation_ja": "古い路面電車、再び乗客を乗せる\n【ティルワース、3月2日】1968年を最後に走っていなかった路面電車が、4月3日（土）にティルワースのリバーサイド線に戻ってくる。ティルワース交通協会の会員が6年をかけて修復した。費用は31万ドルで、その大半は個人からの寄付でまかなわれた。\n14号と呼ばれるこの緑色の電車には44人分の座席がある。10月末までの土曜と日曜に、ミル広場と植物園の間を約25分で走る。往復の切符は6ドル、ティルワースの住民は4ドルである。\n「今の電車のほうが速いけれど、写真を撮る人はいませんよ」と協会の会長エドウィン・マーローさんは話す。切符の売り上げで、まだ保管庫にある2台目の修理費をまかないたいと考えている。"
       },
       {
-        "docType": "メール",
-        "title": "図案に含まれる署名について",
-        "text": "To: The committee office\nMy contact form already includes my full name, and I've called the project River Shadows. The scan shows the whole stretch of wall as requested, but the design has my signature in the lower right corner. The file name consists of the project title only. Our studio logo is not present.\nI want my design to be eligible for review but would like to receive credit if it is selected. Let me know which details need to change before I submit the finished image.",
-        "translation_ja": "宛先：委員会事務局\n連絡先用紙にはすでに私の氏名を書いており、作品名は「川の影」としました。ご指定どおり壁の全体が画像に入っていますが、図案の右下に私の署名があります。ファイル名は作品名だけです。スタジオのロゴは入っていません。\n審査対象になるようにしたいですが、採用されたら名前を載せてほしいと思っています。完成画像を提出する前に、何を変更する必要があるか教えてください。"
+        "docType": "お知らせ",
+        "title": "14号電車の増便と乗車の注意",
+        "text": "Riverside Line: Changes to Number 14 Service\nPosted Wednesday, April 14, 2027\n- Every trip after 11:00 A.M. has sold out since opening weekend. Starting Saturday, April 24, there will be six departures a day from Mill Square instead of four: 10:00 A.M., 11:00 A.M., 12:00 noon, 1:30 P.M., 2:30 P.M., and 3:30 P.M.\n- Tickets are sold only at the Mill Square kiosk, not on board. To receive the resident price, please show an identification card or a bill with your address on it.\n- The tram will not run on Sunday, May 9, because of a road race. Tickets already purchased for that day may be used on any other operating day in May.\n- The stop at Weir Street does not have a ramp. Passengers who use wheelchairs should board at Mill Square or the Botanical Garden.\nTilworth Transport Society, 555-0137",
+        "translation_ja": "リバーサイド線：14号電車の運行の変更\n2027年4月14日（水）掲示\n・運行を始めた週末から、午前11時より後の便はすべて売り切れています。4月24日（土）から、ミル広場を出る便を1日4便から6便に増やします。午前10時、午前11時、正午、午後1時30分、午後2時30分、午後3時30分です。\n・切符はミル広場の売店だけで販売し、車内では販売しません。住民料金をご利用の方は、身分証か、住所が書かれた請求書をお見せください。\n・5月9日（日）は道路を使った競走があるため運休します。その日の切符をすでにお持ちの方は、5月のほかの日にお使いいただけます。\n・ウィア通りの停留所にはスロープがありません。車いすをお使いの方はミル広場か植物園でご乗車ください。\nティルワース交通協会、555-0137"
       }
     ],
     "questions": [
       {
-        "evidence": "the image, the project title, and a short statement about the design",
-        "question": "What does the panel receive?",
+        "evidence": "most of which came from private donations",
+        "question": "What is indicated about the restoration of Number 14?",
         "choices": [
-          "The artist's complete contact record",
-          "A visual proposal with a brief description",
-          "The committee's public project page",
-          "A form bearing each studio's logo"
+          "It was done by a tram manufacturer.",
+          "It was paid for mainly by donors.",
+          "It took longer than planned.",
+          "It started in 1968."
         ],
         "choices_ja": [
-          "作家の連絡先の完全な記録",
-          "短い説明付きの図案",
-          "委員会の公開企画ページ",
-          "各スタジオのロゴ入り用紙"
+          "路面電車のメーカーが行った。",
+          "主に寄付した人たちのお金でまかなわれた。",
+          "予定より長くかかった。",
+          "1968年に始まった。"
         ],
         "answer": 1,
-        "explanation_ja": "審査員は図案、作品名、デザインの短い説明に目を通します。"
+        "explanation_ja": "費用の大半は個人からの寄付だったとある。1968年は最後に走った年である。"
       },
       {
-        "question": "What should the sender change before submitting?",
+        "question": "What must passengers do to buy a round-trip ticket for $4?",
         "choices": [
-          "Use a title that refers to the studio.",
-          "Remove the name from the contact form.",
-          "Crop out both ends of the wall.",
-          "Delete the signature from the drawing."
+          "Pay the driver on board",
+          "Travel on a Sunday morning",
+          "Join the transport society",
+          "Prove that they live in Tilworth"
         ],
         "choices_ja": [
-          "スタジオ名を含む作品名にする。",
-          "連絡先用紙から氏名を削除する。",
-          "壁の両端を図から切り落とす。",
-          "図案から署名を消す。"
+          "車内で運転士に支払う",
+          "日曜の午前に乗る",
+          "交通協会に入会する",
+          "ティルワースに住んでいることを証明する"
         ],
         "answer": 3,
-        "explanation_ja": "メールによれば図案右下に本人の署名があります。提出案内では審査画像そのものから署名を除く必要があり、事務局用の氏名は残します。"
+        "explanation_ja": "記事によると4ドルは住民向けの料金で、お知らせによると、その料金で買うには住所が分かるものを見せる必要がある。"
       },
       {
-        "evidence": "the name on the contact form will be included",
-        "question": "What identifying detail will the office use to credit a selected artist?",
+        "evidence": "Every trip after 11:00 A.M. has sold out since opening weekend.",
+        "question": "What is suggested about Number 14 in the notice?",
         "choices": [
-          "The complete name kept on file",
-          "A mark hidden in the drawing",
-          "The location of the studio entrance",
-          "The file name of the drawing"
+          "It has attracted many passengers.",
+          "It has been running late on weekends.",
+          "It will be replaced by a second tram.",
+          "It can be boarded only at Mill Square."
         ],
         "choices_ja": [
-          "連絡先用紙で保管している氏名",
-          "図案に隠してある印",
-          "スタジオ入口の場所",
-          "図案のファイル名"
+          "多くの乗客を集めている。",
+          "週末に遅れて走っている。",
+          "2台目の電車に置き換えられる。",
+          "ミル広場でしか乗れない。"
         ],
         "answer": 0,
-        "explanation_ja": "選定後は、事務局が保管した連絡先用紙の氏名を公開企画ページに載せます。"
+        "explanation_ja": "11時より後の便がすべて売り切れ、便数を増やすとあるので、利用者が多いと分かる。"
       },
       {
-        "evidence": "The file name consists of the project title only.",
-        "question": "What does the sender indicate about the file name?",
+        "evidence": "He hopes that ticket sales will cover the repair of a second tram",
+        "question": "The word \"cover\" in paragraph 3 of the article is closest in meaning to",
         "choices": [
-          "It contains a studio logo.",
-          "It gives the artwork's name.",
-          "It repeats the artist's contact address.",
-          "It includes a description of the whole wall."
+          "hide",
+          "pay for",
+          "report on",
+          "protect"
         ],
         "choices_ja": [
-          "スタジオロゴが入っている。",
-          "作品の名前が入っている。",
-          "作家の連絡先住所が入っている。",
-          "壁全体の説明が入っている。"
+          "隠す",
+          "費用をまかなう",
+          "報道する",
+          "守る"
         ],
         "answer": 1,
-        "explanation_ja": "ファイル名は作品名だけだとメールにあります。"
+        "explanation_ja": "切符の売り上げで修理の費用をまかなうという文脈なので pay for が近い。"
       }
     ]
   },
@@ -1498,14 +1497,14 @@
       {
         "docType": "案内",
         "title": "野外アートの台座用留め金",
-        "text": "Installing artwork in the open court\nThe open court at Varmelock Assembly Hall has three temporary mounting bases. Base A is in the covered area and only accepts shallow screw fittings. Base B stands in the center and can take deeper fittings but does not have a cable outlet. Base C can take deep fittings, and there is an outlet under its deck. It is beside the garden wall. Before reserving a base, contact the hall if your piece must be placed away from sprinklers.",
+        "text": "Installing artwork in the open court\nThe open court at Varmelock Assembly Hall has three temporary mounting bases. Base A is in the covered area and only accepts shallow screw fittings. Base B stands in the center and can take deeper fittings but does not have a power outlet. Base C can take deep fittings, and there is an outlet under its deck. It is beside the garden wall. Before reserving a base, contact the hall if your piece must be placed away from sprinklers.",
         "translation_ja": "屋外広場での作品設置\nヴァルメロック公会堂の屋外広場には仮設の取付台座が3つあります。台座Aは屋根の下にあり、浅いねじ留め具にしか対応しません。台座Bは中央にあり、深い留め具に対応しますがコンセントはありません。台座Cは深い留め具に対応し、踏み板の下にコンセントがあります。庭の壁のそばにあります。スプリンクラーの水がかからない場所が必要な作品の場合、台座予約前に公会堂へご連絡ください。"
       },
       {
         "docType": "メール",
         "title": "モーター駆動作品の設置条件",
-        "text": "To: The hall's exhibition office\nMy sculpture moves slowly using a small electric motor. It cannot run on batteries. The stand has deep screw fittings that are part of the frame, so I cannot shorten or replace them. The finish can stand occasional water from a sprinkler once it has hardened. Until that happens, however, it needs a cover during any watering. I'll install the work on Monday and apply the final coat by 3 P.M. that day. It hardens after twenty-four hours.",
-        "translation_ja": "宛先：公会堂の展示事務所\n私の彫刻は小さな電動モーターでゆっくり動きます。電池では動きません。スタンドには枠と一体の深いねじ留め具があり、短くすることも交換することもできません。仕上げが硬化すれば、スプリンクラーの水が時々かかっても大丈夫です。ただ、それまでは散水時に覆いが要ります。月曜に設置し、その日の午後3時までに最終の塗装を行います。硬化には24時間かかります。"
+        "text": "To: The hall's exhibition office\nSubject: Base for a motorized sculpture\nMy sculpture moves slowly using a small electric motor. It cannot run on batteries. The stand has deep screw fittings that are part of the frame, so I cannot shorten or replace them. The finish can stand occasional water from a sprinkler once it has hardened. Until that happens, however, it needs a cover during any watering. I'll install the work on Monday and apply the final coat by 3 P.M. that day. It hardens after twenty-four hours.\nVictor Lang",
+        "translation_ja": "宛先：公会堂の展示事務所\n件名：モーターで動く彫刻の台座\n私の彫刻は小さな電動モーターでゆっくり動きます。電池では動きません。スタンドには枠と一体の深いねじ留め具があり、短くすることも交換することもできません。仕上げが硬化すれば、スプリンクラーの水が時々かかっても大丈夫です。ただ、それまでは散水時に覆いが要ります。月曜に設置し、その日の午後3時までに最終の塗装を行います。硬化には24時間かかります。\nヴィクター・ラング"
       },
       {
         "docType": "社内文書",
@@ -1588,13 +1587,13 @@
       {
         "choices": [
           "It must be connected to the exhibition power supply.",
-          "The feet of the stand must first be shortened.",
+          "The stand must be shortened.",
           "The sprinkler system must be switched off at the wall.",
           "It must stay clear of the coated surface."
         ],
         "choices_ja": [
           "展示用電源に接続する必要がある。",
-          "先にスタンドの脚を短くする必要がある。",
+          "スタンドを短くしなければならない。",
           "壁で散水設備を停止する必要がある。",
           "塗装面に接触しないようにする。"
         ],
@@ -1619,38 +1618,39 @@
     "questions": [
       {
         "choices": [
-          "Smoothing the corners of each plate",
+          "Rounding the corners",
           "Putting the numbers into the metal",
           "Cutting the material to the required size",
           "Making holes for mounting"
         ],
         "choices_ja": [
-          "各板の角を丸くすること",
+          "角を丸くすること",
           "金属に数字を彫り込むこと",
           "材料を指定寸法に切断すること",
           "取り付け用の穴を開けること"
         ],
         "answer": 3,
         "explanation_ja": "取付穴は保守業者が現地で開けるので、加工会社の見積もりには含まれません。",
-        "question": "Which task is NOT included in the quote?"
+        "question": "Which task is NOT included in the quote?",
+        "evidence": "Your maintenance contractor will drill the fixing holes on site"
       },
       {
         "choices": [
-          "The size of the characters",
-          "The outdoor mounting location",
-          "The number of corners that are rounded",
-          "The dimensions of the metal blanks"
+          "It would affect the cost of the order.",
+          "It would require plates of a bigger size.",
+          "It would delay the drilling of the holes.",
+          "It would remove the need for a sample."
         ],
         "choices_ja": [
-          "文字の大きさ",
-          "屋外での取り付け位置",
-          "角を丸める箇所の数",
-          "加工前の板の寸法"
+          "注文の費用に影響する。",
+          "もっと大きな板が必要になる。",
+          "穴を開ける作業が遅れる。",
+          "見本が要らなくなる。"
         ],
         "answer": 0,
-        "explanation_ja": "業務用入口近くの2枚は、外寸を変えずに数字だけ大きくできます。",
-        "question": "What could be changed on two plates?",
-        "evidence": "put larger numbers on those plates without changing their outer dimensions"
+        "explanation_ja": "大きい数字が必要なら、金額を直せるよう承認の前に知らせてほしいとある。板の外寸は変わらない。",
+        "question": "What is implied about using larger numbers on two plates?",
+        "evidence": "Let us know before you approve the quote so we can revise the price."
       },
       {
         "choices": [
@@ -1710,7 +1710,7 @@
           "The fabric used to line a deep bucket"
         ],
         "choices_ja": [
-          "ある種類の容器の底の隙間",
+          "ある種類の容器にあるすき間",
           "工房の伸ばし道具に挟まった石",
           "上に積まれたタイルの重さ",
           "深いバケツに敷いた布"
@@ -1725,13 +1725,13 @@
           "It will take place before the weekly deliveries start.",
           "It will require staff to sort fruit at each workshop.",
           "It can be combined with an existing pickup.",
-          "It replaces the return of clay scraps altogether."
+          "It will begin next month."
         ],
         "choices_ja": [
           "週の配送開始前に行われる。",
           "各工房で職員が果物を仕分ける必要がある。",
           "従来の回収と一緒に行える。",
-          "粘土くずの返却に全面的に取って代わる。"
+          "来月始まる。"
         ],
         "answer": 2,
         "explanation_ja": "従来の粘土くず回収と同じ訪問時に空箱を回収し、追加の巡回を避けます。",
@@ -1755,13 +1755,13 @@
       {
         "choices": [
           "To replace a missing recipe card",
-          "To organize other books on the shelf",
+          "To organize a shelf",
           "To keep a large book open",
           "To carry more ingredients on the bus"
         ],
         "choices_ja": [
           "紛失したレシピカードの代わりにするため",
-          "棚のほかの本を整理するため",
+          "棚を整理するため",
           "大きな本を開いたままにするため",
           "バスでより多くの材料を運ぶため"
         ],
@@ -1773,13 +1773,13 @@
       {
         "choices": [
           "It covers the ingredients on both pages.",
-          "It cannot be used with a thin book.",
+          "It is too thick to use.",
           "Only a cloth recipe envelope can hold it.",
           "The clip has no place to keep it."
         ],
         "choices_ja": [
           "両ページの材料欄が隠れる。",
-          "薄い本には使えない。",
+          "厚すぎて使えない。",
           "布製のレシピ封筒でしか保管できない。",
           "クリップ本体にしまう場所がない。"
         ],
@@ -1803,7 +1803,8 @@
         ],
         "answer": 0,
         "explanation_ja": "調理台では便利ですが、ページに挟んだまま移動するには出っ張りすぎると述べています。",
-        "question": "For whom would the clip probably be least convenient?"
+        "question": "Who would most likely find the clip inconvenient?",
+        "evidence": "It sticks out too far to carry between the pages when I take a book on the bus."
       }
     ]
   },
@@ -1839,13 +1840,13 @@
       {
         "choices": [
           "It leaves dark marks on the control panel.",
-          "It hides small variations too soon.",
+          "It absorbs liquid too fast to show small differences.",
           "It turns the arrows toward the wrong side.",
           "It cannot be clipped into the yellow holder."
         ],
         "choices_ja": [
           "操作盤に濃い跡を残すから。",
-          "小さな分布の違いがすぐに見えなくなるから。",
+          "液を早く吸いすぎて小さな差が見えないから。",
           "矢印を逆側に向けてしまうから。",
           "黄色いホルダーに留められないから。"
         ],
@@ -1856,31 +1857,31 @@
       },
       {
         "choices": [
-          "The speed of the spray cone",
-          "The number of earlier photographs",
-          "The orientation during the trial",
-          "The amount of liquid held by the nozzle"
+          "flat",
+          "exact",
+          "uniform",
+          "calm"
         ],
         "choices_ja": [
-          "霧が広がる速度",
-          "以前の写真の枚数",
-          "試験中の向き",
-          "ノズルが保持できる液体の量"
+          "平らな",
+          "正確な",
+          "均一な",
+          "落ち着いた"
         ],
         "answer": 2,
-        "explanation_ja": "写っている矢印から、試験時にノズルのどちらが操作部を向いていたか分かります。",
-        "question": "What does the arrow show?",
-        "evidence": "which side of the nozzle faced the controls"
+        "explanation_ja": "片側に多く液が出ていても、見た目は均一に見えるという文脈なので uniform が近い。",
+        "question": "The word \"even\" in paragraph 1 is closest in meaning to",
+        "evidence": "A single spray cone can look even to the eye"
       },
       {
         "choices": [
-          "Delete the image with the less even pattern.",
+          "Delete the first image.",
           "Photograph the paper from the other side.",
           "Spray both times onto one piece of paper.",
           "Retain the two views together."
         ],
         "choices_ja": [
-          "分布がより不均一な画像を消す。",
+          "最初の画像を消す。",
           "紙の反対側から撮影する。",
           "同じ紙一枚に2回とも噴射する。",
           "2枚の画像をまとめて保存する。"
@@ -1899,21 +1900,21 @@
       {
         "docType": "手紙",
         "title": "修了証の氏名の省略を元に戻す依頼",
-        "text": "Dear Ms. Terovek,\nThank you for sending my certificate from the training program. The envelope and the covering letter both use my full name. On the certificate itself, however, my middle name has been reduced to an initial. My employer checks qualifications against its staff register, and the register does not use initials.\nI have attached a copy of the enrollment page, where the name appears exactly as the employer requires it. Please use that spelling if you can reissue the certificate. The course title and completion date are correct. I do not need a second printed copy if a signed electronic version will be available by the end of next week.\nPlease let me know whether I should mail back the original. I have not written on it or added an explanatory note, as I understand that your office may need the original to cancel its number before issuing a new one. That way I can give our records team a single clear document.",
-        "translation_ja": "テロヴェク様\n研修の修了証をお送りいただき、ありがとうございます。封筒と添え状はどちらも私の氏名を省略せず記載しています。ただし、修了証本体ではミドルネームが頭文字のみです。勤務先では職員名簿と照合して資格を確認しますが、名簿は頭文字を使いません。\n勤務先が求める表記どおりの氏名が記載された受講登録ページの写しを添付しました。再発行できる場合は、そのつづりを使ってください。講座名と修了日は正しいです。来週末までに署名入りの電子版を受け取れるなら、印刷版は重ねていただく必要はありません。\n元の証書を返送する必要があればお知らせください。新しいものを発行する前に、そちらの事務局が元の証書番号を無効にするため原本を必要とするかもしれないと思い、原本への書き込みや注記はしていません。そうすれば勤務先の記録担当者に、確認しやすい書類を一つ提出できます。"
+        "text": "Dear Ms. Terovek,\nThank you for sending my certificate from the training program. The envelope and the covering letter both use my full name. On the certificate itself, however, my middle name has been reduced to an initial. My employer checks qualifications against its staff register, and the register does not use initials.\nI have attached a copy of the enrollment page, where the name appears exactly as the employer requires it. Please use that spelling if you can reissue the certificate. The course title and completion date are correct. I do not need a second printed copy if a signed electronic version will be available by the end of next week.\nPlease let me know whether I should mail back the original. I have not written on it or added an explanatory note, as I understand that your office may need the original to cancel its number before issuing a new one. A corrected certificate will let me give our records team a single clear document.\nSincerely,\nPeter Lindqvist",
+        "translation_ja": "テロヴェク様\n研修の修了証をお送りいただき、ありがとうございます。封筒と添え状はどちらも私の氏名を省略せず記載しています。ただし、修了証本体ではミドルネームが頭文字のみです。勤務先では職員名簿と照合して資格を確認しますが、名簿は頭文字を使いません。\n勤務先が求める表記どおりの氏名が記載された受講登録ページの写しを添付しました。再発行できる場合は、そのつづりを使ってください。講座名と修了日は正しいです。来週末までに署名入りの電子版を受け取れるなら、印刷版は重ねていただく必要はありません。\n元の証書を返送する必要があればお知らせください。新しいものを発行する前に、そちらの事務局が元の証書番号を無効にするため原本を必要とするかもしれないと思い、原本への書き込みや注記はしていません。訂正済みの修了証があれば、勤務先の記録担当者に、確認しやすい書類を一つ提出できます。\n敬具\nピーター・リンドクヴィスト"
       }
     ],
     "questions": [
       {
         "choices": [
           "The envelope was addressed to the wrong employer.",
-          "The program finished on a different date.",
+          "The course title is wrong.",
           "The printed letter lacked a signature from the office.",
           "A name is abbreviated on the credential."
         ],
         "choices_ja": [
           "封筒が別の勤務先宛てになっていた。",
-          "研修の修了日が異なっていた。",
+          "講座名が間違っている。",
           "印刷された手紙には事務局の署名がなかった。",
           "修了証で氏名の一部が省略されている。"
         ],
@@ -1924,21 +1925,21 @@
       },
       {
         "choices": [
-          "A current list of training courses",
-          "The employee register held at the office",
-          "The explanatory note added to the certificate",
-          "The attached registration record"
+          "It paid for the training program.",
+          "It has already contacted Ms. Terovek.",
+          "It offers its own training courses.",
+          "It keeps records of employees' full names."
         ],
         "choices_ja": [
-          "現在の研修講座一覧",
-          "事務局が保管している職員名簿",
-          "証書に書き加えた説明",
-          "添付された受講登録の記録"
+          "研修の費用を負担した。",
+          "すでにテロヴェックさんに連絡した。",
+          "自社の研修講座を開いている。",
+          "従業員の略さない氏名を記録している。"
         ],
         "answer": 3,
-        "explanation_ja": "勤務先の要件に合う氏名表記は、添付した受講登録ページで確認できます。",
-        "question": "Where can the office check what spelling to use?",
-        "evidence": "a copy of the enrollment page"
+        "explanation_ja": "勤務先は資格を職員名簿と照合し、名簿ではイニシャルを使わないとある。略さない氏名が記録されていると分かる。",
+        "question": "What is implied about Mr. Lindqvist's employer?",
+        "evidence": "the register does not use initials"
       },
       {
         "choices": [
@@ -2010,32 +2011,32 @@
       },
       {
         "choices": [
-          "The staff will open the courtyard in thirty seconds.",
-          "The next use can be measured.",
-          "Water is already flowing into the bottle.",
-          "The water contains nothing left from the previous user."
+          "approve",
+          "go blank",
+          "move aside",
+          "make sense"
         ],
         "choices_ja": [
-          "30秒後に職員が中庭を開ける。",
-          "次の給水量を計測できる。",
-          "水がすでにボトルに流れ込んでいる。",
-          "前の利用者の水は一切残っていない。"
+          "承認する",
+          "表示が消える",
+          "脇によける",
+          "意味が通じる"
         ],
         "answer": 1,
-        "explanation_ja": "0の点滅は次の給水の計測が可能であるという合図です。",
-        "question": "What is a flashing zero an indication of?",
-        "evidence": "A blinking zero means the device is ready"
+        "explanation_ja": "前の人の数字が30秒残るので、画面の表示が消えるのを待つという文脈である。",
+        "question": "The word \"clear\" in paragraph 2 is closest in meaning to",
+        "evidence": "wait for the screen to clear before opening the tap"
       },
       {
         "choices": [
           "Turn the switches behind the screen off and on.",
-          "Switch to a bottle with a rounded base.",
+          "Try a different bottle.",
           "Identify the outlet and tell staff.",
           "Wait thirty seconds before closing the tap."
         ],
         "choices_ja": [
           "画面の裏のスイッチを切って入れ直す。",
-          "底の丸いボトルに替える。",
+          "別のボトルで試す。",
           "使用した給水口を明らかにして職員に伝える。",
           "栓を閉める前に30秒待つ。"
         ],
@@ -2071,38 +2072,38 @@
       {
         "docType": "メール",
         "title": "部内ポッドキャスト用の質問の整理",
-        "text": "To: Contributors to the monthly staff audio bulletin\nSubject: Recording questions for the first issue\nSeveral of you have offered to take part in the new audio bulletin. The first issue will include short questions for the new operations lead. Please record each question in a separate file. This makes it possible for us to change the order without asking you to record the entire list again.\nSay your department's name within the recording if your question concerns that department. Leave your own name out of the audio. The editor will use the name in your email to contact you if a colleague has already submitted a similar question, but your name will not be played in the bulletin.\nIf the operations lead answers a question in writing, a colleague will read that reply into the recorder. It will be introduced as a written answer so listeners know that the lead did not take part in the recording session.",
-        "translation_ja": "宛先：月例社内音声だよりへの寄稿者\n件名：初回の質問を録音する方法\n新しい音声だよりへの参加を申し出てくださった皆さん、ありがとうございます。初回は新しい運営責任者への短い質問を取り上げます。質問は1件ずつ別のファイルに録音してください。そうすれば、全質問を録り直さずに並びを変えられます。\n部署に関する質問なら、録音の中でその部署名を言ってください。ご自身の名前は音声に入れません。編集者は同僚が似た質問をすでに送ってきた場合にご連絡するためメールの氏名を使いますが、だよりで氏名は流しません。\n運営責任者が質問に書面で回答した場合は、同僚がその回答を読み上げて録音します。責任者が録音に参加したわけではないと聞き手に分かるよう、書面の回答と紹介します。"
+        "text": "To: Contributors to the monthly staff audio bulletin\nSubject: Recording questions for the first issue\nSeveral of you have offered to take part in the new audio bulletin. The first issue will include short questions for the new operations lead. Please record each question in a separate file. This makes it possible for us to change the order without asking you to record the entire list again.\nSay your department's name within the recording if your question concerns that department. Leave your own name out of the audio. The editor will use the name in your email to contact you if a colleague has already submitted a similar question, but your name will not be played in the bulletin.\nIf the operations lead answers a question in writing, a colleague will read that reply into the recorder. It will be introduced as a written answer so listeners know that the lead did not take part in the recording session.\nJudith Crane, Bulletin Editor",
+        "translation_ja": "宛先：月例社内音声だよりへの寄稿者\n件名：初回の質問を録音する方法\n新しい音声だよりへの参加を申し出てくださった皆さん、ありがとうございます。初回は新しい運営責任者への短い質問を取り上げます。質問は1件ずつ別のファイルに録音してください。そうすれば、全質問を録り直さずに並びを変えられます。\n部署に関する質問なら、録音の中でその部署名を言ってください。ご自身の名前は音声に入れません。編集者は同僚が似た質問をすでに送ってきた場合にご連絡するためメールの氏名を使いますが、だよりで氏名は流しません。\n運営責任者が質問に書面で回答した場合は、同僚がその回答を読み上げて録音します。責任者が録音に参加したわけではないと聞き手に分かるよう、書面の回答と紹介します。\nジュディス・クレーン、音声だより編集担当"
       }
     ],
     "questions": [
       {
         "choices": [
-          "To allow flexible sequencing during editing",
-          "To prevent staff from naming their department",
-          "To make it possible for the lead to speak twice",
-          "To distinguish the monthly bulletin from written email"
+          "It has not been released before.",
+          "It is available to the general public.",
+          "It is edited by the operations lead.",
+          "It will be produced once a week."
         ],
         "choices_ja": [
-          "編集時に自由に順番を変えられるようにするため",
-          "寄稿者が部署名を言わないようにするため",
-          "責任者が2回話せるようにするため",
-          "月例だよりをメール本文と見分けるため"
+          "これまでに出されたことがない。",
+          "一般の人も聞くことができる。",
+          "業務責任者が編集している。",
+          "週に1回作られる。"
         ],
         "answer": 0,
-        "explanation_ja": "録音を小分けにすると全部を録り直さずに質問順を変えられます。",
-        "question": "Why should each question have its own recording?",
-        "evidence": "change the order without asking you to record the entire list again"
+        "explanation_ja": "これから初回号を作るところなので、まだ出されたことがないと分かる。発行は月1回である。",
+        "question": "What is suggested about the audio bulletin?",
+        "evidence": "The first issue will include short questions for the new operations lead"
       },
       {
         "choices": [
-          "The department involved in the question",
+          "The department's name",
           "The contributor's identity",
-          "The question about the operations lead",
+          "The question for the operations lead",
           "The editor's notice about a written reply"
         ],
         "choices_ja": [
-          "質問に関わる部署名",
+          "部署の名前",
           "寄稿者自身の名前",
           "運営責任者への質問",
           "編集者による書面回答の案内"
@@ -2138,29 +2139,29 @@
     "passages": [
       {
         "docType": "社内文書",
-        "title": "標本写真の再利用と再撮影の手順",
+        "title": "工具写真の再利用と再撮影の手順",
         "text": "Reusing photographs in tool maintenance sheets\nFor a manual update, existing photographs can be reused if the pictured grip and control layout are the same. An image can be mirrored only if it does not contain text or a direction arrow. Contact the workshop if a new photo is needed. State which detail is missing so they can take a single close-up instead of photographing the entire tool.\nAll finished pages go through a separate illustration check before they are sent to the printer. The check is done from a digital proof.",
         "translation_ja": "工具保守票での写真の再利用\n取扱手引を更新する際、写真の持ち手と操作部の配置が同じなら既存の写真を使えます。文字や向きの矢印を含まない場合に限り、画像を左右反転できます。新しい写真が必要なら工房に連絡し、不足している箇所を伝えてください。工具全体でなく1枚の接写で済ませられます。\n完成ページは印刷所へ送る前に別途図版の確認を受けます。確認にはデジタル校正紙を使います。"
       },
       {
         "docType": "メール",
         "title": "左手用モデルの矢印の扱い",
-        "text": "Subject: Control photo for the new left-handed model\nThe profile shot for the current model is fine. The only change to the manual concerns the close-up of the release lever. On the left-handed tool the lever is on the opposite side. Mirroring our present close-up would put the lever in the right place, but the photo includes an arrow printed on the grip.\nThe arrow appears on every model and customers need to know which direction to move the lever. Please choose a way to show both details correctly.",
-        "translation_ja": "件名：新しい左手用モデルの操作部写真\n現行モデルの側面写真は問題ありません。手引の変更点は解除レバーの接写だけです。左手用工具ではレバーが反対側にあります。今の接写を左右反転すればレバーは正しい側に来ますが、写真には持ち手に印刷された矢印が入っています。\nすべてのモデルに矢印があり、使用者はレバーをどちらに動かすか知る必要があります。両方を正しく示す方法を選んでください。"
+        "text": "To: Manual editor\nSubject: Control photo for the new left-handed model\nThe profile shot for the current model is fine. The only change to the manual concerns the close-up of the release lever. On the left-handed tool the lever is on the opposite side. Mirroring our present close-up would put the lever in the right place, but the photo includes an arrow printed on the grip.\nThe arrow appears on every model and customers need to know which direction to move the lever. Please choose a way to show both details correctly.\nSimon Reyes, Product Design",
+        "translation_ja": "宛先：取扱手引の編集担当\n件名：新しい左手用モデルの操作部写真\n現行モデルの側面写真は問題ありません。手引の変更点は解除レバーの接写だけです。左手用工具ではレバーが反対側にあります。今の接写を左右反転すればレバーは正しい側に来ますが、写真には持ち手に印刷された矢印が入っています。\nすべてのモデルに矢印があり、使用者はレバーをどちらに動かすか知る必要があります。両方を正しく示す方法を選んでください。\nサイモン・レイエス、製品設計"
       }
     ],
     "questions": [
       {
         "choices": [
-          "After customers use the first printed guide",
-          "While the original tool is being assembled",
-          "As soon as an arrow is printed on each grip",
+          "After the workshop approves each photo",
+          "While the close-ups are being taken",
+          "Once the printed copies are delivered",
           "Before it is submitted for printing"
         ],
         "choices_ja": [
-          "客が初版の手引を使った後",
-          "元の工具を組み立てている間",
-          "各持ち手に矢印を印刷し終えた時点",
+          "工房が写真を1枚ずつ承認した後",
+          "接写を撮影している間",
+          "印刷された冊子が届いた時点",
           "印刷に出す前"
         ],
         "answer": 3,
@@ -2170,20 +2171,20 @@
       },
       {
         "choices": [
-          "The grip no longer displays any marking.",
-          "A different arrow was added to every model.",
-          "A new entire body profile was introduced.",
-          "A release control was moved."
+          "Its grip no longer displays any marking.",
+          "Its arrow has a different design.",
+          "Its entire body has a new shape.",
+          "Its release control is in a different position."
         ],
         "choices_ja": [
           "持ち手に表示がなくなった。",
-          "すべてのモデルに異なる矢印が付いた。",
-          "本体全体の側面形状が変わった。",
-          "解除用の操作部が移動した。"
+          "矢印のデザインが違う。",
+          "本体全体の形が新しい。",
+          "解除用の操作部の位置が違う。"
         ],
         "answer": 3,
         "explanation_ja": "左手用モデルでは解除レバーが逆側にあります。",
-        "question": "How did the tool change?",
+        "question": "How does the new tool differ from the current model?",
         "evidence": "the lever is on the opposite side"
       },
       {
@@ -2201,17 +2202,17 @@
         ],
         "answer": 0,
         "explanation_ja": "規定では矢印入り写真は反転できません。メールによると変更はレバー周辺だけなので、新しい接写1枚を頼む方法が合います。",
-        "question": "What should the manual editor do?"
+        "question": "What will the manual editor most likely do?"
       },
       {
         "choices": [
-          "How the print proof was produced",
+          "How to clean the tool",
           "Where to order a complete copy of the manual",
           "Which way the control operates",
           "What camera the workshop used for the profile"
         ],
         "choices_ja": [
-          "印刷用校正紙を作った方法",
+          "工具の掃除の仕方",
           "手引全体をどこで注文するか",
           "操作部を動かす向き",
           "工房が側面写真に使ったカメラ"
@@ -2235,9 +2236,9 @@
       },
       {
         "docType": "メール",
-        "title": "証書の受け取りを辞退する連絡",
-        "text": "To: Event desk\nI was invited to receive a certificate, but I have asked for it to be mailed instead. My shift will end too late for me to take part in the presentation. I can still come for the food if I arrive just as it starts. Please release the aisle seat you had put aside for me.\nMy colleague has a certificate to receive in person and will be there before the welcome. Please leave her reservation in place.",
-        "translation_ja": "宛先：催事窓口\n証書を受け取る招待をいただきましたが、郵送をお願いしました。勤務終了が遅く、表彰には参加できません。食事開始ちょうどに着けばビュッフェには行けます。私のために確保された通路脇の席は解放してください。\n同僚は対面で証書を受け取り、歓迎の挨拶より前に到着します。同僚の席は変更しないでください。"
+        "title": "証書の郵送と座席の取り消しの連絡",
+        "text": "To: Event desk\nSubject: Certificate and seat\nI was invited to receive a certificate, but I have asked for it to be mailed instead. My shift will end too late for me to take part in the presentation. I can still come for the food if I arrive just as it starts. Please release the aisle seat you had put aside for me.\nMy colleague has a certificate to receive in person and will be there before the welcome. Please leave her reservation in place.\nCarol Dunning",
+        "translation_ja": "宛先：催事窓口\n件名：証書と座席\n証書を受け取る招待をいただきましたが、郵送をお願いしました。勤務終了が遅く、表彰には参加できません。食事開始ちょうどに着けばビュッフェには行けます。私のために確保された通路脇の席は解放してください。\n同僚は対面で証書を受け取り、歓迎の挨拶より前に到着します。同僚の席は変更しないでください。\nキャロル・ダニング"
       }
     ],
     "questions": [
@@ -2274,19 +2275,19 @@
         ],
         "answer": 1,
         "explanation_ja": "メールではビュッフェ開始と同時の到着を希望しています。案内によると挨拶は6時15分から5分、その後に表彰20分なので、開始は6時40分です。",
-        "question": "When should the sender aim to arrive?"
+        "question": "When will Ms. Dunning most likely arrive?"
       },
       {
         "choices": [
           "Send it by post.",
           "Give it to the colleague at the welcome.",
-          "Place it on a front-row chair.",
+          "Frame it.",
           "Present it at the start of the buffet."
         ],
         "choices_ja": [
           "郵送する。",
           "歓迎の挨拶で同僚に渡す。",
-          "前列の椅子に置く。",
+          "額に入れる。",
           "ビュッフェ開始時に手渡す。"
         ],
         "answer": 0,
@@ -2332,20 +2333,20 @@
       {
         "docType": "メール",
         "title": "出口机で控えを照合する依頼",
-        "text": "To: The exit attendant\nA woman with a blue coat called after her visit. She says she handed the receiver directly to a guide beside the last display rather than taking it to the exit desk. The lending system still shows an open return for 41, the number on her slip. Please check for the replacement unit with the last guide before calling her back. If it is there, close the loan using the guide's note. Do not ask the visitor to come back until we know it is missing.",
-        "translation_ja": "宛先：出口の係員\n青いコートの女性から見学後に電話がありました。出口の机に持っていかず、最後の展示のそばで案内役へ直接受信機を渡したとのことです。貸出システムでは控えにある41番が未返却のままです。折り返し電話する前に、最後にいた案内役へ交換後の機器を確認してください。見つかれば案内役の記録を使って貸出を終了してください。紛失と分かるまでは女性に戻るよう求めないでください。"
+        "text": "To: The exit attendant\nSubject: Open return for unit 41\nA woman with a blue coat called after her visit. She says she handed the receiver directly to a guide beside the last display rather than taking it to the exit desk. The lending system still shows an open return for 41, the number on her slip. Please check for the replacement unit with the last guide before calling her back. If it is there, close the loan using the guide's note. Do not ask the visitor to come back until we know it is missing.\nTessa Holm, Visitor Services",
+        "translation_ja": "宛先：出口の係員\n件名：41番の未返却\n青いコートの女性から見学後に電話がありました。出口の机に持っていかず、最後の展示のそばで案内役へ直接受信機を渡したとのことです。貸出システムでは控えにある41番が未返却のままです。折り返し電話する前に、最後にいた案内役へ交換後の機器を確認してください。見つかれば案内役の記録を使って貸出を終了してください。紛失と分かるまでは女性に戻るよう求めないでください。\nテッサ・ホルム、来館者サービス"
       }
     ],
     "questions": [
       {
         "choices": [
-          "In the battery tray by the desk",
+          "In the battery tray",
           "Beside the guide at the last display",
           "By the cabinet near the lower steps",
           "At the counter on the way out"
         ],
         "choices_ja": [
-          "窓口脇の電池用トレー",
+          "電池用のトレー",
           "最後の展示そばの案内役の所",
           "下の階段近くの棚のそば",
           "出口の窓口"
@@ -2360,13 +2361,13 @@
           "It was making unwanted noise.",
           "The printed numbers on the back had faded.",
           "The group needed receivers with a different guide.",
-          "The exit desk had been closed early."
+          "Its battery had run out."
         ],
         "choices_ja": [
           "不要な雑音が出ていたから。",
           "背面の番号表示が消えかけていたから。",
           "組が別の案内役に対応した受信機を必要としたから。",
-          "出口の窓口が早く閉まったから。"
+          "電池が切れていたから。"
         ],
         "answer": 0,
         "explanation_ja": "下の階段近くでパチパチという雑音が出たので変更しました。",
@@ -2411,7 +2412,7 @@
       {
         "choices": [
           "Mark the transaction complete.",
-          "Make the visitor return in person.",
+          "Call the visitor back in.",
           "Give the spare batteries to the last guide.",
           "Discard the number printed on the original slip."
         ],
@@ -2434,9 +2435,9 @@
     "passages": [
       {
         "docType": "記事",
-        "title": "商店街の通路に戻した旧屋台の車輪",
+        "title": "回さずに展示する旧市場の車輪",
         "text": "A wheel that no longer needs to roll\nFor decades, the large wooden wheel outside the old market weighhouse in Tavresk supported a cart that vendors used to haul sacks across the square. An exhibition team considered putting it back on a similar cart, but the original axle was missing and a new one would require widening the central hole. The town decided to keep the wheel upright without making it turn.\nThe display mount holds the wheel by its rim from behind. Visitors can still look through the central hole to see how narrow the original axle must have been. A floor mark shows where to stand for that view, because people were previously stepping into the busy walkway to line up with the hole.\nThe exhibition team has placed a modern cart nearby for comparison. That cart remains in use, so it moves into the delivery area on market mornings and returns to the display after lunch.",
-        "translation_ja": "もう回転させる必要のない車輪\nタヴレスクの旧市場計量所の外にある大きな木製の車輪は何十年も、出店者が広場で袋を運ぶ荷車を支えていた。展示班は似た荷車に再装着することを考えたが、元の車軸は失われ、新しい車軸を付けるには中心の穴を広げる必要があった。町は車輪を回転させず、直立した状態で残すことにした。\n展示の支持具は車輪の外周を背面から支える。来館者は中心の穴をのぞいて、元の車軸がどれほど細かったか確認できる。以前は穴の真正面に立つため人通りの多い通路へ踏み出していたので、床に見学位置を示す印を付けた。\n比較用に展示班は近くに現在の荷車を置いた。その荷車は現役なので、市の日の朝は荷さばき場へ移動し、昼食後に展示位置へ戻る。"
+        "translation_ja": "もう回転させる必要のない車輪\nタヴレスクの旧市場計量所の外にある大きな木製の車輪は何十年も、出店者が広場で袋を運ぶ荷車を支えていた。展示班は似た荷車に再装着することを考えたが、元の車軸は失われ、新しい車軸を付けるには中心の穴を広げる必要があった。町は車輪を回転させず、直立した状態で残すことにした。\n展示の支持具は車輪の外周を背面から支える。見学者は中心の穴をのぞいて、元の車軸がどれほど細かったか確認できる。以前は穴の真正面に立つため人通りの多い通路へ踏み出していたので、床に見学位置を示す印を付けた。\n比較用に展示班は近くに現在の荷車を置いた。その荷車は現役なので、市の日の朝は荷さばき場へ移動し、昼食後に展示位置へ戻る。"
       }
     ],
     "questions": [
@@ -2460,32 +2461,32 @@
       },
       {
         "choices": [
-          "Where to put sacks before using the cart",
-          "A suitable position for looking through the wheel",
-          "The boundary of a busy delivery area",
-          "The site of the original weighhouse doorway"
+          "It outlines where sacks were once stacked.",
+          "It was added to keep viewers out of the walkway.",
+          "It marks the edge of the delivery area.",
+          "It will be removed when the cart returns."
         ],
         "choices_ja": [
-          "荷車を使う前に袋を置く位置",
-          "車輪の穴をのぞくのに適した位置",
-          "荷さばき場の境界",
-          "元の計量所の入口の場所"
+          "かつて袋を積んだ場所を示している。",
+          "見る人が通路に出ないように付けられた。",
+          "荷さばき場の端を示している。",
+          "荷車が戻ると消される。"
         ],
         "answer": 1,
-        "explanation_ja": "車輪の穴をのぞく際、人通りの多い通路へ出なくてもよい位置を示します。",
-        "question": "What does the floor mark indicate?",
-        "evidence": "A floor mark shows where to stand for that view"
+        "explanation_ja": "以前は穴の正面に立とうとして人通りの多い通路に踏み出す人がいたため、立つ場所の印を付けたとある。",
+        "question": "What is suggested about the floor mark?",
+        "evidence": "because people were previously stepping into the busy walkway"
       },
       {
         "choices": [
           "During the first part of a trading day",
-          "After the market has finished for the day",
+          "After the market has closed",
           "Whenever visitors stand by the floor mark",
           "On any afternoon when there is no exhibition"
         ],
         "choices_ja": [
           "市が立つ日の朝",
-          "その日の市が終わった後",
+          "市が終わった後",
           "見学者が床の印のそばに来たときはいつでも",
           "展示がない日の午後ならいつでも"
         ],
@@ -2503,8 +2504,8 @@
       {
         "docType": "メール",
         "title": "会議の相手先に渡す単位換算表",
-        "text": "To: Staff arranging the supplier meeting\nSubject: Bringing our dimension tables into line\nThe table sent by our supplier gives widths in inches. Our cutting team usually works in millimeters. Please don't replace any of the supplier's figures in the original sheet, even if the conversion looks straightforward. Some widths were rounded to a whole inch in the original, and we should not imply a precision that their team never claimed.\nAt the meeting, give out a separate conversion sheet. Use the left column to repeat the original width and the right column for the nearest whole millimeter. The sheet is for discussion only. If someone needs a dimension for a cutting order, ask the supplier to send an approved measurement for that specific part.\nAt the bottom of the sheet, include the name of the person who prepared it. That will let the supplier direct any question about a conversion to the right person instead of copying the whole meeting group.",
-        "translation_ja": "宛先：仕入先との会議を手配する職員\n件名：寸法表の単位を統一する\n仕入先から送られた表では幅がインチで示されています。当社の裁断班は通常ミリメートルを使います。換算が簡単に見えても、元の表にある仕入先の数値はどれも置き換えないでください。元の表では整数インチに丸めた幅もあり、先方が保証していない精度をこちらの表記で示すべきではありません。\n会議では別の換算表を配布してください。左欄には元の幅を転記し、右欄には最も近い整数ミリメートルを書きます。この表は検討専用です。裁断指示に使う寸法が必要であれば、該当部材で承認済みの寸法を仕入先に求めてください。\n表の末尾に作成者の氏名を入れてください。これで換算について質問があるとき、仕入先は会議の全員に同報せず適切な担当者に連絡できます。"
+        "text": "To: Staff arranging the supplier meeting\nSubject: Bringing our dimension tables into line\nThe table sent by our supplier gives widths in inches. Our cutting team usually works in millimeters. Please don't replace any of the supplier's figures in the original sheet, even if the conversion looks straightforward. Some widths were rounded to a whole inch in the original, and we should not imply a precision that their team never claimed.\nAt the meeting, give out a separate conversion sheet. Use the left column to repeat the original width and the right column for the nearest whole millimeter. The sheet is for discussion only. If someone needs a dimension for a cutting order, ask the supplier to send an approved measurement for that specific part.\nAt the bottom of the sheet, include the name of the person who prepared it. That will let the supplier direct any question about a conversion to the right person instead of copying the whole meeting group.\nGraham Pike, Purchasing",
+        "translation_ja": "宛先：仕入先との会議を手配する職員\n件名：寸法表の単位を統一する\n仕入先から送られた表では幅がインチで示されています。当社の裁断班は通常ミリメートルを使います。換算が簡単に見えても、元の表にある仕入先の数値はどれも置き換えないでください。元の表では整数インチに丸めた幅もあり、先方が保証していない精度をこちらの表記で示すべきではありません。\n会議では別の換算表を配布してください。左欄には元の幅を転記し、右欄には最も近い整数ミリメートルを書きます。この表は検討専用です。裁断指示に使う寸法が必要であれば、該当部材で承認済みの寸法を仕入先に求めてください。\n表の末尾に作成者の氏名を入れてください。これで換算について質問があるとき、仕入先は会議の全員に同報せず適切な担当者に連絡できます。\nグレアム・パイク、購買部"
       }
     ],
     "questions": [
@@ -2530,13 +2531,13 @@
         "choices": [
           "Copy the figures from the left column into the right.",
           "Obtain a confirmed dimension for the part.",
-          "Use the nearest whole inch from the new sheet.",
+          "Round the figure to an inch.",
           "Replace the original table with the discussion sheet."
         ],
         "choices_ja": [
           "左欄の数字を右欄に書き写す。",
           "その部材の確認済み寸法を得る。",
-          "新しい表の最も近い整数インチを使う。",
+          "数字をインチ単位に丸める。",
           "検討用の表で元の表を置き換える。"
         ],
         "answer": 1,
@@ -2546,20 +2547,20 @@
       },
       {
         "choices": [
-          "To prevent a revised figure from being approved",
-          "To list everyone who will attend the meeting",
-          "To determine who will prepare cutting orders",
-          "To route follow-up inquiries efficiently"
+          "control",
+          "straighten",
+          "instruct",
+          "address"
         ],
         "choices_ja": [
-          "修正した数字の承認を防ぐため",
-          "会議の全員の一覧を載せるため",
-          "誰が裁断指示を作るか決めるため",
-          "後日の問い合わせを適切に回すため"
+          "管理する",
+          "まっすぐにする",
+          "指示する",
+          "（質問などを）向ける"
         ],
         "answer": 3,
-        "explanation_ja": "氏名があれば、換算の問い合わせを全員に送らず作成者へ直接送れます。",
-        "question": "Why should the preparer's name appear?",
+        "explanation_ja": "質問を適切な人に向けるという文脈なので address が近い。",
+        "question": "The word \"direct\" in paragraph 3 is closest in meaning to",
         "evidence": "direct any question about a conversion to the right person"
       }
     ]
@@ -2569,66 +2570,64 @@
     "format": "single",
     "passages": [
       {
-        "docType": "レビュー",
-        "title": "使う場所で変わる窓用の虫よけネット",
-        "text": "Review: A screen that rolls away\nI ordered the roll-up screen for a small window beside the back stairs. We open that window often, and a rigid screen would be awkward to remove every time. This one clips into two small brackets that stay on the frame. You can unclip the roll without unscrewing the brackets if you want to wash the mesh.\nMy only difficulty was with the pull cord. The instructions show it hanging straight down, but our wide windowsill makes it rest against the plaster. I used the small guide included in the box to hold the cord forward. It now hangs clear without getting between the window and its frame.\nThe smallest size still rolls smoothly after several weeks of daily use. I would measure the sill before buying, though. If the sill projects farther than ours, even the supplied guide might not move the cord far enough from the wall.",
-        "translation_ja": "レビュー：巻き取れる窓用ネット\n裏階段の横の小さな窓用に、巻き取り式の網を注文しました。その窓はよく開けるので、固定式の網を毎回外すのは面倒です。この製品は枠に残る小さな金具2つに留めます。網を洗いたいときは金具のねじを外さずにロールを外せます。\n困ったのは引きひもだけです。説明書では真下に垂れていますが、うちの窓台が広いため塗り壁にひもが触れます。付属の小さなガイドを使って手前に保ちました。今は窓と枠の間に入らず、壁から離れて垂れています。\n一番小さいサイズは数週間毎日使っても滑らかに巻き取れます。ただし購入前に窓台を測ったほうがいいと思います。うちより張り出していれば、付属ガイドでもひもを壁から十分に離せないかもしれません。"
+        "docType": "請求書・フォーム",
+        "title": "録音スタジオの予約確認書",
+        "text": "Norvane Sound Studio: Booking Confirmation\nBooking number: NS-3094\nBooked by: Ilse Tanberg, Merrow Language Textbooks\nDate: Wednesday, June 16, 2027\nTime: 9:00 A.M. to 1:00 P.M. (4 hours)\nRoom: Studio B (space for up to three speakers)\n\nCharges\n- Studio rental, 4 hours at $70.00 per hour: $280.00\n- Sound engineer, 4 hours at $45.00 per hour: $180.00\n- Extra microphone: $20.00\nTotal: $480.00\nDeposit paid on May 28 (25%): $120.00\nBalance due on arrival: $360.00\n\nPlease note\n- You may enter the studio fifteen minutes before your start time to set up at no charge.\n- The date or time can be changed without a fee until Wednesday, June 9. If you cancel after that, the deposit will not be returned.\n- If your session runs past the scheduled time, the room will be charged at $35.00 per half hour.\n- Your recordings will be kept on our server for 30 days. We will e-mail you a download link by the end of the next business day.",
+        "translation_ja": "ノーヴェイン録音スタジオ：予約確認書\n予約番号：NS-3094\n予約者：イルゼ・タンバーグ、メロー語学教材\n日付：2027年6月16日（水）\n時間：午前9時〜午後1時（4時間）\n部屋：スタジオB（話し手3人まで）\n\n料金\n・スタジオ使用料、4時間、1時間70ドル：280ドル\n・録音技師、4時間、1時間45ドル：180ドル\n・追加のマイク：20ドル\n合計：480ドル\n5月28日にお支払い済みの前金（25％）：120ドル\n当日到着時にお支払いいただく残額：360ドル\n\nご注意\n・開始時刻の15分前からスタジオに入り、無料で準備ができます。\n・日時の変更は6月9日（水）まで無料です。それより後に取り消された場合、前金はお返しできません。\n・予定の時刻を過ぎた場合は、30分ごとに35ドルの部屋代がかかります。\n・録音データは当社のサーバーに30日間保管します。翌営業日の終わりまでに、ダウンロード用のリンクをメールでお送りします。"
       }
     ],
     "questions": [
       {
         "choices": [
-          "It automatically rolls up whenever it gets wet.",
-          "It has a cord that washes the plaster near the stairs.",
-          "It fits into a rigid frame that is detached every day.",
-          "It comes off its mounts without removing them."
+          "Perform a live concert",
+          "Have some microphones repaired",
+          "Teach a course on sound editing",
+          "Record speech for study materials"
         ],
         "choices_ja": [
-          "濡れると自動で巻き上がる。",
-          "階段近くの壁を洗うためのひもがある。",
-          "毎日外す固定式の枠にはまる。",
-          "固定金具を取り外さずに本体を外せる。"
+          "生演奏の公演を行う",
+          "マイクを修理してもらう",
+          "音声編集の講座で教える",
+          "教材用の音声を録音する"
         ],
         "answer": 3,
-        "explanation_ja": "小さな金具をねじで外す必要がなく、ロールを取り外して網を洗えます。",
-        "question": "What feature makes the screen easier to clean?",
-        "evidence": "unclip the roll without unscrewing the brackets"
+        "explanation_ja": "語学教材の会社に勤める人が、話し手用の録音スタジオと録音技師を予約している。語学教材の音声を録ると考えられる。",
+        "question": "What is Ms. Tanberg most likely planning to do?"
       },
       {
         "choices": [
-          "A cord touched the wall.",
-          "The roll was wider than the entire window frame.",
-          "One of the brackets could not be screwed in.",
-          "The mesh ripped after several weeks of daily use."
+          "$360.00",
+          "$120.00",
+          "$280.00",
+          "$480.00"
         ],
         "choices_ja": [
-          "ひもが壁に触れた。",
-          "ロールが窓枠全体より広かった。",
-          "一方の留め金具のねじを付けられなかった。",
-          "毎日使ううちに数週間で網が破れた。"
+          "360ドル",
+          "120ドル",
+          "280ドル",
+          "480ドル"
         ],
         "answer": 0,
-        "explanation_ja": "幅広い窓台のため引きひもが壁に触れていたので、ガイドで手前にずらしました。",
-        "question": "What problem did the reviewer correct?",
-        "evidence": "our wide windowsill makes it rest against the plaster"
+        "explanation_ja": "合計480ドルのうち前金120ドルは支払い済みで、残額360ドルを当日到着時に支払う。予約の日が6月16日である。",
+        "question": "How much will Ms. Tanberg have to pay on June 16?",
+        "evidence": "Balance due on arrival: $360.00"
       },
       {
         "choices": [
-          "It makes both mounting brackets unnecessary.",
-          "It could make the included attachment insufficient.",
-          "It allows the mesh to stay clean longer.",
-          "It requires the stairs to be blocked during cleaning."
+          "The cost of staying longer than planned",
+          "A discount on a future reservation",
+          "The time when setup can begin",
+          "A deadline for making changes"
         ],
         "choices_ja": [
-          "両方の留め金具が不要になる。",
-          "付属部品だけでは対処しきれない可能性がある。",
-          "網がより長く汚れずに済む。",
-          "掃除中は階段を通行止めにする必要がある。"
+          "予定より長く使う場合の料金",
+          "次回以降の予約の割引",
+          "準備を始められる時刻",
+          "変更の期限"
         ],
         "answer": 1,
-        "explanation_ja": "窓台の張り出しが大きいと、付属のガイドだけではひもを十分離せない可能性があります。",
-        "question": "What is implied about a much deeper sill?",
-        "evidence": "even the supplied guide might not move the cord far enough"
+        "explanation_ja": "延長の料金、準備に入れる時刻、変更の期限は「ご注意」にあるが、次回以降の割引は書かれていない。",
+        "question": "What is NOT mentioned in the confirmation?"
       }
     ]
   },
@@ -2646,14 +2645,14 @@
     "questions": [
       {
         "choices": [
-          "The bench is reserved for ticket office staff.",
-          "Equipment is moving through the area.",
+          "The bench is being repaired.",
+          "Vendors are moving carts through the area.",
           "A technician is changing the keys before every market.",
           "The organizer moves the piano into position at eleven."
         ],
         "choices_ja": [
-          "椅子が切符窓口の職員用に確保されているから。",
-          "周辺で出店用の機材が移動しているから。",
+          "椅子が修理中だから。",
+          "出店者が周辺で台車を動かしているから。",
           "市場のたびに技術者が鍵盤を交換しているから。",
           "主催者が11時にピアノを定位置へ動かすから。"
         ],
@@ -2667,13 +2666,13 @@
           "The first person listed on the waiting sign",
           "A vendor with a cart at the nearest stall",
           "An employee working at the station",
-          "The player who was there the previous day"
+          "The previous day's player"
         ],
         "choices_ja": [
           "待機表に最初に名前を書いた人",
           "最寄りの出店で台車を使う出店者",
           "駅で勤務する係員",
-          "前日に来た演奏者"
+          "前日に演奏した人"
         ],
         "answer": 2,
         "explanation_ja": "出店者の台車がすべて所定の場所に着いたことを確認後、駅係員が開けます。",
@@ -2682,21 +2681,21 @@
       },
       {
         "choices": [
-          "Until the ticket windows close",
-          "For fifteen minutes at a time",
-          "Until two names are written on the sign",
-          "No more than ten minutes"
+          "without charge",
+          "independent",
+          "loose",
+          "available"
         ],
         "choices_ja": [
-          "切符窓口が閉まるまで",
-          "1回15分",
-          "掲示に2人の名前が書かれるまで",
-          "10分以内"
+          "無料の",
+          "独立した",
+          "ゆるい",
+          "手が空いている"
         ],
         "answer": 3,
-        "explanation_ja": "待っている人がいれば1回の演奏は10分までです。",
-        "question": "How long may a player use it when others are waiting?",
-        "evidence": "keep each turn to ten minutes"
+        "explanation_ja": "係員の手が空くまで待つという文脈なので available が近い。第3段落の「無料」の free とは意味が違う。",
+        "question": "The word \"free\" in paragraph 2 is closest in meaning to",
+        "evidence": "please wait until the attendant is free"
       },
       {
         "choices": [
@@ -2724,22 +2723,22 @@
     "passages": [
       {
         "docType": "案内",
-        "title": "古い水道管を使った工房祭りの音の展示",
-        "text": "Listening to the pipe display\nThe pipe display in the narrow hall uses retired water pipes of several lengths. When you tap a pipe gently on the padded end, the sound travels along the hall. The small wooden blocks next to the pipes show the recommended places to stand. If you strike the center of a pipe instead, the contact is louder than the note it produces.\nGroups can compare two pipes in the same visit, but please let the first sound fade before tapping the second. The painted line on the far wall is not a limit on where you may stand. The exhibition team used it to mark the length of the longest pipe on the drawing displayed there.\nIf you would prefer to hear the notes without tapping a pipe yourself, ask a guide to play the pair once. They will use the same small mallet for both so its weight does not affect the comparison.",
-        "translation_ja": "配管展示で音を聞く\n細長いホールの配管展示では、使われなくなった長さの異なる水道管を使います。クッションが付いた端を軽くたたくと、音がホールに沿って伝わります。管の横の小さな木製ブロックは立つ場所の目安です。管の中央をたたくと、出る音程より衝撃音のほうが大きく聞こえます。\nグループは同じ見学で2本を比べられますが、2本目を鳴らす前に1本目の音が消えるまで待ってください。奥の壁の線は立てる範囲の境界ではありません。展示班が、そこに掲示された図に最長の管の長さを示すために使いました。\n自分で管をたたかず音を聞きたい場合は、案内役に2本を1回ずつ鳴らすよう頼んでください。道具の重さが比較に影響しないよう、どちらも同じ小さな木づちを使います。"
+        "title": "古い水道管を使った音の展示",
+        "text": "Listening to the pipe display\nThe pipe display in the narrow hall uses retired water pipes of several lengths. When you tap a pipe gently on the padded end, the sound travels along the hall. The small wooden blocks next to the pipes show the recommended places to stand. If you strike the center of a pipe instead, the contact is louder than the note it produces.\nGroups can compare two pipes in the same visit, but please let the first sound fade before tapping the second. The painted line on the far wall is not a limit on where you may stand. It is part of the drawing displayed there and shows the length of the longest pipe.\nIf you would prefer to hear the notes without tapping a pipe yourself, ask a guide to play the pair once. They will use the same small mallet for both so its weight does not affect the comparison.",
+        "translation_ja": "配管展示で音を聞く\n細長いホールの配管展示では、使われなくなった長さの異なる水道管を使います。クッションが付いた端を軽くたたくと、音がホールに沿って伝わります。管の横の小さな木製ブロックは立つ場所の目安です。管の中央をたたくと、出る音程より衝撃音のほうが大きく聞こえます。\nグループは同じ見学で2本を比べられますが、2本目を鳴らす前に1本目の音が消えるまで待ってください。奥の壁の線は立てる範囲の境界ではありません。そこに掲示された図の一部で、最長の管の長さを示しています。\n自分で管をたたかず音を聞きたい場合は、案内役に2本を1回ずつ鳴らすよう頼んでください。道具の重さが比較に影響しないよう、どちらも同じ小さな木づちを使います。"
       }
     ],
     "questions": [
       {
         "choices": [
           "At its cushioned tip",
-          "At its midpoint by the wall",
+          "At its midpoint",
           "Along the painted line at the far end",
           "On the wooden block beside its mount"
         ],
         "choices_ja": [
           "クッションを付けた管の端",
-          "壁のそばにある管の中央",
+          "管の中央",
           "一番奥の塗装された線に沿って",
           "取付部の横の木製ブロック上"
         ],
@@ -2752,47 +2751,47 @@
         "choices": [
           "A measurement on an illustration",
           "The boundary visitors must stay behind",
-          "The path to take when leaving the hall",
+          "The way out of the hall",
           "The location where the guide stores the mallet"
         ],
         "choices_ja": [
           "図に示された長さ",
           "見学者が越えてはいけない境界",
-          "ホールを出るとき通る経路",
+          "ホールから出る道順",
           "案内役が木づちをしまう場所"
         ],
         "answer": 0,
         "explanation_ja": "最も長い管の寸法を壁の図で示す線です。",
         "question": "What does the painted line indicate?",
-        "evidence": "mark the length of the longest pipe"
+        "evidence": "shows the length of the longest pipe"
       },
       {
         "choices": [
-          "So the vessel can fill with water again",
-          "So visitors have time to move the wooden blocks",
-          "So the tones can be heard separately",
-          "So the guide can replace the mallet with a heavier one"
+          "Stand on opposite sides of the hall",
+          "Use mallets of different weights",
+          "Pause until one tone has died away",
+          "Strike both pipes at the same moment"
         ],
         "choices_ja": [
-          "管に再び水を入れられるように",
-          "見学者が木のブロックを動かせるように",
-          "音を別々に聞けるように",
-          "案内役が木づちを重いものに交換できるように"
+          "ホールの両側に分かれて立つ",
+          "重さの違う木づちを使う",
+          "一方の音が消えるまで待つ",
+          "2本の管を同時にたたく"
         ],
         "answer": 2,
-        "explanation_ja": "音が重なると比較しづらいので、最初の音が消えてから次を鳴らします。",
-        "question": "Why should the first note fade before the second pipe is struck?",
+        "explanation_ja": "2本目を鳴らす前に、1本目の音が消えるまで待つように求めています。同じ木づちを使うのは案内役が鳴らす場合の説明です。",
+        "question": "What are groups asked to do when they compare two pipes?",
         "evidence": "let the first sound fade before tapping the second"
       },
       {
         "choices": [
-          "The distance the note can travel along the hall",
+          "The length of the sound",
           "The implement used to make the sound",
           "The colored line visible above each pipe",
           "The height of both pipes above the padded stand"
         ],
         "choices_ja": [
-          "ホール内で音が届く距離",
+          "音が続く長さ",
           "音を出すために使う道具",
           "各管の上に見える色付き線",
           "クッション付き台からの両方の管の高さ"
@@ -2809,84 +2808,84 @@
     "format": "single",
     "passages": [
       {
-        "docType": "社内文書",
-        "title": "灰色の原稿と公開用写しの区別",
-        "text": "Handling diagrams for the visitor handout\nThe exhibit office keeps a master plan and a printable copy for every wall diagram. The master shows the hidden fasteners as gray dots. Those dots are useful for crews, but they can cause visitors to confuse a mounting point with an exhibit number. The printable copy omits the dots and adds a brief key at the bottom.\nIf another diagram is added to the exhibit, send both files to the office. Put the word “master” at the end of the first file's name. For the second, use “handout.” Do not rely on file size to tell the two apart, because a printable copy containing photographs can be larger than the master plan.\nOnce the handout file has been checked, switch off public access to any earlier copy. Keep the earlier file in the internal folder so staff can compare it if a visitor finds a difference in numbering.",
-        "translation_ja": "来館者配布資料の図面管理\n展示事務所では、壁の図ごとに原図と印刷用の写しを保管しています。原図の灰色の点は表に出ない留め具です。担当班には便利ですが、来館者は取付位置と展示番号を取り違えることがあります。印刷用の写しでは点を除き、下に短い凡例を載せます。\n図を展示に加える場合は2つのファイルを事務所に送ります。1つ目のファイル名の末尾には「master」、2つ目には「handout」と付けてください。写真入りの印刷用写しは原図より大きいことがあるので、ファイルの容量で判別しないでください。\n配布用ファイルの確認が済んだら、以前の版の公開を停止してください。来館者が番号の違いに気づいた場合に職員が比較できるよう、以前のファイルは内部フォルダーに残します。"
+        "docType": "請求書・フォーム",
+        "title": "劇場の座席の張り替えの請求書",
+        "text": "Quillmere Upholstery\nINVOICE\nInvoice No.: 5176\nDate: Monday, March 15, 2027\nBilled to: Dovrin Playhouse, attention Marta Oyelaran\nWork completed: March 8–11\n\n- Balcony seats re-covered in blue fabric (24 at $65.00 each): $1,560.00\n- Broken armrests replaced (6 at $18.00 each): $108.00\n- Lobby bench re-padded (1): $140.00\n- Pickup and return of seats: $0.00 (regularly $95.00; free for orders of 20 seats or more)\n\nSubtotal: $1,808.00\nReturning customer discount (10%): -$180.80\nTotal: $1,627.20\nDeposit received February 19: $400.00\nBalance due April 14: $1,227.20\n\nNotes: About three meters of the blue fabric was left over, and we returned it with the last seats. Please keep it for small repairs, as the manufacturer will stop making this color in June. We accept checks and bank transfers. For questions about this invoice, call 555-0148.",
+        "translation_ja": "クイルミア椅子張り店\n請求書\n請求書番号：5176\n日付：2027年3月15日（月）\n請求先：ドヴリン劇場、マルタ・オイェララン様\n作業期間：3月8日〜11日\n\n・2階席の青い布への張り替え（24席、1席65ドル）：1,560ドル\n・壊れたひじ掛けの交換（6本、1本18ドル）：108ドル\n・ロビーの長椅子の詰め物の交換（1台）：140ドル\n・座席の引き取りと返却：0ドル（通常95ドル。20席以上のご注文は無料）\n\n小計：1,808ドル\nリピーター割引（10％）：-180.80ドル\n合計：1,627.20ドル\n2月19日に受け取った前金：400ドル\n4月14日までにお支払いいただく残額：1,227.20ドル\n\n備考：青い布が約3メートル余ったので、最後の座席と一緒にお返ししました。メーカーが6月にこの色の製造をやめるため、小さな修理用に保管しておいてください。小切手と銀行振込をご利用いただけます。この請求書についてのお問い合わせは555-0148までお電話ください。"
       }
     ],
     "questions": [
       {
         "choices": [
-          "They are used to mark photographs that cannot be printed.",
-          "They prevent the office from accessing the master file.",
-          "They show the numbering of previously published handouts.",
-          "They could be mistaken for display identifiers."
+          "It collected the seats itself.",
+          "It paid for the service in February.",
+          "It is located close to the workshop.",
+          "It ordered work on enough seats."
         ],
         "choices_ja": [
-          "印刷できない写真を示すために使うから。",
-          "事務所が原図ファイルを開けなくなるから。",
-          "以前公開した配布資料の番号を示すから。",
-          "展示番号と取り違えられる可能性があるから。"
+          "自分で座席を引き取ったから。",
+          "2月にその料金を支払ったから。",
+          "作業場の近くにあるから。",
+          "注文した座席の数が十分だったから。"
         ],
         "answer": 3,
-        "explanation_ja": "灰色の点は取付位置ですが、来館者が展示番号と思う可能性があります。",
-        "question": "Why are the gray dots omitted from public copies?",
-        "evidence": "confuse a mounting point with an exhibit number"
+        "explanation_ja": "引き取りと返却は20席以上の注文で無料になる。劇場は24席の張り替えを頼んだ。",
+        "question": "Why was the playhouse not charged for transportation?",
+        "evidence": "free for orders of 20 seats or more"
       },
       {
         "choices": [
-          "The relative sizes of the files",
-          "The number of pictures in each document",
-          "The words at the ends of the filenames",
-          "The time each diagram was added to the wall"
+          "$400.00",
+          "$1,627.20",
+          "$1,227.20",
+          "$1,808.00"
         ],
         "choices_ja": [
-          "ファイル容量の大小",
-          "各文書の写真数",
-          "ファイル名末尾の語句",
-          "各図が壁に掲示された時刻"
+          "400ドル",
+          "1,627.20ドル",
+          "1,227.20ドル",
+          "1,808ドル"
         ],
         "answer": 2,
-        "explanation_ja": "ファイル名の末尾を master と handout で分けます。写真入りの写しは容量が原図を上回ることがあります。",
-        "question": "What should staff use to distinguish the two kinds of file?",
-        "evidence": "at the end of the first file's name"
+        "explanation_ja": "割引後の合計1,627.20ドルから前金400ドルを引いた1,227.20ドルが残額である。",
+        "question": "How much must the playhouse pay by April 14?",
+        "evidence": "Balance due April 14: $1,227.20"
       },
       {
         "choices": [
-          "Delete it from the internal archive at once.",
-          "Attach it to the new public handout.",
-          "Add the original mounting dots before uploading it again.",
-          "Retain it for staff reference."
+          "It bought a new bench for its lobby.",
+          "It reopened to the public on March 15.",
+          "It canceled part of its original order.",
+          "It has hired Quillmere Upholstery before."
         ],
         "choices_ja": [
-          "内部保管からすぐ削除する。",
-          "新しい公開資料に添付する。",
-          "元の取付点を入れて再公開する。",
-          "職員の参照のため残す。"
+          "ロビー用に新しい長椅子を買った。",
+          "3月15日に営業を再開した。",
+          "初めの注文の一部を取り消した。",
+          "以前にもクイルミア椅子張り店に頼んだことがある。"
         ],
         "answer": 3,
-        "explanation_ja": "古い版の公開は止め、差異を調べられるよう内部用のファイルは残します。",
-        "question": "How should an earlier version be handled once a replacement is ready?",
-        "evidence": "Keep the earlier file in the internal folder"
+        "explanation_ja": "リピーター割引を受けているので、前にも利用したと分かる。長椅子は買ったのではなく詰め物を替えた。",
+        "question": "What is suggested about Dovrin Playhouse?",
+        "evidence": "Returning customer discount (10%)"
       },
       {
         "choices": [
-          "A second numbered master plan",
-          "A photograph of each fastener",
-          "A list of the crews' contact information",
-          "A short legend"
+          "It can be returned for a refund.",
+          "It is needed to finish the lobby bench.",
+          "It was delivered by mistake.",
+          "It will soon be hard to obtain."
         ],
         "choices_ja": [
-          "番号入りの2つ目の原図",
-          "留め具ごとの写真",
-          "担当班の連絡先一覧",
-          "短い凡例"
+          "返品すると返金されるから。",
+          "ロビーの長椅子を仕上げるのに必要だから。",
+          "間違って届けられたから。",
+          "もうすぐ手に入りにくくなるから。"
         ],
         "answer": 3,
-        "explanation_ja": "印刷用の写しには下部に短い凡例が追加されます。",
-        "question": "What extra element appears in the printable copy?",
-        "evidence": "adds a brief key at the bottom"
+        "explanation_ja": "メーカーが6月にこの色の製造をやめるので、修理用に取っておくよう勧めている。",
+        "question": "Why should the playhouse keep the extra fabric?",
+        "evidence": "the manufacturer will stop making this color in June"
       }
     ]
   },
@@ -2923,13 +2922,13 @@
       {
         "choices": [
           "The guide uses the notch for a larger next piece.",
-          "The cup expands while it is in the kiln.",
+          "The cup may expand.",
           "The material reduces in size.",
           "The glaze jars need to sit against the rim."
         ],
         "choices_ja": [
           "指導者が次の大きな作品に切り込みを使うから。",
-          "カップが窯の中で膨らむから。",
+          "カップが膨らむことがあるから。",
           "素材が縮むから。",
           "釉薬の瓶をカップの縁に当てる必要があるから。"
         ],
@@ -2940,21 +2939,21 @@
       },
       {
         "choices": [
-          "Choose extra glazes from the original jars.",
-          "Pick up their finished pieces.",
-          "Pay the material fee before firing starts.",
-          "Bring their own cup to check the unfired clay."
+          "They must be purchased separately.",
+          "Their colors can change in the kiln.",
+          "They are mixed by the participants.",
+          "They cause the clay to shrink."
         ],
         "choices_ja": [
-          "元の瓶から釉薬の色を追加で選ぶ。",
-          "完成した札を受け取る。",
-          "焼成前に材料費を支払う。",
-          "持参したカップで未焼成の粘土を確かめる。"
+          "別に買わなければならない。",
+          "窯で色が変わることがある。",
+          "参加者が自分で混ぜる。",
+          "粘土が縮む原因になる。"
         ],
         "answer": 1,
-        "explanation_ja": "講座に参加した1週間後に完成した札を引き取れます。",
-        "question": "What can customers do a week later?",
-        "evidence": "ready for collection one week after your visit"
+        "explanation_ja": "焼く前は違って見える釉薬があるため瓶に色が書いてあるので、焼くと色が変わることがあると分かる。",
+        "question": "What is suggested about the glazes?",
+        "evidence": "some glazes look different before firing"
       }
     ]
   },
@@ -2964,15 +2963,15 @@
     "passages": [
       {
         "docType": "案内",
-        "title": "印刷版の寄稿者用ページの利用規則",
+        "title": "年刊工芸案内の掲載内容の訂正方法",
         "text": "Corrections to the annual craft directory\nOnce the directory is printed, the association cannot change an entry on the printed page. A correction can be published on the directory website within two business days. Put the directory page number in the subject of your request. Contact details can be corrected without additional proof if the request comes from the email address already listed on the association's member record.\nA change to a workshop's public name is handled differently. Attach a copy of a recent storefront sign or a letter with the new name. The public update can include both a name and a telephone correction in one request.",
         "translation_ja": "年刊工芸案内の訂正\n案内の印刷後は、組合は印刷ページの掲載内容を変更できません。訂正は2営業日以内に案内サイトに掲載できます。依頼の件名に案内のページ番号を入れてください。組合の会員記録に登録済みのメールアドレスからの依頼なら、追加の証明なしで連絡先を訂正できます。\n工房の公開名称の変更は扱いが異なります。最近の店頭看板の写真か、新名称を記した書面の写しを添付してください。公開情報の更新は、名称と電話番号を一つの依頼で訂正できます。"
       },
       {
         "docType": "メール",
         "title": "48ページの工房の問い合わせ先",
-        "text": "To: Directory office\nSubject: Correction for page 48\nI'm sending this from the address on our member record. The number for the workshop on page 48 now goes to the owner of the unit next door. Please replace it with 555-0162. The workshop name has not changed, and the street address is still correct.\nI understand that we can't get to the already printed pages. May we link to the corrected online entry from the little cards we hand out at events? That would help customers who picked up the printed directory.",
-        "translation_ja": "宛先：案内編集室\n件名：48ページの訂正\n会員記録にあるアドレスから送っています。48ページの工房の電話番号は現在、隣の区画の所有者につながります。555-0162に差し替えてください。工房名は変わっておらず、住所も正しいです。\nすでに印刷されたページは直せないと承知しています。催しで配る小さなカードから、訂正済みのオンライン情報にリンクしてよいでしょうか。印刷版を手にしたお客様にも役立つと思います。"
+        "text": "To: Directory office\nSubject: Correction for page 48\nI'm sending this from the address on our member record. The number for the workshop on page 48 now goes to the owner of the unit next door. Please replace it with 555-0162. The workshop name has not changed, and the street address is still correct.\nI understand that we can't get to the already printed pages. May we link to the corrected online entry from the little cards we hand out at events? That would help customers who picked up the printed directory.\nAlice Romero",
+        "translation_ja": "宛先：案内編集室\n件名：48ページの訂正\n会員記録にあるアドレスから送っています。48ページの工房の電話番号は現在、隣の区画の所有者につながります。555-0162に差し替えてください。工房名は変わっておらず、住所も正しいです。\nすでに印刷されたページは直せないと承知しています。催しで配る小さなカードから、訂正済みのオンライン情報にリンクしてよいでしょうか。印刷版を手にしたお客様にも役立つと思います。\nアリス・ロメロ"
       }
     ],
     "questions": [
@@ -2981,13 +2980,13 @@
           "Within two working days",
           "Only after the next directory is printed",
           "Exactly two weeks after the request",
-          "At the association's next event"
+          "At the next event"
         ],
         "choices_ja": [
           "2営業日以内",
           "次号を印刷した後だけ",
           "依頼からちょうど2週間後",
-          "組合の次回の催しで"
+          "次の催しのとき"
         ],
         "answer": 0,
         "explanation_ja": "案内ではサイト上の訂正を2営業日以内に掲載できます。",
@@ -2996,33 +2995,33 @@
       },
       {
         "choices": [
-          "Yes, the workshop's public name is changing.",
-          "Yes, the request contains no directory page number.",
-          "No, the request uses the registered address for a contact update.",
-          "No, printed pages have not been distributed."
+          "It must wait until the next directory is printed.",
+          "It requires a photograph of the storefront sign.",
+          "It can be handled without additional proof.",
+          "It lacks the page number of the entry."
         ],
         "choices_ja": [
-          "はい、工房の公開名が変わるため。",
-          "はい、依頼に案内のページ番号がないため。",
-          "いいえ、登録済みのアドレスから連絡先の訂正を頼んでいるため。",
-          "いいえ、印刷済みページはまだ配られていないため。"
+          "次の案内が印刷されるまで待つ必要がある。",
+          "店頭看板の写真が必要である。",
+          "追加の証明なしで処理できる。",
+          "掲載ページの番号が抜けている。"
         ],
         "answer": 2,
-        "explanation_ja": "案内では登録アドレスからの連絡先訂正は追加証明が不要です。メールではそのアドレスを使い、電話番号だけを訂正したいと伝えています。",
-        "question": "Does the sender need to attach additional proof for this request?"
+        "explanation_ja": "案内によると、登録済みのアドレスから連絡先の訂正を頼む場合は追加の証明が要らない。メールは登録アドレスから送られ、電話番号だけの訂正である。",
+        "question": "What is suggested about Ms. Romero's request?"
       },
       {
         "choices": [
           "A staff member at the association office",
           "The neighboring occupant",
           "The person who prints the small event cards",
-          "A former owner of a different workshop"
+          "A former member"
         ],
         "choices_ja": [
           "組合事務局の職員",
           "隣接する区画の所有者",
           "催し用の小さなカードを刷る人",
-          "別の工房の元所有者"
+          "以前の会員"
         ],
         "answer": 1,
         "explanation_ja": "掲載された番号は隣の区画の所有者につながります。",
@@ -3034,13 +3033,13 @@
           "Print a completely new directory for every event.",
           "Ask the next-door owner to take bookings for the workshop.",
           "Cover the printed storefront name with a different one.",
-          "Point them to the revised details via another item."
+          "Direct them to the updated details through event cards."
         ],
         "choices_ja": [
           "催しのたびに新しい案内を一から印刷する。",
           "隣の所有者に工房の予約を受け付けてもらう。",
           "印刷済みの工房名を別の名前で覆う。",
-          "別の配布物から訂正内容に案内する。"
+          "催しで配るカードで訂正後の情報に案内する。"
         ],
         "answer": 3,
         "explanation_ja": "催しのカードから訂正済みのウェブ情報へリンクする案を出しています。",
@@ -3056,23 +3055,23 @@
       {
         "docType": "料金表",
         "title": "見学音声の編集料金",
-        "text": "Verlenick Audio Editing: Basic rates\nA trim at the beginning or end of a recording costs $8 per file. Removing a section from the middle costs $14 per file. A transcript of the finished audio costs an additional $9. If the same middle section is cut from several versions, each file still has to be checked separately. You can ask us to send the finished audio first and order its transcript later.\nA timing note or a reference recording can be sent with a request. There is no fee for a timing note.",
-        "translation_ja": "ヴェルレニック音声編集：基本料金\n録音の冒頭または末尾を切り詰める場合は1ファイル8ドルです。途中の区間を削る場合は1ファイル14ドルです。完成音声の文字起こしは追加で9ドルです。複数版から同じ途中区間を削る場合も、各ファイルを別々に確認します。まず完成音声を受け取り、その後で文字起こしを頼むこともできます。\n依頼に時刻メモや参考音声を添付できます。時刻メモは無料です。"
+        "text": "Verlenick Audio Editing: Basic rates\n- Trim at the beginning or end of a recording: $8 per file\n- Removal of a section from the middle: $14 per file\n- Transcript of the finished audio: $9 per file\n- Timing note sent with a request: no charge\nIf the same middle section is cut from several versions, each file is checked and charged separately. You can ask us to send the finished audio first and order its transcript later.",
+        "translation_ja": "ヴェルレニック音声編集：基本料金\n・録音の冒頭または末尾の切り詰め：1ファイル8ドル\n・途中の区間の削除：1ファイル14ドル\n・完成音声の文字起こし：1ファイル9ドル\n・依頼に添える時刻メモ：無料\n複数の版から同じ途中区間を削る場合も、ファイルごとに確認し、料金がかかります。先に完成音声を受け取り、後で文字起こしを頼むこともできます。"
       },
       {
         "docType": "メール",
         "title": "展示の音声案内に入った不要な連絡",
-        "text": "To: Verlenick Audio Editing\nWe have two versions of the same museum guide, one with a slower delivery for visitors who prefer more time. Please remove the announcement that begins about four minutes into each file. Everything before and after that announcement should remain. I have included a timing note with the beginning and end of the announcement in both versions.\nWe don't need a transcript for either version right now. Please tell me the combined price so I can add it to our exhibit budget.",
-        "translation_ja": "宛先：ヴェルレニック音声編集\n同じ博物館案内の音声が2版あり、一方はゆっくり聞きたい方向けです。両ファイルで開始から約4分後の連絡を削除してください。連絡の前後はすべて残します。両版の連絡の開始・終了時刻を記したメモを付けました。\n現時点ではどちらも文字起こしは不要です。展示予算に入れたいので合計額を教えてください。"
+        "text": "To: Verlenick Audio Editing\nSubject: Edits to two audio guide files\nWe have two versions of the same museum guide, one with a slower delivery for visitors who prefer more time. Please remove the announcement that begins about four minutes into each file. Everything before and after that announcement should remain. I have included a timing note with the beginning and end of the announcement in both versions.\nWe don't need a transcript for either version right now. Please tell me the combined price so I can add it to our exhibit budget.\nRuth Calder, Exhibits Office",
+        "translation_ja": "宛先：ヴェルレニック音声編集\n件名：音声案内2ファイルの編集\n同じ博物館案内の音声が2版あり、一方はゆっくり聞きたい方向けに話す速さを落としたものです。両ファイルで開始から約4分後の連絡を削除してください。連絡の前後はすべて残します。両版の連絡の開始・終了時刻を記したメモを付けました。\n現時点ではどちらも文字起こしは不要です。展示予算に入れたいので合計額を教えてください。\nルース・カルダー、展示室"
       }
     ],
     "questions": [
       {
         "choices": [
-          "Sixteen dollars",
-          "Twenty-three dollars",
-          "Thirty-seven dollars",
-          "Twenty-eight dollars"
+          "$16",
+          "$23",
+          "$37",
+          "$28"
         ],
         "choices_ja": [
           "16ドル",
@@ -3087,13 +3086,13 @@
       {
         "choices": [
           "They have different opening announcements.",
-          "One version already has a transcript.",
+          "Only one has a transcript.",
           "They are spoken at different rates.",
           "One includes a second guide halfway through."
         ],
         "choices_ja": [
           "冒頭の連絡が異なる。",
-          "一方にすでに文字起こしがある。",
+          "一方にだけ文字起こしがある。",
           "話す速度が異なる。",
           "一方は途中で2人目の案内役が登場する。"
         ],
@@ -3146,15 +3145,15 @@
     "passages": [
       {
         "docType": "案内",
-        "title": "ワークショップの窓から見える通りの看板",
+        "title": "窓際の展示区画の予約方法",
         "text": "Hall window displays: Making a reservation\nA group may reserve one of the three window bays at Elvanorek Hall. In bay North, the rail accepts only sheets hung from clips. In bay South, there is a wide shelf for freestanding pieces, but direct sunshine crosses it during the first hour after opening. Bay Court also has a wide shelf and stays shaded all morning. It is on the second floor and can be reached by the passenger lift. Trolleys wider than seventy centimeters cannot enter that lift.",
         "translation_ja": "公会堂の窓展示：予約\nエルヴァノレク公会堂では団体が3つの窓際区画のうち1つを予約できます。北区画のレールで使えるのはクリップで留める紙類だけです。南区画には自立作品用の幅広い棚がありますが、開場後1時間は直接日が当たります。中庭区画も幅広い棚があり、午前中はずっと日陰です。2階にあり、乗用エレベーターで行けます。幅70センチを超える台車はそのエレベーターに入りません。"
       },
       {
         "docType": "メール",
-        "title": "午前中に色の変わりやすい原本を並べる依頼",
-        "text": "To: Hall display desk\nOur group will display three freestanding sign samples from the old station. Direct light affects the colors, so the conservator has asked for shade throughout the morning. We plan to set them up at 8:30. I measured the trolley with the load on it. It is eighty centimeters wide, and the samples should stay flat on the trolley whenever it is moving. We cannot switch to a smaller cart.",
-        "translation_ja": "宛先：公会堂の展示窓口\nうちの団体は、旧駅の自立式看板見本を3点展示します。直射光が色に影響するため、保存担当者から午前中はずっと日陰に置くよう言われました。8時30分に設置する予定です。荷物を載せた状態で台車を測ると幅80センチです。移動中は見本を台車の上で平らに置いておく必要があります。より小さな台車に変更はできません。"
+        "title": "日陰での展示が必要な看板見本",
+        "text": "To: Hall display desk\nSubject: Window display setup\nOur group will display three freestanding sign samples from the old station. Direct light affects the colors, so the conservator has asked for shade throughout the morning. We plan to set them up at 8:30. I measured the trolley with the load on it. It is eighty centimeters wide, and the samples should stay flat on the trolley whenever it is moving. We cannot switch to a smaller cart.\nFrank Osborne",
+        "translation_ja": "宛先：公会堂の展示窓口\n件名：窓際の展示の設営\nうちの団体は、旧駅の自立式看板見本を3点展示します。直射光が色に影響するため、保存担当者から午前中はずっと日陰に置くよう言われました。8時30分に設置する予定です。荷物を載せた状態で台車を測ると幅80センチです。移動中は見本を台車の上で平らに置いておく必要があります。より小さな台車に変更はできません。\nフランク・オズボーン"
       },
       {
         "docType": "チャット",
@@ -3184,10 +3183,10 @@
       },
       {
         "choices": [
-          "The North bay",
-          "The Court bay",
-          "The South bay",
-          "Either the North or the South bay"
+          "Bay North",
+          "Bay Court",
+          "Bay South",
+          "Either bay North or bay South"
         ],
         "choices_ja": [
           "北区画",
@@ -3202,13 +3201,13 @@
       {
         "choices": [
           "The signs must be moved individually to a shaded shelf by hand.",
-          "The Court bay is in direct sun until the end of the morning.",
+          "Bay Court is in direct sun until noon.",
           "Its loaded trolley must wait for a larger lift.",
           "Floor markings in the service lobby must first be painted."
         ],
         "choices_ja": [
           "日陰の棚へ看板を1枚ずつ手で運ぶ必要があるから。",
-          "中庭区画が午前いっぱい直射日光に当たるから。",
+          "中庭区画は正午まで直射日光が当たるから。",
           "荷物を載せた台車は大きいリフトを待つ必要があるから。",
           "業務用ロビーの床の印を先に塗る必要があるから。"
         ],
@@ -3218,13 +3217,13 @@
       },
       {
         "choices": [
-          "The service cabinet under inspection",
+          "The cabinet being checked",
           "The shaded front edge of bay Court",
           "The narrowest entrance to the passenger lift",
           "A place to maneuver the trolley"
         ],
         "choices_ja": [
-          "点検中の業務用の棚",
+          "点検中の棚",
           "日陰になっている中庭区画の前縁",
           "乗用エレベーターの最も狭い入口",
           "台車が方向転換できる場所"
@@ -3259,65 +3258,64 @@
     "format": "single",
     "passages": [
       {
-        "docType": "記事",
-        "title": "雨傘の水を受ける歩道の排水溝",
-        "text": "A market entrance with less water on the floor\nFor years, shoppers entering Travenoll Market shook their umbrellas beside the vegetable stalls. Water collected on the floor just where people stepped aside to examine the produce. The market tried handing out plastic sleeves, but the sleeves had to be taken away separately at the end of every day.\nA small metal trough has now been installed just outside the entrance. Shoppers can set a closed umbrella on its long bars for a few seconds while the water drips into a drain. The first version of the frame was too high for people arriving with shopping carts. The designer shortened the legs before the trial began.\nThe manager said the trough is not intended as umbrella storage. A sign asks people to pick up their umbrellas before entering the market. If the trial reduces cleaning work, the market will put a second trough beside its side door. The manager has asked the cleaners to log when a wet patch is found instead of estimating the amount of rain.",
-        "translation_ja": "床が濡れにくくなった市場の入口\nトラヴェノル市場では長い間、買い物客が青果の売り場付近で傘を振っていた。品物を見るため通路の脇へ寄る場所に、ちょうど水がたまった。市場はプラスチックの傘袋を配ったが、毎日最後に袋だけ別途回収しなくてはならなかった。\n現在は入口のすぐ外に小さな金属製の水受けを設置した。閉じた傘を数秒置いておけば、長い棒の間から水が排水口に落ちる。最初に作った枠はカートを使う買い物客には高すぎた。試験開始前に設計者が脚を短くした。\n管理者によると、水受けは傘の預かり用ではない。掲示は市場に入る前に傘を持ち上げるよう促している。試験で清掃の手間が減れば、通用口のそばにも水受けを設置する予定だ。管理者は雨量を推定する代わりに、床が濡れていた時刻を清掃担当者に記録してもらっている。"
+        "docType": "スケジュール表",
+        "title": "運河の船の一日のプログラム",
+        "text": "Ostrel Canal Boat Day\nSaturday, May 22, 2027\n\n9:30 A.M. | Lock House | Welcome from the canal trust | Free\n10:00 A.M. | North Dock | Boat ride to Fennick Bridge (50 minutes, 30 seats) | $12\n11:30 A.M. | Lock House | Talk: How a canal lock works | Free\n1:00 P.M. | Repair Shed | Rope-making workshop (20 places) | $8\n2:30 P.M. | North Dock | Boat ride to Fennick Bridge (50 minutes, 30 seats) | $12\n4:00 P.M. | Lock House | Prize drawing for ticket holders | Free\n\n- Tickets for the boat rides and the workshop are sold online until Thursday, May 20. Any that remain will be sold at the Lock House from 9:00 A.M. on the day of the event.\n- If it rains heavily, the boat rides will be moved to Sunday, May 23, at the same times. All other activities will go ahead as planned.\n- The Repair Shed is a ten-minute walk from the North Dock and the Lock House.",
+        "translation_ja": "オストレル運河 船の日\n2027年5月22日（土）\n\n午前9時30分｜水門の家｜運河協会のあいさつ｜無料\n午前10時｜北の船着き場｜フェニック橋までの船の旅（50分、30席）｜12ドル\n午前11時30分｜水門の家｜講演「運河の水門の仕組み」｜無料\n午後1時｜修理小屋｜ロープ作りの体験（20人）｜8ドル\n午後2時30分｜北の船着き場｜フェニック橋までの船の旅（50分、30席）｜12ドル\n午後4時｜水門の家｜切符をお持ちの方の抽選会｜無料\n\n・船の旅と体験の切符は5月20日（木）までオンラインで販売します。残った分は当日の午前9時から水門の家で販売します。\n・大雨の場合、船の旅は5月23日（日）の同じ時刻に移します。ほかの催しは予定どおり行います。\n・修理小屋は、北の船着き場と水門の家から歩いて10分の所にあります。"
       }
     ],
     "questions": [
       {
         "choices": [
-          "The vegetable stalls ran out of storage for produce.",
-          "Rainwater accumulated in a busy indoor spot.",
-          "The entrance was blocked by empty shopping carts.",
-          "The side door could not be opened from the market floor."
+          "$12",
+          "$20",
+          "$24",
+          "$32"
         ],
         "choices_ja": [
-          "青果の売り場で商品を置く場所がなくなった。",
-          "屋内の人が行き交う場所に雨水がたまった。",
-          "買い物カートが入り口をふさいだ。",
-          "市場の売り場から脇のドアを開けられなかった。"
+          "12ドル",
+          "20ドル",
+          "24ドル",
+          "32ドル"
         ],
         "answer": 1,
-        "explanation_ja": "青果を見るため人が立ち止まるところに傘の水がたまっていました。",
-        "question": "What situation led to the trial?"
+        "explanation_ja": "体験が8ドル、船の旅が12ドルなので、合わせて20ドルになる。",
+        "question": "How much would one person pay for the workshop and one boat ride?"
       },
       {
         "choices": [
-          "A sign was moved to the vegetable stall.",
-          "The side door was changed into an entrance only.",
-          "The unit was made lower.",
-          "Plastic sleeves were fitted over the long bars."
+          "They depart from the North Dock.",
+          "They are offered twice in one day.",
+          "They include a talk by a guide.",
+          "They last less than an hour."
         ],
         "choices_ja": [
-          "掲示を青果売り場に移した。",
-          "通用口を入口専用にした。",
-          "設備の高さを低くした。",
-          "長い棒にプラスチックの袋をかぶせた。"
+          "北の船着き場から出る。",
+          "1日に2回ある。",
+          "案内人の話が付いている。",
+          "1時間かからない。"
         ],
         "answer": 2,
-        "explanation_ja": "最初の枠は高かったため、試験前に脚を短くしました。",
-        "question": "What was changed before testing began?",
-        "evidence": "The designer shortened the legs"
+        "explanation_ja": "北の船着き場から出ること、10時と2時30分の2回あること、50分であることは書かれている。講演は水門の家で行う別の催しである。",
+        "question": "What is NOT indicated about the boat rides?"
       },
       {
         "choices": [
-          "Leave it for staff to collect at closing.",
-          "Carry it inside afterward.",
-          "Hang it permanently on one of the bars.",
-          "Place it in a new trough at the side door."
+          "It is intended for children.",
+          "It will be held even if it rains.",
+          "It must be booked by telephone.",
+          "It takes place next to the North Dock."
         ],
         "choices_ja": [
-          "閉店時に係員が回収するよう置いておく。",
-          "水切り後は店内へ持って行く。",
-          "棒に掛けたままにする。",
-          "通用口の新しい水受けに移す。"
+          "子ども向けである。",
+          "雨でも行われる。",
+          "電話で予約しなければならない。",
+          "北の船着き場の隣で行われる。"
         ],
         "answer": 1,
-        "explanation_ja": "水受けは保管用ではないので、市場に入る際には傘を持って行きます。",
-        "question": "How should an umbrella be handled after draining?",
-        "evidence": "pick up their umbrellas before entering the market"
+        "explanation_ja": "大雨で日が変わるのは船の旅だけで、ほかの催しは予定どおり行うとある。会場の修理小屋は船着き場から歩いて10分かかる。",
+        "question": "What is suggested about the rope-making workshop?",
+        "evidence": "All other activities will go ahead as planned."
       }
     ]
   },
@@ -3328,8 +3326,8 @@
       {
         "docType": "手紙",
         "title": "お礼の彫刻銘板を置く位置について",
-        "text": "Dear Ms. Cordanell,\nThank you for helping us buy benches for the walk beside Valveret Pond. We have placed the first bench near the wooden railing. The original plan put it under the tallest tree, but the roots there made it difficult to level the base without digging. The position by the railing has firm ground and the same view over the water.\nThe metal panel with the supporters' names will be installed on a short post beside the bench. We decided against attaching the panel to the backrest. A reader would have to stand behind a person using the bench, and there is not enough room there for two people to pass easily.\nBefore the engraving begins, could you confirm the spelling on the slip enclosed with this letter? If a change is needed, mark it on the slip and send it back. The metalwork shop can revise the lettering until it starts carving the panel. We will send you a photograph from that position once the path is reopened to visitors.",
-        "translation_ja": "コルダネル様\nヴァルヴェレット池の遊歩道用ベンチの購入を支援してくださり、ありがとうございます。最初のベンチを木製の手すりの近くに置きました。当初は一番高い木の下に置く計画でしたが、根があり、掘らずに台を水平にするのは困難でした。手すり脇は地面が硬く、水辺の景色も同じです。\n支援者の氏名を記した金属板は、ベンチ横の短い柱に取り付けます。背もたれへの取り付けは見送りました。名前を読むには座っている人の後ろに立つ必要がありますが、そこには人が2人すれ違えるだけの幅がありません。\n刻印前に、手紙に同封した用紙の氏名のつづりをご確認いただけますか。変更が必要なら書き込んで返送してください。金属加工店は板を彫り始めるまでは文字を変更できます。遊歩道の一般利用を再開したら、その場所から撮った写真をお送りします。"
+        "text": "Dear Ms. Cordanell,\nThank you for helping us buy benches for the walk beside Valveret Pond. We have placed the first bench near the wooden railing. The original plan put it under the tallest tree, but the roots there made it difficult to level the base without digging. The position by the railing has firm ground and the same view over the water.\nThe metal panel with the supporters' names will be installed on a short post beside the bench. We decided against attaching the panel to the backrest. A reader would have to stand behind a person using the bench, and there is not enough room there for two people to pass easily.\nBefore the engraving begins, could you confirm the spelling on the slip enclosed with this letter? If a change is needed, mark it on the slip and send it back. The metalwork shop can revise the lettering until it starts carving the panel. We will send you a photograph of the finished bench once the path is reopened to visitors.\nSincerely,\nNora Whitfield, Pond Walk Committee",
+        "translation_ja": "コルダネル様\nヴァルヴェレット池の遊歩道用ベンチの購入を支援してくださり、ありがとうございます。最初のベンチを木製の手すりの近くに置きました。当初は一番高い木の下に置く計画でしたが、根があり、掘らずに台を水平にするのは困難でした。手すり脇は地面が硬く、水辺の景色も同じです。\n支援者の氏名を記した金属板は、ベンチ横の短い柱に取り付けます。背もたれへの取り付けは見送りました。名前を読むには座っている人の後ろに立つ必要がありますが、そこには人が2人すれ違えるだけの幅がありません。\n刻印前に、手紙に同封した用紙の氏名のつづりをご確認いただけますか。変更が必要なら書き込んで返送してください。金属加工店は板を彫り始めるまでは文字を変更できます。遊歩道の一般利用を再開したら、完成したベンチの写真をお送りします。\n敬具\nノーラ・ウィットフィールド、池の遊歩道委員会"
       }
     ],
     "questions": [
@@ -3353,32 +3351,32 @@
       },
       {
         "choices": [
-          "On the back of the bench itself",
-          "On the wooden barrier facing the pond",
-          "On an upright support near the seat",
-          "On the front of the tallest tree"
+          "It will be made wider next year.",
+          "It was designed by Ms. Cordanell.",
+          "It is currently closed to visitors.",
+          "It has no trees growing along it."
         ],
         "choices_ja": [
-          "ベンチ本体の背面",
-          "池に面する木製の柵",
-          "座席近くの柱",
-          "一番高い木の正面"
+          "来年広げられる。",
+          "コーダネルさんが設計した。",
+          "今は訪問者が入れない。",
+          "沿道に木が生えていない。"
         ],
         "answer": 2,
-        "explanation_ja": "支援者名の板はベンチ横の短い柱に取り付けます。",
-        "question": "Where will the recognition panel go?",
-        "evidence": "on a short post beside the bench"
+        "explanation_ja": "道が訪問者に再び開放されたら写真を送るとあるので、今は閉じていると分かる。",
+        "question": "What is suggested about the path by the pond?",
+        "evidence": "once the path is reopened to visitors"
       },
       {
         "choices": [
           "The written form of a name",
-          "The length of the new short post",
+          "The length of a post",
           "The delivery receipt for the first bench",
           "The range of repair services at the shop"
         ],
         "choices_ja": [
           "氏名の表記",
-          "新しい短い柱の長さ",
+          "柱の長さ",
           "最初のベンチの納品書",
           "加工店の修理サービスの範囲"
         ],
@@ -3395,65 +3393,65 @@
     "passages": [
       {
         "docType": "レビュー",
-        "title": "保温ジャグを片手で扱うには",
-        "text": "Review: A jug with a sliding lid\nI bought this small insulated jug to carry soup from the kitchen to the workshop next door. I wanted something I could open without setting the lid on a dusty table. The sliding lid stays attached while the pouring opening is uncovered, and I can move it with my thumb after I put the jug down.\nThe pour starts slowly, which is good for a narrow cup. Thick soup can leave a bit of food in the track under the lid, though. The lid comes off for washing if you slide it farther than the normal opening point and then lift it. I missed that step until I looked at the underside of the handle.\nThe maker has printed the cleaning instructions there in small letters. I like the jug enough to keep using it, but I wish those instructions were on a card in the box as well. I have used it several times over two weeks, mostly for carrying one portion at a time.",
-        "translation_ja": "レビュー：スライド式のふたのジャグ\n台所から隣の作業場へスープを持っていくため、小型の保温ジャグを買いました。ほこりっぽい机にふたを置かなくても開けられる入れ物が欲しかったのです。スライド式のふたは注ぎ口を開けても本体から外れず、机に置けば親指で動かせます。\n最初は少しずつ注がれるので、口が狭いカップに便利です。ただし濃いスープは、ふたの下の溝に具が残ることがあります。通常の開口位置よりさらにスライドして持ち上げれば、洗うときにふたが外れます。取っ手の下を見るまで、その手順に気づきませんでした。\nメーカーは取っ手の下に小さな文字で洗浄方法を印刷しています。気に入ったのでこれからも使いますが、箱にも説明を書いたカードがあればいいと思います。2週間のうちに何度か使い、主に一人分ずつ運びました。"
+        "title": "空港近くの駐車場への厳しい評価",
+        "text": "★★☆☆☆ Good on Paper, Not in Practice\nRunway Rest Parking, reviewed by Devon Achterberg on April 26\nI left my car at Runway Rest Parking from Monday, April 19, to Friday, April 23. The daily rate of $9 is half what the airport charges, so I paid just $45 for the five days. Booking on the Web site took two minutes, and the attendant at the gate even carried my suitcase to the shuttle.\nThe trouble came on the way home. The company promises a shuttle every fifteen minutes, but I stood outside the terminal for fifty. When I called, I was told that only one driver was working that evening. By the time I reached the parking lot, the office was closed, and nobody could give me a receipt. I have asked for one twice by e-mail since then and have heard nothing.\nIn all fairness, my car was undamaged, and I may simply have picked a bad night. Travelers who land during the day might be perfectly happy. However, I need receipts for my employer and often return late, so next time I will pay more and park at the airport.",
+        "translation_ja": "★★☆☆☆ 話では良さそうだが、実際は違った\nランウェイ・レスト駐車場、デヴォン・アクターバーグのレビュー、4月26日\n4月19日（月）から23日（金）まで、ランウェイ・レスト駐車場に車を預けました。1日9ドルという料金は空港の半額で、5日間でわずか45ドルでした。ウェブサイトでの予約は2分で済み、入口の係員はスーツケースを送迎バスまで運んでくれました。\n困ったのは帰りです。会社は15分おきに送迎バスを出すと約束していますが、私はターミナルの外で50分立って待ちました。電話すると、その晩は運転手が1人しかいないと言われました。駐車場に着いたときには事務所が閉まっていて、領収書を出せる人がいませんでした。その後メールで2回頼みましたが、何の返事もありません。\n公平に言えば、車に傷はありませんでしたし、たまたま運の悪い晩だったのかもしれません。昼間に着く人なら何の不満もないかもしれません。しかし私は勤務先に出す領収書が必要で、帰りが遅くなることも多いので、次は多く払ってでも空港に停めます。"
       }
     ],
     "questions": [
       {
         "choices": [
-          "To avoid placing a loose cover on a work surface",
-          "To keep large pieces of food out of the soup",
-          "To bring a wider drinking cup to the workshop",
-          "To replace the table beside the kitchen"
+          "Its prices are low.",
+          "Its office is open late.",
+          "Its shuttles run often.",
+          "Its parking lot is indoors."
         ],
         "choices_ja": [
-          "作業面に外したふたを置かないため",
-          "大きな具がスープに入るのを防ぐため",
-          "口の広いカップを作業場に持っていくため",
-          "台所の横にある机を交換するため"
+          "料金が安い。",
+          "事務所が遅くまで開いている。",
+          "送迎バスがよく来る。",
+          "駐車場が屋内にある。"
         ],
         "answer": 0,
-        "explanation_ja": "開けてもふたが本体に残れば、ほこりっぽい作業台に置かずに済みます。",
-        "question": "Why did the reviewer seek a new jug?",
-        "evidence": "without setting the lid on a dusty table"
+        "explanation_ja": "料金は空港の半額だと評価している。送迎バスと事務所については不満を述べている。",
+        "question": "What did the reviewer like about the service?",
+        "evidence": "The daily rate of $9 is half what the airport charges"
       },
       {
         "choices": [
-          "Pull the handle until the pouring opening closes.",
-          "Move it past its usual position, then raise it.",
-          "Turn the jug upside down and hold its track.",
-          "Press the thumb against the bottom of the jug."
+          "lifted",
+          "chosen",
+          "gathered",
+          "removed"
         ],
         "choices_ja": [
-          "注ぎ口が閉じるまで取っ手を引く。",
-          "いつもの位置より先へずらして持ち上げる。",
-          "ジャグを逆さにして溝を押さえる。",
-          "親指をジャグの底に押し付ける。"
+          "持ち上げた",
+          "選んだ",
+          "集めた",
+          "取り除いた"
         ],
         "answer": 1,
-        "explanation_ja": "洗浄時は通常開ける位置を越えてスライドし、それから持ち上げます。",
-        "question": "How can the lid be removed?",
-        "evidence": "slide it farther than the normal opening point and then lift it"
+        "explanation_ja": "たまたま運の悪い晩を選んでしまったという文脈なので chosen が近い。",
+        "question": "The word \"picked\" in paragraph 3 is closest in meaning to",
+        "evidence": "I may simply have picked a bad night"
       },
       {
         "choices": [
-          "Making the sliding lid stick to the handle permanently",
-          "Changing the track into a second pouring opening",
-          "Providing an easier-to-find set of care directions",
-          "Including a narrow cup with every insulated jug"
+          "The reviewer lives near the airport.",
+          "The reviewer has used the service before.",
+          "The reviewer travels for business.",
+          "The reviewer received a partial refund."
         ],
         "choices_ja": [
-          "スライドふたを取っ手に永久固定すること",
-          "溝を2つ目の注ぎ口に替えること",
-          "手入れの説明を見つけやすくすること",
-          "各保温ジャグに口の狭いカップを付けること"
+          "空港の近くに住んでいる。",
+          "以前にもこのサービスを使ったことがある。",
+          "仕事で出かけている。",
+          "料金の一部を返してもらった。"
         ],
         "answer": 2,
-        "explanation_ja": "取っ手の下の小さい印字だけでなく、箱の中にも説明カードが欲しいと言っています。",
-        "question": "What change does the reviewer suggest?",
-        "evidence": "those instructions were on a card in the box as well"
+        "explanation_ja": "勤務先に出す領収書が必要だとあるので、仕事での移動だと考えられる。",
+        "question": "What is suggested about the reviewer?",
+        "evidence": "I need receipts for my employer and often return late"
       }
     ]
   },
@@ -3462,66 +3460,65 @@
     "format": "single",
     "passages": [
       {
-        "docType": "社内文書",
-        "title": "準備室で転倒しやすい撮影背景の保管",
-        "text": "Storing the rolled backdrops\nThe long paper backdrops in Studio Four should now be stored horizontally on the bottom shelf. Some were previously left upright in the corner, but they tipped when a shorter roll was pulled out from behind them. Please slide one roll out at a time. The two shortest rolls are still stored in the cabinet beside the editing desk.\nThere is a strip of white tape at one end of each new sleeve. Keep that end facing outward. It is where you should record when the paper was last used. If the roll is turned around, a photographer may have to remove it just to see when it was last used.\nWhen the remaining paper is too short for a full portrait, mark it “tabletop.” Those shorter lengths can still be used for photographing small objects. Do not throw out a roll just because it is no longer useful for a standing subject.",
-        "translation_ja": "撮影背景のロール保管\n第4スタジオの長い紙背景は今後、最下段の棚に横向きで置いてください。以前は隅に立てていたものもありましたが、後ろにある短いロールを抜くと倒れました。ロールは一つずつ滑らせて取り出してください。最も短い2本は引き続き編集机のそばの戸棚に置きます。\n新しい袋の片端には白いテープがあります。外向きにしてください。そこに紙を最後に使った日を記入します。逆向きだと、最後に使用した日を確かめるだけで撮影担当者が取り出すことになります。\n残った紙が全身撮影に短すぎる場合は「卓上用」と印を付けます。短い紙も小物の撮影に使えます。立った被写体を撮れないからといってロールを捨てないでください。"
+        "docType": "求人広告",
+        "title": "貸し自転車の整備担当の募集",
+        "text": "NOW HIRING: Bicycle Technicians (2 positions)\nPedalune Bike Share, Corriston\n\nPedalune rents out 640 bicycles at 52 stations around Corriston. We will open eleven more stations on the east side of the river this spring, so we are adding two technicians to our evening crew.\n\nDuties:\n- Inspect and repair bicycles brought in from the stations\n- Drive a company van to move bicycles from one station to another\n- Enter replaced parts in our inventory system\n\nRequirements:\n- A valid driver's license\n- At least one year of experience repairing bicycles or other small machines\n\nHours and pay: Tuesday to Saturday, 2:00 P.M. to 10:00 P.M. Pay starts at $23.50 per hour and rises to $25.00 after a six-week training period.\n\nTo apply, send your résumé to jobs@pedalune.example by Friday, February 12, 2027. Selected applicants will be asked to repair a bicycle at our workshop during the week of February 22. The job begins on Monday, March 8, with a day of orientation.",
+        "translation_ja": "募集中：自転車整備士（2名）\nペダルーン・バイクシェア、コリストン\n\nペダルーンはコリストン周辺の52か所の貸出所で640台の自転車を貸し出しています。この春、川の東側に新たに11か所の貸出所を開くため、夜の班に整備士を2名増やします。\n\n仕事の内容：\n・貸出所から運ばれてきた自転車を点検し、修理する\n・会社のバンを運転し、貸出所の間で自転車を移動する\n・交換した部品を在庫管理システムに入力する\n\n応募条件：\n・有効な運転免許証\n・自転車などの小型の機械を修理した経験が1年以上あること\n\n勤務時間と給与：火曜〜土曜、午後2時〜午後10時。時給は23.50ドルから始まり、6週間の研修期間の後に25ドルになります。\n\n応募するには、2027年2月12日（金）までに jobs@pedalune.example へ履歴書をお送りください。選ばれた方には、2月22日の週に当社の作業場で自転車を1台修理していただきます。仕事は3月8日（月）に始まり、初日は説明会です。"
       }
     ],
     "questions": [
       {
         "choices": [
-          "Photographers could not move the editing desk.",
-          "The bottom shelf used to hold no paper at all.",
-          "Rolls could fall when other stock was removed.",
-          "New portrait rolls were ordered in the wrong width."
+          "It is moving its workshop across the river.",
+          "It plans to raise its rental fees.",
+          "It is expanding its service area.",
+          "It is replacing its oldest bicycles."
         ],
         "choices_ja": [
-          "撮影担当者が編集机を動かせなかったから。",
-          "以前は最下段の棚に紙を置いていなかったから。",
-          "別の在庫を取り出す際にロールが倒れたから。",
-          "人物撮影用ロールを間違った幅で発注したから。"
+          "作業場を川の向こうに移す。",
+          "貸出料金を上げる予定である。",
+          "サービスの範囲を広げている。",
+          "最も古い自転車を入れ替えている。"
         ],
         "answer": 2,
-        "explanation_ja": "立てて保管したロールは、裏にあった物を抜くと倒れることがありました。",
-        "question": "Why was the storage method changed?",
-        "evidence": "they tipped when a shorter roll was pulled out"
+        "explanation_ja": "この春、川の東側に新しい貸出所を11か所開くとある。",
+        "question": "What is suggested about Pedalune Bike Share?",
+        "evidence": "We will open eleven more stations on the east side of the river this spring"
       },
       {
         "choices": [
-          "The subject's full name",
-          "The total length of the shelf",
-          "The model name of the editing desk",
-          "The most recent usage date"
+          "Fixing damaged bicycles",
+          "Keeping records of parts",
+          "Driving a company vehicle",
+          "Helping customers by phone"
         ],
         "choices_ja": [
-          "撮影対象の氏名",
-          "棚の全長",
-          "編集机の型名",
-          "直近に使用した日付"
+          "壊れた自転車を直すこと",
+          "部品の記録を付けること",
+          "会社の車を運転すること",
+          "電話で客の相談に乗ること"
         ],
         "answer": 3,
-        "explanation_ja": "用紙を最後に使用した日を袋の白いテープに記入します。",
-        "question": "What should be written on the white strip?",
-        "evidence": "record when the paper was last used"
+        "explanation_ja": "修理、部品の入力、バンの運転は仕事の内容にあるが、電話での客の対応は書かれていない。",
+        "question": "What is NOT listed as a duty of the position?"
       },
       {
         "choices": [
-          "As a background for smaller subjects",
-          "As a sleeve for the two narrowest rolls",
-          "As protective material around the editing desk",
-          "As a label for standing subjects"
+          "Demonstrate a skill",
+          "Attend an orientation",
+          "Submit a driving record",
+          "Begin a training period"
         ],
         "choices_ja": [
-          "小さい被写体の背景として",
-          "最も細い2本を入れる袋として",
-          "編集机の周りの保護材として",
-          "立って撮影される被写体の札として"
+          "技能を実際に見せる",
+          "説明会に出る",
+          "運転の記録を提出する",
+          "研修を始める"
         ],
         "answer": 0,
-        "explanation_ja": "全身撮影に足りない長さでも、小物の背景には使えます。",
-        "question": "How can a roll too short for portraits still be used?",
-        "evidence": "used for photographing small objects"
+        "explanation_ja": "選ばれた応募者は2月22日の週に作業場で自転車を修理するよう求められる。説明会は3月8日である。",
+        "question": "What will some applicants do in late February?",
+        "evidence": "Selected applicants will be asked to repair a bicycle at our workshop during the week of February 22."
       }
     ]
   },
@@ -3531,9 +3528,9 @@
     "passages": [
       {
         "docType": "メール",
-        "title": "宅配用の小さな食器セットの写真",
-        "text": "To: Merchandise team\nSubject: Showing what is included in the small set\nOur new four-piece tableware set includes two cups and two saucers. The catalog photograph on the shared page also shows a sugar bowl on the table. It was put there to give a sense of scale, but early customers have started asking why the bowl is missing when they open the package.\nRather than replacing the photograph immediately, put a frame around the four items actually included. The frame should be visible on a mobile screen, but please avoid covering the edges of the saucers. Move the description of the bowl below the photograph and label it as sold separately.\nThe product description already gives the correct quantity. The store manager thinks changing the image will help people who choose a set before opening the detailed description. Please show her the mobile version when you have a draft. She will check it at the same size our customers normally see when ordering on the website.",
-        "translation_ja": "宛先：商品担当チーム\n件名：小型セットに含まれるものの見せ方\n新しい4点食器セットにはカップと受け皿が各2点入ります。共有ページのカタログ写真には、机の上の砂糖入れも写っています。大きさの目安として置いたのですが、先に購入したお客様から、開封しても砂糖入れが見当たらないという問い合わせが出ています。\nすぐに写真を差し替える代わりに、実際に含まれる4点を枠で囲ってください。スマートフォンの画面でも見える枠にしますが、受け皿の縁を隠さないようにしてください。砂糖入れの説明は写真の下へ移し、別売品と表示します。\n商品説明にはすでに正しい数量が書いてあります。店長は、詳細説明を開く前に品を選ぶ人にとって画像変更が役立つと考えています。案ができたらスマートフォン用の表示を店長に見せてください。ウェブサイトで通常客が注文するときと同じ大きさで、店長が内容を確認します。"
+        "title": "小さな食器セットの商品写真",
+        "text": "To: Merchandise team\nSubject: Showing what is included in the small set\nOur new four-piece tableware set includes two cups and two saucers. The catalog photograph on the shared page also shows a sugar bowl on the table. It was put there to give a sense of scale, but early customers have started asking why the bowl is missing when they open the package.\nRather than replacing the photograph immediately, put a frame around the four items actually included. The frame should be visible on a mobile screen, but please avoid covering the edges of the saucers. Move the description of the bowl below the photograph and label it as sold separately.\nThe product description already gives the correct quantity. The store manager thinks changing the image will help people who choose a set before opening the detailed description. Please show her the mobile version when you have a draft. She will check it at the same size our customers normally see when ordering on the website.\nKelly Monroe, Online Sales",
+        "translation_ja": "宛先：商品担当チーム\n件名：小型セットに含まれるものの見せ方\n新しい4点食器セットにはカップと受け皿が各2点入ります。共有ページのカタログ写真には、机の上の砂糖入れも写っています。大きさの目安として置いたのですが、先に購入したお客様から、開封しても砂糖入れが見当たらないという問い合わせが出ています。\nすぐに写真を差し替える代わりに、実際に含まれる4点を枠で囲ってください。スマートフォンの画面でも見える枠にしますが、受け皿の縁を隠さないようにしてください。砂糖入れの説明は写真の下へ移し、別売品と表示します。\n商品説明にはすでに正しい数量が書いてあります。店長は、詳細説明を開く前に品を選ぶ人にとって画像変更が役立つと考えています。案ができたらスマートフォン用の表示を店長に見せてください。店長は、お客様がウェブサイトで注文するときに普段見ているのと同じ大きさで確認します。\nケリー・モンロー、オンライン販売"
       }
     ],
     "questions": [
@@ -3552,7 +3549,8 @@
         ],
         "answer": 1,
         "explanation_ja": "写真に砂糖入れが写っているため、セットに入っていると考える購入者が出ました。",
-        "question": "What prompted the email?"
+        "question": "What prompted the email?",
+        "evidence": "early customers have started asking why the bowl is missing"
       },
       {
         "choices": [
@@ -3574,13 +3572,13 @@
       },
       {
         "choices": [
-          "A gift packed behind the saucers",
+          "A free gift for customers",
           "A fifth piece offered to early customers",
           "A container for returning a damaged set",
           "An individually sold product"
         ],
         "choices_ja": [
-          "受け皿の後ろに入れた贈り物",
+          "お客様への無料の贈り物",
           "早期購入者に提供する5点目",
           "破損品の返品用容器",
           "単品で販売する商品"
@@ -3592,21 +3590,21 @@
       },
       {
         "choices": [
-          "The image used in the print catalog only",
-          "The detailed description before its quantity is changed",
-          "The design for a phone display",
-          "The current page with the original bowl description"
+          "They always read the detailed description first.",
+          "They have returned many damaged saucers.",
+          "They often place orders on mobile devices.",
+          "They prefer sets with more than four pieces."
         ],
         "choices_ja": [
-          "紙のカタログだけに使う画像",
-          "数量修正前の詳細説明",
-          "スマートフォンでの表示案",
-          "元の砂糖入れの記述がある現行ページ"
+          "いつも先に詳細説明を読む。",
+          "破損した受け皿を多数返品した。",
+          "スマートフォンなどで注文することが多い。",
+          "5点以上のセットを好む。"
         ],
         "answer": 2,
-        "explanation_ja": "枠がスマートフォンでも見える必要があり、店長にはその表示案を見せます。",
-        "question": "Which version should be shown to the manager?",
-        "evidence": "show her the mobile version"
+        "explanation_ja": "店長はスマートフォン用の表示を、客が注文時に普段見るのと同じ大きさで確認するとあるので、スマートフォンでの注文が多いと分かる。",
+        "question": "What is suggested about the company's customers?",
+        "evidence": "She will check it at the same size our customers normally see when ordering on the website."
       }
     ]
   },
@@ -3625,13 +3623,13 @@
       {
         "choices": [
           "At the lowest available speed",
-          "At the normal speed for the green locomotive",
+          "At its normal speed",
           "At the highest speed near the raised joint",
           "At a different speed for every section"
         ],
         "choices_ja": [
           "設定できる最も遅い速度",
-          "緑の機関車の通常速度",
+          "通常の速度",
           "高くなった継ぎ目付近では最高速度",
           "区間ごとに別の速度"
         ],
@@ -3642,13 +3640,13 @@
       },
       {
         "choices": [
-          "Its control board has been lost near the door.",
+          "Its controls are being repaired.",
           "The attendant needs it between groups for photographs.",
           "It is reserved for people visiting on a later Sunday.",
           "Its wheels cannot clear a part of the track."
         ],
         "choices_ja": [
-          "操作盤をドア近くでなくしたから。",
+          "操作装置が修理中だから。",
           "入れ替え時に係員が写真撮影で使うから。",
           "別の日曜に来る人のために取ってあるから。",
           "車輪では線路の一部を越えられないから。"
@@ -3678,21 +3676,20 @@
       },
       {
         "choices": [
-          "Eight minutes",
-          "Ten minutes",
-          "Twelve minutes",
-          "Sixteen minutes"
+          "They must be booked in advance.",
+          "They are held once a month.",
+          "Visitors may take photographs.",
+          "Each group has eight minutes."
         ],
         "choices_ja": [
-          "8分",
-          "10分",
-          "12分",
-          "16分"
+          "事前の予約が必要である。",
+          "月に1回開かれる。",
+          "来場者は写真を撮れる。",
+          "1グループの持ち時間は8分である。"
         ],
         "answer": 0,
-        "explanation_ja": "1グループの持ち時間は実演も含めて8分です。",
-        "question": "How long is each turn, including the explanation?",
-        "evidence": "Each group has eight minutes"
+        "explanation_ja": "月1回の開催、写真撮影、8分の持ち時間は書かれているが、予約が必要とは書かれていない。",
+        "question": "What is NOT indicated about the sessions?"
       }
     ]
   },
@@ -3709,7 +3706,7 @@
       {
         "docType": "チャット",
         "title": "17番ブースの展示台",
-        "text": "Exhibitor chat\n7:44, Delvarin: The tall stand is at my stall, number 17. I unpacked the demo bowls, and the instructions say they have to be displayed below desk height for visitors to reach inside.\n7:46, Merevin: My low table is still empty. Could we trade? We're both in the main room.\n7:47, Delvarin: Let's check the rules first. I already have my numbered card. The tallest stand might be useful for my printed notices, if the hall lets me keep it as well.",
+        "text": "Exhibitor chat\n7:44, Delvarin: The tall stand is at my stall, number 17. I unpacked the demo bowls, and the instructions say they have to be displayed below desk height for visitors to reach inside.\n7:46, Merevin: My low table is still empty. Could we trade? We're both in the main room.\n7:47, Delvarin: Let's check the rules first. I already have my numbered card. The tall stand might be useful for my printed notices, if the hall lets me keep it as well.",
         "translation_ja": "出展者チャット\n7時44分、デルヴァリン：17番の自分のブースに高い台があります。実演用のボウルを開けたところ、来場者が中に手を伸ばせるよう机より低い高さで展示するよう説明にあります。\n7時46分、メレヴィン：うちの低い机はまだ空いています。交換しますか。どちらも主会場です。\n7時47分、デルヴァリン：先に規則を確認しましょう。番号札はすでに受け取りました。公会堂が許せば、高い台はそのまま掲示物に使えるかもしれません。"
       }
     ],
@@ -3747,7 +3744,7 @@
         ],
         "answer": 3,
         "explanation_ja": "ボウルは机より低い所に必要で、規則上は番号発行後の直接交換は不可なので、運営に低い机を依頼します。",
-        "question": "What should Delvarin do about the bowls?"
+        "question": "What will Delvarin most likely do about the bowls?"
       },
       {
         "choices": [
@@ -3800,8 +3797,8 @@
       {
         "docType": "メール",
         "title": "部活動で使う時計の検定依頼",
-        "text": "To: Timer testing desk\nI can bring the track team's stopwatch at 12:20 on Friday. We'll use it to capture lap times without stopping the main clock, so please include both checks. I have to leave by 12:47 to open the equipment room at the school.\nPlease use whichever report format lets me finish in time if my appointment starts at 12:20. I can verify the correct email address when I hand the timer over. The school's old address is still printed on its case, so please do not copy it from there.",
-        "translation_ja": "宛先：計時器検定窓口\n金曜の12時20分に陸上チームのストップウォッチを持参できます。全体の計時を止めずに周回ごとの時間を計るので、両方の検定をお願いします。学校の用具室を開けるため12時47分までに退出しなければなりません。\n12時20分に開始した場合に私が間に合う形式で報告書をお願いします。時計を渡す際に正しいメールアドレスを確認できます。ケースには学校の古いアドレスが印刷されたままなので、それは転記しないでください。"
+        "text": "To: Timer testing desk\nSubject: Friday stopwatch test\nI can bring the track team's stopwatch at 12:20 on Friday. We'll use it to capture lap times without stopping the main clock, so please include both checks. I have to leave by 12:47 to open the equipment room at the school.\nPlease use whichever report format lets me finish in time if my appointment starts at 12:20. I can verify the correct email address when I hand the timer over. The school's old e-mail address is still printed on its case, so please do not copy it from there.\nNeil Harper",
+        "translation_ja": "宛先：計時器検定窓口\n件名：金曜のストップウォッチ検定\n金曜の12時20分に陸上チームのストップウォッチを持参できます。全体の計時を止めずに周回ごとの時間を計るので、両方の検定をお願いします。学校の用具室を開けるため12時47分までに退出しなければなりません。\n12時20分に開始した場合に私が間に合う形式で報告書をお願いします。時計を渡す際に正しいメールアドレスを確認できます。ケースには学校の古いメールアドレスが印刷されたままなので、それは転記しないでください。\nニール・ハーパー"
       }
     ],
     "questions": [
@@ -3874,7 +3871,7 @@
         "answer": 0,
         "explanation_ja": "学校の古いアドレスがケースに残っているので、そこから写さないよう求めています。",
         "question": "What information is out of date?",
-        "evidence": "old address is still printed on its case"
+        "evidence": "old e-mail address is still printed on its case"
       }
     ]
   },
@@ -3885,14 +3882,14 @@
       {
         "docType": "お知らせ",
         "title": "中庭の水やり当番と掲示板",
-        "text": "Watering rota for Neravell Courtyard\nThe courtyard garden has two banks of containers. The west bank is next to a tap; the east bank is reached by a hose across the main walkway. During public hours, a hose must not cross that walkway. Water the east bank before opening or use a filled can. The large can can be left beside the tool chest after use. Do not put a wet watering can under the notice board. The board is made of untreated wood and water from the spout can run down its back.",
-        "translation_ja": "ネラヴェル中庭の水やり当番表\n中庭の庭園には植木容器が東西に分かれて並んでいます。西側は蛇口の隣で、東側には主通路を横切るホースで水を届けます。開場中は通路をホースで横切ってはいけません。東側は開場前にやるか、水の入ったじょうろを使ってください。大きいじょうろは使用後に工具箱のそばに置けます。濡れたじょうろを掲示板の下に置かないでください。板は未処理の木材で、注ぎ口の水が板の裏を伝うことがあります。"
+        "text": "Watering rota for Neravell Courtyard\nThe courtyard garden has two banks of containers. The west bank is next to a tap; the east bank is reached by a hose across the main walkway. During public hours, a hose must not cross that walkway. Water the east bank before opening or use a filled can. After use, the large can may be left beside the tool chest. Do not put a wet watering can against the notice board. The board is made of untreated wood, and water from the can may soak into it.",
+        "translation_ja": "ネラヴェル中庭の水やり当番表\n中庭の庭園には植木容器が東西に分かれて並んでいます。西側は蛇口の隣で、東側には主通路を横切るホースで水を届けます。開場中は通路をホースで横切ってはいけません。東側は開場前にやるか、水の入ったじょうろを使ってください。大きいじょうろは使用後に工具箱のそばに置けます。濡れたじょうろを掲示板に立てかけないでください。板は未処理の木材で、じょうろの水が染み込むことがあります。"
       },
       {
         "docType": "メール",
         "title": "明日は昼休みに東側を担当する連絡",
-        "text": "To: Courtyard volunteer coordinator\nI can cover the east bank at lunch tomorrow, but I won't arrive until the main doors have opened. I will need roughly twelve liters. I don't mind making two trips if the usual large can is unavailable. The plants at the far end need to be watered first because they have just been moved into new soil. I can do the west bank after that if someone hasn't already covered it.",
-        "translation_ja": "宛先：中庭ボランティア調整担当\n明日の昼休みに東側を担当できますが、正面扉が開いた後にしか着きません。およそ12リットル必要です。いつもの大きなじょうろがなければ2往復でも構いません。向こう端の植物は土を替えたばかりなので、先に水をやる必要があります。西側をまだ誰もやっていなければ、その後できます。"
+        "text": "To: Courtyard volunteer coordinator\nSubject: Watering tomorrow\nI can cover the east bank at lunch tomorrow, but I won't arrive until the main doors have opened. I will need roughly twelve liters. I don't mind making two trips if the usual large can is unavailable. The plants at the far end need to be watered first because they have just been moved into new soil. I can do the west bank after that if someone hasn't already covered it.\nJoan Ellery",
+        "translation_ja": "宛先：中庭ボランティア調整担当\n件名：明日の水やり\n明日の昼休みに東側を担当できますが、正面扉が開いた後にしか着きません。およそ12リットル必要です。いつもの大きなじょうろがなければ2往復でも構いません。向こう端の植物は土を替えたばかりなので、先に水をやる必要があります。西側をまだ誰もやっていなければ、その後できます。\nジョーン・エラリー"
       },
       {
         "docType": "チャット",
@@ -3907,18 +3904,18 @@
           "It could expose the wood to moisture.",
           "It could block the east bank's only water supply.",
           "Visitors need to carry it across the walkway after closing.",
-          "The tap may turn on automatically under the board."
+          "The tap may turn on automatically beside the board."
         ],
         "choices_ja": [
           "木材を濡らす可能性があるから。",
           "東側唯一の給水経路を塞ぐから。",
           "閉場後に来場者が主通路を渡って運ぶ必要があるから。",
-          "掲示板の下の蛇口が自動で開く場合があるから。"
+          "掲示板のそばの蛇口が自動で開く場合があるから。"
         ],
         "answer": 0,
-        "explanation_ja": "注ぎ口からの水が、処理していない木の掲示板の裏を伝うことがあります。",
-        "question": "Why may a wet can not be left beneath the board?",
-        "evidence": "water from the spout can run down its back"
+        "explanation_ja": "掲示板は処理していない木でできていて、じょうろの水が染み込むことがあります。",
+        "question": "Why should a wet watering can be kept away from the notice board?",
+        "evidence": "water from the can may soak into it"
       },
       {
         "choices": [
@@ -3935,7 +3932,7 @@
         ],
         "answer": 3,
         "explanation_ja": "開場後はホースを通路に渡せません。必要量は約12リットルで、大型は故障中、清潔な予備が6リットルなので2回でまかないます。",
-        "question": "How should the lunchtime volunteer bring enough water to the east bank?"
+        "question": "How will Ms. Ellery most likely get enough water to the east bank?"
       },
       {
         "choices": [
@@ -3976,13 +3973,13 @@
       {
         "choices": [
           "On the middle shelf with the new soil",
-          "Under the notice board near the doors",
+          "Against the notice board near the doors",
           "Beside the tool storage box",
           "In the bin for items awaiting repair"
         ],
         "choices_ja": [
           "新しい土と同じ中段の棚",
-          "扉近くの掲示板の下",
+          "扉近くの掲示板に立てかけた所",
           "工具箱の脇",
           "修理する物を入れる箱の中"
         ],
@@ -4006,14 +4003,14 @@
       {
         "docType": "メール",
         "title": "木の色を保った記念の箱",
-        "text": "To: Wood studio\nPlease finish the small case holding our station model. The pale wood matches the model's platform, so the finish must preserve the original color. I also ordered the label with our club's name. I can arrive at 4:30, but I cannot come back tomorrow. Please confirm whether the case will be ready when I arrive. I do not want to transport it while the finish is still soft.",
-        "translation_ja": "宛先：木工房\n駅の模型を入れる小さな箱の仕上げをお願いします。明るい木が模型のホームと合うので、元の色が残るものが必要です。クラブ名の札も頼んでいます。4時30分に行けますが、明日は戻れません。到着時に箱が完成しているかご確認ください。仕上げがまだ柔らかいうちに運びたくありません。"
+        "text": "To: Wood studio\nSubject: Finish for our model case\nPlease finish the small case holding our station model. The pale wood matches the model's platform, so the finish must preserve the original color. I also ordered the label with our club's name. I can arrive at 4:30, but I cannot come back tomorrow. Please confirm whether the case will be ready when I arrive. I do not want to transport it while the finish is still soft.\nColin Marsh",
+        "translation_ja": "宛先：木工房\n件名：模型の箱の仕上げ\n駅の模型を入れる小さな箱の仕上げをお願いします。明るい木が模型のホームと合うので、元の色が残るものが必要です。クラブ名の札も頼んでいます。4時30分に行けますが、明日は戻れません。到着時に箱が完成しているかご確認ください。仕上げがまだ柔らかいうちに運びたくありません。\nコリン・マーシュ"
       },
       {
         "docType": "作業票",
         "title": "仕上げ台の作業時刻",
-        "text": "Station model case: Job record\nStart time: 11:50 A.M. The first application was complete at noon. Use noon as the start of the drying interval. The label has arrived and matches the club name on the order. It is in the left-hand drawer under the counter. If the label is fitted on time, wrap the case in two sheets of soft paper. Put the finished piece on the rear counter with the order slip and keep the clear lid facing upward.",
-        "translation_ja": "駅模型の箱：作業記録\n開始は午前11時50分。最初の塗布は正午に終わった。乾燥時間は正午から数える。札は到着済みで、注文のクラブ名と合っている。カウンター下の左の引き出しにある。予定どおり札が取り付けられたら、柔らかな紙2枚で箱を包む。完成品は透明なふたを上に向け、注文伝票と一緒に裏の窓口に置く。"
+        "text": "Station model case: Job record\nStart time: 11:50 A.M.\nFinish fully applied: 12:00 noon (no second coat needed; count drying time from noon)\nLabel: Arrived; matches the club name on the order. Stored in the left-hand drawer under the counter.\nWrapping: Two sheets of soft paper, after the label is fitted\nPickup: Put the finished piece on the rear counter with the order slip and keep the clear lid facing upward.",
+        "translation_ja": "駅模型の箱：作業記録\n開始時刻：午前11時50分\n仕上げの塗布完了：正午（2度塗りは不要。乾燥時間は正午から数える）\n札：到着済み。注文のクラブ名と一致。カウンター下の左の引き出しに保管。\n包装：札を取り付けた後、柔らかな紙2枚で包む\n引き渡し：完成品は透明なふたを上に向け、注文伝票と一緒に裏の窓口に置く。"
       }
     ],
     "questions": [

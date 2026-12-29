@@ -80,8 +80,8 @@
     "id": "s902",
     "docType": "お知らせ",
     "title": "共有冷蔵棚の名前札",
-    "passage": "Shared refrigerator update\nStarting next week, every lunch bag in the staff refrigerator must display a name. We have placed a roll of blank labels [1] the refrigerator handle for that purpose. Please put the label on the bag itself. [2] Once the container is inside an opaque bag, we cannot read any label on its lid.\nWe will move any [3] bags to a separate shelf on Friday afternoon. They will remain there overnight so their owners can [4] them before the next morning's cleaning. The new system does not apply to drinks in the door rack.",
-    "translation_ja": "共用冷蔵庫のお知らせ\n来週から、職員用冷蔵庫に入れる弁当袋にはすべて名前を表示してください。そのために、冷蔵庫の取っ手の横に無記入のラベルをロールで置きました。ラベルは袋そのものに貼ってください。容器だけに名前を書いても十分ではありません。中の見えない袋に容器を入れると、ふたのラベルは読めません。\n名前のない袋は金曜の午後に別の棚に移します。翌朝の清掃の前に持ち主が回収できるよう、一晩はその棚に置きます。ドアポケットの飲み物には新しい決まりを適用しません。",
+    "passage": "Shared refrigerator update\nStarting next week, every lunch bag in the staff refrigerator must display a name. We have placed a roll of blank labels on the counter [1] the refrigerator for that purpose. Please put the label on the bag itself. [2] Once the container is inside an opaque bag, we cannot read any label on its lid.\nWe will move any [3] bags to a separate shelf on Friday afternoon. They will remain there overnight so their owners can [4] them before the next morning's cleaning. The new system does not apply to drinks in the door rack.",
+    "translation_ja": "共用冷蔵庫のお知らせ\n来週から、職員用冷蔵庫に入れる弁当袋にはすべて名前を表示してください。そのために、冷蔵庫の横の台に無記入のラベルをロールで置きました。ラベルは袋そのものに貼ってください。容器だけに名前を書いても十分ではありません。中の見えない袋に容器を入れると、ふたのラベルは読めません。\n名前のない袋は金曜の午後に別の棚に移します。翌朝の清掃の前に持ち主が回収できるよう、一晩はその棚に置きます。ドアポケットの飲み物には新しい決まりを適用しません。",
     "questions": [
       {
         "choices": [
@@ -97,7 +97,7 @@
           "～の間に（時間）"
         ],
         "answer": 2,
-        "explanation_ja": "取っ手という単一の物の横に置いたと示す前置詞は beside です。他の語はこの位置関係を表せません。",
+        "explanation_ja": "冷蔵庫という単一の物の横に置いたと示す前置詞は beside です。他の語はこの位置関係を表せません。",
         "kind": "文法"
       },
       {
@@ -114,7 +114,7 @@
           "透明なビニール越しにふたが見える位置に名前を書いてください。"
         ],
         "answer": 1,
-        "explanation_ja": "袋そのものに表示する理由を導く文です。ふただけでは外から見えません。袋に既存のラベルがあるという話も出ていません。",
+        "explanation_ja": "袋そのものに表示する理由を導く文です。中の見えない袋に入れるとふたの名前は読めないため、容器だけに書いても足りません。ふたの表示で十分とする文や、透明な袋を前提とする文は次の文と合いません。",
         "kind": "文挿入"
       },
       {
@@ -139,13 +139,13 @@
           "deliver",
           "inflate",
           "retrieve",
-          "discard"
+          "imitate"
         ],
         "choices_ja": [
           "届ける",
           "膨らませる",
           "回収する",
-          "廃棄する"
+          "まねる"
         ],
         "answer": 2,
         "explanation_ja": "清掃の前に持ち主が弁当袋を取り戻せるよう一晩置くので、retrieve が合います。",
@@ -169,8 +169,8 @@
         ],
         "choices_ja": [
           "～するとすぐに",
-          "～するように",
-          "～するように",
+          "～するために（後に動詞の原形）",
+          "～するように（後に主語と動詞）",
           "～する代わりに"
         ],
         "answer": 3,
@@ -216,13 +216,13 @@
           "printed",
           "damaged",
           "corrected",
-          "shortened"
+          "translated"
         ],
         "choices_ja": [
           "印刷した",
           "損傷した",
           "補正した",
-          "短縮した"
+          "翻訳した"
         ],
         "answer": 2,
         "explanation_ja": "未加工版に対して、音程を安定させる処理をした版なので corrected が適切です。",
@@ -233,9 +233,9 @@
   {
     "id": "s904",
     "docType": "広告",
-    "title": "点字印刷を紙別に試せるサービス",
-    "passage": "Do your embossed menus flatten too quickly? Velquessa Print Lab tests raised lettering on the exact stock you plan to use. Send us three sheets from the same pack and [1] one of them with your order number in pencil. We will keep that sheet as a reference and emboss the other two at different pressures.\n[2] When they arrive, press gently on the dots and compare how well they recover. We charge for the test once, [3] of which pressure you choose. If neither sample holds its shape, we can [4] a firmer stock before you place a production order.",
-    "translation_ja": "盛り上げ加工したメニューの文字がすぐ平らになりませんか。ヴェルケッサ印刷ラボでは、実際に使用予定の紙で浮き出し文字を試作します。同じパックから3枚送り、そのうち1枚に注文番号を鉛筆で書いてください。その1枚を比較用に保管し、残り2枚に異なる圧力で浮き出し加工をします。\n加工した2枚をお客様へ返送します。届いたら点をそっと押し、形がどれほど戻るか比べてください。どの圧力を選んでも、試作料金は一度だけです。どちらも形が保てなければ、本発注前により硬い紙をお勧めできます。",
+    "title": "浮き出し印刷を紙別に試せるサービス",
+    "passage": "Do your embossed menus flatten too quickly? Velquessa Print Lab tests raised lettering on the exact stock you plan to use. Send us three sheets from the same pack and [1] one of them with your order number in pencil. We will keep that sheet as a reference and emboss the other two at different pressures.\n[2] When they arrive, press gently on the raised letters and compare how well they recover. We charge for the test once, [3] of which pressure you choose. If neither sample holds its shape, we can [4] a firmer stock before you place a production order.",
+    "translation_ja": "盛り上げ加工したメニューの文字がすぐ平らになりませんか。ヴェルケッサ印刷ラボでは、実際に使用予定の紙で浮き出し文字を試作します。同じパックから3枚送り、そのうち1枚に注文番号を鉛筆で書いてください。その1枚を比較用に保管し、残り2枚に異なる圧力で浮き出し加工をします。\n加工した2枚をお客様へ返送します。届いたら浮き出した文字をそっと押し、形がどれほど戻るか比べてください。どの圧力を選んでも、試作料金は一度だけです。どちらも形が保てなければ、本発注前により硬い紙をお勧めできます。",
     "questions": [
       {
         "choices": [
@@ -268,7 +268,7 @@
           "鉛筆で印を付けた比較用の1枚だけを返送します。"
         ],
         "answer": 2,
-        "explanation_ja": "直後の they は、点を指で押して比較できる加工済みの2枚を指します。未加工紙や1枚だけでは比較できません。",
+        "explanation_ja": "直後の they は、浮き出した文字を指で押して比較できる加工済みの2枚を指します。未加工紙や1枚だけでは比較できません。",
         "kind": "文挿入"
       },
       {
@@ -387,9 +387,9 @@
   {
     "id": "s906",
     "docType": "案内",
-    "title": "台本閲覧用ヘッドセットの使い方",
+    "title": "台本閲覧機の使い方",
     "passage": "Using a script reader during the show\nPick up a script reader at the small counter inside the theater entrance. A staff member will help you [1] the display before you proceed to your seat. You can choose a larger font or reduce the brightness. [2] The script will start scrolling only after the first scene begins.\nPlease leave the reader switched on during the interval so it can [3] the current position in the script. When you return it, remove any wrist strap [4] you attached yourself. We provide a case for each reader.",
-    "translation_ja": "公演中の台本閲覧機の使い方\n劇場入口の内側にある小さなカウンターで台本閲覧機を受け取ってください。客席へ行く前に係員が画面設定を調整します。文字を大きくしたり明るさを下げたりできます。設定を試すときは画面に表示された見本文をお使いください。台本がスクロールし始めるのは最初の場面が始まった後です。\n休憩中も現在の台本位置を記憶できるよう、閲覧機の電源は入れたままにしてください。返却時はご自身で取り付けたリストストラップがあれば外してください。閲覧機には1台ずつケースをご用意しています。",
+    "translation_ja": "公演中の台本閲覧機の使い方\n劇場入口の内側にある小さなカウンターで台本閲覧機を受け取ってください。客席へ行く前に、係員が画面設定の調整をお手伝いします。文字を大きくしたり明るさを下げたりできます。設定を試すときは画面に表示された見本文をお使いください。台本がスクロールし始めるのは最初の場面が始まった後です。\n休憩中も現在の台本位置を記憶できるよう、閲覧機の電源は入れたままにしてください。返却時はご自身で取り付けたリストストラップがあれば外してください。閲覧機には1台ずつケースをご用意しています。",
     "questions": [
       {
         "choices": [
@@ -422,7 +422,7 @@
           "見本文が表示されたらすぐに画面を消してください。"
         ],
         "answer": 2,
-        "explanation_ja": "着席前に設定を調整しますが、台本は最初の場面の後にしか流れません。表示見本で先に確認する手順がつながります。",
+        "explanation_ja": "着席前に設定を調整しますが、台本は最初の場面が始まるまで流れません。表示見本で先に確認する手順がつながります。",
         "kind": "文挿入"
       },
       {
@@ -466,7 +466,7 @@
     "docType": "手紙",
     "title": "寄贈された模型の台座の扱い",
     "passage": "Dear Ms. Ravellek,\nWe are grateful for your donation of your father's bridge model. The registrar has [1] the wooden base to the same collection record as the model, so both pieces will remain associated in the catalog. [2] The new mount will support the bridge from below without touching the fragile railings.\nWe will keep the original base in storage, [3] the paint on its edge comes off easily when handled. If you would like to see it, please give us a few days' [4] so we can have a conservator present.",
-    "translation_ja": "ラヴェレック様\nお父様の橋の模型をご寄贈いただきありがとうございます。資料登録担当者は木製の台座を模型と同じ収蔵記録にひも付け、両方を目録で関連付けました。ただし、保管担当者は展示に別の支持台を使う予定です。新しい支持台は傷つきやすい手すりに触れずに、橋を下から支えます。\n元の台座は保管庫に置きます。手で触れると縁の塗料がはがれやすいためです。ご覧になりたい場合は、保存修復の担当者が立ち会えるよう数日前にお知らせください。",
+    "translation_ja": "ラヴェレック様\nお父様の橋の模型をご寄贈いただきありがとうございます。資料登録担当者は木製の台座を模型と同じ収蔵記録にひも付け、両方を目録で関連付けました。ただし、保存修復担当者は展示に別の支持台を使う予定です。新しい支持台は傷つきやすい手すりに触れずに、橋を下から支えます。\n元の台座は保管庫に置きます。手で触れると縁の塗料がはがれやすいためです。ご覧になりたい場合は、保存修復担当者が立ち会えるよう数日前にお知らせください。",
     "questions": [
       {
         "choices": [
@@ -495,11 +495,11 @@
         "choices_ja": [
           "展示中は元の台座が橋を支えます。",
           "資料登録担当者は支持台を使わずに台座だけを展示する予定です。",
-          "ただし、保管担当者は展示に別の支持台を使う予定です。",
+          "ただし、保存修復担当者は展示に別の支持台を使う予定です。",
           "保存修復担当者は昨日展示の設置を終えました。"
         ],
         "answer": 2,
-        "explanation_ja": "新しい支持台の説明の直前なので、元の台座は保管し、展示には別の台を使うという文が合います。",
+        "explanation_ja": "直後の「新しい支持台」の説明につながるのは、展示には別の支持台を使うという文です。",
         "kind": "文挿入"
       },
       {
@@ -644,7 +644,7 @@
           "The larger pieces formed a solid layer with no open spaces.",
           "The eastern sample contained no sand at all.",
           "The larger pieces left more open space around them.",
-          "The western sample had already pooled on top before we added water."
+          "Water had already pooled on top of the western sample before we added any."
         ],
         "choices_ja": [
           "大きい樹皮片が隙間のない硬い層を作っていました。",
@@ -849,8 +849,8 @@
   {
     "id": "s912",
     "docType": "お知らせ",
-    "title": "ピアノ練習室の譜面台の移動",
-    "passage": "Music room users: Music stands\nThe tall music stands have been moved out of the rooms with low ceilings. We are keeping them in the store next to the freight lift [1] they will not block emergency exits. A shorter set will be available in each music room from this afternoon.\nPlayers who need a stand above shoulder height may still request one of the tall stands. [2] The ceiling there has enough [3] for a fully extended stand. Please return borrowed stands before signing out. A staff member will check that the stand has been [4] to its shortest setting before putting them away.",
+    "title": "音楽室の譜面台の移動",
+    "passage": "Music room users: Music stands\nThe tall music stands have been moved out of the rooms with low ceilings. We are keeping them in the storage room next to the freight lift [1] they will not block emergency exits. A shorter set will be available in each music room from this afternoon.\nPlayers who need a stand above shoulder height may still request one of the tall stands. [2] The ceiling there has enough [3] for a fully extended stand. Please return borrowed stands before signing out. A staff member will check that the stand has been [4] to its shortest setting before putting it away.",
     "translation_ja": "音楽室の利用者へ：譜面台について\n背の高い譜面台を天井の低い部屋から出しました。非常口をふさがないよう、貨物用エレベーター横の倉庫に保管します。今日の午後からは各音楽室に低い譜面台を用意します。\n肩より高い譜面台が必要な方は、引き続き背の高い譜面台をご希望いただけます。その際は天井の高いホールの予約も同時にお申し出ください。そのホールなら譜面台を最大まで伸ばしても、上に十分な空間があります。退出手続きの前に借りた台を返却してください。収納前に、スタッフが譜面台が最も低い設定になっているか確認します。",
     "questions": [
       {
@@ -928,7 +928,7 @@
     "docType": "記事",
     "title": "郵便物の取り違えを減らした部屋番号",
     "passage": "The apartment complex on Nevrak Lane has cut the number of mail delivery errors by repainting its unit numbers. The previous signs placed the apartment number immediately [1] the staircase number, using the same typeface for both. Some carriers read the two numbers as a single address.\nThe new design uses a colored background for each staircase number and keeps the unit number on white. [2] Carriers can now separate the two codes even while standing well back from the doors. The manager says the complex will [3] the old signs at the service entrance as specimens, but none will [4] in use.",
-    "translation_ja": "ネヴラク通りの集合住宅は、部屋番号を塗り直し、郵便の配達ミスを減らした。旧表示では階段番号のすぐ横に部屋番号を、どちらも同じ書体で並べていた。一部の配達員は2つの番号をまとめて一つの住所と読んでいた。\n新しい表示では各階段番号の背景に色を付け、部屋番号の背景は白のままにした。これで二種類の番号の間に明確な視覚的境目ができた。配達員はドアから離れて立っていても、2種類の番号を区別できる。管理者によると旧表示は業務用入口に見本として保管するが、従来どおり使い続けるものはない。",
+    "translation_ja": "ネヴラク通りの集合住宅は、部屋番号を塗り直し、郵便の配達ミスを減らした。旧表示では階段番号のすぐ横に部屋番号を、どちらも同じ書体で並べていた。一部の配達員は2つの番号をまとめて一つの住所と読んでいた。\n新しい表示では各階段番号の背景に色を付け、部屋番号の背景は白のままにした。これで二種類の番号の間に明確な視覚的境目ができる。配達員はドアから離れて立っていても、2種類の番号を区別できる。管理者によると旧表示は業務用入口に見本として保管するが、従来どおり使い続けるものはない。",
     "questions": [
       {
         "choices": [
@@ -950,13 +950,13 @@
       {
         "choices": [
           "The apartment and staircase numbers still appear as one continuous line of black ink.",
-          "This created a visible break between the two kinds of number.",
+          "This creates a visible break between the two kinds of number.",
           "The colored backing makes both numbers hard to distinguish at a distance.",
           "The paint was later removed from the staircase numbers."
         ],
         "choices_ja": [
           "部屋番号と階段番号は、まだ続きものの黒一色の行に見えます。",
-          "これで二種類の番号の間に明確な視覚的境目ができました。",
+          "これで二種類の番号の間に明確な視覚的境目ができます。",
           "色付きの背景のため、離れるとどちらの番号も区別しにくくなります。",
           "その後、階段番号の塗装は取り除かれました。"
         ],
@@ -966,13 +966,13 @@
       },
       {
         "choices": [
-          "distribute",
+          "memorize",
           "discard",
           "retain",
           "erase"
         ],
         "choices_ja": [
-          "配布する",
+          "暗記する",
           "廃棄する",
           "保管する",
           "消す"
@@ -1004,19 +1004,19 @@
     "id": "s914",
     "docType": "広告",
     "title": "既存の楽器ケースのクッション調整",
-    "passage": "A hard case protects your instrument only if the instrument cannot move around inside. At Ravomir Case Fit, a fitter works with the case you already own. Bring both the case and the instrument so we can check [1] the internal padding actually touches the body.\nWe add material only in the empty areas. [2] A little pressure on the bridge, by contrast, can [3] it out of position. Most fittings can be [4] while you wait. If you use your case for two instruments of different shapes, tell us before we attach anything permanently.",
-    "translation_ja": "ハードケースは、中で楽器が動かなければこそ保護の役割を果たします。ラヴォミール・ケースフィットでは、すでにお持ちのケースを使って調整します。内側のクッションが楽器本体のどこに接しているか確かめるため、ケースと楽器を両方お持ちください。\n空いているところだけにクッションを足します。すでに本体に接する部分は加工しません。一方、駒にわずかでも圧力をかけると、所定の位置からずれてしまうことがあります。たいていはお待ちの間に調整できます。形の異なる楽器を2つ入れ替えて使う場合、固定式の加工をする前にお知らせください。",
+    "passage": "A hard case protects your instrument only if the instrument cannot move around inside. At Ravomir Case Fit, a fitter works with the case you already own. Bring both the case and the instrument so we can check [1] the internal padding actually touches the body.\nWe add material only in the empty areas. [2] Even a little pressure on the bridge can [3] it out of position. Most fittings can be [4] while you wait. If you use your case for two instruments of different shapes, tell us before we attach anything permanently.",
+    "translation_ja": "ハードケースは、中で楽器が動かなければこそ保護の役割を果たします。ラヴォミール・ケースフィットでは、すでにお持ちのケースを使って調整します。内側のクッションが楽器本体のどこに接しているか確かめるため、ケースと楽器を両方お持ちください。\n空いているところだけにクッションを足します。すでに本体に接する部分は加工しません。駒は、わずかな圧力がかかるだけでも、所定の位置からずれてしまうことがあります。たいていはお待ちの間に調整できます。形の異なる楽器を2つ入れ替えて使う場合、固定式の加工をする前にお知らせください。",
     "questions": [
       {
         "choices": [
           "whose",
-          "whether or",
+          "what",
           "where",
           "whatever"
         ],
         "choices_ja": [
           "誰の",
-          "～かそれとも",
+          "何が・何を",
           "どこで",
           "何であっても"
         ],
@@ -1235,8 +1235,8 @@
     "id": "s917",
     "docType": "手紙",
     "title": "補修跡が見える手袋の展示",
-    "passage": "Dear Mr. Revaldor,\nThank you for lending your father's work gloves for our exhibition. As requested, we removed them to inspect them closely. The left glove has an old repair that is [1] from the inside, where the stitches form an uneven row. The right glove has no stitching in the same area.\n[2] Displaying the left glove with the lining up would allow visitors to see the repair. If you [3] with that arrangement, we will make a shallow support for it so the lining doesn't collapse. We plan to leave the right glove [4] in its current position to show the outside.",
-    "translation_ja": "レヴァルドー様\nお父様の作業用手袋を展示に貸してくださり、ありがとうございます。ご依頼のとおり、詳しく調べるため展示から外しました。左手の手袋には古い補修があり、縫い目が不ぞろいなので内側から見えます。右手の同じ場所には縫い目がありません。\nそこで、左手の手袋だけ向きを変えることを提案します。左手の裏地を上にして展示すると、来館者が補修跡を見られます。その配置にご同意いただければ、裏地がつぶれないように浅い支持具を作ります。右手は表面が見えるよう、現在の向きのままで変更しない予定です。",
+    "passage": "Dear Mr. Revaldor,\nThank you for lending your father's work gloves for our exhibition. As requested, we removed them from display to inspect them closely. The left glove has an old repair that is [1] from the inside, where the stitches form an uneven row. The right glove has no stitching in the same area.\n[2] Displaying the left glove with the lining up would allow visitors to see the repair. If you [3] with that arrangement, we will make a shallow support for it so the lining doesn't collapse. We plan to leave the right glove [4] in its current position to show the outside.",
+    "translation_ja": "レヴァルドー様\nお父様の作業用手袋を展示に貸してくださり、ありがとうございます。ご依頼のとおり、詳しく調べるため展示から外しました。左手の手袋には古い補修があり、内側から見ると不ぞろいな縫い目の列が確認できます。右手の同じ場所には縫い目がありません。\n左手の手袋だけ向きを変えることを提案します。左手の裏地を上にして展示すると、来館者が補修跡を見られます。その配置にご同意いただければ、裏地がつぶれないように浅い支持具を作ります。右手は表面が見えるよう、現在の向きのままで変更しない予定です。",
     "questions": [
       {
         "choices": [
@@ -1252,7 +1252,7 @@
           "洗える"
         ],
         "answer": 2,
-        "explanation_ja": "不ぞろいの縫い目が内側から見て分かるので、visible が合います。",
+        "explanation_ja": "内側に不ぞろいな縫い目の列があり、そこから補修が見えるので visible が合います。",
         "kind": "語彙"
       },
       {
@@ -1266,7 +1266,7 @@
           "両方とも外側を上にして置く予定です。",
           "古い補修箇所は別の裏地で覆う予定です。",
           "ひっくり返す予定なのは右手の手袋だけです。",
-          "そこで、左手の手袋だけ向きを変えることを提案します。"
+          "左手の手袋だけ向きを変えることを提案します。"
         ],
         "answer": 3,
         "explanation_ja": "直後に左手の裏地を上にする理由が続き、終盤では右手は現状のままにすると述べています。",
@@ -1311,7 +1311,7 @@
   {
     "id": "s918",
     "docType": "レビュー",
-    "title": "出先での名刺用乾燥スタンプ",
+    "title": "連絡先を押せる携帯スタンプ",
     "passage": "I bought this portable stamp to print my contact details on the backs of blank cards at markets. It comes with a solid case, and the ink cartridge does not leak when the case is carried sideways. The ink takes a few seconds to [1], though. That matters when I'm in a hurry.\n[2] A second card left on top too soon picks up parts of the first card's letters. Now I fan the stamped cards out across the table [3] stacking them. That small change has reduced the number of cards I have had to [4] because the writing rubbed off.",
     "translation_ja": "市場で無地のカードの裏に連絡先を印刷するため、この携帯スタンプを買いました。硬いケース付きで、横向きで運んでもカートリッジからインクが漏れません。ただし、インクは乾くまでに数秒かかります。急いでいるときはこれが問題になります。\n最初は押したばかりのカードをすぐ重ねていました。早く上に載せすぎた次のカードに、前のカードの文字が一部移ります。今は重ねる前にスタンプを押したカードを机に広げています。少しやり方を変えただけで、文字がこすれて使えず廃棄するカードが減りました。",
     "questions": [
@@ -1360,7 +1360,7 @@
           "～にもかかわらず",
           "～する一方で",
           "～する前に",
-          "～するために"
+          "～なので"
         ],
         "answer": 2,
         "explanation_ja": "カードを広げて乾かした後で重ねるという順序を示す before が適切です。",
@@ -1390,7 +1390,7 @@
     "docType": "メール",
     "title": "通し番号の抜けを調査する依頼",
     "passage": "Subject: Missing sample labels\nThe rolls of numbered labels arrived this morning. We put both rolls [1] the packing area to mark samples for the courier. However, the numbers jump from 048 to 060. The gap appears on both rolls, so it is unlikely that someone simply used part of one roll before we opened the box.\n[2] If their own copy has the same gap, ask for a replacement roll in which the missing numbers are [3]. We cannot just substitute higher numbers, because the courier will [4] the labels against a list that has already been entered into their system.",
-    "translation_ja": "件名：見本用ラベルの欠番\n通し番号の入ったラベルのロールが今朝届きました。両方を梱包場所に置いて、宅配便に渡す見本に付けました。ただ、番号が048から060に飛んでいます。どちらのロールでも同じ番号が抜けているので、箱を開ける前に片方から誰かが一部だけ使ったとは考えにくいです。\n同じ注文に対して印刷会社が保持している控えを確認してもらってください。その控えでも番号が抜けていれば、欠番が復元されたラベルを頼んでください。宅配業者はすでにシステムに登録した一覧とラベルを照合するので、番号の大きいラベルで代用できません。",
+    "translation_ja": "件名：見本用ラベルの欠番\n通し番号の入ったラベルのロールが今朝届きました。宅配便に渡す見本に付けるため、両方を梱包場所に置きました。ただ、番号が048から060に飛んでいます。どちらのロールでも同じ番号が抜けているので、箱を開ける前に片方から誰かが一部だけ使ったとは考えにくいです。\n同じ注文に対して印刷会社が保持している控えを確認してもらってください。その控えでも番号が抜けていれば、欠番が復元されたラベルを頼んでください。宅配業者はすでにシステムに登録した一覧とラベルを照合するので、番号の大きいラベルで代用できません。",
     "questions": [
       {
         "choices": [
@@ -1543,7 +1543,7 @@
     "id": "s921",
     "docType": "メール",
     "title": "会場の床面に残る台車の跡",
-    "passage": "Subject: Casters for the temporary display\nThe displays will cross the hall several times daily. The original wheels have a narrow tread that can leave tracks on the soft floor. We've requested a set of wider wheels [1] the weight of each unit is spread over a larger area. [2] No marks appeared during that test.\nFit the wheels to one unit first. Check that all four are firmly [3] before loading it. If the fastening holes do not line up, do not [4] the new wheels onto the bolts. Our supplier can provide a different mounting plate.",
+    "passage": "Subject: Casters for the temporary display\nThe displays will cross the hall several times daily. The original wheels have a narrow tread that can leave tracks on the soft floor. We've requested a set of wider wheels [1] the weight of each unit is spread over a larger area. [2] No marks appeared during that test.\nFit the wheels to one unit first. Check that all four are [3] before loading it. If the fastening holes do not line up, do not [4] the new wheels onto the bolts. Our supplier can provide a different mounting plate.",
     "translation_ja": "件名：仮設展示台のキャスター\n展示台は毎日、会場を何度も横切ります。元の車輪は接地面が細く、柔らかい床に跡を残す場合があります。各台の重さを広い範囲に分散させるよう、幅の広い車輪を手配しました。昨日、そのような車輪を一組借りて、展示台に荷物を積んだ状態で床材の見本上を動かしました。試験では跡が付きませんでした。\nまず車輪を展示台1台に付けます。荷物を積む前に4つすべてがしっかり固定されているか確認してください。固定穴の位置が合わなければ、新しい車輪をボルトに無理にねじ込まないでください。納入業者が別の取付板を用意できます。",
     "questions": [
       {
@@ -1621,7 +1621,7 @@
     "docType": "お知らせ",
     "title": "集合ポスト上の案内灯の位置",
     "passage": "Residents have reported that the entry light shines into their eyes while they are reading the mailbox numbers. Maintenance will [1] the light onto a new bracket above the row of boxes. The switch will remain in its current position, and the new bracket uses the original power line. [2] That extra minute should be enough to find the right box without hurrying.\nWhile the work takes place, the electrician will turn [3] the circuit for that corner of the lobby. The mailboxes will still be [4] through the main entrance, although the corner may be darker than usual.",
-    "translation_ja": "集合ポストの番号を読む際に玄関灯が目に入ると住民から連絡がありました。保守担当が照明を新たに、ポスト列の上の金具に取り付けます。スイッチの位置は変わらず、新しい金具でも元の電源線を使います。点灯時間も1分長く設定します。1分長ければ急がずに自分のポストを見つけられます。\n工事中、電気工事担当者はロビーのその一角の回路を切ります。その一角は通常より暗いかもしれませんが、正面入口からポストは引き続き利用できます。",
+    "translation_ja": "集合ポストの番号を読む際に玄関灯が目に入ると住民から連絡がありました。保守担当が照明をポスト列の上の新しい金具に取り付けます。スイッチの位置は変わらず、新しい金具でも元の電源線を使います。点灯時間も1分長く設定します。1分長ければ急がずに自分のポストを見つけられます。\n工事中、電気工事担当者はロビーのその一角の回路を切ります。その一角は通常より暗いかもしれませんが、正面入口からポストは引き続き利用できます。",
     "questions": [
       {
         "choices": [
@@ -1745,7 +1745,7 @@
           "音が大きい",
           "最も音が大きい",
           "同じくらい音が大きい",
-          "より大きな音で"
+          "より音が大きい"
         ],
         "answer": 3,
         "explanation_ja": "than it was before と対応する比較級 louder を使います。",
@@ -1928,8 +1928,8 @@
     "id": "s926",
     "docType": "案内",
     "title": "野外ステージの振動を避ける録音席",
-    "passage": "The listening chairs behind the outdoor stage are useful if you want to record the concert for personal use. Their location is [1] enough to the stage for a clear recording, yet the legs of the chairs do not touch the stage deck. [2] The separation prevents low vibrations from traveling directly into your microphone stand.\nPlease set the recorder to start [3] the conductor enters. The first piece has a very quiet opening and is easily clipped if you wait for a loud note. You may [4] the settings between pieces, but please keep the screen dim.",
-    "translation_ja": "屋外ステージの後ろの聴取席は、個人用に演奏を録音したい場合に便利です。明瞭に録音できるほどステージに近い一方、椅子の脚は舞台床に触れません。マイクスタンドも同じように、舗装した地面に置いてください。舞台と離すことで、低い振動が直接マイクスタンドに伝わるのを防ぎます。\n指揮者が入場する前にレコーダーが録音を開始するように設定してください。最初の曲は非常に静かな出だしで、大きな音まで待つと冒頭が切れやすくなります。曲の間で設定を変更しても構いませんが、画面は暗くしておいてください。",
+    "passage": "The listening chairs behind the outdoor stage are useful if you want to record the concert for personal use. Their location is [1] enough to the stage for a clear recording, yet the legs of the chairs do not touch the stage deck. [2] The separation prevents low vibrations from traveling directly into your microphone stand.\nPlease set the recorder to start [3] the conductor enters. The first piece has a very quiet opening, which is easily missed if you wait for a loud note. You may [4] the settings between pieces, but please keep the screen dim.",
+    "translation_ja": "屋外ステージの後ろの聴取席は、個人用に演奏を録音したい場合に便利です。明瞭に録音できるほどステージに近い一方、椅子の脚は舞台床に触れません。マイクスタンドも同じように、舗装した地面に置いてください。舞台と離すことで、低い振動が直接マイクスタンドに伝わるのを防ぎます。\n指揮者が入場する前にレコーダーが録音を開始するように設定してください。最初の曲は非常に静かな出だしで、大きな音が鳴るまで待つと冒頭を録り逃しやすくなります。曲の間で設定を変更しても構いませんが、画面は暗くしておいてください。",
     "questions": [
       {
         "choices": [
@@ -1979,7 +1979,7 @@
           "両方とも"
         ],
         "answer": 1,
-        "explanation_ja": "静かな冒頭を切らないために、指揮者の入場を待たず事前に録音を始めるという流れです。",
+        "explanation_ja": "静かな冒頭を録り逃さないために、指揮者の入場を待たず事前に録音を始めるという流れです。",
         "kind": "文法"
       },
       {
@@ -2006,7 +2006,7 @@
     "docType": "手紙",
     "title": "預かり期限を過ぎた上着の扱い",
     "passage": "Dear Ms. Molvennek,\nOur records show that the coat at our alterations counter has not been [1]. We will hold it for another three weeks as requested. If you cannot come in by then, your sister may pick it up on your behalf. [2] The ticket allows us to identify the coat without opening its garment bag.\nPlease tell your sister to call before she leaves home so we can [3] the coat from the upstairs rail. If she doesn't have the ticket, we will accept your written permission [4] she brings her identification with her.",
-    "translation_ja": "モルヴェンネク様\n記録によると、お直しカウンターでお預かりしている上着はまだ引き取られていません。ご依頼どおり、あと3週間お預かりします。それまでにご来店できない場合は、妹様が代理で受け取れます。ご来店の際に受取票をお持ちいただけるようお伝えください。受取票があれば、衣類カバーを開けずに上着を特定できます。\n上の階のハンガー掛けから上着を下ろして用意できるよう、妹様が出発する前にお電話くださるようお伝えください。受取票がない場合でも、ご本人の身分証をお持ちなら、お客様の書面による同意で受け付けます。",
+    "translation_ja": "モルヴェンネク様\n記録によると、お直しカウンターでお預かりしている上着はまだ引き取られていません。ご依頼どおり、あと3週間お預かりします。それまでにご来店できない場合は、妹様が代理で受け取れます。ご来店の際に受取票をお持ちいただけるようお伝えください。受取票があれば、衣類カバーを開けずに上着を特定できます。\n上の階のハンガー掛けから上着を下ろして用意できるよう、妹様が出発する前にお電話くださるようお伝えください。受取票がない場合でも、妹様がご自身の身分証をお持ちなら、お客様の書面による同意で受け付けます。",
     "questions": [
       {
         "kind": "文法",
@@ -2029,18 +2029,18 @@
         "kind": "文挿入",
         "choices": [
           "Please have her bring the claim ticket when she visits.",
-          "She should leave the claim ticket at home when she visits.",
-          "Please collect a new garment bag from our upstairs rail.",
-          "We will destroy the claim ticket before she reaches the counter."
+          "Our alterations counter is open until seven on weekdays.",
+          "She can get a parking ticket from the machine by our entrance.",
+          "We can also mail the coat to her home for a small fee."
         ],
         "choices_ja": [
           "ご来店の際に受取票をお持ちいただけるようお伝えください。",
-          "来店時、受取票はご自宅に置いてくるようお伝えください。",
-          "上の階のハンガー掛けから新しい衣類カバーをお取りください。",
-          "妹様がカウンターに着く前に受取票を破棄します。"
+          "お直しカウンターは平日7時まで開いています。",
+          "駐車券は入口横の機械でお取りいただけます。",
+          "少額の料金で、上着を妹様のご自宅へ郵送することもできます。"
         ],
         "answer": 0,
-        "explanation_ja": "次文の The ticket は係員が上着を特定できる受取票で、持参を依頼する流れです。"
+        "explanation_ja": "次文の The ticket は、係員が上着を特定できる受取票です。その持参を頼む文が合います。駐車券では上着を特定できず、営業時間や郵送の案内は The ticket につながりません。"
       },
       {
         "kind": "語彙",
@@ -2082,8 +2082,8 @@
     "id": "s928",
     "docType": "レビュー",
     "title": "踏み台の靴底の滑りにくさ",
-    "passage": "We bought this short step for reaching the top shelf in our design room. The rubber feet grip the painted floor well, but the top has a striped surface rather than a full rubber mat. With wet shoes, I could feel my foot [1] sideways as I turned. [2] After that small change, the shoes held still even when I reached sideways to lift a box.\nI use the step indoors only, [3] other people may want something with better wet grip from the start. The strip is firmly [4] to the top and doesn't need replacing yet.",
-    "translation_ja": "設計室の最上段の棚に手が届くよう、低い踏み台を買いました。ゴム脚は塗装した床をしっかりとらえますが、上面は全面ゴムマットではなく縞状です。濡れた靴で向きを変えると、足が横に滑るのが分かりました。そこで、隙間を覆うノンスリップの帯を台の上に貼りました。少し変えただけで、横に手を伸ばして箱を下ろしても靴がずれませんでした。\n私は室内でしか使いませんが、初めから濡れても滑りにくいものを求める人もいるでしょう。滑り止めの帯は上面にしっかり付いていて、今のところ交換不要です。",
+    "passage": "We bought this short step for reaching the top shelf in our design room. The rubber feet grip the painted floor well, but the top has narrow rubber strips with gaps between them rather than a full rubber mat. With wet shoes, I could feel my foot [1] sideways as I turned. [2] After that small change, the shoes held still even when I reached sideways to lift a box.\nI use the step indoors only, [3] other people may want something with better wet grip from the start. The strip is firmly [4] to the top and doesn't need replacing yet.",
+    "translation_ja": "設計室の最上段の棚に手が届くよう、低い踏み台を買いました。ゴム脚は塗装した床をしっかりとらえますが、上面は全面ゴムマットではなく、細いゴムの帯が間隔を空けて並んでいます。濡れた靴で向きを変えると、足が横に滑るのが分かりました。そこで、隙間を覆うノンスリップの帯を台の上に貼りました。少し変えただけで、横に手を伸ばして箱を下ろしても靴がずれませんでした。\n私は室内でしか使いませんが、初めから濡れても滑りにくいものを求める人もいるでしょう。滑り止めの帯は上面にしっかり付いていて、今のところ交換不要です。",
     "questions": [
       {
         "choices": [
@@ -2236,8 +2236,8 @@
     "id": "s930",
     "docType": "広告",
     "title": "傘の布を使った丸型の袋",
-    "passage": "We turn worn umbrellas into round drawstring pouches at Trenavell Stitch Studio. Even if the frame is broken, the fabric must be [1] and free of holes within the chosen circle. Bring the whole umbrella on your first visit. We'll spread it on a table and mark the largest possible circle. [2] This lets you choose which portion of the print goes at the front.\nOnce you have [3] a layout, we can stitch the pouch in three days. We do not use the damaged frame, but we'll [4] it to you if you want to keep the parts.",
-    "translation_ja": "トレナヴェル縫製工房では、使い古した傘を丸い巾着に作り替えます。骨が折れていても使えますが、切り取る円の内側の生地は傷んでおらず、穴がない必要があります。初回は傘を丸ごとお持ちください。机に広げ、取れる最大の円に印を付けます。切る前に、円をどこへずらせるかもお見せします。そうすれば、柄のどの部分を正面にするか選べます。\n配置案を選んでから3日で巾着に縫い上げます。壊れた骨は使いませんが、部品を取っておきたければお返しします。",
+    "passage": "We turn worn umbrellas into round drawstring pouches at Trenavell Stitch Studio. Even if the frame is broken, the fabric must be [1] and free of holes within the chosen circle. Bring the whole umbrella on your first visit. We'll spread it on a table and mark a circle large enough for the pouch. [2] This lets you choose which portion of the print goes at the front.\nOnce you have [3] a layout, we can stitch the pouch in three days. We do not use the damaged frame, but we'll [4] it to you if you want to keep the parts.",
+    "translation_ja": "トレナヴェル縫製工房では、使い古した傘を丸い巾着に作り替えます。骨が折れていても使えますが、切り取る円の内側の生地は傷んでおらず、穴がない必要があります。初回は傘を丸ごとお持ちください。机に広げ、巾着に必要な大きさの円に印を付けます。切る前に、円をどこへずらせるかもお見せします。そうすれば、柄のどの部分を正面にするか選べます。\n配置案を選んでから3日で巾着に縫い上げます。壊れた骨は使いませんが、部品を取っておきたければお返しします。",
     "questions": [
       {
         "choices": [
@@ -2258,19 +2258,19 @@
       },
       {
         "choices": [
-          "We cut every circle before the customer sees the original pattern.",
-          "Every finished pouch has the same cloth design on the front.",
-          "We choose the largest circle in one fixed position without asking.",
+          "We accept umbrellas of any size, including those made for children.",
+          "A plain pouch costs less than one with an inner lining.",
+          "The drawstring comes in several colors to match your fabric.",
           "Before cutting, we'll also show you where the circle can be shifted."
         ],
         "choices_ja": [
-          "客が元の柄を見る前に円をすべて切ります。",
-          "完成する巾着はどれも同じ柄が前面になります。",
-          "確認せず、固定した一つの位置で最大の円を選びます。",
+          "子ども用も含め、どの大きさの傘でもお受けします。",
+          "裏地なしの巾着は裏地付きより安くなります。",
+          "ひもは生地に合わせて数色からお選びいただけます。",
           "切る前に、円をどこへずらせるかもお見せします。"
         ],
         "answer": 3,
-        "explanation_ja": "円を置く位置を動かして見せるので、客が正面に出る柄を選べるという説明がつながります。",
+        "explanation_ja": "次文の This は、柄のどの部分を正面にするか選べるようにする事柄です。円の位置をずらして見せる説明が合います。傘の大きさ、料金、ひもの色は柄の位置の選択につながりません。",
         "kind": "文挿入"
       },
       {
@@ -2391,7 +2391,7 @@
     "docType": "お知らせ",
     "title": "可動式の棚を戻すための床印",
     "passage": "The display shelves on the west landing have been moved for the sketching class. They will be put back after the room is [1] by the class supervisor. While the shelves are away from the wall, please leave the white tape on the floor. [2] These marks allow the shelves to be returned without narrowing the path to the stairs.\nThe shelves must not be [3] in front of the electrical cabinet, even briefly, because staff need access to it. Anyone moving a shelf should ask a second person to [4] the opposite end.",
-    "translation_ja": "西側の踊り場の展示棚はスケッチ講座のために移動しました。講座の責任者が部屋を退室確認したあとで棚を戻します。棚が壁から離れている間、床の白いテープはそのままにしてください。テープの端は棚が普段接する線を示しています。印があれば階段への通路を狭めず棚を戻せます。\n職員が使うので、短時間でも電気設備の戸棚の前に棚を置かないでください。棚を動かす場合は、反対側を支えるようもう一人に頼んでください。",
+    "translation_ja": "西側の踊り場の展示棚はスケッチ講座のために移動しました。講座の責任者が部屋を確認したあとで棚を戻します。棚が壁から離れている間、床の白いテープはそのままにしてください。テープの端は棚が普段接する線を示しています。印があれば階段への通路を狭めず棚を戻せます。\n職員が使うので、短時間でも電気設備の戸棚の前に棚を置かないでください。棚を動かす場合は、反対側を支えるようもう一人に頼んでください。",
     "questions": [
       {
         "choices": [
@@ -2467,8 +2467,8 @@
     "id": "s933",
     "docType": "記事",
     "title": "町のクリーニング場の回転棚",
-    "passage": "A washhouse in Rovelstan has begun using narrow rotating racks to cool trays of hand-washed fabric dye samples. The old flat shelves could hold only three trays at once, because each tray needed air on both sides. The new rack holds trays [1] their edges. [2] This leaves a clear gap for air between the trays.\nThe racks are not intended to [3] the wash cycle. Instead, they make it possible to start the next load sooner by clearing the benches. Workers have [4] the old shelves for trays that must stay horizontal.",
-    "translation_ja": "ロヴェルスタンの洗い場が、手洗いした染色見本のトレーを冷ますため、幅の狭い回転棚を導入した。旧来の平らな棚は、各トレーの両面に空気が必要なため一度に3枚しか置けなかった。新しい棚はトレーを縁で支える。各段の2本の棒が支え、トレーの平らな面には触れない。そのためトレーの間を空気が通れる。\n棚は洗浄の工程を短縮するものではない。作業台が空くため次の作業を早く始められる。水平のまま置く必要のあるトレー用には旧来の棚を残した。",
+    "passage": "A washhouse in Rovelstan has begun using narrow rotating racks to dry trays of hand-washed samples of dyed fabric. The old flat shelves could hold only three trays at once, because each tray needed air on both sides. The new rack holds trays [1] their edges. [2] This leaves a clear gap for air between the trays.\nThe racks are not intended to [3] the wash cycle. Instead, they make it possible to start the next load sooner by clearing the benches. Workers have [4] the old shelves for trays that must stay horizontal.",
+    "translation_ja": "ロヴェルスタンの洗い場が、手洗いした染め布の見本をトレーごと乾かすため、幅の狭い回転棚を導入した。旧来の平らな棚は、各トレーの両面に空気が必要なため一度に3枚しか置けなかった。新しい棚はトレーを縁で支える。各段の2本の棒が支え、トレーの平らな面には触れない。そのためトレーの間を空気が通れる。\n棚は洗浄の工程を短縮するものではない。作業台が空くため次の作業を早く始められる。水平のまま置く必要のあるトレー用には旧来の棚を残した。",
     "questions": [
       {
         "choices": [
@@ -2545,7 +2545,7 @@
     "docType": "広告",
     "title": "食器の欠けを見えにくい位置に回す飾り台",
     "passage": "At Vellorin Display Works we make small stands for plates you want to show without hiding their painted centers. Each stand supports a plate [1] the back, leaving only two short pegs visible at the bottom. If you tell us where the glaze is chipped, we can suggest a way to position the plate. [2] The pegs will still keep the plate level.\nOur smallest stand is meant for a narrow display ledge, [3] our larger stands can sit freely on a broad table. Bring the plate with you so we can [4] it against several sizes.",
-    "translation_ja": "ヴェロリン展示工房では、中央の絵柄を隠さず皿を飾る小さな台を作ります。各台は背面から皿を支え、下部に短い留め具2つだけが見えます。釉薬が欠けている位置を教えていただければ、皿の配置をご提案できます。片方の留め具で欠けた部分が隠れるよう、皿を少し回せます。留め具で皿の中心の高さは保たれます。\n最小の台は奥行きの浅い展示棚に使う想定ですが、大きいものは広い机の上に単独で置けます。数種類のサイズの台に皿を合わせて試せるよう、実物をお持ちください。",
+    "translation_ja": "ヴェロリン展示工房では、中央の絵柄を隠さず皿を飾る小さな台を作ります。各台は背面から皿を支え、下部に短い留め具2つだけが見えます。釉薬が欠けている位置を教えていただければ、皿の配置をご提案できます。片方の留め具で欠けた部分が隠れるよう、皿を少し回せます。その場合も、留め具で皿は水平に保たれます。\n最小の台は奥行きの浅い展示棚に使う想定ですが、大きいものは広い机の上に単独で置けます。数種類のサイズの台に皿を合わせて試せるよう、実物をお持ちください。",
     "questions": [
       {
         "choices": [
@@ -2815,15 +2815,15 @@
       {
         "choices": [
           "reserved",
-          "boiled",
+          "mistaken",
           "counted",
-          "subtracted"
+          "repaired"
         ],
         "choices_ja": [
           "専用に確保された",
-          "ゆでられた",
+          "間違えられた",
           "数えられた",
-          "差し引かれた"
+          "修理された"
         ],
         "answer": 0,
         "explanation_ja": "もう一方がセンターの工具専用であることを示す reserved for が適切です。",
@@ -2886,7 +2886,7 @@
           "取り外せる板は底ではなく取っ手の下にはまります。"
         ],
         "answer": 1,
-        "explanation_ja": "次文の With the board centered は底板を中央に配置し直した結果です。最初の片寄った状態を説明します。",
+        "explanation_ja": "直後で板を中央に滑らせて戻し、続く With the board centered で中央にそろった状態を述べています。最初は板が角に寄っていたと説明する文が合います。",
         "kind": "文挿入"
       },
       {
@@ -2894,13 +2894,13 @@
           "divide",
           "empty",
           "seal",
-          "chill"
+          "refund"
         ],
         "choices_ja": [
           "分ける",
           "空ける",
           "封をする",
-          "冷やす"
+          "払い戻す"
         ],
         "answer": 0,
         "explanation_ja": "瓶を一方に集めず両側に振り分けるので divide が入ります。",
@@ -2929,8 +2929,8 @@
     "id": "s939",
     "docType": "社内文書",
     "title": "手漉きの用紙を湿度で分類する",
-    "passage": "Use the short drawer to store paper that has been [1] for today's demonstration. Practice sheets in that drawer must be slightly damp. If you put a dry sheet there before the class, the new instructors might use it by mistake. [2] The yellow band makes the correct drawer easy to find when the cabinet is open.\nKeep the dry sheets in a flat box [3] a lid so airborne moisture cannot reach them. After the demonstration, [4] any practice sheets that have dried out by placing them directly in the paper recycling bin.",
-    "translation_ja": "今日の実演のために準備した紙は浅い引き出しに入れてください。その引き出しの練習用紙は少し湿っている必要があります。授業前に乾いた紙を入れると、新しい指導者が間違って使いかねません。湾曲した取っ手に黄色い帯を巻いてあります。戸棚が開いていれば、黄色い帯で正しい引き出しがすぐに分かります。\n空気中の湿気が届かないよう、乾いた紙はふた付きの平箱に保管してください。実演後に乾いてしまった練習用紙は、紙の資源回収箱に直接入れて処分してください。",
+    "passage": "Use the shallow drawer to store paper that has been [1] for today's demonstration. Practice sheets in that drawer must be slightly damp. If you put a dry sheet there before the class, the new instructors might use it by mistake. [2] The yellow band makes the correct drawer easy to find when the cabinet is open.\nKeep the dry sheets in a flat box [3] a lid so airborne moisture cannot reach them. After the demonstration, [4] any practice sheets that have dried out by placing them directly in the paper recycling bin.",
+    "translation_ja": "今日の実演のために準備した紙は浅い引き出しに入れてください。その引き出しの練習用紙は少し湿っている必要があります。授業前に乾いた紙を入れると、新しい指導者が間違って使いかねません。その引き出しの湾曲した取っ手に黄色い帯を巻いてあります。戸棚が開いていれば、黄色い帯で正しい引き出しがすぐに分かります。\n空気中の湿気が届かないよう、乾いた紙はふた付きの平箱に保管してください。実演後に乾いてしまった練習用紙は、紙の資源回収箱に直接入れて処分してください。",
     "questions": [
       {
         "choices": [
@@ -2951,14 +2951,14 @@
       },
       {
         "choices": [
-          "The short drawer is now missing the only yellow marker.",
-          "We've put a yellow strip around its curved handle.",
+          "The shallow drawer is now missing the only yellow marker.",
+          "We've put a yellow strip around that drawer's curved handle.",
           "The yellow strip has been used to seal the cabinet door shut.",
           "Every drawer has exactly the same yellow band around its handle."
         ],
         "choices_ja": [
           "浅い引き出しには今、黄色い目印が一つもありません。",
-          "湾曲した取っ手に黄色い帯を巻いてあります。",
+          "その引き出しの湾曲した取っ手に黄色い帯を巻いてあります。",
           "黄色の帯は戸棚の扉を閉じたままにするために使われています。",
           "すべての引き出しの取っ手に同じ黄色の帯が巻いてあります。"
         ],
@@ -3006,7 +3006,7 @@
     "id": "s940",
     "docType": "案内",
     "title": "手作り風車の検査用リボン",
-    "passage": "Bring your finished wind spinner to the marked stand for its final check. Put the stem into the holder [1] you let go of the top. You can change its angle by moving the holder itself. Please do not bend the stem to make the spinner face the fan.\n[2] It will show whether the airflow is going straight across the blades. If the ribbon points downward, slowly [3] the angle of the fan until the ribbon hangs level. Once it is steady, turn the fan [4] and remove the spinner with both hands.",
+    "passage": "Bring your finished wind spinner to the marked stand for its final check. Put the stem into the holder [1] you let go of the top. You can change its angle by moving the holder itself. Please do not bend the stem to make the spinner face the fan.\n[2] It will show whether the airflow is going straight across the blades. If the ribbon points downward, slowly [3] the angle of the fan until the ribbon extends horizontally. Once it is steady, turn the fan [4] and remove the spinner with both hands.",
     "translation_ja": "完成した風車を最終確認のため目印のある台へ持ってきてください。上部から手を離す前に、軸をホルダーに入れます。ホルダー本体を動かして角度を変えられます。風車を送風機に向けるために軸を曲げないでください。\n送風機の吹き出し口に短いリボンを取り付けました。それで風が羽根をまっすぐ横切るかどうか分かります。リボンが下を向いたら、水平になるまで送風機の角度をゆっくり調整してください。安定したら送風機を止め、風車を両手で外します。",
     "questions": [
       {
@@ -3062,13 +3062,13 @@
       },
       {
         "choices": [
-          "aside",
+          "into",
           "inside out",
           "off",
           "over"
         ],
         "choices_ja": [
-          "脇へ",
+          "～の中へ",
           "裏返しに",
           "止めて",
           "裏返して"
@@ -3082,9 +3082,9 @@
   {
     "id": "s941",
     "docType": "メール",
-    "title": "試験用の引き手を先に送る連絡",
-    "passage": "Subject: Sample handles for the drawer test\nThe sample drawer faces will arrive in two cases. We will send the handles separately because our supplier has [1] the finish on them. Before drilling any holes, place one handle against a face and check that both ends lie flat. [2] That residue can prevent the handle from sitting level even when the holes are correctly spaced.\nIf the gaps are caused by the shape of the handle, send a close-up [3] shows both ends. Please do not [4] the back with a file. We can replace any handle whose feet are uneven.",
-    "translation_ja": "件名：引き出し試験用の見本取っ手\n見本の引き出し前板は2箱で届きます。納入業者が取っ手の仕上げを変更したため、取っ手は別便で送ります。穴を開ける前に取っ手を一つ前板に当て、両端が平らに接するか確認してください。端の下に研磨材の残りが付いていないか見てください。それが残ると、穴の間隔が正しくても取っ手が水平に収まらない場合があります。\n隙間の原因が取っ手の形そのものなら、両端が写った拡大写真を送ってください。裏をやすりで削らないでください。脚が不ぞろいな取っ手は交換できます。",
+    "title": "試験用の取っ手を別便で送る連絡",
+    "passage": "Subject: Sample handles for the drawer test\nThe sample drawer faces will arrive in two cases. We will send the handles separately because our supplier has [1] the finish on them. Before drilling any holes, place one handle against a face and check that both ends lie flat. [2] That residue can prevent the handle from sitting level even when the holes are correctly spaced.\nIf the gaps are caused by the shape of the handle, send a close-up [3] shows both ends. Please do not [4] the back with a power tool. We can replace any handle whose feet are uneven.",
+    "translation_ja": "件名：引き出し試験用の見本取っ手\n見本の引き出し前板は2箱で届きます。納入業者が取っ手の仕上げを変更したため、取っ手は別便で送ります。穴を開ける前に取っ手を一つ前板に当て、両端が平らに接するか確認してください。端の下に研磨材の残りが付いていないか見てください。それが残ると、穴の間隔が正しくても取っ手が水平に収まらない場合があります。\n隙間の原因が取っ手の形そのものなら、両端が写った拡大写真を送ってください。裏を電動工具で削らないでください。脚が不ぞろいな取っ手は交換できます。",
     "questions": [
       {
         "choices": [
@@ -3151,7 +3151,7 @@
           "削る"
         ],
         "answer": 3,
-        "explanation_ja": "やすりで取っ手の裏側を削ると形を変えてしまうので、grind しないよう指示しています。",
+        "explanation_ja": "電動工具で取っ手の裏側を削ると形を変えてしまうので、grind しないよう指示しています。",
         "kind": "語彙"
       }
     ]
@@ -3160,7 +3160,7 @@
     "id": "s942",
     "docType": "お知らせ",
     "title": "催事開始前に閉じる引換箱",
-    "passage": "Prize envelopes for the children's drawing day will be placed in the small box beside the entrance. Please collect an envelope only after your claim code has been [1] at the desk. The numbers on the envelopes are in a different order from the list on the desk. [2] This lets us put the envelopes into the box without showing which prize goes with each number.\nThe box will be [3] during the welcome speech. When it reopens, wait for the clerk to read your number instead of [4] into the box yourself.",
+    "passage": "Prize envelopes for the children's drawing day will be placed in the small box beside the entrance. Please collect an envelope only after your claim code has been [1] at the desk. The numbers on the envelopes are in a different order from the list on the desk. [2] This lets us put the envelopes into the box without showing which prize goes with each number.\nThe box will be [3] during the welcome speech. When it is opened again, wait for the clerk to read your number instead of [4] into the box yourself.",
     "translation_ja": "子どものお絵描き会の賞品封筒は入り口そばの小箱に入れます。窓口で引換コードが確認されてから封筒を受け取ってください。封筒の番号は窓口の一覧と違う順です。各封筒の賞品名は中のカードにだけ記載します。そうすれば、各番号の賞品を見せずに封筒を箱に入れられます。\n歓迎の挨拶中は箱を閉めます。再開したら、自分で箱の中に手を入れず、係員が番号を読むのをお待ちください。",
     "questions": [
       {
@@ -3237,8 +3237,8 @@
     "id": "s943",
     "docType": "記事",
     "title": "商店街の雨どいの水を植木へ分ける試験",
-    "passage": "A row of shops in Belraven is testing a small divider inside a rain gutter. Until now, almost all the water flowed into the container under the first drain. In heavy rain, the other two containers remained [1]. The new divider guides part of the stream into a second channel. [2] The shop owners can now water the plants at both ends without carrying a full can along the row.\nThe divider can be [3] without detaching the gutter. Workers will [4] how much water reaches each container before deciding whether to keep it.",
-    "translation_ja": "ベルラヴェンの商店の並びで、雨どいに小さな仕切りを入れる試験をしている。これまでは雨水のほとんどが最初の排出口の下の容器にだけ入った。大雨でも他の2つの容器はほぼ空のままだった。新しい仕切りは流れの一部を第2の水路へ導く。そこから両端の容器に水を送る小さな吐き口2つに水が入る。店主たちは今では満杯のじょうろを通りに沿って運ばず、両端で植物に水をやれる。\n雨どいを外さず仕切りだけ取り外せる。作業者は各容器にどれだけ水が来るかを測定し、仕切りを残すか決める。",
+    "passage": "A row of shops in Belraven is testing a small divider inside a rain gutter. Previously, almost all the water flowed into the container under the first drain. In heavy rain, the other two containers remained [1]. The new divider guides part of the stream into a second channel. [2] The shop owners can now water the plants at both ends without carrying a full can along the row.\nThe divider can be [3] without detaching the gutter. Workers will [4] how much water reaches each container before deciding whether to keep it.",
+    "translation_ja": "ベルラヴェンの商店の並びで、雨どいに小さな仕切りを入れる試験をしている。以前は雨水のほとんどが最初の排出口の下の容器にだけ入った。大雨でも他の2つの容器はほぼ空のままだった。新しい仕切りは流れの一部を第2の水路へ導く。そこから両端の容器に水を送る小さな吐き口2つに水が入る。店主たちは今では満杯のじょうろを通りに沿って運ばず、両端で植物に水をやれる。\n雨どいを外さず仕切りだけ取り外せる。作業者は各容器にどれだけ水が来るかを測定し、仕切りを残すか決める。",
     "questions": [
       {
         "choices": [
@@ -3391,7 +3391,7 @@
     "id": "s945",
     "docType": "社内文書",
     "title": "清掃後の作業ブースを予約枠に戻す",
-    "passage": "When a booth finishes a dusty task, mark its status as “cleaning” on the booking board. The display will [1] the booth from the list of available spaces. Do not mark it available just because the floor looks clear. [2] Both surfaces must be checked before the booth can be allocated to another user.\nOnce the booth has been [3], enter your initials beside the time. Your initials record who completed the check. To reserve the booth yourself, open the booking form and [4] a new reservation for your own time slot.",
+    "passage": "When you finish a dusty task in a booth, mark its status as “cleaning” on the booking board. The display will [1] the booth from the list of available spaces. Do not mark it available just because the floor looks clear. [2] Both surfaces must be checked before the booth can be allocated to another user.\nOnce the booth has been [3], enter your initials beside the time. Your initials record who completed the check. To reserve the booth yourself, open the booking form and [4] a new reservation for your own time slot.",
     "translation_ja": "ブースでほこりの出る作業が終わったら、予約画面で「清掃中」と記録してください。画面の空きスペース一覧からそのブースが外れます。床がきれいに見えるだけで空きとしないでください。作業台にも薄いほこりが残っていないか確認します。両方を点検してから次の利用者に割り当てます。\nブースの点検が終わったら、時刻の横にイニシャルを入れてください。イニシャルで確認者を記録します。ご自身でブースを確保するには予約フォームを開き、使う時間枠の新規予約を作成します。",
     "questions": [
       {
@@ -3469,7 +3469,7 @@
     "docType": "案内",
     "title": "回収待ちの紙の模型を保護する",
     "passage": "When the paper model workshop ends, put your unfinished model on the covered shelf at the back of the room. Each shelf position is [1] with a removable tag. Write your name on the tag, not on the model. [2] That will prevent the rough underside of the box from scratching the work below.\nReturn within a week to collect your model. We will keep completed work on a [3] shelf so staff can find it without moving any unfinished pieces. The instructor can [4] a small container if you need to take loose parts home.",
-    "translation_ja": "紙模型の講座が終わったら、未完成の作品は部屋の奥の覆い付きの棚に置きます。棚の各位置に外せる札が付いています。模型ではなく札に氏名を書きます。作品の上にもう一つ箱を置く必要があれば、間に滑らかな板を挟んでください。そうすれば箱のざらざらした底が下の作品を傷つけません。\n模型は1週間以内に戻って受け取ってください。完成作は別の棚に保管するので、職員は未完成品を動かさずに見つけられます。ばらの部品を持ち帰る必要があれば、講師が小さな容器を用意できます。",
+    "translation_ja": "紙模型の講座が終わったら、未完成の作品は部屋の奥の覆い付きの棚に置きます。棚の各位置に外せる札が付いています。模型ではなく札に氏名を書きます。作品の上に保管箱を置く必要があれば、間に滑らかな板を挟んでください。そうすれば箱のざらざらした底が下の作品を傷つけません。\n模型は1週間以内に戻って受け取ってください。完成作は別の棚に保管するので、職員は未完成品を動かさずに見つけられます。ばらの部品を持ち帰る必要があれば、講師が小さな容器を用意できます。",
     "questions": [
       {
         "choices": [
@@ -3490,32 +3490,32 @@
       },
       {
         "choices": [
-          "Put every spare box directly on the model underneath it.",
-          "The model can stay in contact with the rough bottom of its neighbor's box.",
+          "If your model has any loose parts, keep them together in an envelope marked with your name.",
+          "If the tag on your shelf position is missing, ask the instructor for a new one.",
           "If a storage box must sit above a model, place a smooth board between them.",
-          "Remove the smooth board before setting a rough-bottomed box on top."
+          "If a storage box is already on the shelf, write the date on its lid."
         ],
         "choices_ja": [
-          "予備の箱はすべて下の模型に直接載せてください。",
-          "隣の箱のざらざらした底が模型に触れていても構いません。",
-          "作品の上にもう一つ箱を置く必要があれば、間に滑らかな板を挟んでください。",
-          "底のざらついた箱を上に置く前に、滑らかな板を外してください。"
+          "ばらの部品があれば、氏名を書いた封筒にまとめて入れてください。",
+          "棚の位置に札がなければ、講師に新しい札を頼んでください。",
+          "作品の上に保管箱を置く必要があれば、間に滑らかな板を挟んでください。",
+          "棚にすでに保管箱があれば、ふたに日付を書いてください。"
         ],
         "answer": 2,
-        "explanation_ja": "箱と模型の接触を防ぐ板を挟む手順が、直後の傷を防ぐという説明につながります。",
+        "explanation_ja": "次文の That は、箱のざらついた底が下の作品を傷つけるのを防ぐ手順です。間に滑らかな板を挟む文が合います。ふたに日付を書いても傷は防げず、封筒や札の話は箱の底につながりません。",
         "kind": "文挿入"
       },
       {
         "choices": [
           "collapsed",
           "missing",
-          "locked away",
+          "crowded",
           "separate"
         ],
         "choices_ja": [
           "崩れた",
           "見当たらない",
-          "利用できない場所にしまわれた",
+          "物で混み合った",
           "別の"
         ],
         "answer": 3,
@@ -3568,19 +3568,19 @@
       {
         "kind": "文挿入",
         "choices": [
-          "The small mark under the logo is completely illegible.",
-          "The new logo was put on the box after the kit was sold.",
+          "The small mark under the logo is too faded for us to make out.",
+          "The colors on the back are slightly darker than those on the front.",
           "The small mark just under the logo seems to say 'trial.'",
-          "We have already erased the only mark below the logo."
+          "The label inside the lid lists the parts in two languages."
         ],
         "choices_ja": [
-          "ロゴ下の小さな印は完全に判読不能です。",
-          "キットを販売した後に新ロゴが箱に付けられました。",
+          "ロゴ下の小さな印は、薄れていて判読できません。",
+          "裏面の色は表面より少し濃くなっています。",
           "ロゴのすぐ下の小さな印は「試作」と読めるようです。",
-          "ロゴ下にあった唯一の印はすでに消しました。"
+          "ふたの内側のラベルには部品名が2か国語で載っています。"
         ],
         "answer": 2,
-        "explanation_ja": "次文でいう that reading は小さな印の文字を「試作」と読んだことです。"
+        "explanation_ja": "次文の that reading は、小さな印の文字を「試作」と読んだことを指します。判読できないとする文では読みが示されず、色や部品名の話も新ロゴの承認前という推測につながりません。"
       },
       {
         "kind": "文法",
@@ -3622,8 +3622,8 @@
     "id": "s948",
     "docType": "レビュー",
     "title": "机の下のフックでコードを分ける",
-    "passage": "I needed a cable hook that would attach to a desk without a screw. This version has two soft loops, one wide and one narrow. It kept the cords off the floor, but my charging lead was too [1] for the larger loop and slid out whenever I moved the laptop. [2] After I switched loops, the lead stayed in place when I moved the computer.\nThe hook is firmly [3] under the edge of the desk. I would buy it again, [4] users with several thick cables may need a model with more wide loops.",
-    "translation_ja": "ねじなしで机に付けられるコード用フックが必要でした。この製品には大小2つのやわらかい輪があります。コードを床から離せましたが、充電コードは大きい輪には細すぎて、ノートパソコンを動かすたびに抜けました。そこで、大きい輪から充電コードを外して、小さい輪に通しました。輪を替えると、パソコンを動かしてもコードは所定の場所にとどまりました。\nフックは机の縁の下にしっかり取り付けられています。また買いたいですが、太いコードが何本もある人には広い輪の多い機種が必要かもしれません。",
+    "passage": "I needed a cable hook that would attach to a desk without a screw. This version has two soft loops, one wide and one narrow. It kept the cords off the floor, but my charging lead was too [1] for the larger loop and slid out whenever I moved the laptop. [2] After that switch, the lead stayed in place when I moved the computer.\nThe hook is firmly [3] under the edge of the desk. I would buy it again, [4] users with several thick cables may need a model with more wide loops.",
+    "translation_ja": "ねじなしで机に付けられるコード用フックが必要でした。この製品には大小2つのやわらかい輪があります。コードを床から離せましたが、充電コードは大きい輪には細すぎて、ノートパソコンを動かすたびに抜けました。そこで、大きい輪から充電コードを外して、小さい輪に通しました。そうして輪を替えると、パソコンを動かしてもコードは所定の場所にとどまりました。\nフックは机の縁の下にしっかり取り付けられています。また買いたいですが、太いコードが何本もある人には広い輪の多い機種が必要かもしれません。",
     "questions": [
       {
         "choices": [
@@ -3644,19 +3644,19 @@
       },
       {
         "choices": [
-          "I left the charging lead in the large loop without changing anything.",
-          "I removed both loops and let the lead run directly to the floor.",
+          "I tied the lead to the leg of the desk with a piece of string.",
+          "I moved the hook closer to the outlet behind the desk.",
           "I took the lead out of the wide loop and put it through the narrow one.",
-          "I returned the hook before trying the smaller loop."
+          "I put a second cord through the wide loop as well to fill the extra space."
         ],
         "choices_ja": [
-          "何も変えず、充電コードは大きい輪に入れたままにしました。",
-          "両方の輪を外し、コードを床に直接伸ばしました。",
+          "充電コードをひもで机の脚に結び付けました。",
+          "フックを机の後ろのコンセントの近くへ移しました。",
           "大きい輪から充電コードを外して小さい輪に通しました。",
-          "小さい輪を試す前にフックを返品しました。"
+          "余った隙間を埋めるため、大きい輪に2本目のコードも通しました。"
         ],
         "answer": 2,
-        "explanation_ja": "次文は輪を替えた後に改善したと述べるため、大きい輪から小さい輪へ移し替える文が合います。",
+        "explanation_ja": "次文の that switch は、充電コードを通す輪を替えたことを指します。大きい輪から小さい輪へ移した文が合います。結び付ける、フックを動かす、コードを足すという対応では、何かを替えたことになりません。",
         "kind": "文挿入"
       },
       {
@@ -3700,7 +3700,7 @@
     "docType": "手紙",
     "title": "座ったままでも届く受取棚への変更",
     "passage": "Dear Mr. Parvenek,\nThank you for pointing out that the shelf in the delivery alcove is hard for customers to [1] from a seated position. We measured the space yesterday. The regular delivery cart fits beneath the shelf, but lowering the shelf over the cart would block its sliding handle. [2] Customers will not need to wait for the cart to be moved before collecting their bags.\nThe new shelf will be [3] next Thursday. Until that work is done, call the desk when you arrive and a staff member will [4] your order out to you.",
-    "translation_ja": "パーヴェネク様\n荷物受取のくぼみにある棚は、座った姿勢から手が届きにくいというご指摘をありがとうございました。昨日、空間を測りました。通常の配送カートは棚の下に入りますが、そのまま棚を低くすると引き出し式の取っ手がふさがります。そこで、壁の反対側に高さを下げた棚を設けます。お客様は、台車が移されるまで待たずに袋を受け取れます。\n新しい棚は次の木曜に取り付けます。工事が済むまでは到着時に窓口へお電話ください。職員がお客様の注文品を外までお持ちします。",
+    "translation_ja": "パーヴェネク様\n荷物受取のくぼみにある棚は、座った姿勢から手が届きにくいというご指摘をありがとうございました。昨日、空間を測りました。通常の配送カートは棚の下に入りますが、そのまま棚を低くすると引き出し式の取っ手がふさがります。そこで、くぼみの反対側に高さを下げた棚を設けます。お客様は、台車が移されるまで待たずに袋を受け取れます。\n新しい棚は次の木曜に取り付けます。工事が済むまでは到着時に窓口へお電話ください。職員がお客様の注文品を外までお持ちします。",
     "questions": [
       {
         "choices": [
@@ -3721,19 +3721,19 @@
       },
       {
         "choices": [
-          "The shelf will be lowered directly over the parked delivery cart.",
-          "Customers must move the cart before they can use the low shelf.",
+          "We will park the cart in front of the shelf after each delivery.",
+          "Staff will roll the cart out of the way each time a customer asks.",
           "We will put a lower shelf on the opposite side of the alcove.",
-          "We intend to make the existing tall shelf even higher."
+          "We will measure the alcove again once the cart has been replaced."
         ],
         "choices_ja": [
-          "停めた配送カートの真上で棚の高さを下げます。",
-          "お客様が台車を動かさないと低い棚を使えません。",
+          "配送のたびに、カートを棚の前に停めます。",
+          "お客様からお申し出があるたびに、職員がカートをどかします。",
           "そこで、くぼみの反対側に高さを下げた棚を設けます。",
-          "今の高い棚をさらに高くする予定です。"
+          "カートを買い替えたら、くぼみをもう一度測ります。"
         ],
         "answer": 2,
-        "explanation_ja": "棚の場所を離せばカートの取っ手をふさがず、台車を移すのを待つ必要がありません。",
+        "explanation_ja": "棚を反対側に設ければ、カートの取っ手をふさがず、カートが動くのを待つ必要もありません。棚の前に停める案や、その都度どかす案では待つことになり、測り直すだけでは解決しません。",
         "kind": "文挿入"
       },
       {
@@ -3776,7 +3776,7 @@
     "id": "s950",
     "docType": "レビュー",
     "title": "小さなカメラ用の手首ストラップの留め具",
-    "passage": "I bought this camera strap so I could keep the camera steady when taking pictures outside. The loop fits over my wrist, and there is a button for [1] the strap from the camera body. The first time I tried it with gloves, my thumb covered the guide mark next to the button. [2] Once I could see that mark again, I could undo the strap without pressing the nearby power switch.\nThe strap feels secure [3] it is clipped in fully. I would still [4] it over a table the first time you take it off.",
+    "passage": "I bought this camera strap so I could keep the camera steady when taking pictures outside. The loop fits over my wrist, and there is a button for [1] the strap from the camera body. The first time I tried it with gloves, my thumb covered the guide mark next to the button. [2] Once I could see that mark again, I could undo the strap without pressing the nearby power switch.\nThe strap feels secure [3] it is clipped in fully. You should still [4] it over a table the first time you take it off.",
     "translation_ja": "外で写真を撮るときにカメラを安定させるため、このストラップを買いました。輪は手首に通せて、カメラ本体からストラップを外すボタンがあります。手袋をしたまま初めて試すと、親指がボタン横の目印を隠しました。そこで、反対側から近づけるようカメラを手の中で回しました。その印がまた見えるようになり、そばにある電源スイッチを押さずに外せました。\nストラップは奥までしっかりはまっていれば安定しています。それでも最初に外すときは机の上で試すことを勧めます。",
     "questions": [
       {
@@ -3798,19 +3798,19 @@
       },
       {
         "choices": [
-          "I left my thumb over the mark because the mark was already visible.",
+          "I pressed the button harder with the same thumb.",
           "I turned the camera in my hand so I could approach from the other side.",
-          "I covered both the switch and the guide with thick tape.",
-          "I scraped off the guide mark before trying the button again."
+          "I tightened the loop around my wrist before trying again.",
+          "I read the instructions again to find out what the mark was for."
         ],
         "choices_ja": [
-          "印はすでに見えたので、親指をその上に置いたままにしました。",
+          "同じ親指でボタンをもっと強く押しました。",
           "反対側から近づけるようカメラを手の中で回しました。",
-          "スイッチと目印の両方を分厚いテープで覆いました。",
-          "ボタンを試し直す前に目印を削り落としました。"
+          "もう一度試す前に、手首の輪をきつく締めました。",
+          "目印が何のためのものか知ろうと、説明書を読み直しました。"
         ],
         "answer": 1,
-        "explanation_ja": "次文で印が再び見えたと述べています。持ち方を変えて親指が印を隠さなくなったと考えられます。",
+        "explanation_ja": "次文で目印が再び見えたと述べています。カメラの向きを変え、親指が目印を隠さなくなったという文が合います。同じ親指で押す、輪を締める、説明書を読むだけでは、目印は見えるようになりません。",
         "kind": "文挿入"
       },
       {
@@ -3832,13 +3832,13 @@
       },
       {
         "choices": [
-          "hang",
+          "translate",
           "discard",
           "market",
           "test"
         ],
         "choices_ja": [
-          "つるす",
+          "翻訳する",
           "廃棄する",
           "販売する",
           "試す"
