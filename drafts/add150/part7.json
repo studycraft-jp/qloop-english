@@ -1604,5 +1604,828 @@
         "evidence": "provided the finish is not touched by the cover"
       }
     ]
+  },
+  {
+    "id": "s821",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "見積書",
+        "title": "金属製の住所板の加工見積もり",
+        "text": "Quote 1028 from Brannelik Etching\nWe have priced the twenty address plates using the sheet metal supplied by your building office. The price covers cutting the plates to size, etching the numbers, and rounding the four corners on each plate. Your maintenance contractor will drill the fixing holes on site, so that task does not appear in the quote.\nThe figures assume that all twenty plates will have numbers of the same height. Please check whether the two plates near the service entrance need to be readable from the street. If they do, we can put larger numbers on those plates without changing their outer dimensions. Let us know before you approve the quote so we can revise the price.\nAfter approval, we will etch one sample plate and show it to you unpainted. The dark finish is applied only after you have checked the depth of the engraving. Bring the sample back if you take it away to view in daylight.",
+        "translation_ja": "ブラネリク・エッチング見積番号1028\n管理事務所から提供された板金を使い、住所板20枚の見積もりを算出しました。寸法に沿った切断、番号のエッチング、各板の四隅を丸くする加工が含まれます。取付穴は貴社の保守業者が現地で開けるため、見積もりには含めていません。\n20枚すべて同じ高さの数字を入れる前提で金額を出しています。業務用入口の近くの2枚は、通りから読み取れる必要があるかご確認ください。必要なら外寸を変えずに、その2枚の数字を大きくできます。価格を改めるため、見積もり承認前にお知らせください。\n承認後、見本の板を1枚エッチングし、未塗装でご覧いただきます。彫りの深さをご確認いただいてから濃色の仕上げを施します。日中の光で見るために見本をお持ち出しの場合は返却してください。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "Smoothing the corners of each plate",
+          "Putting the numbers into the metal",
+          "Cutting the material to the required size",
+          "Making holes for mounting"
+        ],
+        "choices_ja": [
+          "各板の角を丸くすること",
+          "金属に数字を彫り込むこと",
+          "材料を指定寸法に切断すること",
+          "取り付け用の穴を開けること"
+        ],
+        "answer": 3,
+        "explanation_ja": "取付穴は保守業者が現地で開けるので、加工会社の見積もりには含まれません。",
+        "question": "Which task is NOT included in the quote?"
+      },
+      {
+        "choices": [
+          "The size of the characters",
+          "The outdoor mounting location",
+          "The number of corners that are rounded",
+          "The dimensions of the metal blanks"
+        ],
+        "choices_ja": [
+          "文字の大きさ",
+          "屋外での取り付け位置",
+          "角を丸める箇所の数",
+          "加工前の板の寸法"
+        ],
+        "answer": 0,
+        "explanation_ja": "業務用入口近くの2枚は、外寸を変えずに数字だけ大きくできます。",
+        "question": "What could be changed on two plates?",
+        "evidence": "put larger numbers on those plates without changing their outer dimensions"
+      },
+      {
+        "choices": [
+          "Before a sample is first cut out of the sheet",
+          "Once the contractor has drilled every fixing hole",
+          "As soon as the quote reaches the building office",
+          "After the customer examines an unfinished sample"
+        ],
+        "choices_ja": [
+          "金属の板材から最初の見本を切り出す前",
+          "保守業者が取付穴をすべて開けた後",
+          "見積書が建物の事務所に届いた時点",
+          "顧客が未仕上げの見本を確認した後"
+        ],
+        "answer": 3,
+        "explanation_ja": "見本を未塗装で確認し、彫りの深さを見てもらった後に濃色の仕上げを施します。",
+        "question": "When is the finish applied?",
+        "evidence": "only after you have checked the depth of the engraving"
+      }
+    ]
+  },
+  {
+    "id": "s822",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "記事",
+        "title": "青果の箱を使って運ぶ練り土",
+        "text": "Potters borrow a method from fruit packers\nThe pottery workshops in Kelverran used to receive clay in deep buckets. The buckets were durable, but the blocks at the bottom tended to flatten before they reached a workshop. A local grower suggested trying the shallow crates used to carry soft fruit. The clay supplier lined the crates with reusable mats and carried the blocks in a single layer.\nThat solved the flattening problem, but not every crate was suitable. One brand had gaps in the base that left a grid of dents through the mat. The supplier selected crates with a smooth base for the next delivery. The workshops use that clay to make long tiles and say they now spend less time shaping it before rolling.\nThe old buckets are still used to collect clay scraps for recycling. The supplier plans to collect empty crates during those same visits, which avoids adding a separate trip to the weekly route.",
+        "translation_ja": "陶工が青果の梱包方法を取り入れる\nケルヴェランの陶芸工房へは、以前は深いバケツで粘土を届けていた。バケツは丈夫だったが、底にある固まりは工房に着く前につぶれやすかった。地元の栽培業者が柔らかい果物を運ぶ浅い箱を試すよう提案した。粘土の納入業者は箱に再利用できるマットを敷き、粘土を一段で運んだ。\nつぶれる問題は解消したが、すべての箱が適していたわけではない。ある製品は底に隙間があり、マット越しに格子状のくぼみを残した。次回の配送では底が平滑な箱を選んだ。工房では粘土で細長いタイルを作っており、伸ばす前に形を整える時間が減ったという。\n古いバケツは今も再利用に回す粘土くずの回収に使われている。納入業者は同じ訪問時に空箱も回収し、週ごとの巡回に別の便を足さずに済むようにする予定だ。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "The buckets absorbed too much water.",
+          "Some clay lost its shape in transit.",
+          "The workshops were unable to buy soft fruit.",
+          "The reusable mats did not fit the old delivery vehicle."
+        ],
+        "choices_ja": [
+          "バケツが水を吸いすぎた。",
+          "輸送中に粘土の一部が変形した。",
+          "工房が柔らかい果物を買えなかった。",
+          "繰り返し使うマットが古い配送車に収まらなかった。"
+        ],
+        "answer": 1,
+        "explanation_ja": "深いバケツの下の粘土の塊が、配送中につぶれやすかったためです。",
+        "question": "What problem prompted the supplier to try crates?",
+        "evidence": "blocks at the bottom tended to flatten"
+      },
+      {
+        "choices": [
+          "Openings in one kind of container",
+          "Stones stuck in the workshop's rolling tools",
+          "The weight of tiles loaded on top",
+          "The fabric used to line a deep bucket"
+        ],
+        "choices_ja": [
+          "ある種類の容器の底の隙間",
+          "工房の伸ばし道具に挟まった石",
+          "上に積まれたタイルの重さ",
+          "深いバケツに敷いた布"
+        ],
+        "answer": 0,
+        "explanation_ja": "箱の底にある隙間の跡がマット越しに粘土に付いたとあります。",
+        "question": "What caused dents in the earliest trial?",
+        "evidence": "gaps in the base that left a grid of dents"
+      },
+      {
+        "choices": [
+          "It will take place before the weekly deliveries start.",
+          "It will require staff to sort fruit at each workshop.",
+          "It can be combined with an existing pickup.",
+          "It replaces the return of clay scraps altogether."
+        ],
+        "choices_ja": [
+          "週の配送開始前に行われる。",
+          "各工房で職員が果物を仕分ける必要がある。",
+          "従来の回収と一緒に行える。",
+          "粘土くずの返却に全面的に取って代わる。"
+        ],
+        "answer": 2,
+        "explanation_ja": "従来の粘土くず回収と同じ訪問時に空箱を回収し、追加の巡回を避けます。",
+        "question": "What is suggested about the planned crate collection?",
+        "evidence": "collect empty crates during those same visits"
+      }
+    ]
+  },
+  {
+    "id": "s823",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "レビュー",
+        "title": "厚い本を開いたままにするクリップ",
+        "text": "Review: A clip for thick books\nI bought the clip because the heavy recipe book on my kitchen shelf kept closing by itself. The clear arms hold both pages without covering the ingredients. One arm extends farther than the other, which helps when most of the pages are on one side. I can move the shorter arm with my free hand while the book stays open.\nThe underside grips well on a book with a cloth cover. On a thin paperback it sometimes slides toward the spine. The company includes a small pad to improve the grip, but there is no storage slot for that pad. I put mine in the envelope where I keep spare recipe cards.\nI would recommend this to someone reading at a counter. It sticks out too far to carry between the pages when I take a book on the bus. I now remove it after cooking and keep it beside the book.",
+        "translation_ja": "レビュー：厚い本用のクリップ\n台所の棚にある重い料理本が勝手に閉じるので、このクリップを買いました。透明なアームで材料の欄を隠さず両ページを押さえられます。片方のアームがもう片方より長く伸びるので、ページの大半が片側にあるときに便利です。本を開いたまま空いた手で短いほうを動かせます。\n布張りの表紙では裏側がよく固定されます。薄いペーパーバックだと背表紙に向かって滑ることがあります。メーカーは滑り止め用の小さなパッドを付けていますが、パッドを収納する差込口がありません。私は予備のレシピカードを入れている封筒にしまいました。\n調理台で読む人には勧めます。バスに本を持ち込むとき、ページに挟んだまま持ち運ぶには大きく突き出します。今は調理後に外し、本の脇に置いています。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "To replace a missing recipe card",
+          "To organize other books on the shelf",
+          "To keep a large book open",
+          "To carry more ingredients on the bus"
+        ],
+        "choices_ja": [
+          "紛失したレシピカードの代わりにするため",
+          "棚のほかの本を整理するため",
+          "大きな本を開いたままにするため",
+          "バスでより多くの材料を運ぶため"
+        ],
+        "answer": 2,
+        "explanation_ja": "料理本が勝手に閉じるのを防ぐためにクリップを購入しました。",
+        "question": "Why was the product purchased?",
+        "evidence": "kept closing by itself"
+      },
+      {
+        "choices": [
+          "It covers the ingredients on both pages.",
+          "It cannot be used with a thin book.",
+          "Only a cloth recipe envelope can hold it.",
+          "The clip has no place to keep it."
+        ],
+        "choices_ja": [
+          "両ページの材料欄が隠れる。",
+          "薄い本には使えない。",
+          "布製のレシピ封筒でしか保管できない。",
+          "クリップ本体にしまう場所がない。"
+        ],
+        "answer": 3,
+        "explanation_ja": "小さな滑り止め用パッドには本体側の収納場所がありません。",
+        "question": "What issue is mentioned about the extra pad?",
+        "evidence": "there is no storage slot for that pad"
+      },
+      {
+        "choices": [
+          "A reader using a book in transit",
+          "A cook consulting a recipe at a counter",
+          "A person with a book that has a fabric cover",
+          "Someone who needs one hand free to turn pages"
+        ],
+        "choices_ja": [
+          "移動中に本を使う読者",
+          "調理台でレシピを見る料理人",
+          "布張りの本を持っている人",
+          "ページをめくるため片手を空けておきたい人"
+        ],
+        "answer": 0,
+        "explanation_ja": "調理台では便利ですが、ページに挟んだまま移動するには出っ張りすぎると述べています。",
+        "question": "For whom would the clip probably be least convenient?"
+      }
+    ]
+  },
+  {
+    "id": "s824",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "社内文書",
+        "title": "噴射ノズルの試験に使う黄色い紙",
+        "text": "Trial procedure for fine spray nozzles\nA single spray cone can look even to the eye while still delivering more liquid to one side. When you test a nozzle, clip a sheet of the yellow test paper to the holder. The paper turns dark where droplets land. Ordinary white paper absorbs the liquid too quickly for small differences to remain visible.\nClip the sheet with its arrow pointing toward the controls before the ten-second spray, and then photograph the whole sheet. The arrow printed along the top of the paper must be visible in the image. It identifies which side of the nozzle faced the controls during the test. If you clip the paper in upside down before spraying, the maintenance team may investigate the wrong side.\nUse a separate sheet for every run. If you need to test the same fitting twice, record the second run on a fresh sheet and save both images in the same folder. Do not erase the earlier photograph even if the pattern improves.",
+        "translation_ja": "細霧ノズルの試験手順\n一つの霧の広がりは目で見ると均等でも、実際には片側に多くの液が届くことがあります。ノズルを試験する際はホルダーに黄色い試験紙を留めてください。液滴が当たったところは色が濃くなります。一般の白い紙は吸収が早く、小さな差が見える状態で残りません。\n10秒間噴射する前に、矢印を操作部に向けて紙を留め、その後、紙全体を撮影します。紙の上端に印刷された矢印が画像に写る必要があります。それで試験時にノズルのどちら側が操作部を向いていたか特定できます。噴射前に紙を上下逆に留めると、保守担当が誤った側を調べる恐れがあります。\n毎回別の紙を使ってください。同じ部品を2回試す必要があるなら、2回目は新しい紙に吹き付け、両方の画像を同じフォルダーに保存します。霧の分布が改善しても、前の写真を消さないでください。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "To assess how evenly a component sprays",
+          "To show how to repair a paper holder",
+          "To select a new color for the control panel",
+          "To replace the nozzle during every run"
+        ],
+        "choices_ja": [
+          "部品がどれほど均一に噴射するか調べるため",
+          "紙用ホルダーの修理方法を示すため",
+          "操作盤の新しい色を選ぶため",
+          "実施ごとにノズルを交換するため"
+        ],
+        "answer": 0,
+        "explanation_ja": "噴霧に偏りがないか、液滴で色が変わる紙を使って調べます。",
+        "question": "What is the main purpose of the procedure?"
+      },
+      {
+        "choices": [
+          "It leaves dark marks on the control panel.",
+          "It hides small variations too soon.",
+          "It turns the arrows toward the wrong side.",
+          "It cannot be clipped into the yellow holder."
+        ],
+        "choices_ja": [
+          "操作盤に濃い跡を残すから。",
+          "小さな分布の違いがすぐに見えなくなるから。",
+          "矢印を逆側に向けてしまうから。",
+          "黄色いホルダーに留められないから。"
+        ],
+        "answer": 1,
+        "explanation_ja": "普通の白紙は液を吸うのが早く、小さな分布の違いが見える状態で残りません。",
+        "question": "Why is ordinary white paper unsuitable?",
+        "evidence": "absorbs the liquid too quickly"
+      },
+      {
+        "choices": [
+          "The speed of the spray cone",
+          "The number of earlier photographs",
+          "The orientation during the trial",
+          "The amount of liquid held by the nozzle"
+        ],
+        "choices_ja": [
+          "霧が広がる速度",
+          "以前の写真の枚数",
+          "試験中の向き",
+          "ノズルが保持できる液体の量"
+        ],
+        "answer": 2,
+        "explanation_ja": "写っている矢印から、試験時にノズルのどちらが操作部を向いていたか分かります。",
+        "question": "What does the arrow show?",
+        "evidence": "which side of the nozzle faced the controls"
+      },
+      {
+        "choices": [
+          "Delete the image with the less even pattern.",
+          "Photograph the paper from the other side.",
+          "Spray both times onto one piece of paper.",
+          "Retain the two views together."
+        ],
+        "choices_ja": [
+          "分布がより不均一な画像を消す。",
+          "紙の反対側から撮影する。",
+          "同じ紙一枚に2回とも噴射する。",
+          "2枚の画像をまとめて保存する。"
+        ],
+        "answer": 3,
+        "explanation_ja": "別々の紙を使い、両方の写真を同じ場所に保存する指示です。",
+        "question": "What should an employee do after testing a fitting twice?",
+        "evidence": "save both images in the same folder"
+      }
+    ]
+  },
+  {
+    "id": "s825",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "手紙",
+        "title": "修了証の氏名の省略を元に戻す依頼",
+        "text": "Dear Ms. Terovek,\nThank you for sending my certificate from the training program. The envelope and the covering letter both use my full name. On the certificate itself, however, my middle name has been reduced to an initial. My employer checks qualifications against its staff register, and the register does not use initials.\nI have attached a copy of the enrollment page, where the name appears exactly as the employer requires it. Please use that spelling if you can reissue the certificate. The course title and completion date are correct. I do not need a second printed copy if a signed electronic version will be available by the end of next week.\nPlease let me know whether I should mail back the original. I have not written on it or added an explanatory note, as I understand that your office may need the original to cancel its number before issuing a new one. That way I can give our records team a single clear document.",
+        "translation_ja": "テロヴェク様\n研修の修了証をお送りいただき、ありがとうございます。封筒と添え状はどちらも私の氏名を省略せず記載しています。ただし、修了証本体ではミドルネームが頭文字のみです。勤務先では職員名簿と照合して資格を確認しますが、名簿は頭文字を使いません。\n勤務先が求める表記どおりの氏名が記載された受講登録ページの写しを添付しました。再発行できる場合は、そのつづりを使ってください。講座名と修了日は正しいです。来週末までに署名入りの電子版を受け取れるなら、印刷版は重ねていただく必要はありません。\n元の証書を返送する必要があればお知らせください。新しいものを発行する前に、そちらの事務局が元の証書番号を無効にするため原本を必要とするかもしれないと思い、原本への書き込みや注記はしていません。そうすれば勤務先の記録担当者に、確認しやすい書類を一つ提出できます。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "The envelope was addressed to the wrong employer.",
+          "The program finished on a different date.",
+          "The printed letter lacked a signature from the office.",
+          "A name is abbreviated on the credential."
+        ],
+        "choices_ja": [
+          "封筒が別の勤務先宛てになっていた。",
+          "研修の修了日が異なっていた。",
+          "印刷された手紙には事務局の署名がなかった。",
+          "修了証で氏名の一部が省略されている。"
+        ],
+        "answer": 3,
+        "explanation_ja": "修了証ではミドルネームが頭文字だけになっています。",
+        "question": "What problem did the sender find?",
+        "evidence": "my middle name has been reduced to an initial"
+      },
+      {
+        "choices": [
+          "A current list of training courses",
+          "The employee register held at the office",
+          "The explanatory note added to the certificate",
+          "The attached registration record"
+        ],
+        "choices_ja": [
+          "現在の研修講座一覧",
+          "事務局が保管している職員名簿",
+          "証書に書き加えた説明",
+          "添付された受講登録の記録"
+        ],
+        "answer": 3,
+        "explanation_ja": "勤務先の要件に合う氏名表記は、添付した受講登録ページで確認できます。",
+        "question": "Where can the office check what spelling to use?",
+        "evidence": "a copy of the enrollment page"
+      },
+      {
+        "choices": [
+          "An unsigned image of the enrollment page",
+          "An authenticated digital document delivered on time",
+          "A letter altering the course title and date",
+          "An electronic copy with initials left in place"
+        ],
+        "choices_ja": [
+          "署名のない受講登録ページの画像",
+          "期限内に受け取れる署名付きの電子文書",
+          "講座名と日付を変更する手紙",
+          "頭文字を残したままの電子版"
+        ],
+        "answer": 1,
+        "explanation_ja": "来週末までに正しい名前の署名入り電子版を受け取れるなら、もう一部印刷する必要はないと伝えています。",
+        "question": "What would the sender accept instead of another printed copy?",
+        "evidence": "a signed electronic version will be available by the end of next week"
+      },
+      {
+        "choices": [
+          "It might be needed for an administrative step.",
+          "It must be framed before the end of next week.",
+          "Its printed number is no longer legible.",
+          "The employer has already signed the original."
+        ],
+        "choices_ja": [
+          "事務手続きに必要になる可能性があるから。",
+          "来週末までに額に入れる必要があるから。",
+          "印刷されている番号がもう読めないから。",
+          "勤務先が原本にすでに署名したから。"
+        ],
+        "answer": 0,
+        "explanation_ja": "事務局が再発行前に元の証書番号を無効にするため、原本が必要かもしれないと考えています。",
+        "question": "Why has the sender left the original unmarked?",
+        "evidence": "may need the original to cancel its number"
+      }
+    ]
+  },
+  {
+    "id": "s826",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "お知らせ",
+        "title": "給水口の表示が点滅する場合",
+        "text": "Bottle filling at the east courtyard\nA small screen has been fitted above the bottle filler at Loredvek Center. It gives an estimate of how much water has gone into a bottle since the tap opened. It does not show the amount already in your bottle. Please hold your bottle firmly on the shelf while you fill it, especially if it has a rounded base.\nThe last figure remains on the display for thirty seconds after the tap closes. If another user has just left, wait for the screen to clear before opening the tap. A blinking zero means the device is ready for a new filling. The screen works independently of the tap and does not control the flow.\nA staff member will check the display each morning before the courtyard opens. If it stays blank while water is flowing, note which tap you used. Report the issue at the main desk rather than trying the switches behind the filler.",
+        "translation_ja": "東中庭のボトル給水\nロレドヴェク・センターのボトル給水口の上に小さな画面を取り付けました。栓を開けてからボトルに入った水の量の目安が出ます。ボトルにもともと入っていた量は表示しません。特に底が丸いボトルは、給水中に棚の上でしっかり支えてください。\n最後の数値は栓を閉めてから30秒間画面に残ります。前の利用者が離れたばかりなら、画面の数字が消えるのを待って栓を開けてください。0が点滅すれば次の給水の準備ができた合図です。画面は栓と独立して動き、流量は制御しません。\n中庭が開く前に、毎朝スタッフが画面を点検します。水が出ているのに表示が空白のままなら、どの栓を使ったか控えてください。給水口の裏のスイッチを試さず、総合窓口に報告してください。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "The amount left in the center's water supply",
+          "The time until the tap next opens",
+          "The volume dispensed during the current use",
+          "The total volume a bottle can hold"
+        ],
+        "choices_ja": [
+          "センターの給水施設に残っている水の量",
+          "次に栓が開くまでの時間",
+          "今回の利用で出た水の量",
+          "ボトル全体の容量"
+        ],
+        "answer": 2,
+        "explanation_ja": "栓を開けてから給水口が出した水量の目安です。",
+        "question": "What does the display estimate?",
+        "evidence": "water has gone into a bottle since the tap opened"
+      },
+      {
+        "choices": [
+          "The staff will open the courtyard in thirty seconds.",
+          "The next use can be measured.",
+          "Water is already flowing into the bottle.",
+          "The water contains nothing left from the previous user."
+        ],
+        "choices_ja": [
+          "30秒後に職員が中庭を開ける。",
+          "次の給水量を計測できる。",
+          "水がすでにボトルに流れ込んでいる。",
+          "前の利用者の水は一切残っていない。"
+        ],
+        "answer": 1,
+        "explanation_ja": "0の点滅は次の給水の計測が可能であるという合図です。",
+        "question": "What is a flashing zero an indication of?",
+        "evidence": "A blinking zero means the device is ready"
+      },
+      {
+        "choices": [
+          "Turn the switches behind the screen off and on.",
+          "Switch to a bottle with a rounded base.",
+          "Identify the outlet and tell staff.",
+          "Wait thirty seconds before closing the tap."
+        ],
+        "choices_ja": [
+          "画面の裏のスイッチを切って入れ直す。",
+          "底の丸いボトルに替える。",
+          "使用した給水口を明らかにして職員に伝える。",
+          "栓を閉める前に30秒待つ。"
+        ],
+        "answer": 2,
+        "explanation_ja": "水が流れても表示がない場合はどの栓かを控え、総合窓口に報告します。",
+        "question": "What should a visitor do if the measurement is missing during filling?",
+        "evidence": "note which tap you used. Report the issue at the main desk"
+      },
+      {
+        "choices": [
+          "Show a number after the tap is shut",
+          "Keep track of liquid dispensed into a container",
+          "Adjust how the water comes out",
+          "Indicate when a new user can begin"
+        ],
+        "choices_ja": [
+          "栓を閉めたあとに数字を表示する",
+          "容器に入った液体の量を計測する",
+          "水の出方を調整する",
+          "次の人が使い始められる時点を示す"
+        ],
+        "answer": 2,
+        "explanation_ja": "画面は栓とは独立しており、水の流れは制御しません。",
+        "question": "What does the text say the screen cannot do?",
+        "evidence": "does not control the flow"
+      }
+    ]
+  },
+  {
+    "id": "s827",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "メール",
+        "title": "部内ポッドキャスト用の質問の整理",
+        "text": "To: Contributors to the monthly staff audio bulletin\nSubject: Recording questions for the first issue\nSeveral of you have offered to take part in the new audio bulletin. The first issue will include short questions for the new operations lead. Please record each question in a separate file. This makes it possible for us to change the order without asking you to record the entire list again.\nSay your department's name within the recording if your question concerns that department. Leave your own name out of the audio. The editor will use the name in your email to contact you if a colleague has already submitted a similar question, but your name will not be played in the bulletin.\nIf the operations lead answers a question in writing, a colleague will read that reply into the recorder. It will be introduced as a written answer so listeners know that the lead did not take part in the recording session.",
+        "translation_ja": "宛先：月例社内音声だよりへの寄稿者\n件名：初回の質問を録音する方法\n新しい音声だよりへの参加を申し出てくださった皆さん、ありがとうございます。初回は新しい運営責任者への短い質問を取り上げます。質問は1件ずつ別のファイルに録音してください。そうすれば、全質問を録り直さずに並びを変えられます。\n部署に関する質問なら、録音の中でその部署名を言ってください。ご自身の名前は音声に入れません。編集者は同僚が似た質問をすでに送ってきた場合にご連絡するためメールの氏名を使いますが、だよりで氏名は流しません。\n運営責任者が質問に書面で回答した場合は、同僚がその回答を読み上げて録音します。責任者が録音に参加したわけではないと聞き手に分かるよう、書面の回答と紹介します。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "To allow flexible sequencing during editing",
+          "To prevent staff from naming their department",
+          "To make it possible for the lead to speak twice",
+          "To distinguish the monthly bulletin from written email"
+        ],
+        "choices_ja": [
+          "編集時に自由に順番を変えられるようにするため",
+          "寄稿者が部署名を言わないようにするため",
+          "責任者が2回話せるようにするため",
+          "月例だよりをメール本文と見分けるため"
+        ],
+        "answer": 0,
+        "explanation_ja": "録音を小分けにすると全部を録り直さずに質問順を変えられます。",
+        "question": "Why should each question have its own recording?",
+        "evidence": "change the order without asking you to record the entire list again"
+      },
+      {
+        "choices": [
+          "The department involved in the question",
+          "The contributor's identity",
+          "The question about the operations lead",
+          "The editor's notice about a written reply"
+        ],
+        "choices_ja": [
+          "質問に関わる部署名",
+          "寄稿者自身の名前",
+          "運営責任者への質問",
+          "編集者による書面回答の案内"
+        ],
+        "answer": 1,
+        "explanation_ja": "質問を録音する人自身の氏名は音声に入れません。",
+        "question": "Which detail should be omitted from recordings?",
+        "evidence": "Leave your own name out of the audio."
+      },
+      {
+        "choices": [
+          "Another person will voice it for the bulletin.",
+          "The editor will omit it from the recording.",
+          "The lead will have to attend another session.",
+          "The contributor will rewrite the answer as a different question."
+        ],
+        "choices_ja": [
+          "別の人がだより用に読み上げる。",
+          "編集者が録音から除外する。",
+          "責任者が別の録音に出席しなければならない。",
+          "寄稿者が別の質問として回答を書き換える。"
+        ],
+        "answer": 0,
+        "explanation_ja": "責任者が書面で答えた場合は、同僚が読み上げて録音します。",
+        "question": "What will happen if a reply is provided in writing?",
+        "evidence": "a colleague will read that reply into the recorder"
+      }
+    ]
+  },
+  {
+    "id": "s828",
+    "format": "double",
+    "passages": [
+      {
+        "docType": "社内文書",
+        "title": "標本写真の再利用と再撮影の手順",
+        "text": "Reusing photographs in tool maintenance sheets\nFor a manual update, existing photographs can be reused if the pictured grip and control layout are the same. An image can be mirrored only if it does not contain text or a direction arrow. Contact the workshop if a new photo is needed. State which detail is missing so they can take a single close-up instead of photographing the entire tool.\nAll finished pages go through a separate illustration check before they are sent to the printer. The check is done from a digital proof.",
+        "translation_ja": "工具保守票での写真の再利用\n取扱手引を更新する際、写真の持ち手と操作部の配置が同じなら既存の写真を使えます。文字や向きの矢印を含まない場合に限り、画像を左右反転できます。新しい写真が必要なら工房に連絡し、不足している箇所を伝えてください。工具全体でなく1枚の接写で済ませられます。\n完成ページは印刷所へ送る前に別途図版の確認を受けます。確認にはデジタル校正紙を使います。"
+      },
+      {
+        "docType": "メール",
+        "title": "左手用モデルの矢印の扱い",
+        "text": "Subject: Control photo for the new left-handed model\nThe profile shot for the current model is fine. The only change to the manual concerns the close-up of the release lever. On the left-handed tool the lever is on the opposite side. Mirroring our present close-up would put the lever in the right place, but the photo includes an arrow printed on the grip.\nThe arrow appears on every model and customers need to know which direction to move the lever. Please choose a way to show both details correctly.",
+        "translation_ja": "件名：新しい左手用モデルの操作部写真\n現行モデルの側面写真は問題ありません。手引の変更点は解除レバーの接写だけです。左手用工具ではレバーが反対側にあります。今の接写を左右反転すればレバーは正しい側に来ますが、写真には持ち手に印刷された矢印が入っています。\nすべてのモデルに矢印があり、使用者はレバーをどちらに動かすか知る必要があります。両方を正しく示す方法を選んでください。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "After customers use the first printed guide",
+          "While the original tool is being assembled",
+          "As soon as an arrow is printed on each grip",
+          "Before it is submitted for printing"
+        ],
+        "choices_ja": [
+          "客が初版の手引を使った後",
+          "元の工具を組み立てている間",
+          "各持ち手に矢印を印刷し終えた時点",
+          "印刷に出す前"
+        ],
+        "answer": 3,
+        "explanation_ja": "完成ページは印刷所に送る前に図版チェックを受けます。",
+        "question": "When is a completed page checked?",
+        "evidence": "a separate illustration check before they are sent to the printer"
+      },
+      {
+        "choices": [
+          "The grip no longer displays any marking.",
+          "A release control was moved.",
+          "A new entire body profile was introduced.",
+          "A different arrow was added to every model."
+        ],
+        "choices_ja": [
+          "持ち手に表示がなくなった。",
+          "解除用の操作部が移動した。",
+          "本体全体の側面形状が変わった。",
+          "すべてのモデルに異なる矢印が付いた。"
+        ],
+        "answer": 1,
+        "explanation_ja": "左手用モデルでは解除レバーが逆側にあります。",
+        "question": "How did the tool change?",
+        "evidence": "the lever is on the opposite side"
+      },
+      {
+        "choices": [
+          "Request a fresh close-up of the release control.",
+          "Flip the existing photo with the arrow in it.",
+          "Order a new set of photographs of the entire tool.",
+          "Keep the old release picture and turn the printed page sideways."
+        ],
+        "choices_ja": [
+          "解除操作部の新しい接写を依頼する。",
+          "矢印の写った既存写真を反転する。",
+          "工具全体を写す写真一式を新たに依頼する。",
+          "旧写真を残し印刷ページを横向きにする。"
+        ],
+        "answer": 0,
+        "explanation_ja": "規定では矢印入り写真は反転できません。メールによると変更はレバー周辺だけなので、新しい接写1枚を頼む方法が合います。",
+        "question": "What should the manual editor do?"
+      },
+      {
+        "choices": [
+          "How the print proof was produced",
+          "Where to order a complete copy of the manual",
+          "Which way the control operates",
+          "What camera the workshop used for the profile"
+        ],
+        "choices_ja": [
+          "印刷用校正紙を作った方法",
+          "手引全体をどこで注文するか",
+          "操作部を動かす向き",
+          "工房が側面写真に使ったカメラ"
+        ],
+        "answer": 2,
+        "explanation_ja": "顧客が解除レバーをどちらに動かせばよいか分かる必要があります。",
+        "question": "What does the sender say must be clear to the customer?",
+        "evidence": "which direction to move the lever"
+      }
+    ]
+  },
+  {
+    "id": "s829",
+    "format": "double",
+    "passages": [
+      {
+        "docType": "お知らせ",
+        "title": "ボランティア感謝会の着席案内",
+        "text": "Seating for the volunteer appreciation hour\nThe evening gathering at Plenarick Hall includes a short presentation followed by a buffet in the same room. Guests invited to receive a certificate should sit beside the center aisle in the first two rows. Volunteers who only intend to join the buffet can arrive after the presentation and find a seat near the back. Please do not save front-row chairs with bags.\nThe welcome starts at 6:15 and takes five minutes. The certificate presentation takes another twenty minutes. The buffet begins as soon as the presentation ends. The first two rows are reserved until the presentation is over.",
+        "translation_ja": "ボランティア感謝会の座席\nプレナリック公会堂の夕方の集まりでは、短い表彰のあと同じ部屋でビュッフェを行います。証書を受け取る招待客は中央通路脇の前から2列までに座ってください。ビュッフェだけに参加するボランティアは表彰後に到着し、後方で席を探せます。バッグで前列の椅子を確保しないでください。\n歓迎の挨拶は6時15分に始まり、5分です。そのあと表彰に20分かかります。表彰が終わり次第ビュッフェが始まります。最初の2列は表彰が終わるまで確保します。"
+      },
+      {
+        "docType": "メール",
+        "title": "証書の受け取りを辞退する連絡",
+        "text": "To: Event desk\nI was invited to receive a certificate, but I have asked for it to be mailed instead. My shift will end too late for me to take part in the presentation. I can still come for the food if I arrive just as it starts. Please release the aisle seat you had put aside for me.\nMy colleague has a certificate to receive in person and will be there before the welcome. Please leave her reservation in place.",
+        "translation_ja": "宛先：催事窓口\n証書を受け取る招待をいただきましたが、郵送をお願いしました。勤務終了が遅く、表彰には参加できません。食事開始ちょうどに着けばビュッフェには行けます。私のために確保された通路脇の席は解放してください。\n同僚は対面で証書を受け取り、歓迎の挨拶より前に到着します。同僚の席は変更しないでください。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "Directly behind the buffet near the back",
+          "Outside the room until their names are called",
+          "Near the front, along the central passage",
+          "Anywhere bags have been placed on chairs"
+        ],
+        "choices_ja": [
+          "後方のビュッフェのすぐ後ろ",
+          "名前が呼ばれるまで部屋の外",
+          "前方の中央通路沿い",
+          "椅子にバッグが置かれている場所ならどこでも"
+        ],
+        "answer": 2,
+        "explanation_ja": "表彰を受ける人は前2列にある中央通路の脇に着席する案内です。",
+        "question": "Where should certificate recipients sit?",
+        "evidence": "beside the center aisle in the first two rows"
+      },
+      {
+        "choices": [
+          "At about 6:15",
+          "At about 6:40",
+          "At about 6:20",
+          "At about 7:00"
+        ],
+        "choices_ja": [
+          "6時15分ごろ",
+          "6時40分ごろ",
+          "6時20分ごろ",
+          "7時ごろ"
+        ],
+        "answer": 1,
+        "explanation_ja": "メールではビュッフェ開始と同時の到着を希望しています。案内によると挨拶は6時15分から5分、その後に表彰20分なので、開始は6時40分です。",
+        "question": "When should the sender aim to arrive?"
+      },
+      {
+        "choices": [
+          "Send it by post.",
+          "Give it to the colleague at the welcome.",
+          "Place it on a front-row chair.",
+          "Present it at the start of the buffet."
+        ],
+        "choices_ja": [
+          "郵送する。",
+          "歓迎の挨拶で同僚に渡す。",
+          "前列の椅子に置く。",
+          "ビュッフェ開始時に手渡す。"
+        ],
+        "answer": 0,
+        "explanation_ja": "対面での受け取りに間に合わないため郵送を頼みました。",
+        "question": "What has the sender asked to be done with the certificate?",
+        "evidence": "asked for it to be mailed instead"
+      },
+      {
+        "choices": [
+          "Arriving after the buffet begins",
+          "Moving to the back row for the presentation",
+          "Picking up both certificates without attending",
+          "Keeping the place reserved by the aisle"
+        ],
+        "choices_ja": [
+          "ビュッフェが始まった後に来ること",
+          "表彰時に後列へ移動すること",
+          "式に出ずに証書を2枚受け取ること",
+          "確保済みの通路脇の席を使うこと"
+        ],
+        "answer": 3,
+        "explanation_ja": "同僚は対面で証書を受け取るので、前方の通路脇に座る案内に当てはまります。メールでも同僚の予約は維持するよう依頼しています。",
+        "question": "What would be appropriate for the colleague?"
+      }
+    ]
+  },
+  {
+    "id": "s830",
+    "format": "triple",
+    "passages": [
+      {
+        "docType": "お知らせ",
+        "title": "ツアーの貸出機器の帰着確認",
+        "text": "Return point for guide receivers\nVisitors on the Morvessan Tunnel tour can borrow receivers to hear the guide. Each receiver has a number on the back. Please return it to the attendant at the exit, even if a guide helped you change receivers during the tour. If you return a different number from the one on your slip, tell the attendant before you leave. They can read the equipment log at the exit desk. Spare batteries can be placed in a tray beside that desk.",
+        "translation_ja": "案内用受信機の返却先\nモルヴェッサン・トンネルの見学では、案内役の声を聞く受信機を借りられます。各受信機の背面に番号があります。途中で案内役に受信機を替えてもらった場合も、出口の係員に返してください。控えと異なる番号を返す場合は、帰る前に係員へお伝えください。出口の机で機材記録を確認できます。予備の電池はその机の隣のトレーに置けます。"
+      },
+      {
+        "docType": "チャット",
+        "title": "途中で貸し替えた機器",
+        "text": "Guide team chat\nVarell, 2:16: The visitor heading to the exit in a blue coat had unit 41 on her slip. It produced a crackling sound near the lower steps. I took it back and handed her unit 52. I left 41 beside the battery cabinet with a note for maintenance.\nNivren, 2:19: Thanks. I can see the message, but the replacement line in the equipment log has not been filled in. I'll add it before the next group leaves.",
+        "translation_ja": "案内班のチャット\nヴァレル、2時16分：青いコートで出口へ向かった方の控えは41番でした。下の階段付近で雑音が出たので、41番を引き取り52番を渡しました。41番は保守担当へのメモを付け、電池棚の横に置きました。\nニヴレン、2時19分：ありがとう。メッセージは見えますが、機材記録の交換欄がまだ空いています。次の組が出発する前に記入します。"
+      },
+      {
+        "docType": "メール",
+        "title": "出口机で控えを照合する依頼",
+        "text": "To: The exit attendant\nA woman with a blue coat called after her visit. She says she handed the receiver directly to a guide beside the last display rather than taking it to the exit desk. The lending system still shows an open return for 41, the number on her slip. Please check for the replacement unit with the last guide before calling her back. If it is there, close the loan using the guide's note. Do not ask the visitor to come back until we know it is missing.",
+        "translation_ja": "宛先：出口の係員\n青いコートの女性から見学後に電話がありました。出口の机に持っていかず、最後の展示のそばで案内役へ直接受信機を渡したとのことです。貸出システムでは控えにある41番が未返却のままです。折り返し電話する前に、最後にいた案内役へ交換後の機器を確認してください。見つかれば案内役の記録を使って貸出を終了してください。紛失と分かるまでは女性に戻るよう求めないでください。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "In the battery tray by the desk",
+          "Beside the guide at the last display",
+          "By the cabinet near the lower steps",
+          "At the counter on the way out"
+        ],
+        "choices_ja": [
+          "窓口脇の電池用トレー",
+          "最後の展示そばの案内役の所",
+          "下の階段近くの棚のそば",
+          "出口の窓口"
+        ],
+        "answer": 3,
+        "explanation_ja": "途中で交換しても、一般の返却先は出口の係員です。",
+        "question": "Where are visitors generally told to hand back a receiver?",
+        "evidence": "return it to the attendant at the exit"
+      },
+      {
+        "choices": [
+          "It was making unwanted noise.",
+          "The printed numbers on the back had faded.",
+          "The group needed receivers with a different guide.",
+          "The exit desk had been closed early."
+        ],
+        "choices_ja": [
+          "不要な雑音が出ていたから。",
+          "背面の番号表示が消えかけていたから。",
+          "組が別の案内役に対応した受信機を必要としたから。",
+          "出口の窓口が早く閉まったから。"
+        ],
+        "answer": 0,
+        "explanation_ja": "下の階段近くでパチパチという雑音が出たので変更しました。",
+        "question": "Why did the guide replace the first unit?",
+        "evidence": "It produced a crackling sound"
+      },
+      {
+        "choices": [
+          "Unit 41",
+          "Unit 52",
+          "Unit 19",
+          "Unit 16"
+        ],
+        "choices_ja": [
+          "41番",
+          "52番",
+          "19番",
+          "16番"
+        ],
+        "answer": 1,
+        "explanation_ja": "メールでは案内役に実際に渡した交換後の受信機を探すよう頼み、チャットでは41番と交換したのは52番と分かります。",
+        "question": "Which receiver should the attendant look for with the last guide?"
+      },
+      {
+        "choices": [
+          "Take unit 41 to the visitor's home.",
+          "Add a new sign to the battery cabinet.",
+          "Update the loan equipment record.",
+          "Replace a receiver after the next group leaves."
+        ],
+        "choices_ja": [
+          "41番を来館者の自宅に届ける。",
+          "電池棚に新しい表示を加える。",
+          "貸出機材の記録を更新する。",
+          "次の組が出発した後に受信機を交換する。"
+        ],
+        "answer": 2,
+        "explanation_ja": "交換欄が未記入なので、次の組の出発前に追記する予定だと述べています。",
+        "question": "What did Nivren plan to do?",
+        "evidence": "I'll add it before the next group leaves."
+      },
+      {
+        "choices": [
+          "Mark the transaction complete.",
+          "Make the visitor return in person.",
+          "Give the spare batteries to the last guide.",
+          "Discard the number printed on the original slip."
+        ],
+        "choices_ja": [
+          "貸出を完了扱いにする。",
+          "来館者にもう一度来てもらう。",
+          "最後の案内役に予備電池を渡す。",
+          "元の控えに印刷された番号を破棄する。"
+        ],
+        "answer": 0,
+        "explanation_ja": "交換後の受信機が見つかれば、案内役の記録をもとに貸出を終了します。",
+        "question": "What should staff do if the replacement is found?",
+        "evidence": "close the loan using the guide's note"
+      }
+    ]
   }
 ]
