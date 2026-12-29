@@ -1558,5 +1558,785 @@
         "question_ja": "なぜ新しい暗証番号を要求しないよう案内していますか。"
       }
     ]
+  },
+  {
+    "id": "t521",
+    "part": 4,
+    "topic": "社内連絡",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Some of you have asked why there are two pads on the desks in the interview booths. Before we open the doors, let me explain. The lined pad is for your notes. The plain pad is for candidates who want to sketch a response to one of the tasks."
+      },
+      {
+        "s": 0,
+        "text": "The plain pad isn't a record. If a candidate wants to take their sketch with them, let them do so after you have written down what they explained. If they leave it, put it in the locked recycling bin with any spare sheets containing their name. Use a clean pad for the next person."
+      }
+    ],
+    "translation_ja": "面接ブースの机になぜ用紙が2冊あるのか、何人かから質問を受けました。開場前に説明します。罫線入りは皆さんのメモ用で、無地は課題の回答を図にしたい応募者用です。\n\n無地の用紙は記録として残すものではありません。応募者が下絵を持ち帰りたい場合は、その人が説明した内容を書き留めてから渡してください。置いていった場合は、氏名が書いてある予備用紙と一緒に施錠された再資源化箱に入れます。次の人には新しい用紙を使ってください。",
+    "questions": [
+      {
+        "choices": [
+          "People assessing job applicants",
+          "Staff emptying the recycling bins",
+          "People waiting to be interviewed",
+          "Workers building interview booths"
+        ],
+        "choices_ja": [
+          "応募者を評価する担当者",
+          "再資源化箱を空にする職員",
+          "面接を待つ応募者",
+          "面接ブースを設営する作業員"
+        ],
+        "answer": 0,
+        "explanation_ja": "応募者に課題を出し、回答を記録する面接担当者に話しています。",
+        "question": "Who most likely are the listeners?",
+        "question_ja": "聞き手はおそらくどのような人たちですか。"
+      },
+      {
+        "choices": [
+          "A sketch need not be retained after its content is noted.",
+          "Interview notes should omit candidates' explanations.",
+          "The recycling bin is reserved for unused plain sheets.",
+          "Applicants must put all answers on lined paper."
+        ],
+        "choices_ja": [
+          "内容を控えた後に下絵を保管する必要はないから。",
+          "面接メモから応募者の説明を省くべきだから。",
+          "再資源化箱は未使用の無地用紙専用だから。",
+          "応募者はすべての回答を罫線入り用紙に書く必要があるから。"
+        ],
+        "answer": 0,
+        "explanation_ja": "応募者の説明を書き留めれば、下絵自体は応募者に渡すか処分してよいと示しています。",
+        "question": "Why does the speaker say, \"The plain pad isn't a record.\"?",
+        "question_ja": "話し手はなぜ「無地の用紙は記録として残すものではありません」と言いますか。"
+      },
+      {
+        "choices": [
+          "A copy of the previous sketch",
+          "Fresh paper for drawing",
+          "A list of names from the lined pad",
+          "A key to the recycling bin"
+        ],
+        "choices_ja": [
+          "前の人が描いた下絵の写し",
+          "図を描くための新しい用紙",
+          "罫線入り用紙に記された氏名一覧",
+          "再資源化箱の鍵"
+        ],
+        "answer": 1,
+        "explanation_ja": "次の応募者には何も書かれていない用紙を出すよう指示しています。",
+        "question": "What should listeners provide for the next person?",
+        "question_ja": "次の人には何を用意する必要がありますか。"
+      }
+    ]
+  },
+  {
+    "id": "t522",
+    "part": 4,
+    "topic": "留守番電話",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Hello, this is the technician from Sorvek Signworks. I checked the bracket that's holding your projecting sign. One of the arms is bent, but the wall anchors and the sign itself are fine. I can replace the arm without taking the sign down for more than a few minutes."
+      },
+      {
+        "s": 0,
+        "text": "There's one catch. The ladder won't reach from your doorway, because there are steps directly underneath. I'd like to put its feet in the level space outside the shop next door. I need their manager's permission before I can begin. Could you let me know when that manager is usually there?"
+      }
+    ],
+    "translation_ja": "こんにちは、ソルヴェク看板工事の技術者です。突き出し看板を固定している金具を確認しました。腕金の一つが曲がっていますが、壁のアンカーと看板本体には問題ありません。看板を外す時間は数分で、腕金を交換できます。\n\n一つだけ問題があります。看板の真下に段差があるので、お店の入口からははしごが届きません。隣のお店の前の平らな場所にはしごの脚を置きたいです。作業を始める前にそちらの店長の許可が必要です。その店長はたいていいつ店にいるか教えていただけますか。",
+    "questions": [
+      {
+        "choices": [
+          "The steps below the entrance",
+          "The entire sign above the doorway",
+          "Both wall anchors behind the sign",
+          "Part of the support assembly"
+        ],
+        "choices_ja": [
+          "入口の下の階段",
+          "入口上の看板全体",
+          "看板の後ろにある両方のアンカー",
+          "支え金具の一部"
+        ],
+        "answer": 3,
+        "explanation_ja": "看板本体や壁のアンカーは無事で、交換が必要なのは曲がった腕金です。",
+        "question": "What item needs changing?",
+        "question_ja": "何を交換する必要がありますか。"
+      },
+      {
+        "choices": [
+          "The sign has to come down for an entire day.",
+          "Access depends on another shop's approval.",
+          "The wall anchors cannot be reached from any ladder.",
+          "The correct replacement arm is no longer available."
+        ],
+        "choices_ja": [
+          "看板を一日中外しておく必要があるから。",
+          "作業場所への立入りに隣店の許可が要るから。",
+          "どのはしごでも壁のアンカーまで届かないから。",
+          "適切な交換用腕金が手に入らないから。"
+        ],
+        "answer": 1,
+        "explanation_ja": "階段を避けて隣店の前にはしごを置く必要があり、その店の許可が要るという条件を切り出しています。",
+        "question": "Why does the speaker say, \"There's one catch.\"?",
+        "question_ja": "話し手はなぜ「一つだけ問題があります」と言いますか。"
+      },
+      {
+        "choices": [
+          "How many steps are below the sign",
+          "When the sign was first installed",
+          "When a neighboring manager is available",
+          "Which bracket arm the shop wants to order"
+        ],
+        "choices_ja": [
+          "看板の下に段が何段あるか",
+          "看板を最初に付けた時期",
+          "隣の店長がいついるか",
+          "店がどの腕金を注文したいか"
+        ],
+        "answer": 2,
+        "explanation_ja": "隣店の店長がふだんいつ店にいるか尋ねています。",
+        "question": "What information does the listener need to provide?",
+        "question_ja": "聞き手はどんな情報を伝える必要がありますか。"
+      }
+    ]
+  },
+  {
+    "id": "t523",
+    "part": 4,
+    "topic": "店内放送",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Customers choosing paint today, please don't shake the transparent test pots. They're filled with the same liquid as our ordinary samples, but the clear sides show the line separating the color from the base. A member of staff can show you what happens when we stir the two together."
+      },
+      {
+        "s": 0,
+        "text": "The line is the point. The manufacturer sent these pots so visitors could see how little color is needed for each base. If you'd like a sample to take home, ask at the mixing counter. Those samples will already be blended and won't have the visible line."
+      }
+    ],
+    "translation_ja": "本日塗料をお選びのお客様、透明な試験容器は振らないでください。中身は通常の見本と同じですが、透明な側面から着色材とベースとの境目が見えます。2つを混ぜるとどうなるかは、スタッフが実演できます。\n\n境目を見ていただくのが目的です。ベースごとに必要な色の量がごく少ないことを来店客に見てもらうため、メーカーが容器を送りました。持ち帰り用の見本をご希望なら調色カウンターでお申し付けください。そちらはすでに混ぜてあり、境目は見えません。",
+    "questions": [
+      {
+        "choices": [
+          "At a shop that mixes coatings",
+          "In a laboratory that tests glass bottles",
+          "At a potter's demonstration studio",
+          "In a manufacturer's staff kitchen"
+        ],
+        "choices_ja": [
+          "塗料を調合する店",
+          "ガラス瓶を試験する研究所",
+          "陶芸実演の工房",
+          "メーカーの社員用給湯室"
+        ],
+        "answer": 0,
+        "explanation_ja": "客が塗料を選び、調色カウンターで持ち帰り見本も受け取れる店です。",
+        "question": "Where is the announcement most likely being made?",
+        "question_ja": "おそらくどこでこの放送が流れていますか。"
+      },
+      {
+        "choices": [
+          "The mixing counter is difficult to find.",
+          "Customers must queue to open a sample pot.",
+          "The separation conveys useful information.",
+          "The clear sides show defects in the container."
+        ],
+        "choices_ja": [
+          "調色カウンターの場所が分かりづらいから。",
+          "試験容器を開けるために客が列に並ぶから。",
+          "分かれている状態で必要な情報が伝わるから。",
+          "透明な側面で容器の傷が分かるから。"
+        ],
+        "answer": 2,
+        "explanation_ja": "境目が見えることで、ベースに対して少量の着色材しか必要ないことが分かるためです。",
+        "question": "Why does the speaker say, \"The line is the point.\"?",
+        "question_ja": "話し手はなぜ「境目を見ていただくのが目的です」と言いますか。"
+      },
+      {
+        "choices": [
+          "The pots are filled only with plain base.",
+          "They show a clearer division between liquids.",
+          "They are supplied only by the manufacturer.",
+          "The ingredients have been combined."
+        ],
+        "choices_ja": [
+          "容器にはベースだけが入っている。",
+          "液体の境目がよりはっきり見える。",
+          "メーカーだけが直接提供する。",
+          "成分が混ぜ合わされている。"
+        ],
+        "answer": 3,
+        "explanation_ja": "持ち帰り分はあらかじめ調色済みなので、着色材とベースの境目が見えません。",
+        "question": "How do the take-home samples differ?",
+        "question_ja": "持ち帰り用の見本はどう違いますか。"
+      }
+    ]
+  },
+  {
+    "id": "t524",
+    "part": 4,
+    "topic": "空港・駅の案内",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Attention at Runavel Airport. If you received a slip with the word “counter” at the self-service kiosk, please keep it. It isn't a boarding pass. For a small number of passengers, the kiosk reverses the two parts of a compound surname. We need to confirm the spelling before printing a pass."
+      },
+      {
+        "s": 0,
+        "text": "Use the desk with the green sign, which is beside the entrance to security. It is separate from the baggage line. The agent there can open your booking using the code on the slip. Please have the document with your full name ready when you approach the desk."
+      }
+    ],
+    "translation_ja": "ルナヴェル空港をご利用のお客様へ。セルフ端末で「窓口」と書かれた紙が出た方は、その紙をお持ちください。搭乗券ではありません。一部のお客様について、端末が複合姓の2つの部分を逆順にしてしまう場合があります。搭乗券の発行前に表記を確認する必要があります。\n\n保安検査場入口のそばの緑色の表示がある窓口にお越しください。手荷物受付の列とは別です。その紙のコードで係員が予約を開けます。窓口へお進みの際は氏名の全体が載った身分証をご用意ください。",
+    "questions": [
+      {
+        "choices": [
+          "People already waiting for luggage at baggage claim",
+          "Travelers referred by a check-in machine",
+          "Anyone who has lost a printed boarding pass",
+          "Agents replacing the green security signs"
+        ],
+        "choices_ja": [
+          "手荷物受取所で荷物を待っている人",
+          "搭乗手続き端末から窓口を案内された旅行者",
+          "発行された搭乗券をなくした人",
+          "保安区画の緑の標識を交換する係員"
+        ],
+        "answer": 1,
+        "explanation_ja": "端末から「窓口」と書かれた紙を受け取った人への案内です。",
+        "question": "Who should pay particular attention?",
+        "question_ja": "特に注意を払う必要がある人は誰ですか。"
+      },
+      {
+        "choices": [
+          "The green sign becomes unreadable during check-in.",
+          "It issues a separate baggage tag for each hand item.",
+          "It sends every customer to the wrong terminal.",
+          "A passenger's name may be stored incorrectly."
+        ],
+        "choices_ja": [
+          "搭乗手続き中に緑色の表示が読めなくなる。",
+          "手回り品ごとに手荷物タグが発行される。",
+          "全員を誤ったターミナルへ案内してしまう。",
+          "乗客の氏名が誤って保存される場合がある。"
+        ],
+        "answer": 3,
+        "explanation_ja": "一部の複合姓で端末が2つの部分を逆順に保存する場合があると説明しています。",
+        "question": "What problem can occur at the kiosk?",
+        "question_ja": "端末でどんな問題が起きることがありますか。"
+      },
+      {
+        "choices": [
+          "Evidence of their full legal names",
+          "A printed pass for a different flight",
+          "Their bags and an extra baggage tag",
+          "A replacement green security slip"
+        ],
+        "choices_ja": [
+          "氏名全体を確認できる書類",
+          "別便の印刷済み搭乗券",
+          "荷物と予備の手荷物タグ",
+          "交換用の緑色の保安検査票"
+        ],
+        "answer": 0,
+        "explanation_ja": "端末の紙は保持し、窓口へ進むときは確認用に氏名全体が載った書類を用意します。",
+        "question": "What should affected travelers bring to the desk?",
+        "question_ja": "該当する旅行者は窓口に何を持っていくべきですか。"
+      }
+    ]
+  },
+  {
+    "id": "t525",
+    "part": 4,
+    "topic": "ツアー・案内",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "At the far side of this weaving room, you can see the upright frame the apprentice weavers used to practice joining colors. It looks much smaller than the production frames behind you. The small frame could be moved to the window when the light was better there, so the apprentices could inspect their joining stitches."
+      },
+      {
+        "s": 0,
+        "text": "Bigger isn't always better. A long thread behaved differently on a large frame, so the final tests were done at full size, but a small one let beginners undo mistakes quickly. Continue to the shelf on your right to see a section that was unwoven and made again."
+      }
+    ],
+    "translation_ja": "織物室の向こう側に、見習いの織り手が色糸をつなぐ練習に使った縦型の枠が見えます。皆さんの後ろの製作用の枠よりかなり小さく見えます。窓辺のほうが明るいときは小さな枠を動かし、糸の継ぎ目を確認できました。\n\n大きければいいとは限りません。大きな枠では長い糸の扱いが違うので、最終試験は本番の寸法の枠で行いましたが、小さいと初心者が間違いをすぐにほどけました。右手の棚では、ほどいて織り直した部分をご覧いただけます。",
+    "questions": [
+      {
+        "choices": [
+          "Staff who repaired the gallery windows",
+          "Customers ordering full-sized frames",
+          "People learning the trade",
+          "Specialists testing the longest production thread"
+        ],
+        "choices_ja": [
+          "展示施設の窓を修理する作業員",
+          "本番サイズの枠を注文する客",
+          "技術を習い始めた人",
+          "製作用の最長の糸を試験する専門家"
+        ],
+        "answer": 2,
+        "explanation_ja": "小さい枠は見習いの織り手が練習に使いました。",
+        "question": "Who originally used the small frame?",
+        "question_ja": "小さな枠はもともと誰が使いましたか。"
+      },
+      {
+        "choices": [
+          "A reduced size made corrections easier.",
+          "A full-sized cloth needed fewer colors to weave.",
+          "The long frames could also be moved to a window.",
+          "The shelf cannot support the small frame."
+        ],
+        "choices_ja": [
+          "小さいほうが間違いを直しやすかったから。",
+          "本番サイズの布には色数が少なくてよかったから。",
+          "長い枠も窓辺に移せたから。",
+          "小さい枠でも棚では支えられないから。"
+        ],
+        "answer": 0,
+        "explanation_ja": "小さな枠は見習いが失敗した箇所を早くほどける利点がありました。",
+        "question": "Why does the speaker say, \"Bigger isn't always better.\"?",
+        "question_ja": "話し手はなぜ「大きければいいとは限りません」と言いますか。"
+      },
+      {
+        "choices": [
+          "The largest frame in the production room",
+          "A sample with a corrected section",
+          "The window the apprentices moved to",
+          "A collection of unused colored thread"
+        ],
+        "choices_ja": [
+          "製作室で最も大きい枠",
+          "一部を織り直した見本",
+          "見習いが枠を移動した先の窓",
+          "未使用の色糸のコレクション"
+        ],
+        "answer": 1,
+        "explanation_ja": "右手の棚には、いったんほどいて織り直した部分の見本があります。",
+        "question": "What can visitors see on the right?",
+        "question_ja": "来館者は右手に何を見ることができますか。"
+      }
+    ]
+  },
+  {
+    "id": "t526",
+    "part": 4,
+    "topic": "ニュース・天気",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "A small change to local street cleaning seems to be paying off. Mechanical sweepers now pass the town's bus stops after the morning rush instead of just before it. An observer with the street department found that most litter in those areas was dropped by people queuing for the early services."
+      },
+      {
+        "s": 0,
+        "text": "Crews don't make any extra trips. They've swapped the order of two streets on the same route. There are no plans to change the service on streets farther from bus stops. Supervisors will review the new order again once schools reopen and the numbers using early buses rise."
+      }
+    ],
+    "translation_ja": "地元の道路清掃の小さな変更が効果を上げているようです。清掃車は、朝の混雑直前ではなく、混雑の後に町のバス停を通るようになりました。道路管理部署の調査員によると、バス停周辺のごみの大半は早朝便を待つ列にいた人が落としたものです。\n\n清掃班は巡回を増やしていません。同じ経路で2つの通りを通る順序を入れ替えました。停留所から離れた通りの清掃を変更する予定はありません。学校が再開して早朝便の利用者が増えたら、責任者が新しい順序を改めて検証します。",
+    "questions": [
+      {
+        "choices": [
+          "How many buses run during the morning",
+          "What types of mechanical sweepers are used",
+          "Where queues can form near schools",
+          "When particular areas are swept"
+        ],
+        "choices_ja": [
+          "朝に運行するバスの台数",
+          "使う機械清掃車の種類",
+          "学校付近で列を作れる場所",
+          "特定の区域を清掃する時刻"
+        ],
+        "answer": 3,
+        "explanation_ja": "バス停付近を通る清掃のタイミングを朝の混雑後に変えました。",
+        "question": "What has the town changed?",
+        "question_ja": "町は何を変更しましたか。"
+      },
+      {
+        "choices": [
+          "The time of cleaning at the town's bus stops",
+          "The order in which all streets are cleaned",
+          "The number of cleaning rounds",
+          "The amount of litter dropped beside the stops"
+        ],
+        "choices_ja": [
+          "町のバス停付近を清掃する時刻",
+          "すべての通りを清掃する順番",
+          "清掃の巡回回数",
+          "バス停のそばに落ちるごみの量"
+        ],
+        "answer": 2,
+        "explanation_ja": "同じ経路の順番を変えただけで、追加の巡回は行っていません。",
+        "question": "What has stayed the same?",
+        "question_ja": "何が同じですか。"
+      },
+      {
+        "choices": [
+          "Before the early buses run tomorrow",
+          "Once the cleaning crews have ordered new machines",
+          "When students resume school",
+          "After the department moves the affected bus stops"
+        ],
+        "choices_ja": [
+          "明日早朝のバスが走る前",
+          "清掃班が新しい機械を発注したとき",
+          "学校が再開するとき",
+          "該当のバス停を部署が移した後"
+        ],
+        "answer": 2,
+        "explanation_ja": "学校が再開し、朝早い便の利用者数が増えてから再検証します。",
+        "question": "When will the supervisors review the change again?",
+        "question_ja": "責任者はいつ再検証しますか。"
+      }
+    ]
+  },
+  {
+    "id": "t527",
+    "part": 4,
+    "topic": "広告・宣伝",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "If your balcony door handle rattles when the door is open, Selvarick Fittings has a new clip that holds the handle in place. It attaches to the handle without any screws, and can be moved to a second door when the season changes. Bring a photo of your handle so we can check its width."
+      },
+      {
+        "s": 0,
+        "text": "That's as far as it goes. You still need to close the door and use your regular lock when you leave. We can fit the clip on our demonstration handle first, so you can try taking it off before buying it."
+      }
+    ],
+    "translation_ja": "ベランダのドアを開けたとき取っ手がガタガタ鳴る方へ。セルヴァリック金具店に、取っ手を固定する新しいクリップがあります。ねじなしで取っ手に装着でき、季節が変わったら別のドアに移せます。取っ手の幅を確認するため、写真をお持ちください。\n\nできることはそこまでです。お出かけの際は、これまでどおりドアを閉めて鍵を掛けてください。店の実演用の取っ手にクリップを取り付けるので、購入前にご自身で外してみることもできます。",
+    "questions": [
+      {
+        "choices": [
+          "Lock a balcony door while it stays open",
+          "Replace a worn screw in a door handle",
+          "Keep the entire balcony warmer in winter",
+          "Reduce movement that causes noise"
+        ],
+        "choices_ja": [
+          "ベランダのドアを開けたまま施錠する。",
+          "ドアの取っ手の傷んだねじを交換する。",
+          "冬にベランダ全体を暖かく保つ。",
+          "音の原因となるがたつきを抑える。"
+        ],
+        "answer": 3,
+        "explanation_ja": "取っ手を固定して、開いた状態で鳴るガタガタ音を抑えるクリップです。",
+        "question": "What is the advertised product intended to do?",
+        "question_ja": "宣伝している製品は何に使うものですか。"
+      },
+      {
+        "choices": [
+          "Customers need to buy another lock from the store.",
+          "The clip cannot secure the home when occupants leave.",
+          "The demonstration handle will be locked in place.",
+          "The regular lock must be replaced before using the clip."
+        ],
+        "choices_ja": [
+          "客は店で別の鍵を買わなければならないから。",
+          "外出時に家を施錠する機能はないから。",
+          "実演用の取っ手は鍵で固定されるから。",
+          "クリップの使用前に従来の鍵を交換しなければならないから。"
+        ],
+        "answer": 1,
+        "explanation_ja": "外出時はクリップで代用できず、ドアを閉めて普段の鍵を使うよう伝えています。",
+        "question": "Why does the speaker say, \"That's as far as it goes.\"?",
+        "question_ja": "話し手はなぜ「できることはそこまでです」と言いますか。"
+      },
+      {
+        "choices": [
+          "Take home a demonstration handle.",
+          "Move several balcony doors to another position.",
+          "Try it on a locked door at home for a season.",
+          "Practice detaching it in the store."
+        ],
+        "choices_ja": [
+          "実演用の取っ手を持ち帰る。",
+          "ベランダのドアをいくつも移設する。",
+          "自宅の施錠したドアに一季節試しに使う。",
+          "店内で取り外しを試す。"
+        ],
+        "answer": 3,
+        "explanation_ja": "実演用の取っ手に装着したクリップをご自身で外して試せます。",
+        "question": "What can customers do before buying the clip?",
+        "question_ja": "客はクリップを買う前に何ができますか。"
+      }
+    ]
+  },
+  {
+    "id": "t528",
+    "part": 4,
+    "topic": "講演・紹介",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Most of us walk past the base of a public statue without asking how it was designed to hold the weight above it. Our next speaker works on bases like these. She will show why a support that looks perfectly centered from the front may need to sit off-center when viewed from the side."
+      },
+      {
+        "s": 0,
+        "text": "The demonstration uses two small wooden models. One looks balanced, but don't cast your vote yet. The models are light enough to turn around, and our guest will invite you to handle them once she finishes the introduction. Please leave them on the table until then."
+      }
+    ],
+    "translation_ja": "多くの人は公共の像の台座のそばを通っても、上の重さをどう支える設計か考えることはありません。次の講演者はこうした台座を手掛けています。正面からは真ん中に見える支えでも、側面から見ると中央をずらす必要がある理由を示します。\n\n実演では小さな木製模型を2つ使います。一つはつり合っているように見えますが、どちらか決めるのはお待ちください。どちらも回せる軽さです。ゲストの導入が終わったら手に取るよう案内します。それまでは机の上に置いておいてください。",
+    "questions": [
+      {
+        "choices": [
+          "Wooden frames for public windows",
+          "Voting tables for local elections",
+          "Structural supports for monuments",
+          "Repairs to sculptures' painted surfaces"
+        ],
+        "choices_ja": [
+          "公共の窓の木枠",
+          "地方選挙の投票用机",
+          "記念像を支える構造物",
+          "彫刻の塗装面の補修"
+        ],
+        "answer": 2,
+        "explanation_ja": "公共の像を載せる台座の設計を手掛けています。",
+        "question": "What does the guest work on?",
+        "question_ja": "登壇者は何を手掛けていますか。"
+      },
+      {
+        "choices": [
+          "Another angle may change the audience's judgment.",
+          "The vote will choose which speaker goes next.",
+          "The light in the room will be switched off soon.",
+          "Only guests at the front can vote during the introduction."
+        ],
+        "choices_ja": [
+          "違う角度から見ると聴衆の判断が変わり得るから。",
+          "投票で次の講演者を選ぶから。",
+          "間もなく会場の明かりが消えるから。",
+          "導入中は前列の来客だけ投票できるから。"
+        ],
+        "answer": 0,
+        "explanation_ja": "正面で均等に見えても側面で違う場合があるため、一方の見た目だけで決めず、回して確認できる段階まで待つよう促しています。",
+        "question": "Why does the speaker say, \"One looks balanced, but don't cast your vote yet.\"?",
+        "question_ja": "話し手はなぜ「一つはつり合っているように見えますが、どちらか決めるのはお待ちください」と言いますか。"
+      },
+      {
+        "choices": [
+          "Design a new base during the introduction.",
+          "Take a wooden model away from the event.",
+          "Move one of the public statues to the table.",
+          "Examine the scale objects by hand."
+        ],
+        "choices_ja": [
+          "導入中に新しい台座を設計する。",
+          "木製模型を催しから持ち帰る。",
+          "公共の像の一つを机の上に移す。",
+          "模型を手に取って調べる。"
+        ],
+        "answer": 3,
+        "explanation_ja": "講演者の導入が終わったら、2つの模型を手に取って回せます。",
+        "question": "What can listeners do later?",
+        "question_ja": "聞き手は後で何ができますか。"
+      }
+    ]
+  },
+  {
+    "id": "t529",
+    "part": 4,
+    "topic": "研修・説明",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "In today's finishing lesson, we'll practice cleaning the edge of a print without removing the marks that tell us how it was made. Those marks are shallow impressions. Turn the print slightly and the lamp will bring their shadows into view. Start by holding the sheet at a slight angle under the lamp."
+      },
+      {
+        "s": 0,
+        "text": "Once you've spotted the marks, lay a narrow strip of clean paper over them. Brush away from that strip, rather than toward it. If the strip moves, stop and reposition it before you continue. We'll compare the protected areas after everyone finishes."
+      }
+    ],
+    "translation_ja": "今日の仕上げ実習では、作り方を示す跡を消さずに版画の縁を清掃する練習をします。こうした跡は浅いくぼみです。版画を少し傾けると照明でその影が見えるようになります。最初は照明の下で紙をわずかに傾けて持ちましょう。\n\n跡を見つけたら、その上に細長い清潔な紙を載せます。紙のほうへ払うのではなく、紙から離れる方向へ払ってください。紙が動いたらいったん手を止め、位置を戻してから続けます。全員の作業が終わったら、保護した箇所を見比べます。",
+    "questions": [
+      {
+        "choices": [
+          "Cleaning while preserving production traces",
+          "Making new marks on blank printing paper",
+          "Repairing a broken lamp on the bench",
+          "Mounting a print in a display frame"
+        ],
+        "choices_ja": [
+          "製作の跡を残しながら清掃すること",
+          "無地の印刷紙に新しい印を付けること",
+          "作業台の壊れた照明を修理すること",
+          "額に版画を取り付けること"
+        ],
+        "answer": 0,
+        "explanation_ja": "作り方を示す薄い跡を残しながら、縁のほこりを取る練習です。",
+        "question": "What is the lesson about?",
+        "question_ja": "実習は何についてですか。"
+      },
+      {
+        "choices": [
+          "To make the edge curl away from the lamp",
+          "To slide a second print under the workbench",
+          "To remove the paper strip as quickly as possible",
+          "To make subtle details easier to spot"
+        ],
+        "choices_ja": [
+          "縁が照明と反対に反るようにするため",
+          "別の版画を作業台の下へ滑り込ませるため",
+          "紙の細片をできる限り早く外すため",
+          "かすかな跡を見つけやすくするため"
+        ],
+        "answer": 3,
+        "explanation_ja": "照明の下で少し傾けると、浅いくぼみに影ができて見つけやすくなります。",
+        "question": "Why is the sheet held at an angle?",
+        "question_ja": "なぜ紙を傾けて持つのですか。"
+      },
+      {
+        "choices": [
+          "Brush toward the protected area.",
+          "Pause and put it back in place.",
+          "Set the lamp at the end of the bench.",
+          "Replace the print with a blank sheet."
+        ],
+        "choices_ja": [
+          "保護した箇所に向かって払う。",
+          "手を止め、元の位置に戻す。",
+          "照明を作業台の端に置く。",
+          "版画を無地の紙に取り替える。"
+        ],
+        "answer": 1,
+        "explanation_ja": "紙がずれた場合は作業を停止して保護用の紙を正しい位置に直します。",
+        "question": "What should a learner do if the strip shifts?",
+        "question_ja": "細長い紙が動いたらどうすべきですか。"
+      }
+    ]
+  },
+  {
+    "id": "t530",
+    "part": 4,
+    "topic": "自動音声",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Thank you for calling the public repair voucher line. If you recently submitted a voucher and want to check whether it arrived, press one. The status may still say “received” even after a technician has started the work. Technicians update the status only when they close a job."
+      },
+      {
+        "s": 0,
+        "text": "If you were asked for a different contact number, press two to add it without submitting another voucher. Use the same voucher code you entered originally. The new number goes on the existing repair record. If you no longer have that code, stay on the line and wait for an agent."
+      }
+    ],
+    "translation_ja": "公共の修理券案内にお電話いただき、ありがとうございます。最近修理券を提出し、届いたか確かめたい方は1を押してください。技術者が作業を始めても、表示が「受付済み」のままの場合があります。技術者が状況を更新するのは作業が終わった時点だけです。\n\n別の連絡先番号を求められた場合は、修理券を再提出せず、2を押して番号を追加できます。最初と同じ修理券コードをお使いください。既存の修理記録に新しい番号を書き加えます。そのコードがお手元にない場合は、電話を切らずに係員をお待ちください。",
+    "questions": [
+      {
+        "choices": [
+          "A list of finished repairs near the caller",
+          "Confirmation that a submission was received",
+          "A chance to update the caller's phone number",
+          "The technician's contact details for every job"
+        ],
+        "choices_ja": [
+          "電話した人の近くで終わった修理の一覧",
+          "提出物が届いたことの確認",
+          "電話番号を修正する機会",
+          "すべての作業について技術者の連絡先"
+        ],
+        "answer": 1,
+        "explanation_ja": "修理券が届いたか確認したい人には1を押すよう案内しています。",
+        "question": "What kind of follow-up does pressing one provide?",
+        "question_ja": "1を押すとどんな確認ができますか。"
+      },
+      {
+        "choices": [
+          "The repair has been closed by the technician.",
+          "A second voucher needs to be submitted.",
+          "The assignment may already be underway.",
+          "The contact number has been removed from the record."
+        ],
+        "choices_ja": [
+          "技術者が作業を終了している。",
+          "別の修理券を提出する必要がある。",
+          "作業がすでに進行中の場合がある。",
+          "記録から連絡先番号が削除された。"
+        ],
+        "answer": 2,
+        "explanation_ja": "技術者は完了時に状況を変えるため、すでに作業を始めていても「受付済み」と表示され得ます。",
+        "question": "What is suggested about a “received” status?",
+        "question_ja": "「受付済み」という表示について何が示唆されますか。"
+      },
+      {
+        "choices": [
+          "Submit a fresh voucher with a different code.",
+          "Remain connected for personal assistance.",
+          "Press two to obtain a technician's number.",
+          "Close the repair record from the telephone menu."
+        ],
+        "choices_ja": [
+          "別のコードで修理券を再提出する。",
+          "電話を切らず係員の対応を待つ。",
+          "2を押して技術者の番号を得る。",
+          "電話のメニューで修理記録を終了する。"
+        ],
+        "answer": 1,
+        "explanation_ja": "コードがなければ自動入力ではなく、係員が出るまでつないだままにします。",
+        "question": "What should someone do if they have lost the original code?",
+        "question_ja": "最初のコードをなくした場合はどうしますか。"
+      }
+    ]
   }
 ]
