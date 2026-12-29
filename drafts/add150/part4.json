@@ -3118,5 +3118,785 @@
         "question_ja": "4を押すと何ができますか。"
       }
     ]
+  },
+  {
+    "id": "t541",
+    "part": 4,
+    "topic": "社内連絡",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "For everyone preparing to clear the file room today, please keep the metal clips from the brown binders. The new hanging folders don't use them, but the clips fit the display boards we're making for the visitor center. There will be a small container beside each sorting cart for loose pieces."
+      },
+      {
+        "s": 0,
+        "text": "The clips don't need to come off all at once. If a binder still holds sheets that aren't in the archive, leave the sheets clipped together. We'll remove the clip after someone checks the entry. Put that binder in the drawer marked Pending instead of on a sorting cart."
+      }
+    ],
+    "translation_ja": "今日、文書室の片付けをする皆さん、茶色のバインダーの金属クリップは取っておいてください。新しいつり下げ式ファイルには使いませんが、来館者センター向けに作っている展示板に合います。仕分けカートごとにばらの部品用の容器を置きます。\n\nクリップを一斉に外す必要はありません。まだ保管登録のない書類が入ったバインダーは、書類を留めたままにしてください。記録を確認してからクリップを外します。そのバインダーは仕分けカートには載せず、保留と書かれた引き出しに置いてください。",
+    "questions": [
+      {
+        "choices": [
+          "They are needed for the hanging folders.",
+          "They can be used in a new display.",
+          "They show when a sorting cart was checked.",
+          "They must be returned to the binder supplier."
+        ],
+        "choices_ja": [
+          "つり下げ式ファイルに必要だから。",
+          "別の展示に使えるから。",
+          "仕分けカートを確認した時刻を示すから。",
+          "バインダーの業者に返却する必要があるから。"
+        ],
+        "answer": 1,
+        "explanation_ja": "金属クリップは来館者センターの展示板に使用できます。",
+        "question": "Why should listeners save the clips?",
+        "question_ja": "聞き手はなぜクリップを取っておくのですか。"
+      },
+      {
+        "choices": [
+          "It should be set aside intact.",
+          "It should be stripped of its metal clip immediately.",
+          "It should be sent to the visitor center today.",
+          "It should be moved onto a cart with the loose pieces."
+        ],
+        "choices_ja": [
+          "そのまま分けて置く。",
+          "金属クリップをすぐ外す。",
+          "今日中に来館者センターへ送る。",
+          "ばらの部品と同じカートへ載せる。"
+        ],
+        "answer": 0,
+        "explanation_ja": "留め具を外さず「保留」の引き出しに置くよう伝えています。",
+        "question": "What should happen to a binder containing unarchived sheets?",
+        "question_ja": "まだ保管登録のない書類が入ったバインダーをどうしますか。"
+      },
+      {
+        "choices": [
+          "When the visitor center closes",
+          "Before today's files are reviewed",
+          "After a record check",
+          "After all the display boards are finished"
+        ],
+        "choices_ja": [
+          "来館者センターが閉まったとき",
+          "今日の書類を確認する前",
+          "記録の確認後",
+          "展示板がすべて完成した後"
+        ],
+        "answer": 2,
+        "explanation_ja": "保管状況の記録を誰かが確認してから外します。",
+        "question": "When can those clips be taken off?",
+        "question_ja": "それらのクリップはいつ外せますか。"
+      }
+    ]
+  },
+  {
+    "id": "t542",
+    "part": 4,
+    "topic": "留守番電話",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Hello, this is the caretaker from Drevask Hall. I'm calling about the banner you dropped off. We've tried it on the indoor rail, and the clips hold it securely. The banner still has the ties from your outdoor display on both ends. We'd like to leave those ties in place."
+      },
+      {
+        "s": 0,
+        "text": "We're looking beyond this weekend. Those ties will be useful when your group hangs the banner outdoors again next month. For now, we can loop each tie behind the banner so it can't be seen from the room. If you'd prefer to take the ties off, call us before we put it up for the weekend."
+      }
+    ],
+    "translation_ja": "こんにちは、ドレヴァスク公会堂の管理担当です。お預かりした横断幕についてお電話しました。屋内のレールに試しに取り付け、留め具でしっかり留まっています。横断幕の両端には屋外展示用のひもが付いたままです。そのひもは残しておきたいと考えています。\n\n今週末より先のことも考えています。来月、皆さんがまた屋外に横断幕を掛ける際に、ひもが役立ちます。今回は室内から見えないよう、ひもを裏へ回して留められます。ひもを外したい場合は今週末用に設置する前にご連絡ください。",
+    "questions": [
+      {
+        "choices": [
+          "The outdoor ties in next month's weather",
+          "The size of a new banner for the room",
+          "The strength of a replacement outdoor rail",
+          "The attachment to the indoor rail"
+        ],
+        "choices_ja": [
+          "来月の天候での屋外のひも",
+          "室内向けの新しい横断幕の大きさ",
+          "交換用屋外レールの強度",
+          "屋内レールへの固定"
+        ],
+        "answer": 3,
+        "explanation_ja": "実際に屋内レールで留め具を使い、横断幕がしっかり留まることを確認済みです。",
+        "question": "What has already been tested?",
+        "question_ja": "何はすでに試しましたか。"
+      },
+      {
+        "choices": [
+          "The cords may be needed for a later installation.",
+          "The hall intends to move the outdoor rail this weekend.",
+          "The banner has to be replaced before next month.",
+          "The clips won't arrive until the following month."
+        ],
+        "choices_ja": [
+          "後日の設置でひもが必要になるから。",
+          "公会堂が今週末に屋外レールを移す予定だから。",
+          "来月より前に横断幕を交換しなければならないから。",
+          "留め具は翌月まで届かないから。"
+        ],
+        "answer": 0,
+        "explanation_ja": "次回屋外で掲示したときに使えるよう、今回使わないひもも付けたままにする考えです。",
+        "question": "Why does the speaker say, \"We're looking beyond this weekend.\"?",
+        "question_ja": "話し手はなぜ「今週末より先のことも考えています」と言いますか。"
+      },
+      {
+        "choices": [
+          "Shorten them to fit the ends of the rail.",
+          "Tuck them out of sight behind the fabric.",
+          "Stretch them flat across the face of the banner.",
+          "Cover each with a new matching clip."
+        ],
+        "choices_ja": [
+          "レールの端に合わせて短くする。",
+          "幕の裏で見えないように留める。",
+          "横断幕の表に渡して伸ばす。",
+          "それぞれに新しい同色の留め具をかぶせる。"
+        ],
+        "answer": 1,
+        "explanation_ja": "裏側に回して室内から見えないようにできると説明しています。",
+        "question": "How could the ties be made less noticeable now?",
+        "question_ja": "今回、どうすればひもが目立たなくなりますか。"
+      }
+    ]
+  },
+  {
+    "id": "t543",
+    "part": 4,
+    "topic": "店内放送",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Shoppers in the small appliances aisle, we're now displaying two versions of the same kettle side by side. The kettle with the black handle has an audible signal when the water boils. The one with the gray handle switches off silently. Their sizes and power ratings are the same."
+      },
+      {
+        "s": 0,
+        "text": "You can hear the signal without boiling any water here in the shop. Press the button on the display card under the black kettle. It plays a sample at normal volume. If you want to compare the actual handles, ask a member of staff to lift the kettles from their bases."
+      }
+    ],
+    "translation_ja": "小型家電売り場のお客様、現在、同じやかんの2種類を並べて展示しています。黒い取っ手は沸騰すると音で知らせます。灰色の取っ手は音を出さずに電源が切れます。大きさと定格電力は同じです。\n\n店頭では水を沸かさなくても音を聞けます。黒いほうの下にある展示札のボタンを押してください。実際と同じ音量で見本音が流れます。取っ手自体を比較したい方は、スタッフに本体を台から持ち上げるようお申し付けください。",
+    "questions": [
+      {
+        "choices": [
+          "One makes a sound when it finishes heating.",
+          "They are designed to hold different amounts of water.",
+          "They are made for different kitchen counters.",
+          "One uses a higher power setting."
+        ],
+        "choices_ja": [
+          "一方は加熱が終わると音を出す。",
+          "入る水量が機種ごとに異なる。",
+          "異なる種類の台所の作業台向けである。",
+          "一方は定格電力が高い。"
+        ],
+        "answer": 0,
+        "explanation_ja": "黒い取っ手の機種は沸騰を知らせる音を出し、灰色の取っ手は無音で電源が切れます。",
+        "question": "How do the black and gray models differ?",
+        "question_ja": "黒と灰色のモデルはどう違いますか。"
+      },
+      {
+        "choices": [
+          "Lift the appliances off the display bases.",
+          "Fill both models up to their marks.",
+          "Play the demonstration sound.",
+          "Exchange their handles to see which is wider."
+        ],
+        "choices_ja": [
+          "家電を展示用の台から持ち上げる。",
+          "両方に目盛りまで水を入れる。",
+          "見本音を再生する。",
+          "取っ手を入れ替えて幅を比べる。"
+        ],
+        "answer": 2,
+        "explanation_ja": "展示札のボタンを押すと、通常音量の見本が聞けます。",
+        "question": "What can customers try on their own?",
+        "question_ja": "客は自分で何を試せますか。"
+      },
+      {
+        "choices": [
+          "To see which kettle switches off silently",
+          "To check the grips on the products directly",
+          "To find the gray handle's higher power rating",
+          "To operate the sound button on the display card"
+        ],
+        "choices_ja": [
+          "音を出さず切れる機種を知りたいとき",
+          "製品の持ち手を直接確かめたいとき",
+          "灰色の取っ手の機種の方が高い定格電力を確かめたいとき",
+          "展示札の音のボタンを押したいとき"
+        ],
+        "answer": 1,
+        "explanation_ja": "取っ手を実際に比較する場合は、店員に本体を台から外してもらいます。",
+        "question": "When should a shopper ask for assistance?",
+        "question_ja": "客はどんなとき店員に頼むべきですか。"
+      }
+    ]
+  },
+  {
+    "id": "t544",
+    "part": 4,
+    "topic": "空港・駅の案内",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Attention on the north concourse at Tarnarvek Terminal. The shuttle departure screens now list two time columns. The left column shows when the shuttle leaves the curb. The right column shows when the gate to the curb closes. It can close several minutes sooner when baggage needs to be loaded."
+      },
+      {
+        "s": 0,
+        "text": "Use the earlier time when you plan your walk from the ticket hall. Even if you can see the shuttle outside after the gate has closed, staff cannot reopen it while loading is in progress. The attendants at the blue kiosk can direct you to the next service."
+      }
+    ],
+    "translation_ja": "タルナーヴェク・ターミナル北コンコースのお客様へ。シャトルの出発表示には時刻の欄が2つあります。左はシャトルが乗降場所を出る時刻、右は乗降場所に出るゲートが閉まる時刻です。手荷物を積む必要がある場合、数分早く閉まることがあります。\n\n切符売り場から歩く時間を見積もる際は早いほうの時刻をご利用ください。閉門後に外のシャトルが見えても、積み込み作業中は係員が開け直せません。青い案内所の係員が次の便をご案内できます。",
+    "questions": [
+      {
+        "choices": [
+          "The expected arrival at the next terminal",
+          "The time required to walk from the ticket hall",
+          "The cutoff for reaching the curb",
+          "The closing time of the information kiosk"
+        ],
+        "choices_ja": [
+          "次のターミナルの到着予定時刻",
+          "切符売り場から歩くのにかかる時間",
+          "乗降場所に出られる締切時刻",
+          "案内所が閉まる時刻"
+        ],
+        "answer": 2,
+        "explanation_ja": "乗降場所につながるゲートの閉鎖時刻です。",
+        "question": "What does the right column display?",
+        "question_ja": "右側の欄は何の時刻を示しますか。"
+      },
+      {
+        "choices": [
+          "A later shuttle might leave from another terminal.",
+          "All tickets have to be bought at the blue kiosk.",
+          "Shuttle drivers now close the ticket hall themselves.",
+          "Access can end before the vehicle departs."
+        ],
+        "choices_ja": [
+          "後のシャトルが別ターミナルから出ることがあるから。",
+          "すべての切符を青い案内所で買う必要があるから。",
+          "シャトルの運転手自身が切符売り場を閉めるから。",
+          "車両の出発より前に通れなくなるから。"
+        ],
+        "answer": 3,
+        "explanation_ja": "手荷物の積込みでゲートが先に閉まり、車両が見えても開け直せない場合があります。",
+        "question": "Why should travelers allow time to arrive early?",
+        "question_ja": "旅行者はなぜ早めに着けるよう時間を取るべきですか。"
+      },
+      {
+        "choices": [
+          "Inside the shuttle's baggage compartment",
+          "By the left column of the departure screen only",
+          "At the far curb after the gate has closed",
+          "At the marked information booth"
+        ],
+        "choices_ja": [
+          "シャトルの荷物室内",
+          "出発表示の左欄のそばだけ",
+          "ゲートが閉まった後に遠い方の乗降所で",
+          "目印のある案内所"
+        ],
+        "answer": 3,
+        "explanation_ja": "後の便への案内は青い案内所の係員に頼めます。",
+        "question": "Where can a traveler ask about a later departure?",
+        "question_ja": "利用者は後の便についてどこで尋ねられますか。"
+      }
+    ]
+  },
+  {
+    "id": "t545",
+    "part": 4,
+    "topic": "ツアー・案内",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Before crossing this courtyard, please feel the brick at the end of the low wall. Its long grooves were made to help the builders align each course without using a chalk line. The brick is a replica, so you're welcome to touch it. The original bricks in the high wall are softer than they look."
+      },
+      {
+        "s": 0,
+        "text": "Match the marks with your fingers, then look across the courtyard. You can just see where a set of grooves continues at the same height in the original wall. We'll walk closer after everyone has tried the replica, but please leave the old surface untouched."
+      }
+    ],
+    "translation_ja": "この中庭を渡る前に、低い壁の端にあるレンガに触れてみてください。長い溝は、職人が墨糸を使わずに各段の位置を合わせられるように作られたものです。このレンガは複製なので触って構いません。高い壁の本物のレンガは見た目よりもろいです。\n\n指で印の位置を確かめ、次に中庭の向かいを見てください。本物の壁に同じ高さで溝が続いている箇所がかすかに見えます。全員が複製に触れたら近くまで行きますが、古い壁面には触らないでください。",
+    "questions": [
+      {
+        "choices": [
+          "A repair to the original courtyard's foundation",
+          "A sample visitors may handle",
+          "A weight for the builder's chalk line",
+          "A barrier to prevent visitors crossing the courtyard"
+        ],
+        "choices_ja": [
+          "昔の中庭の基礎の補修",
+          "来館者が触れられる見本",
+          "職人の墨糸のおもり",
+          "来館者が中庭を横切るのを防ぐ障害物"
+        ],
+        "answer": 1,
+        "explanation_ja": "低い壁の端のレンガは触って特徴を確かめられる複製です。",
+        "question": "What is the low-wall brick used for today?",
+        "question_ja": "低い壁のレンガは今、何のために使われていますか。"
+      },
+      {
+        "choices": [
+          "To help keep rows in line",
+          "To make the original bricks softer",
+          "To prevent visitors touching the high wall",
+          "To mark where a route crosses the courtyard"
+        ],
+        "choices_ja": [
+          "段をまっすぐそろえるため",
+          "本物のレンガをやわらかくするため",
+          "来館者が高い壁に触れないようにするため",
+          "中庭を横切る道の場所を示すため"
+        ],
+        "answer": 0,
+        "explanation_ja": "墨糸を使わずにレンガの各段の位置をそろえるためでした。",
+        "question": "Why were bricks made with grooves?",
+        "question_ja": "レンガの溝は何のために作られましたか。"
+      },
+      {
+        "choices": [
+          "Check the grooves by holding a loose brick in place.",
+          "Mark the next course with chalk.",
+          "Look without touching it.",
+          "Stay on the far side of the courtyard throughout."
+        ],
+        "choices_ja": [
+          "外したレンガを当てて溝を確かめる。",
+          "次の段をチョークで印を付ける。",
+          "触れずに見る。",
+          "見学が終わるまで中庭の向こう側にいる。"
+        ],
+        "answer": 2,
+        "explanation_ja": "近くへ行って見られますが、古い表面は触らないよう案内しています。",
+        "question": "What instruction applies to the old wall?",
+        "question_ja": "古い壁についてどんな指示がありますか。"
+      }
+    ]
+  },
+  {
+    "id": "t546",
+    "part": 4,
+    "topic": "ニュース・天気",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "In local business news, the Varksellen repair cooperative is expanding access to its shared testing room. Until now, only members could bring equipment in to check it under load. On weekday afternoons, apprentices from local workshops will also be able to use the room with their instructors. They do not have to join the cooperative."
+      },
+      {
+        "s": 0,
+        "text": "The instruments will stay in the room. The cooperative says its goal is to provide a place for a single test before an instructor decides whether a workshop should purchase its own equipment. Groups need to bring any fittings that clip onto their own machines."
+      }
+    ],
+    "translation_ja": "地元の経済ニュースです。ヴァークセレン修理協同組合が共用試験室の利用範囲を広げます。これまで負荷をかけた状態で機器を試せたのは組合員だけでした。今後は平日午後、地元の工房の見習いも指導者と一緒に利用できます。組合に加入する必要はありません。\n\n試験機器は部屋から持ち出せません。協同組合は、工房で専用機器を買うべきか指導者が決める前に、一度試験できる場所を提供することが目的としています。各団体の機械に取り付ける金具は自分たちで持参します。",
+    "questions": [
+      {
+        "choices": [
+          "All residents with machines to sell",
+          "Customers buying parts on weekends",
+          "Retailers whose memberships have expired",
+          "Trainees accompanied by teachers"
+        ],
+        "choices_ja": [
+          "売りたい機械を持つ住民全員",
+          "週末に部品を買う顧客",
+          "会員資格が失効した小売業者",
+          "指導者が同行する見習い職人"
+        ],
+        "answer": 3,
+        "explanation_ja": "地元工房の見習い職人が指導者を伴い、平日の午後に利用できるようになります。",
+        "question": "Who will gain access to the service?",
+        "question_ja": "新たにサービスを使えるのは誰ですか。"
+      },
+      {
+        "choices": [
+          "To bring the cooperative's inventory to each workshop",
+          "To store customers' machines for several days",
+          "To support decisions about buying test instruments",
+          "To charge apprentices a higher membership fee"
+        ],
+        "choices_ja": [
+          "協同組合の機器を各工房に持ち込むため",
+          "顧客の機械を数日保管するため",
+          "試験機器を買うか判断する助けにするため",
+          "見習い職人に高い会費を課すため"
+        ],
+        "answer": 2,
+        "explanation_ja": "工房が試験機器を購入する前に、その機器で一回試せるようにするためです。",
+        "question": "Why is the access being expanded?",
+        "question_ja": "なぜ利用範囲を広げるのですか。"
+      },
+      {
+        "choices": [
+          "Attachments for their machines",
+          "Equipment for every other workshop",
+          "Extra instruments to leave permanently in the room",
+          "Copies of all current membership applications"
+        ],
+        "choices_ja": [
+          "自分たちの機械への取付部品",
+          "ほかの全工房で使う装置",
+          "部屋に常設する追加の試験機器",
+          "現在の加入申請書の写し一式"
+        ],
+        "answer": 0,
+        "explanation_ja": "持ち込む機械に付ける金具はグループごとに持参します。",
+        "question": "What should groups supply themselves?",
+        "question_ja": "グループは何を自分で用意すべきですか。"
+      }
+    ]
+  },
+  {
+    "id": "t547",
+    "part": 4,
+    "topic": "広告・宣伝",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "Looking for a better way to send plants home with customers on foot? Brivenel Carryware makes sleeves with a stiff, reusable base. Instead of holding the pot by the rim, slide the base under it and fold the sides upward. The cord holds the base steady even if a customer carries the sleeve with one hand."
+      },
+      {
+        "s": 0,
+        "text": "Keep the sleeve under the pot when you set it down. It catches any loose soil, so there's no need to fold it away at the door. For trial sleeves in two widths, ask our sales desk for the walking pack."
+      }
+    ],
+    "translation_ja": "徒歩のお客様が植物を持ち帰りやすくする方法をお探しですか。ブリヴェネル運搬用品では、繰り返し使える硬い底を備えた袋を作っています。鉢の縁をつかむ代わりに、底を鉢の下に差し込み、側面を起こします。片手で持ってもひもで底が安定します。\n\n置くときも鉢の下に袋を敷いたままにしてください。こぼれた土を受けるので、ドアのところで袋を畳む必要はありません。幅2種類のお試し品は、営業窓口で徒歩用パックをお申し付けください。",
+    "questions": [
+      {
+        "choices": [
+          "Customers ordering pots for home delivery",
+          "Companies installing doors at garden centers",
+          "Businesses selling potted plants",
+          "Groups selling different kinds of garden soil"
+        ],
+        "choices_ja": [
+          "宅配で植木鉢を注文する顧客",
+          "園芸店にドアを取り付ける会社",
+          "鉢植えを販売する店",
+          "各種の園芸用土を販売するグループ"
+        ],
+        "answer": 2,
+        "explanation_ja": "徒歩で鉢植えを持ち帰る顧客に扱いやすい袋を用意したい販売店に向けた広告です。",
+        "question": "Who is the advertisement mainly aimed at?",
+        "question_ja": "主に誰に向けた宣伝ですか。"
+      },
+      {
+        "choices": [
+          "It automatically tightens around any size of pot rim.",
+          "It folds the sleeve away whenever a door opens.",
+          "It measures how much soil is inside the pot.",
+          "The base stays stable in one-handed use."
+        ],
+        "choices_ja": [
+          "どの大きさの鉢の縁も自動で締める。",
+          "ドアが開くたびに袋を自動で畳む。",
+          "鉢の中に土がどれだけあるか測る。",
+          "片手で持っても底が安定する。"
+        ],
+        "answer": 3,
+        "explanation_ja": "ひもが底を安定させ、片手でも支えられると述べています。",
+        "question": "What benefit does the cord provide?",
+        "question_ja": "ひもにはどんな利点がありますか。"
+      },
+      {
+        "choices": [
+          "A cord and an extra pot with soil",
+          "Sample carriers in two sizes",
+          "A sales guide to several types of plants",
+          "Replacement door fittings for the shop"
+        ],
+        "choices_ja": [
+          "ひもと土入りの予備の鉢",
+          "幅の異なる2種類のお試し袋",
+          "各種の植物の販売案内",
+          "店舗の交換用ドア金具"
+        ],
+        "answer": 1,
+        "explanation_ja": "幅2種類の試用袋を取り寄せるには徒歩用パックを頼みます。",
+        "question": "What is included in the walking pack?",
+        "question_ja": "徒歩用パックには何が入りますか。"
+      }
+    ]
+  },
+  {
+    "id": "t548",
+    "part": 4,
+    "topic": "講演・紹介",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "At last year's materials forum, our next guest brought in a raincoat that had split only along the seams. She wanted to know whether the cloth itself had failed or whether the stitching had pulled it apart. Her lab now measures the spacing between stitch holes before making protective clothes."
+      },
+      {
+        "s": 0,
+        "text": "Pay attention to the gaps, not just the thread. She'll hand around two pieces of the same fabric sewn with the same thread. Please guess which one will separate more easily, then listen for how she tested that idea. You don't have to pull on them yet."
+      }
+    ],
+    "translation_ja": "昨年の素材フォーラムで次の登壇者は、縫い目だけが裂けた雨具を持ってきました。布そのものに問題があったのか、縫い方が布を引き裂いたのかを知りたかったのです。彼女の研究所では、今は防護衣を作る前に縫い穴の間隔を測っています。\n\n糸だけでなく穴の間隔にも注目してください。同じ布を同じ糸で縫った2つの見本を回します。どちらが裂けやすそうか推測して、彼女がその仮説をどう検証したかお聞きください。まだ引っ張ってみる必要はありません。",
+    "questions": [
+      {
+        "choices": [
+          "A garment tore at its joins.",
+          "A forum lost its protective clothing supply.",
+          "A lab used the wrong color of thread.",
+          "A distributor ordered cloth in the wrong size."
+        ],
+        "choices_ja": [
+          "衣服がつなぎ目で裂けた。",
+          "フォーラムで防護衣の在庫がなくなった。",
+          "研究所が違う色の糸を使った。",
+          "販売業者がサイズの違う布を発注した。"
+        ],
+        "answer": 0,
+        "explanation_ja": "雨具が縫い目に沿ってだけ裂けていたことから、素材と縫い方のどちらが影響したか調べ始めました。",
+        "question": "What problem led to the guest's investigation?",
+        "question_ja": "どんな問題が登壇者の調査のきっかけでしたか。"
+      },
+      {
+        "choices": [
+          "The two samples use different kinds of fabric.",
+          "The guest has forgotten to bring some replacement thread.",
+          "The audience must help close gaps in the raincoat.",
+          "Hole spacing may affect seam strength."
+        ],
+        "choices_ja": [
+          "見本2つの布の種類が異なるから。",
+          "登壇者が交換用の糸を持ってくるのを忘れたから。",
+          "聴衆が雨具の隙間を縫い合わせる必要があるから。",
+          "穴の間隔が縫い目の強さに影響し得るから。"
+        ],
+        "answer": 3,
+        "explanation_ja": "同じ布と糸でも、縫い穴の間隔によって縫い目が裂けやすくなるかを比較するためです。",
+        "question": "Why does the speaker say, \"Pay attention to the gaps, not just the thread.\"?",
+        "question_ja": "話し手はなぜ「糸だけでなく穴の間隔にも注目してください」と言いますか。"
+      },
+      {
+        "choices": [
+          "Which raincoat will cost more to make",
+          "Which specimen's seam will come apart sooner",
+          "Which guest will come to the next forum",
+          "Which thread was used only on one sample"
+        ],
+        "choices_ja": [
+          "どちらの雨具の製造費が高くなるか",
+          "どちらの見本の縫い目が先に裂けるか",
+          "次のフォーラムにどの登壇者が来るか",
+          "片方だけに使われた糸がどれか"
+        ],
+        "answer": 1,
+        "explanation_ja": "見本を受け取り、どちらが裂けやすいか予想してから試験方法を聞きます。",
+        "question": "What are listeners asked to predict?",
+        "question_ja": "聞き手は何を予想するよう頼まれていますか。"
+      }
+    ]
+  },
+  {
+    "id": "t549",
+    "part": 4,
+    "topic": "研修・説明",
+    "speakers": [
+      {
+        "name": "Man",
+        "gender": "male"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "In today's food counter training, we're going to practice handing out orders with similar names. Calls can be hard to hear when the oven fan is running, so saying the name louder isn't the only answer. Read the small order number next to the customer's name after you repeat it once."
+      },
+      {
+        "s": 0,
+        "text": "If two people come over, ask them to check the number on their receipts before either takes the bag. Do not open the sealed bag to identify the food unless you cannot find an order number. The group by the door will try this first."
+      }
+    ],
+    "translation_ja": "今日の飲食カウンター研修では、似た名前の注文を渡す練習をします。オーブンの送風機が動くと呼び出しが聞こえにくいので、名前を大きな声で言えばいいということではありません。名前を1回繰り返したら、その横にある小さな注文番号も読んでください。\n\n2人が来た場合は、どちらかが袋を持っていく前に、レシートの番号を確認してもらってください。注文番号が見当たらない場合を除き、中身を見分けるために封を開けないでください。最初は入り口の班に試してもらいます。",
+    "questions": [
+      {
+        "choices": [
+          "Giving prepared purchases to the right person",
+          "Closing the food counter before customers arrive",
+          "Repairing the fan by the entrance door",
+          "Reading cooking temperatures from an oven"
+        ],
+        "choices_ja": [
+          "用意した注文品を正しい客に渡すこと",
+          "客が着く前に売り場を閉めること",
+          "入り口のそばの送風機を修理すること",
+          "オーブンから調理温度を読み取ること"
+        ],
+        "answer": 0,
+        "explanation_ja": "似た名前があるときに、間違えず注文品を渡す練習です。",
+        "question": "What are the listeners practicing?",
+        "question_ja": "聞き手は何を練習しますか。"
+      },
+      {
+        "choices": [
+          "Turn the oven fan off immediately.",
+          "Write the customer's name on another bag.",
+          "Announce the transaction number.",
+          "Ask all customers to leave their receipts by the door."
+        ],
+        "choices_ja": [
+          "オーブンの送風機をすぐ止める。",
+          "別の袋に顧客名を書き移す。",
+          "注文番号を読み上げる。",
+          "客全員にレシートを入り口に置くよう頼む。"
+        ],
+        "answer": 2,
+        "explanation_ja": "名前の隣にある小さな注文番号を読み上げるよう求めています。",
+        "question": "What should staff do after repeating a customer's name?",
+        "question_ja": "顧客名を繰り返した後、スタッフは何をすべきですか。"
+      },
+      {
+        "choices": [
+          "Whenever the fan is running near the oven",
+          "When the first training group is by the door",
+          "As soon as two people walk to the counter",
+          "When its identifying code is unavailable"
+        ],
+        "choices_ja": [
+          "オーブンの近くで送風機が動くときはいつでも",
+          "最初の研修班が入り口に立っているとき",
+          "2人が売り場へ歩いてきた直後",
+          "注文の識別番号が確認できないとき"
+        ],
+        "answer": 3,
+        "explanation_ja": "番号が見つからないときだけ、注文品を特定するため開封できます。",
+        "question": "When may staff inspect the contents of a bag?",
+        "question_ja": "スタッフはどんな場合に袋の中身を確認できますか。"
+      }
+    ]
+  },
+  {
+    "id": "t550",
+    "part": 4,
+    "topic": "自動音声",
+    "speakers": [
+      {
+        "name": "Woman",
+        "gender": "female"
+      }
+    ],
+    "lines": [
+      {
+        "s": 0,
+        "text": "You've reached the practice line for the Selvaren home measuring course. To hear a worked example, enter the edition code printed inside the front cover. Then type the example number shown in the gray box. Page numbers won't work here, because one page can contain two examples."
+      },
+      {
+        "s": 0,
+        "text": "After an example plays, press the star key to hear just the final calculation again. Press zero to return to the menu without entering your edition code a second time. If you're following a borrowed book, use the code in that copy, even if your own book has a different cover."
+      }
+    ],
+    "translation_ja": "セルヴァレン家庭測定講座の練習用自動音声です。解説付きの例題を聞くには、表紙の内側にある版のコードを入力してください。続いて灰色の枠内の例題番号を入力します。1ページに例題が2つ載る場合があるので、ページ番号では利用できません。\n\n再生後、最後の計算だけを聞き直すにはアスタリスクキーを押してください。0を押せば、版のコードを入力し直さずメニューに戻れます。借りた教本を使っている場合は、ご自身の教本と表紙が違っても、手元で使っている本のコードをご使用ください。",
+    "questions": [
+      {
+        "question": "Which number should callers enter after the edition code?",
+        "question_ja": "版のコードの後、何を入力しますか。",
+        "choices": [
+          "The page on which the example appears",
+          "The identifier for a specific problem",
+          "The number of copies they want to borrow",
+          "The code printed on the caller's own cover"
+        ],
+        "choices_ja": [
+          "例題が載っているページ番号",
+          "個々の例題の識別番号",
+          "借りたい教本の冊数",
+          "自分の本の表紙に書かれたコード"
+        ],
+        "answer": 1,
+        "explanation_ja": "版を指定してから灰色の欄にある個別の例題番号を入力します。"
+      },
+      {
+        "question": "What is the star key used for?",
+        "question_ja": "アスタリスクキーは何に使いますか。",
+        "choices": [
+          "Changing the edition associated with a book",
+          "Replaying the last step of an example",
+          "Returning to the first menu from any page",
+          "Recording an answer to a second example"
+        ],
+        "choices_ja": [
+          "本に関連づけられた版を変更すること",
+          "例題の最後の手順を再生し直すこと",
+          "どのページからでも最初のメニューに戻ること",
+          "2つ目の例題の回答を録音すること"
+        ],
+        "answer": 1,
+        "explanation_ja": "アスタリスクを押すと再生した例題のうち最後の計算だけをもう一度聞けます。"
+      },
+      {
+        "question": "What does the speaker advise callers using borrowed material to do?",
+        "question_ja": "借りた教材を使う利用者にはどんな指示がありますか。",
+        "choices": [
+          "Compare the two covers before opening the menu.",
+          "Press zero to register a borrowed copy.",
+          "Follow the version they're studying from.",
+          "Request a new edition code from the owner."
+        ],
+        "choices_ja": [
+          "メニューを開く前に2冊の表紙を比べる。",
+          "0を押して借りた教本を登録する。",
+          "現在使っている版に従う。",
+          "所有者に新しい版のコードを申請する。"
+        ],
+        "answer": 2,
+        "explanation_ja": "自分の本と異なる表紙でも、実際に使っている借りた本のコードを入力します。"
+      }
+    ]
   }
 ]
