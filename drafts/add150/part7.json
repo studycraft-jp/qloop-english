@@ -1,0 +1,784 @@
+[
+  {
+    "id": "s801",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "社内文書",
+        "title": "裁断くずの重量記録",
+        "text": "Process change: Recording leather offcuts\nUntil now, the cutting department at Toverkin Leather has weighed its offcuts once per shift. This told us how much material we discarded, but it did not tell us which shapes were the hardest to cut efficiently. Starting with the next production run, weigh scraps after each pattern rather than after each shift.\nThe scales near the door are for full sacks. For the smaller amounts in this trial, use the gray scale beside the roll rack. Leave the empty tray on it and press the zero button before you add the scraps. Enter the weight on the same row of the tablet screen as the pattern code.\nThe design team will review the entries next month. If one pattern repeatedly leaves wide strips of leather, they can try fitting its pieces together differently on the sheet. Keep cutting each shape exactly as shown on the current template until they finish the review.",
+        "translation_ja": "工程変更：革の端材の重量記録\nトヴァーキン・レザーの裁断部門では、これまでシフトごとに端材を計量していました。捨てた材料の量は分かりましたが、どの形が効率よく裁断しにくいかは分かりませんでした。次の生産からは、シフト単位でなく型ごとに端材を計量してください。\nドア付近のはかりは、いっぱいになった袋用です。今回の試験で扱う少量の計量には、ロール棚の横の灰色のはかりを使ってください。空のトレーを載せたまま、端材を入れる前にゼロボタンを押してください。タブレット画面で型のコードと同じ行に重量を入力します。\nデザインチームは来月、入力結果を確認します。ある型で幅広い革の切れ端が毎回出るなら、その型のパーツを原反に違う配置で並べることを試せます。確認が終わるまでは、各形状を現行の型紙のとおりに裁断してください。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "To introduce new leather patterns next month",
+          "To introduce finer-grained waste tracking",
+          "To replace the tablet used at the roll rack",
+          "To assign someone to remove full sacks"
+        ],
+        "choices_ja": [
+          "来月から新しい革の型を導入するため",
+          "端材の発生量をより細かい単位で記録するため",
+          "ロール棚のそばのタブレットを交換するため",
+          "満杯の袋を撤去する担当者を決めるため"
+        ],
+        "answer": 1,
+        "explanation_ja": "同じ端材計量でも、型別の無駄が分かるようにシフト単位から型単位に変更する文書です。",
+        "question": "Why was the memo issued?"
+      },
+      {
+        "choices": [
+          "Move the scale to the cutting template.",
+          "Transfer the scraps to a full sack.",
+          "Save the pattern code on a separate row.",
+          "Exclude the tray's weight."
+        ],
+        "choices_ja": [
+          "はかりを裁断用の型紙まで移動する。",
+          "端材をいっぱいになった袋に移す。",
+          "別の行に型のコードを保存する。",
+          "トレー自体の重さを差し引く。"
+        ],
+        "answer": 3,
+        "explanation_ja": "トレーを載せてゼロに設定するのは、端材だけの重量を計るためです。",
+        "question": "What should a cutter do before placing scraps on the scale?",
+        "evidence": "press the zero button before you add the scraps"
+      },
+      {
+        "choices": [
+          "The layout of shapes on the material",
+          "The color of the replacement roll rack",
+          "The location of the tablet's zero button",
+          "The schedule for collecting full sacks"
+        ],
+        "choices_ja": [
+          "材料の上での形の並べ方",
+          "交換用ロール棚の色",
+          "タブレットのゼロボタンの位置",
+          "いっぱいになった袋を回収する日程"
+        ],
+        "answer": 0,
+        "explanation_ja": "幅の広い端材が繰り返し出る型は、パーツの並べ方を変えて効率を上げられるとあります。",
+        "question": "What might the design team change after the trial?",
+        "evidence": "fitting its pieces together differently on the sheet"
+      }
+    ]
+  },
+  {
+    "id": "s802",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "記事",
+        "title": "街の屋外チェス卓の改修",
+        "text": "Outdoor chess tables get a quieter finish\nAnyone who crosses the square in Paltervek on a Saturday morning knows the sound of wooden chess pieces hitting its stone tables. The sound carries into the flats overlooking the square. Rather than moving the games, the town asked two local cabinetmakers to find a surface that would absorb more noise without hiding the chessboard.\nThe winning design uses thin, dark cork squares set into the existing board. Test pieces of painted rubber had also reduced the noise, but they curled during a long stretch of hot weather. The cabinetmakers left the board's lighter squares exposed because the players said that covering them too made the grid harder to see in the shade.\nThe work on the first table took half a day. It reopened in time for the weekly games, which were being held one table farther from the flats during the work. If the cork stands up to a full season outdoors, the town plans to treat the remaining three tables in the same way.",
+        "translation_ja": "屋外チェス卓に静かな表面仕上げ\n土曜の朝にパルテルヴェクの広場を横切る人なら、木製のチェス駒が石の台に当たる音を知っている。その音は広場を見下ろす集合住宅まで届く。町は対局を移す代わりに、チェス盤を隠さずに音をもっと吸収する表面を探すよう地元の家具職人2人に依頼した。\n採用されたデザインは、薄い濃色のコルクを既存の盤のマスにはめ込む。試験用の着色ゴムも音を抑えたが、暑さが長く続いたときに反った。明るいマスまで覆うと日陰でマス目が見づらいと利用者が言ったため、職人はそちらを覆わずに残した。\n最初の台の作業は半日で終わった。作業中は集合住宅から台一つ分離れた場所で開かれていた週1回の対局に間に合うよう、利用が再開された。コルクが屋外で一季節を通して耐えられれば、町は残り3台も同様に加工する予定だ。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "Insufficient shade over the chessboard",
+          "Damage to the stone caused by cabinetmakers",
+          "A decline in weekly game participation",
+          "Disturbance to nearby residents"
+        ],
+        "choices_ja": [
+          "チェス盤の上の日陰が不十分なこと",
+          "家具職人が石を破損したこと",
+          "週1回の対局への参加者の減少",
+          "近隣住民への騒音"
+        ],
+        "answer": 3,
+        "explanation_ja": "駒が台に当たる音が近くの集合住宅まで届くため、町が対策を依頼しました。",
+        "question": "What concern prompted the trial?",
+        "evidence": "The sound carries into the flats overlooking the square"
+      },
+      {
+        "choices": [
+          "They made the wooden pieces louder.",
+          "They lost their shape in the heat.",
+          "They cost more than moving the games.",
+          "They were damaged while being set into the stone."
+        ],
+        "choices_ja": [
+          "木製の駒の音が大きくなったから。",
+          "暑さで変形したから。",
+          "対局を移すより費用がかかったから。",
+          "石にはめ込むときに破損したから。"
+        ],
+        "answer": 1,
+        "explanation_ja": "着色ゴムも音を抑えましたが、暑い時期が続くと反りました。",
+        "question": "Why were rubber samples rejected?",
+        "evidence": "they curled during a long stretch of hot weather"
+      },
+      {
+        "choices": [
+          "They will all be moved nearer to the flats.",
+          "They already have dark cork on the lighter squares.",
+          "Their modification depends on how the first one performs.",
+          "They were used for cabinetmaking rather than chess."
+        ],
+        "choices_ja": [
+          "すべて集合住宅に近い場所へ移設される。",
+          "明るいマスにすでに濃色コルクが敷かれている。",
+          "最初の台の耐久性を確認してから改修を決める。",
+          "チェスではなく家具製作に使用された。"
+        ],
+        "answer": 2,
+        "explanation_ja": "コルクが屋外で一季節持てば、残りの台にも同じ加工を施す予定です。",
+        "question": "What is suggested about the other three tables?",
+        "evidence": "If the cork stands up to a full season outdoors"
+      }
+    ]
+  },
+  {
+    "id": "s803",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "メール",
+        "title": "下見先で採寸する額の選定",
+        "text": "From: Elvig Torren <elvig@ovranel.example>\nTo: The installation crew\nSubject: Thursday's measuring visit\nThe client has moved the large sketches into the gallery office, so you won't have to go down to the basement to measure them on Thursday. However, the frames are still in storage. The client would like to display the sketches facing the street, where passersby can see them after the gallery closes.\nWe may be able to reuse the existing frames. Please measure their outer edges and compare those dimensions with the width of the ledge inside the window. Even a frame that fits its sketch could be unsuitable if its feet overhang that ledge. Do not measure the ledge with the curtain drawn across it, since the curtain hides the back edge.\nIf the frames are too deep, take the dimensions anyway. Our workshop can make replacements that look like the originals but have a flatter base. The client cares more about matching the old finish than about keeping the old wood.",
+        "translation_ja": "差出人：エルヴィグ・トレン <elvig@ovranel.example>\n宛先：設置班\n件名：木曜日の採寸訪問\n依頼主が大きなスケッチを画廊の事務所に移したので、木曜の採寸で地下まで下りる必要はありません。ただ、額はまだ保管庫にあります。画廊の閉店後も通行人が見られるよう、依頼主は通りに向けてスケッチを展示したいそうです。\n既存の額が再利用できるかもしれません。額の外寸を測り、窓の内側の出っ張り部分の幅と比べてください。スケッチに合う額でも、脚がその出っ張りからはみ出すと使えない場合があります。カーテンを閉じたまま測らないでください。カーテンが奥の端を隠してしまいます。\n額の奥行きが大きすぎても、寸法は測ってください。工房で、元の額と見た目をそろえつつ底を浅くした代替品が作れます。依頼主は古材をそのまま使うことより、従来の仕上げに見た目を合わせることを重視しています。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "The workshop where frames are made",
+          "The storage area beneath the building",
+          "The gallery's administrative room",
+          "The part of the street facing the window"
+        ],
+        "choices_ja": [
+          "額を作る工房",
+          "建物の地下にある保管場所",
+          "画廊の事務室",
+          "窓の正面の通り"
+        ],
+        "answer": 2,
+        "explanation_ja": "作品は画廊事務所に移動済みなので、そこで採寸します。",
+        "question": "Where should the crew go to measure the drawings?",
+        "evidence": "moved the large sketches into the gallery office"
+      },
+      {
+        "choices": [
+          "It obstructs the full measurement.",
+          "It must match the finish on the old frames.",
+          "It prevents the public from viewing the sketches at closing time.",
+          "It is used to cover items carried to the workshop."
+        ],
+        "choices_ja": [
+          "寸法を端まで測る妨げになるから。",
+          "古い額の仕上げと色を合わせる必要があるから。",
+          "閉店時に通行人が作品を見られなくなるから。",
+          "工房へ運ぶ品を覆うために使うから。"
+        ],
+        "answer": 0,
+        "explanation_ja": "閉じたカーテンで出っ張り部分の奥の端が隠れてしまいます。",
+        "question": "Why is the curtain mentioned?",
+        "evidence": "the curtain hides the back edge"
+      },
+      {
+        "choices": [
+          "Reproducing the previous appearance",
+          "Using wood from the original frames",
+          "Moving the sketches back to storage",
+          "Using a deeper base than the existing one"
+        ],
+        "choices_ja": [
+          "従来の見た目の再現",
+          "元の額の木材の使用",
+          "スケッチを保管場所に戻すこと",
+          "既存の額より奥行きのある底を使うこと"
+        ],
+        "answer": 0,
+        "explanation_ja": "古材の再利用よりも、仕上がりを元の額とそろえることを望んでいます。",
+        "question": "What is the client most concerned about if new frames are required?",
+        "evidence": "cares more about matching the old finish"
+      }
+    ]
+  },
+  {
+    "id": "s804",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "お知らせ",
+        "title": "沿岸の石畳の番号の読み方",
+        "text": "How to use the numbered paving stones\nBlack numbers have been added to the paving stones along the shoreline path. They correspond to locations on the maintenance team's map. The path bends repeatedly, which makes descriptions such as “near the second wooden bench” difficult to interpret. If you report a broken railing or uneven stone, tell us the nearest number you can see.\nNumbers are read in the direction of the long promenade, beginning at the sheltered end of the path. They do not indicate a distance. Some stones are much closer together than others because the crew placed them where they would remain visible even when gravel washes onto the path. A small arrow beside each number points toward the sea.\nReports should be made at the path office near the shelter. The office has a map you can consult if the number is hard to read. In your report, also say whether the problem is beside the path or in the walking lane itself.",
+        "translation_ja": "番号付き敷石の使い方\n沿岸の遊歩道の敷石に黒い番号を付けました。維持管理班の地図上の位置に対応しています。この道は何度も曲がるため「2つ目の木製ベンチの近く」といった説明では場所を特定しにくくなります。手すりの破損や敷石の段差を通報する際は、見える範囲で最寄りの番号をお知らせください。\n番号は風の当たりにくい道の端を起点に、長い遊歩道に沿って順に読みます。距離を示す数字ではありません。砂利が道に流れ込んでも見える場所に設置したため、敷石の間隔がほかよりかなり狭い所もあります。番号横の小さな矢印は海を指しています。\n通報は待避所近くの遊歩道事務所で受け付けます。番号が読みづらければ、事務所で地図を確認できます。通報の際は、問題が道の脇にあるのか歩行部分にあるのかもお知らせください。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "To measure the length of the promenade",
+          "To identify the size of replacement railings",
+          "To assign each bench a place in the shelter",
+          "To help locate reported defects"
+        ],
+        "choices_ja": [
+          "遊歩道の全長を測るため",
+          "交換用手すりの寸法を特定するため",
+          "待避所の中で各ベンチの場所を指定するため",
+          "通報された不具合の場所を特定するため"
+        ],
+        "answer": 3,
+        "explanation_ja": "番号が管理班の地図に対応し、通報箇所を特定しやすくします。",
+        "question": "What is the purpose of the numbers?",
+        "evidence": "They correspond to locations on the maintenance team's map."
+      },
+      {
+        "choices": [
+          "It varies by location.",
+          "It was chosen to mark distances at sea.",
+          "It is set at equal distances from each bench.",
+          "It becomes greater whenever gravel is washed away."
+        ],
+        "choices_ja": [
+          "場所によって異なる。",
+          "海上の距離を示すために決められた。",
+          "各ベンチから等しい距離に設定されている。",
+          "砂利が流されるたびに広がる。"
+        ],
+        "answer": 0,
+        "explanation_ja": "見えやすい場所に設置したため、他より間隔の短い箇所があると説明しています。",
+        "question": "What is indicated about the spacing between numbered stones?",
+        "evidence": "Some stones are much closer together than others"
+      },
+      {
+        "choices": [
+          "A list of replacement stones in stock",
+          "A diagram of the area",
+          "A drawing of the broken railing",
+          "A schedule for clearing the gravel"
+        ],
+        "choices_ja": [
+          "在庫中の交換用敷石の一覧",
+          "周辺の地図",
+          "破損した手すりの図面",
+          "砂利の除去予定表"
+        ],
+        "answer": 1,
+        "explanation_ja": "番号が読みにくい場合、事務所にある地図を参照できます。",
+        "question": "What may visitors consult at the office?",
+        "evidence": "The office has a map you can consult"
+      }
+    ]
+  },
+  {
+    "id": "s805",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "レビュー",
+        "title": "屋内用の壁掛け温湿度計",
+        "text": "Review: The Fortellek wall dial\nI bought this dial to track humidity in the room where I store my paper models. I didn't want a display that had to be plugged in all day. This one has two needles, and the outside ring shows temperature while the little scale at the bottom shows humidity. From across the room I can see whether the air is too warm, but I have to get close to check moisture levels.\nI initially hung it over the cabinet, since the cabinet is where the models spend most of their time. The readings rose sharply whenever I opened the nearby window. After I moved the dial to the opposite wall, the readings changed much more gradually. I now take them before I open the window each morning, which gives me a useful baseline.\nThe only thing I would change is the size of the humidity scale. If your main concern is moisture and you cannot mount the dial at eye level, I would choose a model with a separate, larger face.",
+        "translation_ja": "レビュー：フォルテレックの壁掛け計器\n紙模型を保管する部屋の湿度を把握するため、この計器を購入しました。一日中電源につなぐ表示器は避けたかったのです。針が2本あり、外周に温度、下部の小さな目盛りに湿度が表示されます。部屋の端からでも暖かすぎるかは分かりますが、湿度を確かめるには近づく必要があります。\n最初は、模型をたいてい入れておく戸棚の上に掛けました。近くの窓を開けるたびに目盛りが大きく上がりました。反対側の壁に移すと値の変化がかなり緩やかになりました。今は毎朝、窓を開ける前に測定し、比較に使える基準値を得ています。\n変えたいのは湿度の目盛りの大きさだけです。主に湿度が気になり、目の高さに設置できないなら、独立した大きな目盛り面の機種を選ぶとよいでしょう。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "Both needles fit inside a storage cabinet.",
+          "Temperature is readable at a distance.",
+          "The humidity scale is as large as the outside ring.",
+          "The device records a new baseline automatically."
+        ],
+        "choices_ja": [
+          "両方の針が収納棚の中に収まる。",
+          "離れていても温度を読み取れる。",
+          "湿度の目盛りが外周と同じ大きさである。",
+          "機器が基準値を自動で更新する。"
+        ],
+        "answer": 1,
+        "explanation_ja": "一室の反対側からでも暖かすぎるか確認できると言っています。",
+        "question": "What does the reviewer like about the product?",
+        "evidence": "whether the air is too warm"
+      },
+      {
+        "choices": [
+          "Nearby ventilation affected the measurements.",
+          "The cabinet was moved to store warmer models.",
+          "The window blocked the view of the outside ring.",
+          "The dial needed to be closer to a power outlet."
+        ],
+        "choices_ja": [
+          "近くでの換気で測定値が影響を受けたから。",
+          "暖かい模型を保管するため戸棚を移したから。",
+          "窓が外周の目盛りを見えなくしたから。",
+          "計器をコンセントに近づける必要があったから。"
+        ],
+        "answer": 0,
+        "explanation_ja": "近くの窓を開けるたびに測定値が急変したので、反対側の壁に掛け替えました。",
+        "question": "Why did the reviewer move the dial?",
+        "evidence": "rose sharply whenever I opened the nearby window"
+      },
+      {
+        "choices": [
+          "Someone who stores paper models in a cabinet",
+          "Someone who checks the dial before opening a window",
+          "Someone who needs to read humidity from far away",
+          "Someone who prefers a display without a power cord"
+        ],
+        "choices_ja": [
+          "戸棚に紙模型を保管する人",
+          "窓を開ける前に計器を確認する人",
+          "離れたところから湿度を把握したい人",
+          "電源コードのない表示器を好む人"
+        ],
+        "answer": 2,
+        "explanation_ja": "湿度の目盛りが小さいため、近くや目の高さで読めない人には別の機種を推奨しています。",
+        "question": "For whom might the reviewed product be less suitable?"
+      }
+    ]
+  },
+  {
+    "id": "s806",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "広告",
+        "title": "屋根に上らず測る風向調査",
+        "text": "Which way does the wind hit your building?\nAt Derovant Wind Survey, we help shop owners decide where to put a new sign or awning. A sheltered door at noon may be exposed to strong gusts by late afternoon. We place small recorders at two heights and leave them running for seven days. The recorders clamp onto posts or railings, so our staff need no access to the roof.\nOur report uses a drawing of your storefront to show the direction of gusts at each recorder. For an additional charge we can compare the measurements from your current awning with readings from a freestanding test screen. That comparison is only available on sites where the screen can be placed clear of the sidewalk.\nThe survey does not include installation or advice on building permits. Send a photo that shows the front of your building and the edge of the sidewalk. We can usually tell from that image whether your site is suitable for the comparison.",
+        "translation_ja": "建物に当たる風の向きは？\nデロヴァント風向調査は、新しい看板や日よけの設置場所を決める店舗の皆様をお手伝いします。昼には風の当たらないドアでも、午後遅くに強い突風にさらされることがあります。高さを2段階に分けて小型記録計を設置し、7日間動かします。支柱や手すりに挟んで固定するため、担当者が屋根に上がる必要はありません。\n報告書では店先の図を使って、各記録計の場所で突風が吹く向きを示します。追加料金で、現在の日よけの測定値と自立式の試験用幕を使った測定値を比較できます。この比較は、歩道の邪魔にならずに幕を置ける場所でのみ実施します。\nこの調査には設置工事や建築許可の助言は含みません。建物の正面と歩道の端が写っている写真をお送りください。たいていはその画像で、比較調査に適した場所か判断できます。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "An evaluation of wind exposure",
+          "The installation of sidewalk signs",
+          "A line of replacement roof railings",
+          "A building permit filing service"
+        ],
+        "choices_ja": [
+          "風の当たり方を調べるサービス",
+          "歩道用看板の取り付け工事",
+          "交換用の屋上手すりの製品群",
+          "建築許可の申請代行サービス"
+        ],
+        "answer": 0,
+        "explanation_ja": "看板や日よけを設置する前に、建物の周囲の風の向きを計測するサービスです。",
+        "question": "What is being advertised?"
+      },
+      {
+        "choices": [
+          "A drawing of the storefront",
+          "A test screen on the roof",
+          "Existing upright supports",
+          "The building's sidewalk permits"
+        ],
+        "choices_ja": [
+          "店の正面の図",
+          "屋上の試験用幕",
+          "既存の支柱や手すり",
+          "建物の歩道利用許可証"
+        ],
+        "answer": 2,
+        "explanation_ja": "小型記録計は支柱や手すりに挟んで固定します。",
+        "question": "What can staff use to hold the recorders in place?",
+        "evidence": "clamp onto posts or railings"
+      },
+      {
+        "choices": [
+          "The storefront must already have seven recorders.",
+          "The owner must submit a building permit first.",
+          "The awning must be reachable from the roof.",
+          "There must be space away from pedestrian traffic."
+        ],
+        "choices_ja": [
+          "店先にすでに記録計が7台必要である。",
+          "店主は先に建築許可を提出しなければならない。",
+          "日よけには屋根から手が届かなければならない。",
+          "歩行者の通行を妨げない場所が必要である。"
+        ],
+        "answer": 3,
+        "explanation_ja": "追加料金の比較調査は、試験用幕を歩道の通行に支障なく置ける現場に限られます。",
+        "question": "What is a condition for getting the optional comparison?",
+        "evidence": "where the screen can be placed clear of the sidewalk"
+      }
+    ]
+  },
+  {
+    "id": "s807",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "社内文書",
+        "title": "入退場記録の集計方法の見直し",
+        "text": "Counting visits at the sample library\nOur small materials library has been counting every badge scan as a separate visit. The figures are inflated because employees sometimes leave their badge at the desk while they carry large samples to the lift. When they return for it, the steward has to scan the badge again before handing it over, to document its return.\nStarting this month, the access system will continue to record every scan. For the monthly usage report, however, the reporting screen will count two scans of the same badge within fifteen minutes as one visit. The switch affects the statistics on visits only. The log of who handled a sample will remain separate and unchanged.\nIf you are preparing a chart that includes numbers from before and after the switch, add a note under the chart to explain the change. The lower total we expect this month should not be treated as evidence that fewer employees need the library.",
+        "translation_ja": "見本閲覧室の利用の数え方\n小規模な素材見本閲覧室では、社員証の読み取りを1回ずつ別の来室として数えてきました。大型見本をエレベーターまで運ぶ間、窓口に社員証を置いていく社員がいるため、集計値が実態より多くなっています。社員が社員証を取りに戻ると、係員が返却した事実を記録するために、返す前にもう一度読み取る必要があるためです。\n今月からも入室管理システムでは全読み取りを引き続き記録します。ただし、月次利用報告の画面では、同じ社員証が15分以内に2回読み取られた場合に1回の来室と数えます。切り替えの対象は来室回数の統計だけです。誰が見本を扱ったかの記録は別に管理し、変更しません。\n切り替え前後の数値を含むグラフを作る場合は、変更を説明する注記をグラフの下に付けてください。今月は集計値が下がる見込みですが、閲覧室を必要とする社員が減ったことを示すものではありません。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "Badges are being lost on the way to the lift.",
+          "The library cannot record who handled large samples.",
+          "One visit can appear more than once in the statistics.",
+          "Employees must wait fifteen minutes to use the library."
+        ],
+        "choices_ja": [
+          "エレベーターまでの途中で社員証が紛失している。",
+          "閲覧室は大型見本を扱った人を記録できない。",
+          "1回の来室が統計に複数回計上される。",
+          "社員は閲覧室を使うため15分待たなければならない。"
+        ],
+        "answer": 2,
+        "explanation_ja": "見本を運んでから窓口に社員証を取りに戻ると、同じ来室でも社員証を再読取しており、そのまま件数にしていたのが問題です。",
+        "question": "What problem does the memo describe?"
+      },
+      {
+        "choices": [
+          "All individual card readings",
+          "Only the first reading for each employee each day",
+          "Only visits that involve a large sample",
+          "Every trip from the desk to the lift"
+        ],
+        "choices_ja": [
+          "個々の社員証読み取りすべて",
+          "社員ごとのその日の最初の読み取りだけ",
+          "大型見本の利用を伴う来室だけ",
+          "窓口からエレベーターまでの移動すべて"
+        ],
+        "answer": 0,
+        "explanation_ja": "利用報告の集計は変わりますが、入室管理システムには個々の読み取りが残ります。",
+        "question": "What will still be captured by the access system?",
+        "evidence": "will continue to record every scan"
+      },
+      {
+        "choices": [
+          "As two visits within the same shift",
+          "As two readings omitted until the next month",
+          "As a sample return without a visit",
+          "As a single visit"
+        ],
+        "choices_ja": [
+          "同じシフト中の2回の来室として",
+          "翌月まで除外される2回の読み取りとして",
+          "来室を伴わない見本の返却として",
+          "1回の来室として"
+        ],
+        "answer": 3,
+        "explanation_ja": "6分は15分以内なので、同じ社員証なら報告では1回と数えます。",
+        "question": "How will scans six minutes apart on the same badge appear in the usage report?",
+        "evidence": "within fifteen minutes as one visit"
+      },
+      {
+        "choices": [
+          "A separate bar for each lift journey",
+          "A clarification of the revised method",
+          "An estimated price of the samples involved",
+          "A copy of the full access log for the month"
+        ],
+        "choices_ja": [
+          "エレベーターまでの移動ごとに別の棒グラフ",
+          "新しい集計方法についての説明",
+          "関連する見本の推定価格",
+          "当月の入室記録の全写し"
+        ],
+        "answer": 1,
+        "explanation_ja": "切り替え前後の値を同一グラフで示す際は、集計方法の変更を注記します。",
+        "question": "What are chart makers asked to add?",
+        "evidence": "add a note under the chart"
+      }
+    ]
+  },
+  {
+    "id": "s808",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "手紙",
+        "title": "翻訳文を声に出して試す依頼",
+        "text": "Dear Ms. Malverris,\nThank you for translating the captions for the relief panels in our town hall. The labels were written for a reader standing close to the panels. We have since decided that the same text will be used in the recorded guide, and some phrases that look clear on the page are difficult to follow aloud.\nCould you meet with our narrator for one short rehearsal? We are especially concerned about the list in panel four. It contains the names of three similar trades, and the narrator has suggested a pause between each name. We want your opinion on whether the pause would preserve the connection each item has to the sentence before the list.\nThere is no need to revise the printed labels, which have already been mounted. You have our permission to suggest spoken alternatives during the rehearsal. The recording itself will take place later, once we have tested your suggestions with a small group of visitors.",
+        "translation_ja": "マルヴェリス様\n市庁舎にある浮き彫りパネルの解説文を翻訳してくださり、ありがとうございます。解説札はパネルの近くに立つ読者のために書かれています。その後、同じ文章を録音の案内にも使うことになりましたが、紙面では分かりやすく見える言い回しも、読み上げると理解しにくいことがあります。\nナレーターと短いリハーサルを1回していただけますか。特に気になっているのは第4パネルの列挙部分です。似た3つの職種の名前があり、ナレーターは名前の間ごとに間を置く案を出しました。間を置いても、各項目と列挙前の文とのつながりが保たれるか、ご意見を伺いたいです。\nすでに設置した解説札を直す必要はありません。リハーサル中に話し言葉の別案を提案していただいて構いません。本番の録音は、少人数の来館者を対象にその案を試してから後日行います。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "It will be spoken for visitors to hear.",
+          "It will be carved into the original panels.",
+          "It will be shortened for the printed labels.",
+          "It will be published as a list of local trades."
+        ],
+        "choices_ja": [
+          "来館者が聞けるように読み上げる。",
+          "元のパネルに彫り込む。",
+          "解説札に合わせて短縮する。",
+          "地元の職種一覧として出版する。"
+        ],
+        "answer": 0,
+        "explanation_ja": "すでに掲示物に使った文章を録音案内にも使う予定です。",
+        "question": "What additional use is planned for the text?",
+        "evidence": "used in the recorded guide"
+      },
+      {
+        "choices": [
+          "Removing one of the three trades",
+          "Separating list items audibly",
+          "Reading the preceding sentence twice",
+          "Starting the tour from a different panel"
+        ],
+        "choices_ja": [
+          "3つの職種のうち1つを削除すること",
+          "列挙される各項目の間を音声で区切ること",
+          "列挙の前の文を2回読むこと",
+          "別のパネルから案内を始めること"
+        ],
+        "answer": 1,
+        "explanation_ja": "第4パネルの3つの職種名を読む際、それぞれの間に間を置く提案です。",
+        "question": "What change did the narrator suggest?",
+        "evidence": "a pause between each name"
+      },
+      {
+        "choices": [
+          "The next panel installation",
+          "A visitor group tour",
+          "A practice reading",
+          "The final recording session"
+        ],
+        "choices_ja": [
+          "次のパネル設置作業",
+          "来館者の団体ツアー",
+          "試し読みのリハーサル",
+          "本番の録音"
+        ],
+        "answer": 2,
+        "explanation_ja": "ナレーターと短いリハーサルを1回するよう依頼されています。",
+        "question": "What is the translator asked to attend?",
+        "evidence": "meet with our narrator for one short rehearsal"
+      },
+      {
+        "choices": [
+          "All of the printed material will be remounted.",
+          "The translator will record all three trades alone.",
+          "The panels will be moved away from the town hall.",
+          "The wording will be tried with listeners."
+        ],
+        "choices_ja": [
+          "印刷物をすべて取り付け直す。",
+          "翻訳者が3つの職種名を単独で録音する。",
+          "パネルを市庁舎の外へ移設する。",
+          "来館者に聞いてもらい言い回しを試す。"
+        ],
+        "answer": 3,
+        "explanation_ja": "少人数の来館者を対象に提案を試した後、本番を録音する予定です。",
+        "question": "What will happen before the final recording?",
+        "evidence": "tested your suggestions with a small group of visitors"
+      }
+    ]
+  },
+  {
+    "id": "s809",
+    "format": "double",
+    "passages": [
+      {
+        "docType": "案内",
+        "title": "遠隔審査で使えるスキャナー",
+        "text": "Document station reservations\nThere are three devices at the Riveldra Community Office. The Alba station scans pages up to standard letter size and has no microphone. The Brienna station has a microphone and scans letter-size pages. The Colvern station also has a microphone and accepts sheets up to A3.\nAll three stations include a webcam. If you will read private material aloud, request a screen from the attendant. The screens block the view from the waiting area, but voices may still carry across the room. Reservations are for forty minutes, with a clear desk required at the end.",
+        "translation_ja": "書類用機器席の予約\nリヴェルドラ地域事務所には3種類の機器があります。アルバ席はレターサイズまでスキャンでき、マイクはありません。ブリエンナ席はマイクがあり、レターサイズの書類をスキャンできます。コルヴァーン席にもマイクがあり、A3まで取り込めます。\n3席ともウェブカメラがあります。個人的な資料を読み上げる際は、係員に仕切りをお申し付けください。仕切りは待合所からの視線を遮りますが、室内に声が届くことがあります。予約枠は40分で、終了時には机の上を片付けてください。"
+      },
+      {
+        "docType": "メール",
+        "title": "証票を折らずに提出したい",
+        "text": "To: The document station attendant\nSubject: Two requirements for my slot\nI need to speak with the assessor online and upload my training certificate during our call. The certificate is A3, and the assessor specifically asked for a single scan without folds. I have my own webcam, so the station's camera doesn't matter to me.\nI don't need a screen since the certificate can be seen by anyone. Please reserve whichever station meets the requirements at 10:20. If it isn't free, I can make a later call rather than using a different scanner.",
+        "translation_ja": "宛先：書類用機器席の係員\n件名：予約枠についての要件2点\n審査担当者とオンラインで話し、その通話中に研修修了証をアップロードする必要があります。修了証はA3で、審査担当者から折らずに1回でスキャンするよう指定されました。ウェブカメラは持っているので、席のカメラは問いません。\n修了証は誰が見ても構わないので、仕切りは不要です。要件を満たす席を10時20分に予約してください。その席が空いていなければ、別のスキャナーを使うより通話時刻を遅くできます。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "They cannot be used at a station with a camera.",
+          "They have to be cleared from the desk after twenty minutes.",
+          "They interfere with scanning letter-size pages.",
+          "They do not keep conversations private."
+        ],
+        "choices_ja": [
+          "カメラのある席では使用できない。",
+          "20分後には机から片付けなければならない。",
+          "レターサイズの書類のスキャンを妨げる。",
+          "会話が聞こえないようにはできない。"
+        ],
+        "answer": 3,
+        "explanation_ja": "仕切りは視線を遮っても、声が室内に届くことがあります。",
+        "question": "What limitation of the screens is mentioned?",
+        "evidence": "voices may still carry across the room"
+      },
+      {
+        "choices": [
+          "The station called Brienna",
+          "The station called Alba",
+          "The one named Colvern",
+          "Any available webcam station"
+        ],
+        "choices_ja": [
+          "ブリエンナ席",
+          "アルバ席",
+          "コルヴァーン席",
+          "空いているウェブカメラ付きの席ならどこでも"
+        ],
+        "answer": 2,
+        "explanation_ja": "メールでは通話用のマイクと、折らないA3の一括スキャンが必要です。案内で両方を満たすのはコルヴァーン席だけです。",
+        "question": "Which station should be booked for the sender?"
+      },
+      {
+        "choices": [
+          "The appointment time",
+          "The certificate's paper size",
+          "The method for uploading the scan",
+          "The requirement for a single scan"
+        ],
+        "choices_ja": [
+          "通話の時刻",
+          "修了証の用紙サイズ",
+          "スキャン画像の送信方法",
+          "1回でスキャンするという要件"
+        ],
+        "answer": 0,
+        "explanation_ja": "必要な席が空いていなければ、通話を遅くして対応すると述べています。",
+        "question": "What is the sender willing to change?",
+        "evidence": "I can make a later call"
+      },
+      {
+        "choices": [
+          "At ten forty-five",
+          "At eleven o'clock",
+          "At eleven twenty",
+          "At twelve o'clock"
+        ],
+        "choices_ja": [
+          "10時45分",
+          "11時ちょうど",
+          "11時20分",
+          "12時ちょうど"
+        ],
+        "answer": 1,
+        "explanation_ja": "利用案内にある40分を10時20分に足すと11時です。",
+        "question": "When would a 10:20 reservation end?",
+        "evidence": "Reservations are for forty minutes"
+      }
+    ]
+  },
+  {
+    "id": "s810",
+    "format": "triple",
+    "passages": [
+      {
+        "docType": "お知らせ",
+        "title": "資料館の夜間搬入",
+        "text": "After-hours delivery instructions\nThe Ursaven Civic Archive accepts deliveries until 8 P.M. on weekdays. After the public entrance closes, use the side gate. The buzzer at that gate rings in the reading room, which is unstaffed after closing. Drivers should use the telephone on the gate pillar to reach the night attendant. Loads wider than a meter cannot turn inside the side gate. The rear yard has a straight approach, but vehicles can use it only if an attendant opens the sliding gate first.",
+        "translation_ja": "閉館後の搬入方法\nウルサヴェン市立資料館では平日午後8時まで搬入を受け付けます。一般用の出入口が閉まった後は脇門をご利用ください。脇門の呼び鈴は閉館後に職員がいない閲覧室で鳴ります。運転手は門柱の電話で夜間係員に連絡してください。幅1メートルを超える荷物は脇門の内側で曲がれません。裏庭へは直進できますが、係員が先に引き戸を開けた場合のみ車両が入れます。"
+      },
+      {
+        "docType": "メール",
+        "title": "平箱の夜間受け取り依頼",
+        "text": "To: Archive reception\nThe cases for the survey maps are 112 centimeters wide because the maps have to lie flat. The driver expects to arrive at 7:10 P.M. on the agreed weekday, after the public entrance closes. He can park on the street for a few minutes, but the delivery van is too long for the space next to the side gate. Please let the night attendant know. The cases are light enough for two people to lift, and we don't need the archive to provide a cart.",
+        "translation_ja": "宛先：資料館受付\n測量図の箱は図面を平らに収める必要があり、幅は112センチです。運転手は、取り決めた平日の一般用の入口が閉まった後、午後7時10分に着く見込みです。通りには数分停車できますが、車が長すぎて脇門の横のスペースには入りません。夜間係員にお伝えください。箱は2人で持ち上げられる程度の重さで、資料館に台車を用意していただく必要はありません。"
+      },
+      {
+        "docType": "社内文書",
+        "title": "夜間係員への引継ぎ",
+        "text": "Night shift note\nI'm putting the sliding-gate key in the top drawer. The gate should stay locked until the delivery driver calls from the pillar. When the driver calls, ask him to pull around to the yard and meet him there. Ask for a signature only after the cases have been set on the bench inside. Please enter the number of cases in the shift log, but leave the item details blank for the map librarian to fill in tomorrow after opening the cases.",
+        "translation_ja": "夜間シフト引継ぎ\n引き戸の鍵は一番上の引き出しに入れます。運転手が門柱から電話するまでは門を施錠しておいてください。電話が来たら裏庭に回るよう伝え、そこで運転手と合流してください。箱を中の台に載せてから署名を求めてください。箱の数はシフト記録に記入しますが、品目の欄は空けておき、翌日、地図担当司書が開封してから記入します。"
+      }
+    ],
+    "questions": [
+      {
+        "choices": [
+          "Use the phone mounted by the entrance.",
+          "Ring the buzzer connected to the reading room.",
+          "Call the map librarian through reception.",
+          "Wait at the public entrance until it reopens."
+        ],
+        "choices_ja": [
+          "入口のそばに設置された電話を使う。",
+          "閲覧室につながる呼び鈴を鳴らす。",
+          "受付から地図担当の司書につないでもらう。",
+          "一般用入口が再開するまで待つ。"
+        ],
+        "answer": 0,
+        "explanation_ja": "夜間は閲覧室に職員がいないので、脇門の門柱にある電話で係員に連絡します。",
+        "question": "How should the driver contact the night attendant?",
+        "evidence": "use the telephone on the gate pillar"
+      },
+      {
+        "choices": [
+          "They cannot be lifted without the archive's cart.",
+          "The gate stops accepting light loads before 7 P.M.",
+          "They are too wide to negotiate the turn.",
+          "They must be stored with the gate key in a drawer."
+        ],
+        "choices_ja": [
+          "資料館の台車がなければ持ち上げられないから。",
+          "午後7時前に脇門で軽量荷物の受付を終了するから。",
+          "幅が広すぎて内側の角を曲がれないから。",
+          "門の鍵と一緒に引き出しに保管する必要があるから。"
+        ],
+        "answer": 2,
+        "explanation_ja": "メールの箱の幅112センチは、案内に記載の脇門で曲がれる上限1メートルを超えます。そのため引継ぎには裏庭で受け取る指示があります。",
+        "question": "Why can't the cases be brought through the side gate?"
+      },
+      {
+        "choices": [
+          "Above the phone on the pillar",
+          "On the bench inside the reading room",
+          "In a cabinet near reception",
+          "In the uppermost drawer"
+        ],
+        "choices_ja": [
+          "門柱の電話の上",
+          "閲覧室内の台の上",
+          "受付付近の戸棚の中",
+          "一番上の引き出しの中"
+        ],
+        "answer": 3,
+        "explanation_ja": "引継ぎには鍵を一番上の引き出しに入れるとあります。",
+        "question": "Where will the attendant find the key?",
+        "evidence": "in the top drawer"
+      },
+      {
+        "choices": [
+          "Before opening the sliding gate for the van",
+          "As soon as the driver calls from the pillar",
+          "After the map librarian opens the cases",
+          "Once the freight has been placed indoors"
+        ],
+        "choices_ja": [
+          "車のために引き戸を開ける前",
+          "運転手が門柱の電話から連絡した直後",
+          "地図担当司書が箱を開封した後",
+          "荷物を屋内の台に載せてから"
+        ],
+        "answer": 3,
+        "explanation_ja": "箱を中の台に載せた後に限り署名を依頼するよう指示しています。",
+        "question": "When should the attendant request a signature?",
+        "evidence": "only after the cases have been set on the bench inside"
+      },
+      {
+        "choices": [
+          "Recording the number of cases",
+          "Describing what the cases contain",
+          "Returning the public entrance key",
+          "Obtaining the driver's signature"
+        ],
+        "choices_ja": [
+          "箱の数を記録すること",
+          "箱の中身を記載すること",
+          "一般用入口の鍵を返すこと",
+          "運転手の署名をもらうこと"
+        ],
+        "answer": 1,
+        "explanation_ja": "夜間係員は箱の数を記録し、中身の明細は翌日の開封後に司書が記入します。",
+        "question": "Which task should the night attendant leave for the map librarian?",
+        "evidence": "leave the item details blank"
+      }
+    ]
+  }
+]
