@@ -6,8 +6,8 @@
 
 | 役割 | エンジン・モデル | 版 / 識別 | ライセンス | モデルファイル・SHA-256 | 取得日・備考 |
 |---|---|---|---|---|---|
-| 英語・女性1（7,819本） | Piper TTS `en_US-ljspeech-medium` | `piper-tts 1.9.2` / HF commit `bae641d` | 学習データ: Public Domain（[MODEL_CARD](licenses/en_US-ljspeech-medium-MODEL_CARD.txt)）、配布リポジトリ: MIT | `en_US-ljspeech-medium.onnx`（63,531,379 B）<br>`6f52a751e2349abe7a76735eb09dc1875298c77ea2342ffd2fef79ff81b87f22`<br>`en_US-ljspeech-medium.onnx.json`（4,972 B）<br>`141d612cc0a95ed7efc1ca936b845c2364967f2e9217c5dbfcf69fc4d6c65860` | 2026-12-21取得（HF公式SHA-256と一致） |
-| 英語・女性2（21本）<br>英語・男性1（441本）<br>英語・男性2（15本） | Kokoro-82M（通常版 fp32）<br>`af_heart` / `am_puck` / `am_fenrir` | `kokoro-onnx 0.6.1` / `model-files-v1.1` | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)） | `kokoro-v1.0.onnx`（325,532,387 B）<br>`7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5`<br>`voices-v1.0.bin`（28,214,398 B）<br>`bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d` | ローカル取得日時 2026-12-16（通常版fp32） |
+| 英語・女性1（7,983本） | Piper TTS `en_US-ljspeech-medium` | `piper-tts 1.9.2` / HF commit `bae641d` | 学習データ: Public Domain（[MODEL_CARD](licenses/en_US-ljspeech-medium-MODEL_CARD.txt)）、配布リポジトリ: MIT | `en_US-ljspeech-medium.onnx`（63,531,379 B）<br>`6f52a751e2349abe7a76735eb09dc1875298c77ea2342ffd2fef79ff81b87f22`<br>`en_US-ljspeech-medium.onnx.json`（4,972 B）<br>`141d612cc0a95ed7efc1ca936b845c2364967f2e9217c5dbfcf69fc4d6c65860` | 2026-12-21取得（HF公式SHA-256と一致） |
+| 英語・女性2（29本）<br>英語・男性1（600本）<br>英語・男性2（21本） | Kokoro-82M（通常版 fp32）<br>`af_heart` / `am_puck` / `am_fenrir` | `kokoro-onnx 0.6.1` / `model-files-v1.1` | Apache License 2.0（[ライセンス文](licenses/kokoro-APACHE-2.0.txt)） | `kokoro-v1.0.onnx`（325,532,387 B）<br>`7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5`<br>`voices-v1.0.bin`（28,214,398 B）<br>`bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d` | ローカル取得日時 2026-12-16（通常版fp32） |
 | 日本語（5,000本） | VOICEVOX Nemo 女声6（ノーマル） | `VOICEVOX Nemo 0.26.0` / `style_id=10006` | クレジット表記「VOICEVOX Nemo」で商用・非商用利用可（[公式利用規約](https://voicevox.hiroshiba.jp/nemo/term/)） | ローカルエンジン（`http://127.0.0.1:50121`）経由で合成 | 2026-12-21導入確認 |
 
 ## 生成設定（2026-12-22 全件再生成）
@@ -27,7 +27,7 @@
   - 模試: Part 1・2・4 は `ljspeech`、Part 3 は偶数行 `ljspeech`／奇数行 `am_puck`（1人目が男性の8組は偶数行 `am_puck`／奇数行 `ljspeech`、話し手が男性の Part 4 は `am_puck`。対象はスクリプトの `MOCK_MALE_FIRST`・`MOCK_MALE_TALK`）
   - 単語（日）: VOICEVOX Nemo 女声6（`style_id=10006`）
 
-## ファイル構成・生成実績（2026-12-23）
+## ファイル構成・生成実績（2026-12-29）
 
 | 範囲 | 置き場所 | 命名 | 対応表 | 件数 | 容量 |
 |---|---|---|---|---:|---:|
@@ -35,12 +35,13 @@
 | 単語（日） | `audio/ja/` | `v001.mp3`〜 | `data/vocab-audio.json` | 5,000 | 35.35 MB |
 | Part 1 | `audio/p1/` | `ph001_0.mp3`〜 | `data/part1-audio.json` | 400 | 7.99 MB |
 | Part 2 | `audio/p2/` | `l001_0.mp3`〜 | `data/part2-audio.json` | 1,215 | 23.86 MB |
-| Part 3・4 | `audio/p34/` | `c301_0.mp3`、`t401_0.mp3`〜 | `data/part34-audio.json` | 705 | 30.47 MB |
+| Part 3・4 | `audio/p34/` | `c301_0.mp3`、`t401_0.mp3`〜 | `data/part34-audio.json` | 1,042 | 46.52 MB |
 | 模試 | `audio/mock/` | `m01-001_0.mp3`〜 | `data/mock-audio.json` | 976 | 33.67 MB |
-| **合計** | | | | **13,296** | **154.13 MB** |
+| **合計** | | | | **13,633** | **170.85 MB** |
 
-- 声別内訳: `ljspeech` 7,819本 / `am_puck` 441本 / `af_heart` 21本 / `am_fenrir` 15本 / `VOICEVOX Nemo 女声6` 5,000本（生成失敗 0件、欠け 0件、余り 0件）。
+- 声別内訳: `ljspeech` 7,983本 / `am_puck` 600本 / `af_heart` 29本 / `am_fenrir` 21本 / `VOICEVOX Nemo 女声6` 5,000本（生成失敗 0件、欠け 0件、余り 0件）。
 - 12,617本の全件再生成のあとに、第4〜6回模試の291本と、第7〜10回模試の388本（`ljspeech` 340本・`am_puck` 48本）を同じ声・同じ設定で追加した。
+- 2026-12-29に、追加した Part 3・4 の66セット（c368〜c400、t468〜t500）の337本（`ljspeech` 164本・`am_puck` 159本・`af_heart` 8本・`am_fenrir` 6本）を `generate_part34_add.py` で同じ声・同じ設定で作った。耳では未確認。
 - 旧音声（lessac / amy / ryan / joe / VOICEVOX:No.7、149.03 MB）は公開確認完了までリポジトリ外バックアップに退避し、確認完了後に削除する。
 
 ## 英語の読み上げ用の置き換え（2026-12-28）
@@ -51,7 +52,7 @@
 
 ## 内容を直した問題の声（2026-12-28）
 
-内容を直したときに `af_heart` で作っていた371本（Part 1 の `ph037`・`ph041`・`ph081`、模試 `m05-001`、Part 2 の84問、`t430`、模試 Part 3 の女性のせりふ8組、単語 `v2865`）を、同じ文のまま `en_US-ljspeech-medium` で作り直した。`af_heart` は Part 3・4 の2人目の女性の21本だけに使う。
+内容を直したときに `af_heart` で作っていた371本（Part 1 の `ph037`・`ph041`・`ph081`、模試 `m05-001`、Part 2 の84問、`t430`、模試 Part 3 の女性のせりふ8組、単語 `v2865`）を、同じ文のまま `en_US-ljspeech-medium` で作り直した。`af_heart` は Part 3・4 の2人目の女性だけに使う（この時点で21本）。
 
 ## 日本語の読み修正（2026-12-22）
 
