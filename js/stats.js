@@ -376,7 +376,7 @@ export function renderStats(el, data) {
   const row = (name, c, n) => `<li class="row"><span class="name">${esc(name)}</span>
       <span class="acc ${n ? accClass(c, n) : ''}">${n ? pct([c, n]) : '未解答'}</span>
       <div class="bar"><span style="width:${n ? c / n * 100 : 0}%"></span></div>
-      <span class="meta">${n ? `${c} / ${n} 問正解` : '未解答'}</span></li>`;
+      <span class="meta">${n ? `${c} / ${n} 正解` : '未解答'}</span></li>`;
   const hasAnyPart = KINDS.some(([k]) => partTotals[k][1] > 0);
   const partRows = hasAnyPart ? KINDS.map(([k, name]) => row(name, ...partTotals[k])).join('') : '';
 
@@ -425,7 +425,7 @@ export function renderStats(el, data) {
       <button class="btn" id="findQuestions">問題を探す</button></div>` : `<div class="summary">
       <div class="stat"><div class="num">${streak(log, today)}<small> 日</small></div><div class="lbl">連続学習</div></div>
       <div class="stat"><div class="num">${t.vocab ?? 0}<small> 枚</small></div><div class="lbl">今日の単語</div></div>
-      <div class="stat"><div class="num">${pct([tc, tn])}</div><div class="lbl">今日の正答率${tn ? `（${tn}問）` : ''}</div></div>
+      <div class="stat"><div class="num">${pct([tc, tn])}</div><div class="lbl">今日の正答率${tn ? `（${tn}回答）` : ''}</div></div>
     </div>
 
     <h2 class="sec">問題の復習</h2>
@@ -443,7 +443,7 @@ export function renderStats(el, data) {
     <h2 class="sec">直近7日の学習量</h2>
     <div class="panel"><div class="activity-chart">
       <div class="chart-axis"><span>${max}</span><span>${step}</span><span>0</span></div>
-      <div class="bars">${bars}</div></div><small class="hint">単位は問です。単語カード1枚を1問として数えます。</small></div>
+      <div class="bars">${bars}</div></div><small class="hint">単位は問です。単語カード1枚と、Part 3・4・6・7の設問1つを、それぞれ1問と数えます。</small></div>
     ${partRows ? `<h2 class="sec">パート別の正答率</h2><ul class="rows">${partRows}</ul>` : ''}
     ${genreRows ? `<details class="stats-group"><summary>種類別の正答率</summary><ul class="rows">${genreRows}</ul></details>` : ''}
     `}

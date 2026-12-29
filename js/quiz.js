@@ -942,7 +942,7 @@ export function showResults(el, results, opts, leave, timer, skipped = 0) {
         ${missed.length > fixed.size ? `<button type="button" class="btn primary wide" id="qMissed">間違えた${amount(missed.length - fixed.size)}を${canRetry ? 'もう一度' : '見直す'}</button>` : ''}
         ${missed.length ? '' : '<p>全問正解です。次は別の問題で確かめましょう。</p>'}
         ${timer?.summary(results.length) ?? ''}`
-        : `<div class="big">採点なし</div><p class="hint">音声の再生失敗により ${skipped} 問をスキップしました。学習記録・誤答数には反映していません。</p>`}</div>
+        : `<div class="big">採点なし</div><p class="hint">音声の再生失敗により ${amount(skipped)}をスキップしました。学習記録・誤答数には反映していません。</p>`}</div>
       ${missed.length ? `<h2 class="miss-title" id="missTitle" role="status">${missTitle()}</h2>
       <ul class="reslist miss-list">${missed.map(missHtml).join('')}</ul>` : ''}
       ${rightRows ? `<details class="right-fold" ${missed.length ? '' : 'open'}><summary>正解した ${amount(correct)}</summary>

@@ -288,7 +288,7 @@ export function runSetQuiz(el, opts) {
           <section class="split-explain" aria-label="解説">
             <div class="set-score-bar ${okCount === setResults.length ? 'is-perfect' : ''}">
               <span>このセットの結果</span>
-              <b>${okCount} / ${setResults.length} 問正解</b>
+              <b>設問 ${okCount} / ${setResults.length} 正解</b>
             </div>
             ${setResults.length > 1 ? `<div class="set-q-tabs is-graded" role="tablist" aria-label="設問を切り替え">
               ${setResults.map((rec, k) => `<button type="button" class="set-q-tab ${rec.ok ? 'is-ok' : 'is-ng'}" role="tab" data-ridx="${k}" aria-selected="${k === activeIdx}" style="--i:${k}">
