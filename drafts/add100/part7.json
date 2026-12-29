@@ -1,0 +1,2641 @@
+[
+  {
+    "id": "s769",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "メール",
+        "title": "展示会ブース設営の最終案内",
+        "text": "From: Exhibitor Services <exhibitors@northcoastexpo.example>\nTo: All Registered Booth Coordinators\nSubject: Final Move-In Schedule for the North Coast Design Expo\nDate: September 8\n\nDear Booth Coordinator,\n\nWe are just over a week away from opening the North Coast Design Expo at the Bayview Convention Center. Exhibitor move-in for Hall B runs between 8:00 A.M. and 5:00 P.M. on Thursday, September 18. Freight vehicles must enter through Dock 4 on Alder Street and check in with the marshaling supervisor before unloading.\n\nEach standard booth includes one six-foot draped table, two folding chairs, and a single 15-amp electrical outlet. Exhibitors who ordered additional spotlights or high-speed wired internet will find their equipment tagged inside their booth space by noon on Thursday. Please note that empty wooden crates must be labeled with your booth number and placed in the rear aisle by 4:30 P.M. so crews can move them to off-site storage before the Friday morning opening.\n\nBadges for booth staff can be collected at Desk C in the main lobby starting Wednesday at 1:00 P.M. If you need to add a last-minute team member, e-mail exhibitors@northcoastexpo.example no later than Tuesday, September 16.\n\nBest regards,\nExhibitor Services Team",
+        "translation_ja": "差出人: 出展者サービス <exhibitors@northcoastexpo.example>\n宛先: 登録済みブース担当者各位\n件名: ノースコースト・デザイン博覧会 最終搬入スケジュール\n日付: 9月8日\n\nブース担当者の皆様\n\nベイビュー・コンベンションセンターでのノースコースト・デザイン博覧会の開幕まであと1週間余りとなりました。ホールBの出展者搬入は9月18日（木）の午前8時から午後5時まで行われます。貨物車両はアルダー通りの4番荷捌き場から進入し、荷降ろし前に誘導責任者の受付を済ませてください。\n\n標準ブースには、クロス付き6フィート長机1台、折りたたみ椅子2脚、15アンペア電源コンセント1口が含まれています。追加のスポットライトや高速有線インターネットを注文された出展者の機材は、木曜日の正午までにブース内にタグ付きで配置されます。空の木製クレートは、金曜朝の開幕前に作業員が場外倉庫へ運べるよう、午後4時30分までにブース番号を記載して後方通路へ出してください。\n\nブーススタッフ用バッジは水曜日の午後1時からメインロビーのデスクCでお受け取りいただけます。直前にチームメンバーを追加する必要がある場合は、9月16日（火）までに exhibitors@northcoastexpo.example へメールでご連絡ください。\n\nよろしくお願いいたします。\n出展者サービスチーム"
+      }
+    ],
+    "questions": [
+      {
+        "question": "What must freight drivers do before unloading at Dock 4?",
+        "choices": [
+          "Pick up staff badges at Desk C",
+          "Report to the marshaling supervisor",
+          "Label all empty wooden crates",
+          "Pay an off-site storage fee"
+        ],
+        "choices_ja": [
+          "デスクCでスタッフバッジを受け取る",
+          "誘導責任者の受付を済ませる",
+          "空の木製クレートすべてにラベルを貼る",
+          "場外倉庫の保管料を支払う"
+        ],
+        "answer": 1,
+        "evidence": "check in with the marshaling supervisor before unloading",
+        "explanation_ja": "第1段落に「荷降ろし前に誘導責任者の受付を済ませてください（check in with the marshaling supervisor before unloading）」とある。"
+      },
+      {
+        "question": "By what time must empty crates be placed in the rear aisle on Thursday?",
+        "choices": [
+          "12:00 P.M.",
+          "1:00 P.M.",
+          "4:30 P.M.",
+          "5:00 P.M."
+        ],
+        "choices_ja": [
+          "正午",
+          "午後1時",
+          "午後4時30分",
+          "午後5時"
+        ],
+        "answer": 2,
+        "evidence": "placed in the rear aisle by 4:30 P.M.",
+        "explanation_ja": "第2段落に「空の木製クレートは午後4時30分までに後方通路へ出す」と明記されている。"
+      },
+      {
+        "question": "What is the deadline for adding a new booth staff member?",
+        "choices": [
+          "September 8",
+          "September 16",
+          "September 17",
+          "September 18"
+        ],
+        "choices_ja": [
+          "9月8日",
+          "9月16日",
+          "9月17日",
+          "9月18日"
+        ],
+        "answer": 1,
+        "evidence": "no later than Tuesday, September 16",
+        "explanation_ja": "第3段落に「直前にチームメンバーを追加する場合は9月16日（火）までにメールで連絡」とある。"
+      }
+    ]
+  },
+  {
+    "id": "s770",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "記事",
+        "title": "地元焙煎所が堆肥化可能なコーヒー袋を採用",
+        "text": "Local Coffee Roaster Switches to Compostable Bags\n\nBRAMPTON — Copper Ridge Roasters, an independent coffee supplier serving more than forty cafes across the county, announced on Wednesday that all of its whole-bean retail bags are now made from plant-based compostable film. The transition follows fourteen months of shelf-life testing to ensure the new pouches preserve roasted aroma just as effectively as traditional foil-lined plastic.\n\nFounder Marisa Delgado explained that the biggest obstacle was the one-way degassing valve sewn into each pouch, which lets freshly roasted beans release carbon dioxide without letting oxygen in. Working with a packaging laboratory in Vancouver, the company adopted a sugarcane-derived valve that breaks down completely in commercial composting facilities within ninety days.\n\nAlthough the eco-friendly pouches cost roughly twelve cents more per unit than conventional bags, Delgado said Copper Ridge will not raise wholesale or retail prices this year. Customers who bring empty bags back to the Brampton tasting room also receive a fifty-cent credit toward their next twelve-ounce purchase.",
+        "translation_ja": "地元コーヒー焙煎所が堆肥化可能な袋へ切り替え\n\n【ブランプトン】郡内40軒以上のカフェに供給する独立系コーヒー焙煎所のコッパーリッジ・ロースターズは水曜日、小売用の豆袋すべてを植物由来の堆肥化可能フィルム製に切り替えたと発表しました。この移行は、従来のアルミ箔張りプラスチックと同等に焙煎の香りを保てるか確かめる14か月間の保存試験を経たものです。\n\n創業者のマリサ・デルガド氏は、最大の課題は各袋に組み込まれる一方向ガス抜きバルブだったと説明しました。これは酸素を入れずに焙煎直後の豆から二酸化炭素を逃がす部品です。バンクーバーの包装研究所と協力し、商業用堆肥化施設で90日以内に完全に分解されるサトウキビ由来のバルブを採用しました。\n\n環境に優しい袋は従来の袋より1枚あたり約12セント高いものの、デルガド氏は今年度、卸売価格も小売価格も引き上げないと述べました。また、空き袋をブランプトン試飲室へ持参した顧客は、次回の12オンス袋購入時に50セントの割引を受けられます。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Why did Copper Ridge Roasters spend fourteen months testing the new bags?",
+        "choices": [
+          "To lower the manufacturing cost per pouch",
+          "To verify that the bags keep coffee aroma fresh",
+          "To receive government certification in Vancouver",
+          "To redesign the company logo on the front"
+        ],
+        "choices_ja": [
+          "1袋あたりの製造コストを下げるため",
+          "袋がコーヒーの香りを新鮮に保てるか確かめるため",
+          "バンクーバーで政府認証を取得するため",
+          "正面の会社ロゴを刷新するため"
+        ],
+        "answer": 1,
+        "evidence": "ensure the new pouches preserve roasted aroma",
+        "explanation_ja": "第1段落に「従来のアルミ箔張りプラスチックと同等に焙煎の香りを保てるか確認するための14か月間の保存試験」とある。"
+      },
+      {
+        "question": "What was the hardest part of developing the compostable pouch?",
+        "choices": [
+          "Finding a compostable degassing valve",
+          "Training forty cafe owners to recycle",
+          "Sourcing organic beans from local farms",
+          "Printing nutrition labels on plant film"
+        ],
+        "choices_ja": [
+          "堆肥化可能なガス抜きバルブを見つけること",
+          "40軒のカフェ店主をリサイクル研修すること",
+          "地元農場から有機豆を調達すること",
+          "植物フィルムに栄養表示を印刷すること"
+        ],
+        "answer": 0,
+        "evidence": "the biggest obstacle was the one-way degassing valve",
+        "explanation_ja": "第2段落に「最大の課題は一方向ガス抜きバルブだった（the biggest obstacle was the one-way degassing valve）」とある。"
+      },
+      {
+        "question": "What does the article indicate about Copper Ridge's prices this year?",
+        "choices": [
+          "Wholesale prices will rise by twelve cents.",
+          "Retail bags will be sold in smaller sizes.",
+          "Both wholesale and retail prices will stay the same.",
+          "Tasting room drinks will be discounted by fifty cents."
+        ],
+        "choices_ja": [
+          "卸売価格が12セント値上がりする。",
+          "小売用の袋が小さいサイズで販売される。",
+          "卸売価格・小売価格ともに据え置かれる。",
+          "試飲室のドリンクが50セント引きになる。"
+        ],
+        "answer": 2,
+        "evidence": "will not raise wholesale or retail prices this year",
+        "explanation_ja": "第3段落に「今年度は卸売価格も小売価格も引き上げない」と明記されている。"
+      }
+    ]
+  },
+  {
+    "id": "s771",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "お知らせ",
+        "title": "非常用発電機の定期テストのお知らせ",
+        "text": "BUILDING NOTICE: Emergency Generator Test\n\nDate: Saturday, November 15\nTime: 7:00 A.M. – 9:30 A.M.\nLocation: Meridian Plaza (All Floors)\n\nTo comply with municipal fire-safety regulations, building engineers will conduct a mandatory load test of the backup diesel generator this Saturday morning. During the transfer to backup power at 7:00 A.M. and the return to utility power at 9:30 A.M., tenants may experience a brief electrical interruption lasting roughly ten seconds.\n\nWhile the test is underway, standard office outlets and desktop computers will remain powered by the main utility line, but hallway emergency lighting and two of the four passenger elevators will run solely on generator power. Elevator Banks C and D will be temporarily paused for safety checks between 7:30 A.M. and 8:15 A.M.; please use Banks A and B during that period.\n\nOffice managers are advised to shut down non-essential lab equipment and save open server files on Friday evening as a precaution. Questions may be directed to Building Engineering at 555-0136.",
+        "translation_ja": "ビル管理のお知らせ：非常用発電機テスト\n\n日時: 11月15日（土）\n時間: 午前7時00分〜午前9時30分\n場所: メリディアン・プラザ（全フロア）\n\n市の防火安全規定に従い、今週土曜日の朝にビル技術者が非常用ディーゼル発電機の法定負荷試験を実施します。午前7時00分の予備電源への切替時と午前9時30分の商用電源への復帰時に、約10秒間の瞬間停電が発生する場合があります。\n\n試験中、通常のオフィスコンセントとデスクトップパソコンは商用電源で稼働を続けますが、廊下の非常灯と乗用エレベーター4基のうち2基は発電機電源のみで稼働します。エレベーターC号機・D号機は午前7時30分から午前8時15分まで安全点検のため一時停止しますので、その時間帯はA号機・B号機をご利用ください。\n\nオフィス管理者の皆様は、念のため金曜日の夕方に不要な実験機器の電源を切り、開いているサーバーファイルを保存しておくことをお勧めします。ご質問はビル設備課（555-0136）までご連絡ください。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Why is the generator test being conducted?",
+        "choices": [
+          "To repair a damaged electrical panel",
+          "To meet city fire-safety requirements",
+          "To install two new passenger elevators",
+          "To lower the building's utility costs"
+        ],
+        "choices_ja": [
+          "破損した配電盤を修理するため",
+          "市の防火安全規定を満たすため",
+          "乗用エレベーターを2基新設するため",
+          "ビルの光熱費を下げるため"
+        ],
+        "answer": 1,
+        "evidence": "comply with municipal fire-safety regulations",
+        "explanation_ja": "第1段落に「市の防火安全規定に従うため（To comply with municipal fire-safety regulations）」とある。"
+      },
+      {
+        "question": "What will happen between 7:30 A.M. and 8:15 A.M.?",
+        "choices": [
+          "All four elevators will be out of service.",
+          "Hallway emergency lights will be turned off.",
+          "Elevator Banks C and D will stop temporarily.",
+          "Power to office computers will be shut down."
+        ],
+        "choices_ja": [
+          "4基すべてのエレベーターが停止する。",
+          "廊下の非常灯が消灯される。",
+          "エレベーターC号機とD号機が一時停止する。",
+          "オフィスのパソコンの電源が遮断される。"
+        ],
+        "answer": 2,
+        "evidence": "Elevator Banks C and D will be temporarily paused",
+        "explanation_ja": "第2段落に「エレベーターC号機・D号機は午前7時30分から8時15分まで一時停止する」と明記されている。"
+      },
+      {
+        "question": "What are office managers recommended to do on Friday evening?",
+        "choices": [
+          "Leave hallway lights switched on",
+          "Call Building Engineering at 555-0136",
+          "Unplug all desktop computers",
+          "Save open server files and power off non-essential lab gear"
+        ],
+        "choices_ja": [
+          "廊下の照明を点けたままにする",
+          "ビル設備課（555-0136）に電話する",
+          "すべてのデスクトップパソコンの電源コードを抜く",
+          "開いているサーバーファイルを保存し不要な実験機器の電源を切る"
+        ],
+        "answer": 3,
+        "evidence": "shut down non-essential lab equipment and save open server files",
+        "explanation_ja": "第3段落に「不要な実験機器の電源を切り、開いているサーバーファイルを保存しておくことをお勧めします」とある。"
+      }
+    ]
+  },
+  {
+    "id": "s772",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "広告",
+        "title": "中小企業向けセキュリティ診断サービス",
+        "text": "PROTECT YOUR CLIENT DATA WITH SHIELDLINE CYBER AUDIT\n\nSmall firms handle just as much sensitive customer information as global corporations, yet few have a dedicated security team on staff. ShieldLine offers a fixed-price, five-day security checkup designed specifically for accounting practices, dental offices, and boutique agencies with fewer than fifty employees.\n\nWhat Our Checkup Covers:\n- Full review of Wi-Fi routers, cloud file permissions, and employee password habits\n- Simulated phishing e-mail exercise to spot staff training gaps\n- Plain-language action report ranked by urgency, delivered in a 45-minute video briefing\n\nUnlike open-ended consulting contracts, ShieldLine charges a transparent flat fee of $1,450—with zero surprise hourly add-ons. Every client also receives a complimentary thirty-day follow-up scan to verify that all recommended fixes are working properly.\n\nBook your checkup before October 31 at shieldlineaudit.example to receive a free staff cybersecurity handbook (PDF and print). Questions? Call 555-0174 Monday through Friday, 9 A.M. to 6 P.M.",
+        "translation_ja": "シールドライン・サイバー監査で顧客データを守りましょう\n\n小規模企業も大手企業と同様に機密性の高い顧客情報を扱っていますが、専任のセキュリティ担当者を抱えている会社はほとんどありません。シールドラインは、従業員50名未満の会計事務所、歯科医院、小規模代理店向けに特別設計された定額制・5日間のセキュリティ診断を提供しています。\n\n診断に含まれる内容：\n・Wi-Fiルーター、クラウドファイル権限、社員のパスワード運用習慣の総合点検\n・社員研修の課題を把握するための模擬フィッシングメール訓練\n・緊急度順に整理されたわかりやすい対策レポート（45分間のビデオ説明会で納品）\n\n上限のないコンサルティング契約とは異なり、シールドラインは1,450ドルの明朗な定額料金で、想定外の時間課金は一切ありません。さらに全顧客に、推奨対策が正しく機能しているか確認する30日後の無料再スキャンをお付けします。\n\n10月31日までに shieldlineaudit.example からご予約いただくと、社員向けサイバーセキュリティ手引き（PDF版・印刷版）を無料で進呈します。お問い合わせは月〜金の午前9時〜午後6時に555-0174まで。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Who is ShieldLine's service primarily designed for?",
+        "choices": [
+          "Small businesses with fewer than fifty employees",
+          "Large multinational technology corporations",
+          "Freelance software developers working alone",
+          "Public universities and municipal agencies"
+        ],
+        "choices_ja": [
+          "従業員50名未満の小規模事業者",
+          "大手の多国籍テクノロジー企業",
+          "一人で活動するフリーランス開発者",
+          "公立大学や自治体機関"
+        ],
+        "answer": 0,
+        "evidence": "fewer than fifty employees",
+        "explanation_ja": "第1段落に「従業員50名未満の会計事務所、歯科医院、小規模代理店向けに特別設計された」とある。"
+      },
+      {
+        "question": "What is included at no extra cost thirty days after the checkup?",
+        "choices": [
+          "A new office Wi-Fi router",
+          "An in-person staff workshop",
+          "A follow-up security scan",
+          "A second 45-minute video briefing"
+        ],
+        "choices_ja": [
+          "新しいオフィス用Wi-Fiルーター",
+          "対面での社員ワークショップ",
+          "フォローアップの再スキャン",
+          "2回目の45分間ビデオ説明会"
+        ],
+        "answer": 2,
+        "evidence": "complimentary thirty-day follow-up scan",
+        "explanation_ja": "第3段落に「推奨対策が正しく機能しているか確認する30日後の無料再スキャンをお付けします」とある。"
+      },
+      {
+        "question": "What do clients receive if they book before October 31?",
+        "choices": [
+          "A $450 discount off the flat fee",
+          "A free staff cybersecurity handbook",
+          "Six months of cloud storage",
+          "Priority weekend phone support"
+        ],
+        "choices_ja": [
+          "定額料金から450ドルの割引",
+          "無料の社員向けサイバーセキュリティ手引き",
+          "6か月分のクラウドストレージ",
+          "週末の優先電話サポート"
+        ],
+        "answer": 1,
+        "evidence": "free staff cybersecurity handbook",
+        "explanation_ja": "最終段落に「10月31日までに予約すると無料の社員向けサイバーセキュリティ手引きを進呈」とある。"
+      }
+    ]
+  },
+  {
+    "id": "s773",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "求人広告",
+        "title": "博物館ショップ運営マネージャー募集",
+        "text": "NOW HIRING: Museum Shop Manager — Westbay Natural History Museum\n\nThe Westbay Natural History Museum is seeking an organized, creative full-time Manager to oversee our busy ground-floor gift shop and online store. This role reports to the Director of Visitor Experience and supervises a team of six part-time sales associates.\n\nKey Responsibilities:\n- Select educational books, mineral specimens, and locally crafted gifts tied to upcoming museum exhibits\n- Manage vendor invoices, quarterly inventory counts, and point-of-sale software\n- Create weekly staff schedules, including rotating Saturday or Sunday shifts\n\nQualifications:\n- At least three years of retail management experience, preferably in a museum, bookstore, or specialty shop\n- Familiarity with inventory-tracking spreadsheets and e-commerce order fulfillment\n- Strong communication skills and enthusiasm for science education\n\nCompensation includes a salary of $56,000–$62,000, health insurance, paid vacation, and complimentary family museum passes. To apply, send a résumé and brief cover letter to careers@westbaymuseum.example by July 18, mentioning \"Shop Manager\" in the subject line.",
+        "translation_ja": "求人募集：ミュージアムショップ・マネージャー — ウェストベイ自然史博物館\n\nウェストベイ自然史博物館では、活気ある1階ギフトショップおよびオンラインストアを統括する、段取り力と創造力のあるフルタイムのマネージャーを募集しています。本職種は来館者体験ディレクターの直属となり、6名のパートタイム販売スタッフを監督します。\n\n主な業務内容：\n・今後の特別展に合わせた学習書、鉱物標本、地元工芸品の仕入れ選定\n・取引先請求書、四半期棚卸し、POSレジソフトの管理\n・土日交代シフトを含む週次スタッフシフトの作成\n\n応募要件：\n・3年以上の小売店舗管理経験（博物館、書店、専門店での経験があれば尚可）\n・在庫管理表計算ソフトおよびEC注文出荷処理の実務知識\n・優れたコミュニケーション能力と科学教育への熱意\n\n待遇は年俸56,000〜62,000ドル、健康保険、有給休暇、家族用無料入館パス付きです。応募される方は、件名に「Shop Manager」と明記のうえ、7月18日までに履歴書と簡潔なカバーレターを careers@westbaymuseum.example までお送りください。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Who will the Museum Shop Manager report to?",
+        "choices": [
+          "The Head Curator of Exhibits",
+          "The Director of Visitor Experience",
+          "The Museum Board President",
+          "The E-Commerce Operations Lead"
+        ],
+        "choices_ja": [
+          "展示主任学芸員",
+          "来館者体験ディレクター",
+          "博物館理事長",
+          "EC運営責任者"
+        ],
+        "answer": 1,
+        "evidence": "reports to the Director of Visitor Experience",
+        "explanation_ja": "第1段落に「来館者体験ディレクターの直属となる（reports to the Director of Visitor Experience）」とある。"
+      },
+      {
+        "question": "What is NOT listed as a responsibility of the position?",
+        "choices": [
+          "Preparing weekly work schedules",
+          "Selecting exhibit-related merchandise",
+          "Leading guided gallery tours",
+          "Handling quarterly inventory counts"
+        ],
+        "choices_ja": [
+          "週次シフトを作成すること",
+          "展示に関連する商品を選定すること",
+          "館内ガイドツアーを案内すること",
+          "四半期棚卸しを担当すること"
+        ],
+        "answer": 2,
+        "explanation_ja": "商品選定、棚卸し、シフト作成は業務内容に記載されているが、館内ガイドツアーの案内は含まれていない。"
+      },
+      {
+        "question": "What should applicants include in their e-mail subject line?",
+        "choices": [
+          "Their desired salary range",
+          "The date they can start work",
+          "The words \"Shop Manager\"",
+          "The name of a former supervisor"
+        ],
+        "choices_ja": [
+          "希望する給与水準",
+          "勤務開始可能日",
+          "「Shop Manager」という文言",
+          "前職の上司の氏名"
+        ],
+        "answer": 2,
+        "evidence": "mentioning \"Shop Manager\" in the subject line",
+        "explanation_ja": "最終段落に「件名に \"Shop Manager\" と明記して送信する」と指示されている。"
+      }
+    ]
+  },
+  {
+    "id": "s774",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "案内",
+        "title": "市営カヌー・カヤック乗り場のご利用案内",
+        "text": "WILLOW BEND CANOE & KAYAK LAUNCH — VISITOR GUIDE\n\nWelcome to the Willow Bend public boat launch, open daily from 6:00 A.M. to dusk between April 15 and October 31. Our gentle six-mile stretch of the Cedar River is ideal for beginners, birdwatchers, and families.\n\nLaunch Rules & Safety:\n- Non-motorized watercraft only (canoes, kayaks, and stand-up paddleboards). Gas and electric motors are not permitted.\n- Every paddler must wear a properly fitted life jacket while on the water.\n- Please rinse hulls at the free wash station beside the parking lot before launching to prevent the spread of invasive water plants.\n\nRentals & Parking:\nSingle kayaks ($18 for two hours) and tandem canoes ($26 for two hours) can be rented at the boathouse window starting at 8:30 A.M. Daily vehicle parking costs $6 at the automated pay kiosk, though city residents displaying a current park sticker park free. For river-level updates, call 555-0129.",
+        "translation_ja": "ウィローベンド カヌー＆カヤック乗り場 — ご利用案内\n\n4月15日から10月31日まで毎日午前6時から日没まで開場している、ウィローベンド公共ボート乗り場へようこそ。シダー川の穏やかな6マイル区間は、初心者、バードウォッチャー、ご家族連れに最適です。\n\n利用規則と安全：\n・無動力の水上艇のみ利用可能（カヌー、カヤック、スタンドアップパドルボード）。ガソリンおよび電動モーターは禁止されています。\n・水上ではすべての乗船者がサイズの合った救命胴衣を着用してください。\n・外来水草の拡散を防ぐため、出艇前に駐車場横の無料洗浄ステーションで船体を洗い流してください。\n\nレンタルと駐車場：\n1人乗りカヤック（2時間18ドル）および2人乗りカヌー（2時間26ドル）は、午前8時30分からボートハウス窓口で貸し出しています。1日駐車料金は自動精算機で6ドルですが、有効な公園ステッカーを掲示した市民は無料です。河川水位の最新情報は555-0129までお電話ください。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Why must visitors rinse their boats before entering the river?",
+        "choices": [
+          "To remove mud from the parking lot",
+          "To keep the boathouse dock clean",
+          "To stop invasive water plants from spreading",
+          "To check for leaks in the hull"
+        ],
+        "choices_ja": [
+          "駐車場の泥を落とすため",
+          "ボートハウスの桟橋を清潔に保つため",
+          "外来水草の拡散を防ぐため",
+          "船体の水漏れを確認するため"
+        ],
+        "answer": 2,
+        "evidence": "prevent the spread of invasive water plants",
+        "explanation_ja": "利用規則の3点目に「外来水草の拡散を防ぐため（to prevent the spread of invasive water plants）船体を洗う」とある。"
+      },
+      {
+        "question": "What time does the boathouse begin renting kayaks and canoes?",
+        "choices": [
+          "6:00 A.M.",
+          "7:30 A.M.",
+          "8:30 A.M.",
+          "9:00 A.M."
+        ],
+        "choices_ja": [
+          "午前6時00分",
+          "午前7時30分",
+          "午前8時30分",
+          "午前9時00分"
+        ],
+        "answer": 2,
+        "evidence": "rented at the boathouse window starting at 8:30 A.M.",
+        "explanation_ja": "最終段落に「ボートハウス窓口で午前8時30分から貸し出している」と明記されている。"
+      },
+      {
+        "question": "Who does NOT have to pay the $6 parking fee?",
+        "choices": [
+          "Visitors renting a tandem canoe",
+          "City residents with a valid park sticker",
+          "Paddlers arriving before 8:30 A.M.",
+          "Groups of birdwatchers"
+        ],
+        "choices_ja": [
+          "2人乗りカヌーをレンタルする来園者",
+          "有効な公園ステッカーを持つ市民",
+          "午前8時30分前に到着する乗船者",
+          "バードウォッチャーの団体"
+        ],
+        "answer": 1,
+        "evidence": "city residents displaying a current park sticker park free",
+        "explanation_ja": "最終段落に「有効な公園ステッカーを掲示した市民は無料（park free）」とある。"
+      }
+    ]
+  },
+  {
+    "id": "s775",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "チャット",
+        "title": "パンフレット色校正の修正対応",
+        "text": "Mina (10:12 A.M.): Hi Leo and Sam—the courier just dropped off the printed color proof for our autumn catalog from Ridgeway Press.\nSam (10:14 A.M.): Great! How do the cover photos look?\nMina (10:16 A.M.): The cover is sharp, and the typography is clean. One issue, though: the forest-green background on pages 6 and 7 printed almost navy blue.\nLeo (10:18 A.M.): Let me check the export file I sent them yesterday. Oh—I see what happened. Those two spreads were still saved in RGB instead of CMYK!\nMina (10:20 A.M.): Good catch. We need to approve the final press file by 3:00 P.M. today so the 2,000 copies reach our showroom before next Thursday's buyer preview.\nLeo (10:22 A.M.): Converting those two pages to CMYK and double-checking the ink density will take me about twenty minutes. I'll upload the fixed PDF by 10:45.\nSam (10:24 A.M.): I'll call our rep at Ridgeway Press right now so she can run a quick digital proof of pages 6 and 7 before lunch.\nMina (10:25 A.M.): Perfect—thanks, both of you!",
+        "translation_ja": "ミナ (10:12 A.M.): レオ、サム、こんにちは。今ちょうど宅配便でリッジウェイ印刷から秋カタログの色校正が届いたよ。\nサム (10:14 A.M.): いいね！表紙の写真の仕上がりはどう？\nミナ (10:16 A.M.): 表紙はくっきりしていて文字組もきれい。ただ1点問題が。6〜7ページの深緑色の背景がほとんど紺色に印刷されているの。\nレオ (10:18 A.M.): 昨日送った書き出しファイルを確認するよ。あっ、原因がわかった。その2見開きだけCMYKじゃなくてRGBのまま保存されていた！\nミナ (10:20 A.M.): よく気づいたね。来週木曜日のバイヤー内覧会前に2,000部がショールームへ届くように、今日午後3時までに最終入稿データを承認する必要があるの。\nレオ (10:22 A.M.): その2ページをCMYKに変換してインク濃度を再確認するのに20分ほどかかる。10時45分までに修正版PDFをアップロードするよ。\nサム (10:24 A.M.): 今すぐリッジウェイ印刷の担当者に電話して、昼前に6〜7ページの簡易デジタル校正を出してもらえるよう頼むね。\nミナ (10:25 A.M.): 完璧！2人ともありがとう！"
+      }
+    ],
+    "questions": [
+      {
+        "question": "What problem did Mina notice on the printed proof?",
+        "choices": [
+          "The cover photos were blurry.",
+          "The wrong color appeared on two interior pages.",
+          "Two pages were missing from the catalog.",
+          "The courier delivered the wrong company's file."
+        ],
+        "choices_ja": [
+          "表紙の写真がぼやけていた。",
+          "中面の2ページで誤った色が出ていた。",
+          "カタログから2ページ抜けていた。",
+          "宅配便が他社のファイルを届けた。"
+        ],
+        "answer": 1,
+        "evidence": "the forest-green background on pages 6 and 7 printed almost navy blue",
+        "explanation_ja": "ミナは10:16の発言で「6〜7ページの深緑の背景がほとんど紺色に印刷されている」と指摘している。"
+      },
+      {
+        "question": "Why does the team need to approve the press file by 3:00 P.M. today?",
+        "choices": [
+          "Ridgeway Press closes its office for a holiday tomorrow.",
+          "Leo is leaving for a business trip at four o'clock.",
+          "The catalogs must arrive before next Thursday's buyer preview.",
+          "The printer charges extra for afternoon file uploads."
+        ],
+        "choices_ja": [
+          "リッジウェイ印刷が明日から祝日休業になるから。",
+          "レオが4時に出張へ出発するから。",
+          "来週木曜日のバイヤー内覧会前にカタログが届く必要があるから。",
+          "印刷所が午後のアップロードに追加料金を課すから。"
+        ],
+        "answer": 2,
+        "evidence": "reach our showroom before next Thursday's buyer preview",
+        "explanation_ja": "ミナは10:20の発言で「来週木曜日のバイヤー内覧会前に2,000部がショールームへ届くよう今日午後3時までに承認が必要」と述べている。"
+      },
+      {
+        "question": "What will Sam do next?",
+        "choices": [
+          "Convert pages 6 and 7 to CMYK",
+          "Drive to Ridgeway Press to pick up copies",
+          "Contact the printing representative for a new proof",
+          "Postpone next Thursday's showroom event"
+        ],
+        "choices_ja": [
+          "6〜7ページをCMYKに変換する",
+          "リッジウェイ印刷へ車で受け取りに行く",
+          "新しい校正を依頼するため印刷会社の担当者に電話する",
+          "来週木曜日のショールームイベントを延期する"
+        ],
+        "answer": 2,
+        "evidence": "call our rep at Ridgeway Press right now so she can run a quick digital proof",
+        "explanation_ja": "サムは10:24の発言で「今すぐリッジウェイ印刷の担当者に電話して簡易デジタル校正を出してもらう」と言っている。"
+      }
+    ]
+  },
+  {
+    "id": "s776",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "請求書・フォーム",
+        "title": "造園・剪定サービスの請求書",
+        "text": "BRIARWOOD LANDSCAPING & TREE CARE\nInvoice #BL-2094 | Date: May 12\n\nBill To: Riverview Medical Plaza (Attn: Facilities Office)\nService Address: 450 Riverview Drive\nWork Completed: May 9\n\nItemized Services:\n1. Spring pruning of 14 ornamental maple trees along main walkway — $560.00\n2. Removal of storm-damaged oak branch overhanging north parking lot — $220.00\n3. Fresh cedar mulch installation (6 cubic yards across front garden beds) — $340.00\n4. Wood-chip haul-away and site cleanup — Included\n\nSubtotal: $1,120.00\nReturning-Client Contract Discount (10%): -$112.00\nTotal Due: $1,008.00\n\nPayment Terms: Net 30 days (Due by June 11). Please reference Invoice #BL-2094 on checks or electronic transfers. Note: Our crew noticed two cracked sprinkler heads near the south entrance; a separate repair estimate of $95 has been e-mailed to your office for approval before any plumbing work is scheduled.",
+        "translation_ja": "ブライアーウッド造園・樹木管理\n請求書 #BL-2094 | 発行日: 5月12日\n\n請求先: リバービュー医療プラザ（施設管理室 御中）\n作業場所: リバービュー通り450番地\n作業完了日: 5月9日\n\nサービス明細：\n1. 正面歩道沿いの観賞用カエデ14本の春季剪定 — $560.00\n2. 北側駐車場に張り出した嵐による破損オーク枝の撤去 — $220.00\n3. 新鮮な杉マルチ材の敷設（正面花壇一帯、6立方ヤード） — $340.00\n4. 木くずの搬出および現場清掃 — 料金込み\n\n小計: $1,120.00\n継続契約顧客割引（10%）: -$112.00\nご請求合計: $1,008.00\n\n支払条件: 30日以内（支払期限：6月11日）。小切手または電子送金には請求書番号 #BL-2094 をご記載ください。備考：作業員が南玄関付近でひび割れたスプリンクラーヘッド2個を発見しました。配管作業を手配する前にご承認いただくため、別途95ドルの修理見積書をメールでお送りしております。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Why did Riverview Medical Plaza receive a $112 discount?",
+        "choices": [
+          "It paid the invoice within ten days.",
+          "It holds a returning-client contract.",
+          "It supplied its own cedar mulch.",
+          "Its sprinkler system was damaged during work."
+        ],
+        "choices_ja": [
+          "10日以内に請求書を支払ったから。",
+          "継続顧客契約を結んでいるから。",
+          "杉のマルチ材を自社で用意したから。",
+          "作業中にスプリンクラー設備が破損したから。"
+        ],
+        "answer": 1,
+        "evidence": "Returning-Client Contract Discount (10%): -$112.00",
+        "explanation_ja": "明細に「継続契約顧客割引（10%）：-$112.00」と記載されている。"
+      },
+      {
+        "question": "Which service was provided at no additional charge?",
+        "choices": [
+          "Pruning fourteen maple trees",
+          "Removing the damaged oak branch",
+          "Hauling away wood chips and cleaning the site",
+          "Replacing two cracked sprinkler heads"
+        ],
+        "choices_ja": [
+          "カエデ14本の剪定",
+          "破損したオーク枝の撤去",
+          "木くずの搬出と現場清掃",
+          "ひび割れたスプリンクラーヘッド2個の交換"
+        ],
+        "answer": 2,
+        "evidence": "Wood-chip haul-away and site cleanup — Included",
+        "explanation_ja": "項目4に「木くずの搬出および現場清掃 — 料金込み（Included）」とある。"
+      },
+      {
+        "question": "What is indicated about the sprinkler repair?",
+        "choices": [
+          "It is already included in the $1,008 total.",
+          "It was finished on May 9.",
+          "It will not be scheduled until the client approves an estimate.",
+          "It must be handled by a municipal plumber."
+        ],
+        "choices_ja": [
+          "すでに1,008ドルの合計に含まれている。",
+          "5月9日に完了している。",
+          "顧客が見積もりを承認するまで手配されない。",
+          "市の配管業者が対応しなければならない。"
+        ],
+        "answer": 2,
+        "evidence": "separate repair estimate of $95 has been e-mailed to your office for approval",
+        "explanation_ja": "備考に「配管作業を手配する前に承認を得るため、別途95ドルの修理見積書をメールで送った」とある。"
+      }
+    ]
+  },
+  {
+    "id": "s777",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "手紙",
+        "title": "動物病院からの年次健診のご案内",
+        "text": "OAKRIDGE ANIMAL CLINIC\n84 Meadow Lane, Suite B\n\nMarch 10\n\nDear Mr. Nakamura,\n\nOur records show that your cat, Ginger, is due for her annual wellness examination and rabies booster next month. Regular yearly checkups allow Dr. Evelyn Cho to monitor Ginger's dental health, weight, and heart rate, catching small changes well before they become costly concerns.\n\nWe have recently expanded our clinic hours to make scheduling easier for busy pet owners. Starting April 1, appointments are available Tuesday through Saturday from 8:00 A.M. to 6:30 P.M., including dedicated \"Quiet Cat Mornings\" every Wednesday from 8:00 A.M. to 11:00 A.M., when only feline patients are seen in the waiting room.\n\nTo reserve a time for Ginger, please book online at oakridgeanimal.example or call our reception desk at 555-0149. Clients who schedule an April wellness visit before March 28 will receive a complimentary nail trim during the exam.\n\nWarmly,\nOakridge Animal Clinic Staff",
+        "translation_ja": "オークリッジ動物病院\nメドウ・レーン84番地 スイートB\n\n3月10日\n\nナカムラ様\n\n当院の記録によりますと、愛猫ジンジャーちゃんの年次健康診断と狂犬病追加接種の時期が来月に迫っております。毎年の定期健診により、エヴリン・チョー獣医師がジンジャーちゃんの歯の健康、体重、心拍数を確認し、費用のかかる問題になる前に小さな変化を早期に発見できます。\n\nお忙しい飼い主様が予約を取りやすいよう、当院はこのたび診療時間を拡大いたしました。4月1日より、火曜日から土曜日の午前8時00分から午後6時30分までご予約いただけます。また毎週水曜日の午前8時00分から午前11時00分までは、待合室が猫の患者様のみとなる「静かな猫の午前枠」を設けております。\n\nジンジャーちゃんのご予約は oakridgeanimal.example からオンラインでお取りいただくか、受付（555-0149）までお電話ください。3月28日までに4月の健診をご予約いただいた方には、診察時に無料の爪切りをサービスいたします。\n\n敬具\nオークリッジ動物病院スタッフ一同"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Why did Oakridge Animal Clinic send this letter?",
+        "choices": [
+          "To announce that the clinic is moving to a new address",
+          "To remind a pet owner about an upcoming yearly exam",
+          "To introduce a new veterinarian joining the staff",
+          "To report test results from a recent clinic visit"
+        ],
+        "choices_ja": [
+          "病院が新しい住所へ移転することを知らせるため",
+          "飼い主に近づいている年次健診を知らせるため",
+          "新しく加わる獣医師を紹介するため",
+          "最近の診察の検査結果を報告するため"
+        ],
+        "answer": 1,
+        "evidence": "due for her annual wellness examination and rabies booster next month",
+        "explanation_ja": "第1段落に「愛猫ジンジャーの年次健康診断と狂犬病追加接種が来月予定されている」とリマインドしている。"
+      },
+      {
+        "question": "What is special about Wednesday mornings starting April 1?",
+        "choices": [
+          "Walk-in visits require no appointment.",
+          "Vaccinations are offered at half price.",
+          "Only cats are scheduled in the clinic.",
+          "The clinic opens at 7:00 A.M."
+        ],
+        "choices_ja": [
+          "予約なしの飛び込み受診ができる。",
+          "予防接種が半額で受けられる。",
+          "猫の患者のみが診察予約の対象となる。",
+          "病院が午前7時に開院する。"
+        ],
+        "answer": 2,
+        "evidence": "only feline patients are seen in the waiting room",
+        "explanation_ja": "第2段落に「毎週水曜午前8時〜11時は猫の患者のみとなる『静かな猫の午前枠』」と説明している。"
+      },
+      {
+        "question": "How can Mr. Nakamura get a free nail trim for his cat?",
+        "choices": [
+          "By booking an April appointment before March 28",
+          "By paying for the exam online in advance",
+          "By visiting on a Saturday afternoon",
+          "By referring another pet owner to the clinic"
+        ],
+        "choices_ja": [
+          "3月28日までに4月の健診を予約する",
+          "診察料をオンラインで前払いする",
+          "土曜日の午後に来院する",
+          "別の飼い主を病院に紹介する"
+        ],
+        "answer": 0,
+        "evidence": "schedule an April wellness visit before March 28",
+        "explanation_ja": "第3段落に「3月28日までに4月の健診を予約すると無料の爪切りが受けられる」とある。"
+      }
+    ]
+  },
+  {
+    "id": "s778",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "レビュー",
+        "title": "防水ポータブルスピーカーの購入者レビュー",
+        "text": "VERIFIED BUYER REVIEW — PebbleSound Mini Waterproof Speaker\nRating: 4 out of 5 Stars | Posted by Jordan P. on August 19\n\nI picked up the PebbleSound Mini before a weeklong camping trip along the coast, and I was genuinely surprised by how rich the sound is for something the size of a coffee mug. Even outdoors with ocean wind, podcasts and acoustic playlists came through clearly without distortion at medium volume.\n\nIts rugged silicone casing easily survived two sudden rain showers and a drop onto gravel. Battery life is another highlight: after playing music for roughly three hours each evening, I still had nearly forty percent charge left when I drove home on Sunday. Charging uses a standard USB-C cable, which meant one fewer cord to pack.\n\nMy only reason for deducting one star is the button layout along the top ridge. The dark gray volume symbols blend into the black rubber, making them hard to spot after sunset unless you memorize their positions. Still, at $59, it outperforms speakers twice its price.",
+        "translation_ja": "購入確認済みレビュー — ペブルサウンド ミニ 防水スピーカー\n評価：5点満点中4点 | 投稿者：Jordan P.（8月19日）\n\n海岸沿いでの1週間のキャンプ旅行の前にペブルサウンド・ミニを購入しましたが、コーヒーマグほどの大きさなのに音がどれほど豊かか本当に驚きました。海風のある屋外でも、中音量ならポッドキャストやアコースティック曲のプレイリストが歪みなくクリアに聞こえました。\n\n頑丈なシリコン製外装は、2度の突然のにわか雨や砂利の上への落下にも難なく耐えました。バッテリー持ちも大きな長所で、毎晩3時間ほど音楽を流しても、日曜日に帰宅する時点でまだ40パーセント近く残っていました。充電は標準的なUSB-Cケーブルなので、持参するコードが1本減りました。\n\n星を1つ減らした唯一の理由は、上部エッジのボタン配置です。濃い灰色の音量記号が黒いゴムに溶け込んでしまい、位置を覚えない限り日没後は見分けにくいのです。それでも59ドルで、倍の価格のスピーカーを上回る性能です。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Why did Jordan P. appreciate the speaker's charging port?",
+        "choices": [
+          "It charges completely in ten minutes.",
+          "It uses a standard cable he already carries.",
+          "It can recharge a smartphone at the same time.",
+          "It works with a built-in solar panel."
+        ],
+        "choices_ja": [
+          "10分で満充電になるから。",
+          "すでに持ち歩いている標準ケーブルが使えるから。",
+          "同時にスマートフォンも充電できるから。",
+          "内蔵のソーラーパネルで充電できるから。"
+        ],
+        "answer": 1,
+        "evidence": "standard USB-C cable, which meant one fewer cord to pack",
+        "explanation_ja": "第2段落に「標準のUSB-Cケーブルを使うため、持参するコードが1本減った」と述べている。"
+      },
+      {
+        "question": "Why did the reviewer give the speaker four stars instead of five?",
+        "choices": [
+          "The battery drained before the trip ended.",
+          "The sound distorted in light wind.",
+          "The top buttons are difficult to see in the dark.",
+          "The silicone casing cracked on gravel."
+        ],
+        "choices_ja": [
+          "旅行終了前にバッテリーが切れたから。",
+          "弱い風で音が歪んだから。",
+          "暗くなると上部のボタンが見にくいから。",
+          "砂利の上でシリコン外装にひびが入ったから。"
+        ],
+        "answer": 2,
+        "evidence": "blend into the black rubber, making them hard to spot after sunset",
+        "explanation_ja": "第3段落に「濃い灰色の記号が黒いゴムに溶け込んで日没後は見分けにくい」と減点理由を述べている。"
+      },
+      {
+        "question": "What is suggested about the speaker's price?",
+        "choices": [
+          "The reviewer feels it offers strong value for $59.",
+          "It recently increased by forty percent.",
+          "It does not include a USB-C cable.",
+          "It is twice as expensive as competing mini speakers."
+        ],
+        "choices_ja": [
+          "投稿者は59ドルとして非常にコスパが高いと感じている。",
+          "最近40パーセント値上がりした。",
+          "USB-Cケーブルが含まれていない。",
+          "競合する小型スピーカーの2倍の価格である。"
+        ],
+        "answer": 0,
+        "evidence": "at $59, it outperforms speakers twice its price",
+        "explanation_ja": "最終文で「59ドルで、倍の価格のスピーカーを上回る性能」と高く評価している。"
+      }
+    ]
+  },
+  {
+    "id": "s779",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "スケジュール表",
+        "title": "地域農業フェア 土曜プログラム",
+        "text": "VALLEY HARVEST AGRICULTURAL FAIR — SATURDAY SCHEDULE (OCTOBER 11)\nFairgrounds Main Entrance opens at 8:30 A.M. | General Admission: $10 (Kids under 12 free)\n\n9:00 A.M. – 10:30 A.M. | Barn A: Heirloom Apple Tasting & Cider Pressing Demo\nSample twelve regional apple varieties and watch a traditional wooden press in action.\n\n10:45 A.M. – 11:45 A.M. | Greenhouse Pavilion: Backyard Composting Workshop\nLed by soil scientist Dr. Luis Morales. Free starter guide included; limited to 40 seats.\n\n12:00 P.M. – 1:30 P.M. | Main Lawn Stage: Live Folk Music & Farm-to-Table Lunch Market\nLocal food trucks and picnic tables open to all visitors.\n\n2:00 P.M. – 3:30 P.M. | Barn B: Beekeeping Basics for Beginners\nObserve a glass-walled demonstration hive safely and taste raw clover honey.\n\n4:00 P.M. – 5:00 P.M. | Judging Arena: Giant Pumpkin Weigh-In & Ribbon Ceremony\n\nNote: Free shuttle vans run every 20 minutes between Fairgrounds Gate 2 and the Oakdale Rail Station from 8:00 A.M. until 6:00 P.M.",
+        "translation_ja": "バレー・ハーベスト農業フェア — 土曜スケジュール（10月11日）\n会場正面入口は午前8時30分開場 | 一般入場料：10ドル（12歳未満無料）\n\n9:00 A.M. – 10:30 A.M. | A納屋：在来種リンゴ試食＆サイダー搾り実演\n12種類の地域産リンゴを試食し、伝統的な木製圧搾機の実演を見学できます。\n\n10:45 A.M. – 11:45 A.M. | 温室パビリオン：家庭向けコンポスト講座\n土壌学者ルイス・モラレス博士による講座。無料入門ガイド付き、定員40名。\n\n12:00 P.M. – 1:30 P.M. | メイン芝生ステージ：フォーク音楽生演奏＆産直ランチ市場\n地元のキッチンカーとピクニックテーブルを全来場者が利用できます。\n\n2:00 P.M. – 3:30 P.M. | B納屋：初心者向け養蜂入門\nガラス張りの展示巣箱を安全に観察し、生クローバー蜂蜜を試食できます。\n\n4:00 P.M. – 5:00 P.M. | 審査アリーナ：巨大カボチャ計量大会＆表彰式\n\n備考：午前8時00分から午後6時00分まで、会場2番ゲートとオークデール駅の間を無料シャトルバンが20分間隔で運行します。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Which session has a 40-person attendance limit?",
+        "choices": [
+          "Heirloom Apple Tasting",
+          "Backyard Composting Workshop",
+          "Beekeeping Basics for Beginners",
+          "Giant Pumpkin Weigh-In"
+        ],
+        "choices_ja": [
+          "在来種リンゴ試食",
+          "家庭向けコンポスト講座",
+          "初心者向け養蜂入門",
+          "巨大カボチャ計量大会"
+        ],
+        "answer": 1,
+        "evidence": "limited to 40 seats",
+        "explanation_ja": "10:45–11:45の「家庭向けコンポスト講座（Backyard Composting Workshop）」の説明に「定員40名（limited to 40 seats）」とある。"
+      },
+      {
+        "question": "Where will the beekeeping demonstration be held?",
+        "choices": [
+          "Barn A",
+          "Greenhouse Pavilion",
+          "Main Lawn Stage",
+          "Barn B"
+        ],
+        "choices_ja": [
+          "A納屋",
+          "温室パビリオン",
+          "メイン芝生ステージ",
+          "B納屋"
+        ],
+        "answer": 3,
+        "evidence": "Barn B: Beekeeping Basics for Beginners",
+        "explanation_ja": "2:00–3:30の項目に「Barn B: Beekeeping Basics for Beginners」とある。"
+      },
+      {
+        "question": "What is stated about the shuttle vans?",
+        "choices": [
+          "They cost $10 round-trip.",
+          "They stop operating at 5:00 P.M.",
+          "They connect Gate 2 with Oakdale Rail Station.",
+          "They depart only once every hour."
+        ],
+        "choices_ja": [
+          "往復10ドルかかる。",
+          "午後5時に運行を終了する。",
+          "2番ゲートとオークデール駅を結んでいる。",
+          "1時間に1回しか出発しない。"
+        ],
+        "answer": 2,
+        "evidence": "between Fairgrounds Gate 2 and the Oakdale Rail Station",
+        "explanation_ja": "備考に「会場2番ゲートとオークデール駅の間を20分間隔で無料シャトルバンが運行」とある。"
+      }
+    ]
+  },
+  {
+    "id": "s780",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "メール",
+        "title": "新アプリ公開の振り返り会議のご案内",
+        "text": "From: Fiona Alvarez <f.alvarez@clearpathapps.example>\nTo: Mobile Launch Team\nSubject: Post-Launch Review Meeting & Thank You\nDate: June 2\n\nHi team,\n\nCongratulations on Friday's smooth rollout of version 3.0 of the Clearpath Transit mobile app! Over the weekend alone, more than eighteen thousand commuters downloaded the update, and our support inbox received fewer than twenty bug reports—most of which were minor display glitches on older tablet models.\n\nTo capture what went well and identify anything we should streamline before our autumn release, I have scheduled a 60-minute retrospective for Wednesday, June 4, at 10:00 A.M. in Conference Room 3B. Remote engineers can join via the usual video link.\n\nBefore Wednesday, please add at least two notes to the shared feedback board: one workflow that saved time and one step that slowed us down. Also, our vice president is sponsoring a celebratory team lunch at Bistro Verde right after the meeting, so please reply with any dietary preferences by Tuesday at 3:00 P.M.\n\nBest,\nFiona",
+        "translation_ja": "差出人: フィオナ・アルバレス <f.alvarez@clearpathapps.example>\n宛先: モバイル版リリースチーム各位\n件名: リリース振り返り会議のご案内とお礼\n日付: 6月2日\n\nチームの皆さん\n\n金曜日のクリアパス・トランジット・モバイルアプリ第3.0版の円滑な公開、おめでとうございます！週末だけで1万8,000人以上の通勤客がアップデートをダウンロードし、サポート受信箱に届いた不具合報告は20件未満でした。しかもその大半は旧型タブレット端末での軽微な表示の乱れでした。\n\nうまくいった点を記録し、秋のリリース前に効率化すべき課題を洗い出すため、6月4日（水）午前10時00分から会議室3Bにて60分間の振り返り会議を設定しました。リモート勤務のエンジニアはいつものビデオリンクから参加できます。\n\n水曜日までに、共有フィードバックボードへ最低2件のメモを追加してください。時間短縮につながった手順を1つ、作業の足かせになった工程を1つ挙げてください。また、会議直後に副社長主催の打ち上げランチをビストロ・ヴェルデで予定していますので、食事の希望や制限があれば火曜日の午後3時00分までに返信してください。\n\nよろしくお願いいたします。\nフィオナ"
+      }
+    ],
+    "questions": [
+      {
+        "question": "What does Fiona mention about the weekend bug reports?",
+        "choices": [
+          "Most involved minor display issues on older tablets.",
+          "Nearly eighteen thousand commuters submitted complaints.",
+          "They prevented users from downloading version 3.0.",
+          "They required canceling Wednesday's review meeting."
+        ],
+        "choices_ja": [
+          "大半が旧型タブレットでの軽微な表示上の問題だった。",
+          "約1万8,000人の通勤客が苦情を提出した。",
+          "第3.0版のダウンロードができない不具合だった。",
+          "水曜日の振り返り会議を中止する必要が生じた。"
+        ],
+        "answer": 0,
+        "evidence": "minor display glitches on older tablet models",
+        "explanation_ja": "第1段落に「20件未満の不具合報告の大半は旧型タブレットでの軽微な表示の乱れだった」とある。"
+      },
+      {
+        "question": "What are team members asked to do before Wednesday's meeting?",
+        "choices": [
+          "Test the app on older tablets",
+          "Reserve tables at Bistro Verde",
+          "Prepare slides for the autumn release",
+          "Post two notes on the shared feedback board"
+        ],
+        "choices_ja": [
+          "旧型タブレットでアプリをテストする",
+          "ビストロ・ヴェルデの席を予約する",
+          "秋のリリース向けスライドを用意する",
+          "共有フィードバックボードに2件のメモを投稿する"
+        ],
+        "answer": 3,
+        "evidence": "add at least two notes to the shared feedback board",
+        "explanation_ja": "第3段落に「水曜日までに共有フィードバックボードへ最低2件のメモを追加してください」と依頼している。"
+      },
+      {
+        "question": "Who is paying for the lunch at Bistro Verde?",
+        "choices": [
+          "The company's vice president",
+          "The remote engineering team",
+          "Fiona Alvarez",
+          "Clearpath Transit riders"
+        ],
+        "choices_ja": [
+          "会社の副社長",
+          "リモート勤務のエンジニアチーム",
+          "フィオナ・アルバレス",
+          "クリアパス・トランジットの利用者"
+        ],
+        "answer": 0,
+        "evidence": "our vice president is sponsoring a celebratory team lunch",
+        "explanation_ja": "第3段落に「副社長が打ち上げランチを主催（負担）する（our vice president is sponsoring a celebratory team lunch）」とある。"
+      }
+    ]
+  },
+  {
+    "id": "s781",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "記事",
+        "title": "市立図書館が楽器の貸出サービスを開始",
+        "text": "Westfield Library Launches Musical Instrument Lending Program\n\nWESTFIELD — Residents who have always wanted to try an acoustic guitar or ukulele no longer need to buy one first. Starting Monday, the Westfield Public Library will open its new Musical Instrument Collection, allowing adult library cardholders to borrow instruments free of charge for up to three weeks.\n\nThe initial collection includes forty-five instruments—ranging from violins and mandolins to compact digital keyboards—most of which were donated by local musicians or funded by the Westfield Arts Guild. Each instrument comes inside a padded carrying case with an electronic tuner and a beginner chord booklet.\n\nHead librarian Sonia Park noted that instruments must be checked out and returned in person at the central branch's music desk rather than placed in outdoor book-drop bins. \"We want families and curious beginners to explore music without the upfront expense,\" Park said. Borrowers may renew an item once for an additional two weeks as long as no other patron has placed a hold on it.",
+        "translation_ja": "ウェストフィールド市立図書館が楽器貸出プログラムを開始\n\n【ウェストフィールド】アコースティックギターやウクレレに挑戦してみたいと思っていた住民は、もう最初に購入する必要がなくなります。月曜日からウェストフィールド公立図書館は新しい「楽器コレクション」を開始し、成人の図書館カード保持者に最長3週間無料で楽器を貸し出します。\n\n初期コレクションにはバイオリンやマンドリンから小型電子キーボードまで45点の楽器が揃っており、その大半は地元の音楽家からの寄贈またはウェストフィールド芸術協会の助成によって用意されました。各楽器にはクッション入りケース、電子チューナー、初心者向けコード冊子が付属しています。\n\nソニア・パーク館長は、楽器は屋外の返却ポストに入れず、必ず中央館の音楽カウンターで直接貸出・返却を行う必要があると強調しました。「初期費用を気にせず、ご家族や好奇心のある初心者に音楽を楽しんでほしいのです」とパーク館長は語っています。他の利用者から予約が入っていない限り、1回に限り2週間の延長が可能です。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "How long can a cardholder initially borrow an instrument?",
+        "choices": [
+          "Up to three weeks",
+          "Up to two weeks",
+          "Up to forty-five days",
+          "Up to one month"
+        ],
+        "choices_ja": [
+          "最長3週間",
+          "最長2週間",
+          "最長45日間",
+          "最長1か月"
+        ],
+        "answer": 0,
+        "evidence": "borrow instruments free of charge for up to three weeks",
+        "explanation_ja": "第1段落に「最長3週間無料で楽器を借りられる（for up to three weeks）」と明記されている。"
+      },
+      {
+        "question": "What is included with every borrowed instrument?",
+        "choices": [
+          "A free private music lesson",
+          "A spare set of strings",
+          "A folding music stand",
+          "A carrying case, tuner, and chord booklet"
+        ],
+        "choices_ja": [
+          "無料の個人音楽レッスン",
+          "予備の弦1セット",
+          "折りたたみ式の譜面台",
+          "キャリングケース、チューナー、コード冊子"
+        ],
+        "answer": 3,
+        "evidence": "padded carrying case with an electronic tuner and a beginner chord booklet",
+        "explanation_ja": "第2段落に「クッション入りケース、電子チューナー、初心者向けコード冊子が付属」とある。"
+      },
+      {
+        "question": "Where must borrowed instruments be returned?",
+        "choices": [
+          "At the Westfield Arts Guild office",
+          "In any outdoor book-drop bin",
+          "At any neighborhood branch library",
+          "In person at the central branch's music desk"
+        ],
+        "choices_ja": [
+          "ウェストフィールド芸術協会の事務所",
+          "いずれかの屋外返却ポスト",
+          "近隣のどの分館でも可",
+          "中央館の音楽カウンターで直接"
+        ],
+        "answer": 3,
+        "evidence": "returned in person at the central branch's music desk",
+        "explanation_ja": "第3段落に「屋外返却ポストではなく中央館の音楽カウンターで直接返却する」とある。"
+      }
+    ]
+  },
+  {
+    "id": "s782",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "広告",
+        "title": "法人向けオフィス集配クリーニングサービス",
+        "text": "CRISPPRESS OFFICE GARMENT CARE — WE PICK UP RIGHT AT YOUR WORKPLACE!\n\nToo busy during the workweek to drop off dress shirts and blazers before the dry cleaner closes? CrispPress partners directly with downtown office buildings to provide effortless twice-weekly garment pickup and delivery.\n\nHow It Works:\n1. Register your work e-mail at crisppresscare.example and receive a personalized canvas laundry bag.\n2. Leave your bag in the CrispPress drop locker in your building's lobby before 9:00 A.M. on Tuesday or Thursday.\n3. Your freshly pressed shirts, suits, and blouses are returned on hangers to the same locker by 4:00 P.M. the very next business day—complete with an instant text alert containing your four-digit locker code.\n\nAll cleaning uses biodegradable, scent-free solvents that are gentle on wool and silk. First-time corporate members receive $15 off their initial order with code OFFICE15. Need urgent same-day pressing before a client pitch? Call 555-0168 before 8:30 A.M. for express turnaround.",
+        "translation_ja": "クリスププレス・オフィス衣類ケア — 職場まで直接集配に伺います！\n\n平日は忙しくて、クリーニング店が閉まる前にワイシャツやジャケットを持ち込めませんか？クリスププレスはダウンタウンのオフィスビルと直接提携し、週2回の手軽な衣類集配サービスを提供しています。\n\nご利用の流れ：\n1. crisppresscare.example に会社のメールアドレスを登録し、専用のキャンバス製ランドリーバッグを受け取ります。\n2. 火曜日または木曜日の午前9時00分までに、ビルロビーのクリスププレス専用ロッカーへバッグを入れます。\n3. 翌営業日の午後4時00分までに、きれいにプレスされたシャツやスーツ、ブラウスがハンガー掛けで同じロッカーに戻り、4桁のロッカー番号が記載されたSMS通知が即座に届きます。\n\nすべてのクリーニングにはウールやシルクに優しい生分解性・無香料溶剤を使用しています。初回の法人会員様はコード OFFICE15 で初回注文が15ドル引きになります。顧客プレゼン前に当日仕上げの急ぎプレスが必要ですか？午前8時30分までに555-0168へお電話ください。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "By what time must laundry bags be placed in the lobby locker on Tuesday?",
+        "choices": [
+          "9:00 A.M.",
+          "8:30 A.M.",
+          "4:00 P.M.",
+          "5:00 P.M."
+        ],
+        "choices_ja": [
+          "午前9時00分",
+          "午前8時30分",
+          "午後4時00分",
+          "午後5時00分"
+        ],
+        "answer": 0,
+        "evidence": "before 9:00 A.M. on Tuesday or Thursday",
+        "explanation_ja": "手順2に「火曜日または木曜日の午前9時00分までにロビーのロッカーへ入れる」とある。"
+      },
+      {
+        "question": "How do customers know their cleaned clothes are ready to collect?",
+        "choices": [
+          "The building receptionist calls their desk.",
+          "A delivery driver leaves a paper slip in their mailbox.",
+          "They check a printed list on the locker door.",
+          "They receive a text message with a locker code."
+        ],
+        "choices_ja": [
+          "ビルの受付からデスクへ電話が入る。",
+          "配達員が郵便受けに紙の伝票を入れる。",
+          "ロッカーの扉に貼られた一覧表で確認する。",
+          "ロッカー番号が書かれたSMS通知が届く。"
+        ],
+        "answer": 3,
+        "evidence": "instant text alert containing your four-digit locker code",
+        "explanation_ja": "手順3に「4桁のロッカー番号が記載されたSMS通知が即座に届く」と説明されている。"
+      },
+      {
+        "question": "What should a customer do to request same-day pressing?",
+        "choices": [
+          "Enter the code OFFICE15 on the website",
+          "Leave a note inside the canvas bag",
+          "Visit the downtown cleaning plant in person",
+          "Call 555-0168 before 8:30 A.M."
+        ],
+        "choices_ja": [
+          "ウェブサイトでコード OFFICE15 を入力する",
+          "キャンバスバッグの中にメモを入れる",
+          "ダウンタウンのクリーニング工場へ直接行く",
+          "午前8時30分までに555-0168へ電話する"
+        ],
+        "answer": 3,
+        "evidence": "Call 555-0168 before 8:30 A.M. for express turnaround",
+        "explanation_ja": "最終文に「当日仕上げの急ぎプレスは午前8時30分までに555-0168へ電話」とある。"
+      }
+    ]
+  },
+  {
+    "id": "s783",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "メール",
+        "title": "夏季の冷蔵配送スケジュール変更のご案内",
+        "text": "From: Dispatch Office <dispatch@valleyfreshfoods.example>\nTo: All Restaurant Accounts (Zone B)\nSubject: Expanded Summer Cold-Truck Schedule Starting June 9\nDate: May 27\n\nDear Kitchen Partner,\n\nTo keep leafy greens, berries, and fresh dairy arriving crisp during the hottest months of the year, Valley Fresh Foods is adding a third refrigerated delivery van to our Zone B route starting Monday, June 9. With this extra vehicle, we can now offer early-morning drop-offs between 5:30 A.M. and 7:30 A.M. on Mondays, Wednesdays, and Fridays—ideal for kitchens prepping lunch service.\n\nPlease note one important adjustment to our order cutoff. Because trucks will now be loaded earlier overnight, next-day produce orders must be submitted through our online portal by 6:00 P.M. instead of 8:00 P.M. Orders received after 6:00 P.M. will automatically roll over to the following delivery day.\n\nIn addition, all reusable blue produce crates must be stacked beside your back service door for driver pickup; unreturned crates held longer than fourteen days incur a $12 replacement fee. If you wish to switch from your current midday delivery slot to the new early-morning window, simply reply to this e-mail with your account number by June 4.\n\nThank you for partnering with us,\nValley Fresh Foods Dispatch",
+        "translation_ja": "差出人: 配車室 <dispatch@valleyfreshfoods.example>\n宛先: ゾーンB 飲食店取引先各位\n件名: 6月9日開始 夏季冷蔵トラック増便スケジュールのご案内\n日付: 5月27日\n\n取引先飲食店の皆様\n\n一年で最も暑い時期にも葉物野菜、ベリー類、新鮮な乳製品を瑞々しい状態でお届けするため、バレー・フレッシュ・フーズは6月9日（月）よりゾーンB路線に3台目の冷蔵配送バンを追加いたします。この増車により、月・水・金の午前5時30分から午前7時30分の早朝配達が可能となり、ランチ営業の仕込みを行う厨房に最適です。\n\nご注文締切時刻に関する重要な変更が1点ございます。トラックへの積み込みを夜間により早い時間で行うため、翌日配達分の青果注文は従来の午後8時00分ではなく、午後6時00分までにオンラインポータルから送信してください。午後6時00分以降に受信した注文は、自動的に次回の配達日へ繰り越されます。\n\nまた、再利用可能な青い青果クレートは運転手が回収できるよう裏口サービスドア横に積み上げておいてください。14日を超えて未返却のクレートには12ドルの交換手数料が発生します。現在の昼間配達枠から新しい早朝枠への変更をご希望の場合は、6月4日までに貴社アカウント番号を記載のうえ本メールへご返信ください。\n\n今後ともよろしくお願いいたします。\nバレー・フレッシュ・フーズ配車室"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Why is Valley Fresh Foods adding a third refrigerated van to Zone B?",
+        "choices": [
+          "To keep perishable goods fresh during hot weather",
+          "To replace two older vans undergoing repairs",
+          "To expand deliveries into neighboring states",
+          "To lower its monthly delivery fees"
+        ],
+        "choices_ja": [
+          "暑い時期に生鮮品を新鮮に保つため",
+          "修理中の古いバン2台の代わりにするため",
+          "近隣の州へ配達エリアを拡大するため",
+          "毎月の配送料を引き下げるため"
+        ],
+        "answer": 0,
+        "evidence": "keep leafy greens, berries, and fresh dairy arriving crisp during the hottest months",
+        "explanation_ja": "第1段落に「最も暑い時期にも葉物野菜やベリー類、乳製品を新鮮に届けるため3台目の冷蔵バンを追加する」とある。"
+      },
+      {
+        "question": "What change is being made to the order cutoff time?",
+        "choices": [
+          "It is moving from 6:00 P.M. to 8:00 P.M.",
+          "It is being eliminated for Zone B accounts.",
+          "It is moving two hours earlier to 6:00 P.M.",
+          "It now applies only to Friday deliveries."
+        ],
+        "choices_ja": [
+          "午後6時から午後8時へ遅くなる。",
+          "ゾーンBの取引先では廃止される。",
+          "2時間早まり午後6時になる。",
+          "金曜日の配達のみに適用されるようになる。"
+        ],
+        "answer": 2,
+        "evidence": "submitted through our online portal by 6:00 P.M. instead of 8:00 P.M.",
+        "explanation_ja": "第2段落に「従来の午後8時ではなく午後6時までに提出する（by 6:00 P.M. instead of 8:00 P.M.）」とある。"
+      },
+      {
+        "question": "When is a $12 fee charged?",
+        "choices": [
+          "When a restaurant orders after 6:00 P.M.",
+          "When a client switches to the early-morning window",
+          "When delivery drivers wait longer than fifteen minutes",
+          "When reusable crates are kept for more than fourteen days"
+        ],
+        "choices_ja": [
+          "午後6時以降に飲食店が注文したとき",
+          "顧客が早朝枠へ変更したとき",
+          "配達員が15分以上待たされたとき",
+          "再利用クレートが14日を超えて返却されないとき"
+        ],
+        "answer": 3,
+        "evidence": "unreturned crates held longer than fourteen days incur a $12 replacement fee",
+        "explanation_ja": "第3段落に「14日を超えて未返却のクレートには12ドルの交換手数料が発生する」とある。"
+      },
+      {
+        "question": "What should restaurants do if they want the new early-morning delivery slot?",
+        "choices": [
+          "Reply with their account number by June 4",
+          "Submit a new contract on June 9",
+          "Call the dispatch office after 8:00 P.M.",
+          "Leave a note on the blue produce crates"
+        ],
+        "choices_ja": [
+          "6月4日までにアカウント番号を返信する",
+          "6月9日に新しい契約書を提出する",
+          "午後8時以降に配車室へ電話する",
+          "青い青果クレートにメモを貼る"
+        ],
+        "answer": 0,
+        "evidence": "reply to this e-mail with your account number by June 4",
+        "explanation_ja": "最終文に「6月4日までにアカウント番号を記載して本メールに返信する」と指示されている。"
+      }
+    ]
+  },
+  {
+    "id": "s784",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "記事",
+        "title": "港湾歩道橋の開通で商業エリアが活況",
+        "text": "New Harbor Footbridge Brings Surge in Foot Traffic to East Pier Shops\n\nPORT ALDEN — Six months after the city opened the curved timber-and-steel Harbor Footbridge linking the commuter rail station directly to East Pier, small business owners along the waterfront say weekday sales have climbed by an average of twenty-eight percent.\n\nBefore the $9.2 million span was completed in April, commuters arriving by train had to walk twelve blocks around a busy freight yard to reach the pier's cafes, bookshops, and art galleries. Today, the elevated crossing cuts that walk to under four minutes and includes a wide, separated lane for cyclists.\n\n\"We used to rely almost entirely on weekend tourists,\" said Keiko Taniguchi, owner of Tidepool Paper Goods on Pier Street. \"Now office workers stop in during their lunch hour and on their way home to the train.\" Encouragingly, three storefronts that had sat vacant since 2023 signed new five-year leases this summer.\n\nEncouraged by the turnaround, the municipal planning board will vote next month on adding shaded seating and weatherproof bicycle racks along the bridge's eastern plaza.",
+        "translation_ja": "新設の港湾歩道橋、東桟橋商店街に大きな人通りをもたらす\n\n【ポート・オールデン】通勤鉄道駅と東桟橋を直結する曲線デザインの木・鉄ハイブリッド港湾歩道橋が開通してから6か月が経ち、ウォーターフロント沿いの小規模商店主たちは、平日の売上が平均28パーセント伸びたと語っています。\n\n総工費920万ドルのこの橋が4月に完成する前は、電車で到着した通勤客が桟橋のカフェや書店、画廊へ行くのに混雑する貨物操車場を大きく迂回して12ブロック歩く必要がありました。現在、この高架橋はその徒歩時間を4分未満に短縮し、幅広の専用自転車レーンも備えています。\n\nピア通りでタイドプール文具店を営むタニグチ・ケイコさんは「以前はほぼ週末の観光客頼みでした。今は会社員が昼休みや駅への帰宅途中に立ち寄ってくれます」と話します。心強いことに、2023年から空き店舗だった3軒にも今夏、新たに5年契約の入居が決まりました。\n\nこの好転を受け、市都市計画委員会は来月、橋の東側広場に日よけ付きベンチと屋根付き駐輪ラックを増設する案を採決する予定です。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "What is the main topic of the article?",
+        "choices": [
+          "The positive economic impact of a new pedestrian bridge",
+          "Delays in renovating a commuter train station",
+          "A dispute over freight-yard traffic regulations",
+          "Plans to build a new waterfront hotel"
+        ],
+        "choices_ja": [
+          "新しい歩道橋がもたらした良好な経済効果",
+          "通勤鉄道駅の改修工事の遅延",
+          "貨物操車場の交通規制をめぐる対立",
+          "新しいウォーターフロントホテルの建設計画"
+        ],
+        "answer": 0,
+        "explanation_ja": "記事全体を通じて、港湾歩道橋の開通によって東桟橋の商店の売上増や空き店舗解消が進んだことを報じている。"
+      },
+      {
+        "question": "How long does it now take to walk from the train station to East Pier?",
+        "choices": [
+          "Less than four minutes",
+          "About twelve minutes",
+          "Twenty-eight minutes",
+          "Nearly half an hour"
+        ],
+        "choices_ja": [
+          "4分未満",
+          "約12分",
+          "28分",
+          "約30分"
+        ],
+        "answer": 0,
+        "evidence": "cuts that walk to under four minutes",
+        "explanation_ja": "第2段落に「高架橋はその徒歩時間を4分未満に短縮する（under four minutes）」とある。"
+      },
+      {
+        "question": "What happened to three vacant storefronts this summer?",
+        "choices": [
+          "They were converted into bicycle storage.",
+          "They were demolished to widen Pier Street.",
+          "They were turned into city planning offices.",
+          "They signed new five-year leases."
+        ],
+        "choices_ja": [
+          "駐輪場に改装された。",
+          "ピア通り拡張のため取り壊された。",
+          "市の都市計画事務所になった。",
+          "新たに5年間の賃貸契約を結んだ。"
+        ],
+        "answer": 3,
+        "evidence": "three storefronts that had sat vacant since 2023 signed new five-year leases",
+        "explanation_ja": "第3段落に「2023年から空き店舗だった3軒が今夏新たに5年契約を結んだ」と記されている。"
+      },
+      {
+        "question": "What will the municipal planning board vote on next month?",
+        "choices": [
+          "Extending train hours on weekends",
+          "Charging a toll for commercial cyclists",
+          "Adding shaded seating and covered bike racks",
+          "Building a second bridge to West Pier"
+        ],
+        "choices_ja": [
+          "週末の列車運行時間の延長",
+          "商業用自転車への通行料課金",
+          "日よけ付きベンチと屋根付き駐輪ラックの設置",
+          "西桟橋への2本目の橋の建設"
+        ],
+        "answer": 2,
+        "evidence": "adding shaded seating and weatherproof bicycle racks",
+        "explanation_ja": "最終段落に「日よけ付きベンチと屋根付き駐輪ラックを増設する案を来月採決する」とある。"
+      }
+    ]
+  },
+  {
+    "id": "s785",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "お知らせ",
+        "title": "工業団地シャトルバスの新路線と乗車カード案内",
+        "text": "NORTHGATE BUSINESS PARK — COMMUTER SHUTTLE EXPANSION\n\nEffective Monday, October 6, the Northgate Business Park Association is launching Route B, a new midday and evening express shuttle connecting all six office buildings in the park directly to the Highland Subway Hub. The existing Route A morning loop will remain unchanged.\n\nRoute B Operating Hours:\n- Midday Loop: 11:30 A.M. – 2:00 P.M. (every 15 minutes, stopping at the Highland shopping district as well as the subway station)\n- Evening Express: 4:30 P.M. – 7:30 P.M. (every 10 minutes, nonstop to Highland Subway Hub)\n\nNew Tap-to-Ride Policy:\nTo track ridership accurately, paper shuttle vouchers will be discontinued on October 6. Employees of all participating tenant companies ride free simply by tapping their company building badge on the reader beside the driver. Guests or contractors without a tenant badge may ride for $2 per trip using a contactless bank card; cash is not accepted onboard.\n\nLive GPS bus locations can be viewed anytime at northgateshuttle.example.",
+        "translation_ja": "ノースゲート・ビジネスパーク — 通勤シャトルバス拡充のお知らせ\n\n10月6日（月）より、ノースゲート・ビジネスパーク協会は、パーク内全6棟のオフィスビルとハイランド地下鉄ハブ駅を直結する新たな昼間・夕方急行シャトル「ルートB」の運行を開始します。既存の朝の循環便「ルートA」に変更はありません。\n\nルートB 運行時間：\n・昼間循環便：午前11時30分〜午後2時00分（15分間隔、地下鉄駅に加えてハイランド商業地区にも停車）\n・夕方急行便：午後4時30分〜午後7時30分（10分間隔、ハイランド地下鉄ハブ駅までノンストップ）\n\n新しいタッチ乗車規定：\n利用者数を正確に把握するため、紙のシャトル利用券は10月6日をもって廃止されます。加盟テナント企業の社員は、運転席横のリーダーに社用入館バッジをかざすだけで無料で乗車できます。テナントバッジのない来訪者や協力業者は、非接触決済対応の銀行カードで1回2ドルにて乗車できます（車内での現金払いは不可）。\n\nバスのリアルタイムGPS位置情報は northgateshuttle.example でいつでも確認できます。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "How does the Midday Loop differ from the Evening Express on Route B?",
+        "choices": [
+          "The Midday Loop also stops at the Highland shopping district.",
+          "The Midday Loop runs every ten minutes.",
+          "The Midday Loop accepts cash payments.",
+          "The Midday Loop serves only three office buildings."
+        ],
+        "choices_ja": [
+          "昼間循環便はハイランド商業地区にも停車する。",
+          "昼間循環便は10分間隔で運行される。",
+          "昼間循環便は現金払いを受け付ける。",
+          "昼間循環便はオフィスビル3棟のみに停車する。"
+        ],
+        "answer": 0,
+        "evidence": "stopping at the Highland shopping district as well as the subway station",
+        "explanation_ja": "昼間循環便は商業地区にも停車するのに対し、夕方急行便は地下鉄ハブ駅までノンストップである。"
+      },
+      {
+        "question": "What will be discontinued on October 6?",
+        "choices": [
+          "The Route A morning shuttle",
+          "Free rides for tenant employees",
+          "Live GPS bus tracking",
+          "Paper shuttle vouchers"
+        ],
+        "choices_ja": [
+          "朝のルートAシャトル",
+          "テナント社員の無料乗車",
+          "バスのリアルタイムGPS追跡",
+          "紙のシャトル利用券"
+        ],
+        "answer": 3,
+        "evidence": "paper shuttle vouchers will be discontinued on October 6",
+        "explanation_ja": "「紙のシャトル利用券は10月6日をもって廃止される」と明記されている。"
+      },
+      {
+        "question": "How do employees of participating companies ride the shuttle for free?",
+        "choices": [
+          "By showing a digital receipt on their phone",
+          "By tapping their building badge on the onboard reader",
+          "By registering their license plate online",
+          "By picking up a monthly pass from security"
+        ],
+        "choices_ja": [
+          "スマートフォンでデジタル領収書を見せる",
+          "車内のリーダーに入館バッジをかざす",
+          "オンラインで車のナンバーを登録する",
+          "警備室で月間パスを受け取る"
+        ],
+        "answer": 1,
+        "evidence": "tapping their company building badge on the reader beside the driver",
+        "explanation_ja": "「運転席横のリーダーに社用入館バッジをかざすだけで無料で乗車できる」とある。"
+      },
+      {
+        "question": "What is stated about visitors without a tenant badge?",
+        "choices": [
+          "They are not permitted to board Route B.",
+          "They must pay $2 in exact cash.",
+          "They can pay $2 with a contactless bank card.",
+          "They must be accompanied by an employee."
+        ],
+        "choices_ja": [
+          "ルートBには乗車できない。",
+          "現金でお釣りのないよう2ドル払う必要がある。",
+          "非接触決済カードで2ドル支払って乗車できる。",
+          "社員の同伴が必要である。"
+        ],
+        "answer": 2,
+        "evidence": "ride for $2 per trip using a contactless bank card",
+        "explanation_ja": "「非接触決済対応の銀行カードで1回2ドルにて乗車できる（現金不可）」と明記されている。"
+      }
+    ]
+  },
+  {
+    "id": "s786",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "求人広告",
+        "title": "食品検査ラボの品質分析技術者募集",
+        "text": "CAREER OPPORTUNITY: Food Quality Laboratory Technician — Clearbrook Testing Labs\n\nClearbrook Testing Labs provides independent nutritional and safety testing for regional bakeries, dairies, and beverage makers. Due to steady client growth, we are hiring a full-time Laboratory Technician for our riverside analytical facility.\n\nDuties:\n- Prepare incoming food and beverage samples for moisture, allergen, and microbial testing\n- Calibrate benchtop spectrometers and log daily temperature checks in our digital lab notebook\n- Draft clear summary reports for client quality-assurance managers within 48 hours of sample receipt\n\nRequirements:\n- Associate's or bachelor's degree in food science, chemistry, or biology\n- At least one year of hands-on laboratory experience (academic lab coursework counts toward this requirement)\n- Careful attention to sanitation protocols and numerical accuracy\n\nSchedule & Benefits: Monday–Friday, 7:30 A.M.–4:00 P.M. (no weekend or night shifts). We offer $52,000 starting pay, full medical and dental coverage, and up to $2,000 annually in continuing-education reimbursement. Apply at clearbrooklabs.example/careers by August 22.",
+        "translation_ja": "採用情報：食品品質分析ラボ技術者 — クリアブルック検査ラボ\n\nクリアブルック検査ラボは、地域のベーカリー、乳業メーカー、飲料メーカー向けに独立した栄養・安全検査を提供しています。取引先の着実な増加に伴い、川沿いの分析施設にてフルタイムの検査技術者を募集します。\n\n業務内容：\n・搬入された食品・飲料サンプルの水分、アレルゲン、微生物検査向け前処理\n・卓上分光計の校正およびデジタル実験ノートへの毎日の温度点検記録\n・サンプル受領から48時間以内の顧客品質保証担当者向け要約レポート作成\n\n応募要件：\n・食品科学、化学、または生物学の準学士号または学士号\n・1年以上の実務ラボ経験（大学での実験実習履修も要件に算入可）\n・衛生手順および数値の正確さに対する細心の注意\n\n勤務時間・待遇：月曜〜金曜 午前7時30分〜午後4時00分（土日・夜勤なし）。初任給52,000ドル、医療・歯科保険完備、年間最大2,000ドルの継続教育補助あり。8月22日までに clearbrooklabs.example/careers よりご応募ください。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Why is Clearbrook Testing Labs hiring a new technician?",
+        "choices": [
+          "Its client base has been growing steadily.",
+          "It is launching a new weekend shift.",
+          "Several senior chemists are retiring.",
+          "It recently acquired a local dairy."
+        ],
+        "choices_ja": [
+          "取引先が着実に増えているから。",
+          "新しい週末シフトを開始するから。",
+          "複数のベテラン化学者が退職するから。",
+          "最近地元の乳業メーカーを買収したから。"
+        ],
+        "answer": 0,
+        "evidence": "Due to steady client growth, we are hiring",
+        "explanation_ja": "第1段落に「取引先の着実な増加に伴い（Due to steady client growth）」採用しているとある。"
+      },
+      {
+        "question": "How quickly must client summary reports be drafted after samples arrive?",
+        "choices": [
+          "Within 12 hours",
+          "Within 24 hours",
+          "Within 48 hours",
+          "Within five business days"
+        ],
+        "choices_ja": [
+          "12時間以内",
+          "24時間以内",
+          "48時間以内",
+          "5営業日以内"
+        ],
+        "answer": 2,
+        "evidence": "within 48 hours of sample receipt",
+        "explanation_ja": "業務内容の3点目に「サンプル受領から48時間以内（within 48 hours of sample receipt）」とある。"
+      },
+      {
+        "question": "What is mentioned about the one-year laboratory experience requirement?",
+        "choices": [
+          "It must be gained at a commercial bakery.",
+          "It requires a master's degree in chemistry.",
+          "It is waived for applicants who work weekends.",
+          "Academic lab coursework can count toward it."
+        ],
+        "choices_ja": [
+          "商業ベーカリーでの経験でなければならない。",
+          "化学の修士号が必要である。",
+          "週末勤務が可能な応募者は免除される。",
+          "大学での実験実習履修も要件に算入できる。"
+        ],
+        "answer": 3,
+        "evidence": "academic lab coursework counts toward this requirement",
+        "explanation_ja": "応募要件の2点目に「大学での実験実習履修もこの要件に算入される」と明記されている。"
+      },
+      {
+        "question": "What is stated about the work schedule?",
+        "choices": [
+          "It involves weekday daytime hours only.",
+          "It rotates between morning and night shifts.",
+          "It requires occasional Saturday morning testing.",
+          "It allows remote work three days a week."
+        ],
+        "choices_ja": [
+          "平日の日中勤務のみである。",
+          "朝勤と夜勤の交代制である。",
+          "ときどき土曜朝の検査が必要になる。",
+          "週3日のリモート勤務が認められる。"
+        ],
+        "answer": 0,
+        "evidence": "Monday–Friday, 7:30 A.M.–4:00 P.M. (no weekend or night shifts)",
+        "explanation_ja": "「月〜金 7:30〜16:00（土日・夜勤なし）」と明記されている。"
+      }
+    ]
+  },
+  {
+    "id": "s787",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "案内",
+        "title": "森林公園キャンプ場の予約・利用ガイド",
+        "text": "SILVERPINE FOREST CAMPGROUND — CAMPER GUIDELINES\n\nWelcome to Silverpine Forest Campground! Our 42 wooded campsites are open for reservations from May 1 through October 15. Each site includes a gravel tent pad, a picnic table, a steel fire ring, and parking for up to two vehicles.\n\nReservations & Check-In:\nCampsites ($28 per night) may be booked up to ninety days in advance at silverpinecamp.example. Check-in starts at 2:00 P.M., and check-out is 11:00 A.M. Campers arriving after the ranger kiosk closes at 7:00 P.M. will find their site map and parking tag posted on the illuminated late-arrival board beside the main gate.\n\nFirewood & Quiet Hours:\nTo protect our pine forest from destructive tree beetles, outside firewood from other counties is strictly prohibited; kiln-dried local bundles are sold at the ranger kiosk for $7. Quiet hours are enforced from 10:00 P.M. to 7:00 A.M., during which portable generators and amplified music must remain turned off. Potable water spigots and hot showers are located near Loop B.",
+        "translation_ja": "シルバーパイン森林キャンプ場 — 利用ガイドライン\n\nシルバーパイン森林キャンプ場へようこそ！木立に囲まれた全42区画のキャンプサイトは、5月1日から10月15日まで予約を受け付けています。各区画には砂利のテントスペース、ピクニックテーブル、金属製焚き火リング、最大2台分の駐車スペースが備わっています。\n\n予約とチェックイン：\nキャンプサイト（1泊28ドル）は silverpinecamp.example にて90日前から予約可能です。チェックインは午後2時00分から、チェックアウトは午前11時00分です。午後7時00分にレンジャー受付が閉まった後に到着される方は、正面ゲート横の照明付き夜間到着ボードにサイト地図と駐車タグが掲示されています。\n\n薪と静粛時間：\n松林を害虫（キクイムシ）から守るため、他郡からの薪の持ち込みは厳禁です。加熱乾燥処理済みの地元産薪束をレンジャー受付にて7ドルで販売しています。午後10時00分から午前7時00分までは静粛時間となり、携帯発電機やスピーカー音楽は電源を切ってください。飲料水の蛇口と温水シャワーはループB付近にあります。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "How far in advance can campers reserve a site at Silverpine?",
+        "choices": [
+          "Up to ninety days ahead",
+          "Up to thirty days ahead",
+          "Up to six months ahead",
+          "Only on the day of arrival"
+        ],
+        "choices_ja": [
+          "最大90日前から",
+          "最大30日前から",
+          "最大6か月前から",
+          "到着当日のみ"
+        ],
+        "answer": 0,
+        "evidence": "booked up to ninety days in advance",
+        "explanation_ja": "「90日前から予約可能（booked up to ninety days in advance）」と明記されている。"
+      },
+      {
+        "question": "Where should campers who arrive after 7:00 P.M. pick up their parking tag?",
+        "choices": [
+          "At the Loop B shower house",
+          "Inside the ranger kiosk",
+          "From a patrolling park ranger",
+          "On the late-arrival board by the main gate"
+        ],
+        "choices_ja": [
+          "ループBのシャワー棟",
+          "レンジャー受付の中",
+          "巡回中のパークレンジャーから",
+          "正面ゲート横の夜間到着ボード"
+        ],
+        "answer": 3,
+        "evidence": "illuminated late-arrival board beside the main gate",
+        "explanation_ja": "「午後7時以降に到着する場合は、正面ゲート横の照明付き夜間到着ボードにサイト地図と駐車タグがある」とある。"
+      },
+      {
+        "question": "Why is bringing outside firewood from other counties prohibited?",
+        "choices": [
+          "It creates excessive smoke during quiet hours.",
+          "It may damage the steel fire rings.",
+          "It could introduce harmful tree beetles to the forest.",
+          "It does not burn well in damp weather."
+        ],
+        "choices_ja": [
+          "静粛時間に過剰な煙が出るから。",
+          "金属製の焚き火リングを傷める恐れがあるから。",
+          "森林に有害なキクイムシを持ち込む恐れがあるから。",
+          "湿った天候ではよく燃えないから。"
+        ],
+        "answer": 2,
+        "evidence": "protect our pine forest from destructive tree beetles",
+        "explanation_ja": "「松林を破壊的なキクイムシから守るため、他郡からの薪の持ち込みは厳禁」とある。"
+      },
+      {
+        "question": "What is NOT permitted between 10:00 P.M. and 7:00 A.M.?",
+        "choices": [
+          "Using the hot showers near Loop B",
+          "Running portable generators",
+          "Parking two vehicles at a campsite",
+          "Checking in at the late-arrival board"
+        ],
+        "choices_ja": [
+          "ループB付近の温水シャワーの利用",
+          "携帯発電機の稼働",
+          "1区画への車2台の駐車",
+          "夜間到着ボードでのチェックイン"
+        ],
+        "answer": 1,
+        "evidence": "portable generators and amplified music must remain turned off",
+        "explanation_ja": "「午後10時〜午前7時の静粛時間中は、携帯発電機とスピーカー音楽の電源を切っておくこと」と定められている。"
+      }
+    ]
+  },
+  {
+    "id": "s788",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "チャット",
+        "title": "新店舗オープン前日の最終準備チャット",
+        "text": "Hana (3:05 P.M.): Quick status check before tomorrow's grand opening at 9:00 A.M.! How is everything looking on the sales floor?\nDevon (3:07 P.M.): Shelving and price tags are 100% done. One snag at the front counter: register two keeps rejecting contactless cards, though chip cards work fine.\nPriya (3:09 P.M.): I saw that earlier. I called our payment vendor, and they pushed a terminal firmware patch—register two just needs a full reboot to finish installing it.\nDevon (3:11 P.M.): Rebooting it right now... Yes! Just tested it with my own card and tap-to-pay went through immediately.\nHana (3:13 P.M.): Awesome! What about the outdoor A-frame sidewalk sign? Did the print shop drop it off?\nPriya (3:15 P.M.): Not yet—they texted ten minutes ago saying their lamination machine jammed, so they're delivering it at 7:45 A.M. tomorrow instead of today.\nHana (3:17 P.M.): That still gives us over an hour before doors open. Devon, could you be here at 7:30 A.M. to sign for the sign while I pick up the pastry trays for our opening-day customers?\nDevon (3:19 P.M.): You got it. See you both bright and early!",
+        "translation_ja": "ハナ (3:05 P.M.): 明日午前9時00分のグランドオープン前に簡単な進捗確認！売り場の状況はどう？\nデヴォン (3:07 P.M.): 陳列棚と値札は100%完了。正面カウンターで1点トラブルがあって、2番レジがICチップは通るのに非接触カードだけ弾くんだ。\nプリヤ (3:09 P.M.): さっき見ました。決済業者に電話したら端末のファームウェア修正を送ってくれたので、2番レジを完全に再起動すればインストールが完了するはずです。\nデヴォン (3:11 P.M.): 今すぐ再起動するよ…よし！自分のカードで試したらタッチ決済がすぐ通った！\nハナ (3:13 P.M.): 最高！屋外のA型歩道看板はどう？印刷屋さんは届けてくれた？\nプリヤ (3:15 P.M.): まだです。10分前にメッセージが来て、ラミネート機が詰まったので今日ではなく明日の午前7時45分に配達するそうです。\nハナ (3:17 P.M.): それなら開店まで1時間以上余裕があるね。デヴォン、私が開店初日のお客さん用のペストリートレイを取りに行っている間、7時30分に来て看板の受け取りサインをお願いできる？\nデヴォン (3:19 P.M.): 任せて。2人ともまた明朝早くにね！"
+      }
+    ],
+    "questions": [
+      {
+        "question": "How was the problem with register two resolved?",
+        "choices": [
+          "By rebooting it after a firmware patch",
+          "By replacing the card reader hardware",
+          "By switching it to accept cash only",
+          "By moving the register to another counter"
+        ],
+        "choices_ja": [
+          "ファームウェア修正の後に再起動した",
+          "カードリーダーの機器本体を交換した",
+          "現金専用レジに切り替えた",
+          "レジを別のカウンターへ移した"
+        ],
+        "answer": 0,
+        "evidence": "register two just needs a full reboot to finish installing it",
+        "explanation_ja": "プリヤが業者の修正パッチ後に再起動が必要と言い、デヴォンが再起動したところタッチ決済が直った。"
+      },
+      {
+        "question": "Why will the sidewalk sign arrive tomorrow morning instead of today?",
+        "choices": [
+          "The delivery truck broke down.",
+          "The print shop's laminator jammed.",
+          "Hana requested a last-minute design change.",
+          "The store ran out of sidewalk space."
+        ],
+        "choices_ja": [
+          "配達トラックが故障したから。",
+          "印刷屋のラミネート機が詰まったから。",
+          "ハナが直前にデザイン変更を依頼したから。",
+          "店の歩道スペースが足りなかったから。"
+        ],
+        "answer": 1,
+        "evidence": "their lamination machine jammed",
+        "explanation_ja": "プリヤが3:15の発言で「ラミネート機が詰まったため明朝7時45分配達になった」と伝えている。"
+      },
+      {
+        "question": "What will Devon do at 7:30 A.M. tomorrow?",
+        "choices": [
+          "Pick up pastry trays for customers",
+          "Finish hanging price tags on shelves",
+          "Call the payment terminal vendor",
+          "Arrive at the store to accept the sign delivery"
+        ],
+        "choices_ja": [
+          "顧客用のペストリートレイを取りに行く",
+          "棚の値札付けを終わらせる",
+          "決済端末業者へ電話する",
+          "看板の配達を受け取るため店に来る"
+        ],
+        "answer": 3,
+        "evidence": "be here at 7:30 A.M. to sign for the sign",
+        "explanation_ja": "ハナが「7時30分に来て看板の受け取りサインをお願いできる？」と頼み、デヴォンが承諾している。"
+      },
+      {
+        "question": "What will Hana do tomorrow morning before the store opens?",
+        "choices": [
+          "Collect pastry trays for opening-day shoppers",
+          "Meet the print shop manager",
+          "Test register two with her own card",
+          "Install the outdoor A-frame sign alone"
+        ],
+        "choices_ja": [
+          "開店初日の来店客用にペストリートレイを受け取る",
+          "印刷屋の店長と会う",
+          "自分のカードで2番レジをテストする",
+          "一人で屋外A型看板を設置する"
+        ],
+        "answer": 0,
+        "evidence": "pick up the pastry trays for our opening-day customers",
+        "explanation_ja": "ハナは3:17の発言で「私が開店初日のお客さん用のペストリートレイを取りに行っている間」と述べている。"
+      }
+    ]
+  },
+  {
+    "id": "s789",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "請求書・フォーム",
+        "title": "会議場・ケータリング予約確認書",
+        "text": "CRESTVIEW CONFERENCE CENTER — EVENT BOOKING CONFIRMATION\nConfirmation #: CC-8812 | Issued: March 18\n\nClient Organization: Midland Renewable Energy Association\nContact Person: Rachel Park (r.park@midlandenergy.example)\nEvent Date & Time: Thursday, April 24 | 8:30 A.M. – 4:30 P.M.\nAssigned Space: Willow Ballroom (Theater seating for 120 guests)\n\nBooked Package & Add-Ons:\n- Full-day Willow Ballroom rental (includes podium, projection screen, and Wi-Fi) — $1,600.00\n- Morning coffee & pastry station + hot buffet lunch (120 guests @ $28/person) — $3,360.00\n- Dedicated AV technician on site (full day) — $350.00\n- Two breakout rooms (Birch A & B, 1:00 P.M. – 3:30 P.M.) — $400.00\n\nEstimated Total: $5,710.00\nDeposit Received (March 18): $1,500.00\nRemaining Balance Due: $4,210.00 (due April 17)\n\nImportant Notes: Final guest count and special meal requests must be confirmed by April 14. Outside food and beverages are not permitted inside the conference center. Setup access begins at 7:00 A.M. on event day.",
+        "translation_ja": "クレストビュー・カンファレンスセンター — イベント予約確認書\n確認番号：CC-8812 | 発行日：3月18日\n\n契約団体：ミッドランド再生可能エネルギー協会\n担当者：レイチェル・パーク（r.park@midlandenergy.example）\n開催日時：4月24日（木）| 午前8時30分〜午後4時30分\n会場：ウィロー・ボールルーム（シアター形式・120名収容）\n\n予約パッケージおよび追加オプション：\n・ウィロー・ボールルーム終日貸切（演台、投影スクリーン、Wi-Fi込み） — $1,600.00\n・朝のコーヒー＆ペストリー＋温かいビュッフェ昼食（120名 × 1名28ドル） — $3,360.00\n・専任AV技術者の終日待機 — $350.00\n・分科会室2室（バーチA・B、午後1時00分〜午後3時30分） — $400.00\n\n見積合計：$5,710.00\n受領済み予約金（3月18日）：$1,500.00\n残額お支払い予定額：$4,210.00（支払期限：4月17日）\n\n重要事項：最終参加人数および特別食のご要望は4月14日までにご確定ください。館内への飲食物の持ち込みは禁止されています。当日の設営入室は午前7時00分から可能です。"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Which item is included in the $1,600 ballroom rental fee?",
+        "choices": [
+          "A dedicated on-site AV technician",
+          "Two afternoon breakout rooms",
+          "Morning coffee and pastries",
+          "A podium, projection screen, and Wi-Fi"
+        ],
+        "choices_ja": [
+          "専任AV技術者の終日待機",
+          "午後の分科会室2室",
+          "朝のコーヒーとペストリー",
+          "演台、投影スクリーン、およびWi-Fi"
+        ],
+        "answer": 3,
+        "evidence": "includes podium, projection screen, and Wi-Fi",
+        "explanation_ja": "明細の1点目に「演台、投影スクリーン、Wi-Fi込みで1,600ドル」と記載されている。"
+      },
+      {
+        "question": "By what date must the client confirm the final guest count?",
+        "choices": [
+          "April 14",
+          "March 18",
+          "April 17",
+          "April 24"
+        ],
+        "choices_ja": [
+          "4月14日",
+          "3月18日",
+          "4月17日",
+          "4月24日"
+        ],
+        "answer": 0,
+        "evidence": "Final guest count and special meal requests must be confirmed by April 14",
+        "explanation_ja": "重要事項に「最終参加人数と特別食の要望は4月14日までに確定する」とある。"
+      },
+      {
+        "question": "How much money does Midland Renewable Energy Association still owe?",
+        "choices": [
+          "$1,500.00",
+          "$3,360.00",
+          "$4,210.00",
+          "$5,710.00"
+        ],
+        "choices_ja": [
+          "1,500.00ドル",
+          "3,360.00ドル",
+          "4,210.00ドル",
+          "5,710.00ドル"
+        ],
+        "answer": 2,
+        "evidence": "Remaining Balance Due: $4,210.00",
+        "explanation_ja": "予約金1,500ドルを受領済みで、「残額お支払い予定額：$4,210.00」と明記されている。"
+      },
+      {
+        "question": "When can event organizers enter the ballroom to begin setting up?",
+        "choices": [
+          "At 7:00 A.M. on April 24",
+          "At 8:30 A.M. on April 24",
+          "At 1:00 P.M. on April 24",
+          "On the evening of April 23"
+        ],
+        "choices_ja": [
+          "4月24日の午前7時00分",
+          "4月24日の午前8時30分",
+          "4月24日の午後1時00分",
+          "4月23日の夕方"
+        ],
+        "answer": 0,
+        "evidence": "Setup access begins at 7:00 A.M. on event day",
+        "explanation_ja": "最終文に「当日の設営入室は午前7時00分から可能」とある。"
+      }
+    ]
+  },
+  {
+    "id": "s790",
+    "format": "single",
+    "passages": [
+      {
+        "docType": "手紙",
+        "title": "美術館年間会員の特典拡充のご案内",
+        "text": "ALDERBROOK MODERN ART MUSEUM\n300 Gallery Way\n\nOctober 2\n\nDear Mr. Okafor,\n\nThank you for your continued support as an Individual Member of the Alderbrook Modern Art Museum. Your annual membership has helped fund free Saturday art classes for more than nine hundred local schoolchildren over the past year.\n\nWe are delighted to share two new benefits being added to your membership automatically starting November 1—with no increase to your $75 annual dues. First, every Individual Member will now receive four complimentary single-use guest passes per year (up from two), making it easier to invite visiting friends or colleagues. Second, members will enjoy exclusive preview access to our upcoming \"Light & Glass\" sculpture exhibition on Thursday, November 13, from 5:00 P.M. to 8:00 P.M., two days before it opens to the public.\n\nBecause your current membership renews on December 1, you can lock in your current rate by renewing online at alderbrookart.example/renew before November 20. Members who choose paperless digital cards will also receive a $5 voucher for the rooftop espresso bar.\n\nWith gratitude,\nElena Rossi, Director of Membership",
+        "translation_ja": "アルダーブルック現代美術館\nギャラリー・ウェイ300番地\n\n10月2日\n\nオカフォー様\n\nアルダーブルック現代美術館の個人会員として変わらぬご支援を賜り、誠にありがとうございます。皆様の年会費のおかげで、過去1年間に900名以上の地元の小学生に土曜日の無料アート教室を提供することができました。\n\n11月1日より、年会費75ドルを据え置いたまま、会員特典に2つの新特典が自動追加されますことを嬉しくお知らせいたします。まず、個人会員の皆様にお渡しする1回限りの無料ゲストパスが年間2枚から4枚に増え、遠方からのご友人や同僚をご招待しやすくなります。次に、一般公開の2日前となる11月13日（木）の午後5時00分から8時00分まで、次回特別展『光とガラス』彫刻展の会員限定先行内覧会にご参加いただけます。\n\n現在の会員資格は12月1日に更新を迎えますので、11月20日までに alderbrookart.example/renew からオンライン更新していただくと現行料金を維持できます。ペーパーレスのデジタル会員証を選択された方には、屋上エスプレッソバーの5ドル割引券も差し上げます。\n\n感謝を込めて\nエレナ・ロッシ、会員事業部長"
+      }
+    ],
+    "questions": [
+      {
+        "question": "What is one new benefit taking effect on November 1?",
+        "choices": [
+          "Individual Members will receive four guest passes a year.",
+          "Annual membership dues will drop below $75.",
+          "The museum will stay open until 8:00 P.M. daily.",
+          "Members will receive free coffee every Saturday."
+        ],
+        "choices_ja": [
+          "個人会員は年間4枚のゲストパスを受け取れるようになる。",
+          "年会費が75ドル未満に引き下げられる。",
+          "美術館が毎日午後8時まで開館するようになる。",
+          "会員は毎週土曜日に無料でコーヒーを飲める。"
+        ],
+        "answer": 0,
+        "evidence": "receive four complimentary single-use guest passes per year (up from two)",
+        "explanation_ja": "第2段落に「11月1日より1回限りの無料ゲストパスが年間2枚から4枚に増える」とある。"
+      },
+      {
+        "question": "When does the \"Light & Glass\" exhibition open to the general public?",
+        "choices": [
+          "November 1",
+          "November 13",
+          "November 15",
+          "November 20"
+        ],
+        "choices_ja": [
+          "11月1日",
+          "11月13日",
+          "11月15日",
+          "11月20日"
+        ],
+        "answer": 2,
+        "evidence": "Thursday, November 13, from 5:00 P.M. to 8:00 P.M., two days before it opens to the public",
+        "explanation_ja": "11月13日（木）の先行内覧会が「一般公開の2日前」とあるため、一般公開は11月15日（土）。"
+      },
+      {
+        "question": "How can Mr. Okafor earn a $5 voucher for the rooftop espresso bar?",
+        "choices": [
+          "By bringing four guests in November",
+          "By volunteering for Saturday art classes",
+          "By upgrading from Individual to Family membership",
+          "By selecting a paperless digital membership card"
+        ],
+        "choices_ja": [
+          "11月に4人のゲストを連れて行く",
+          "土曜日のアート教室でボランティアをする",
+          "個人会員から家族会員へアップグレードする",
+          "ペーパーレスのデジタル会員証を選択する"
+        ],
+        "answer": 3,
+        "evidence": "choose paperless digital cards will also receive a $5 voucher",
+        "explanation_ja": "最終段落に「ペーパーレスのデジタル会員証を選んだ方に屋上エスプレッソバーの5ドル割引券を進呈」とある。"
+      },
+      {
+        "question": "What does the letter say about Mr. Okafor's annual membership fee?",
+        "choices": [
+          "It is increasing slightly on November 1.",
+          "It is staying at $75 despite the added benefits.",
+          "It was already paid through next December.",
+          "It excludes access to sculpture exhibitions."
+        ],
+        "choices_ja": [
+          "11月1日にわずかに値上げされる。",
+          "特典が追加されても75ドルのままである。",
+          "来年12月分まですでに支払い済みである。",
+          "彫刻展への入場は含まれない。"
+        ],
+        "answer": 1,
+        "evidence": "with no increase to your $75 annual dues",
+        "explanation_ja": "第2段落に「年会費75ドルの値上げなしで（with no increase to your $75 annual dues）」新特典が追加されると明記されている。"
+      }
+    ]
+  },
+  {
+    "id": "s791",
+    "format": "double",
+    "passages": [
+      {
+        "docType": "広告",
+        "title": "ビジネスプレゼン集中講座のご案内",
+        "text": "CLEARVOICE COMMUNICATIONS — EXECUTIVE PRESENTATION INTENSIVE\n\nDo your project leads struggle to keep client briefings concise and persuasive? Our two-day in-person workshop helps professionals structure slide decks, handle tough Q-and-A sessions, and speak with calm confidence.\n\nUpcoming Sessions (9:00 A.M. – 4:00 P.M.):\n- Session A: May 8–9 (Midtown Training Center)\n- Session B: May 22–23 (Harbor Annex)\n\nTuition: $480 per participant (includes workbooks, video feedback recordings, and hot lunches). Organizations enrolling four or more staff members in the same session receive a 15% group discount. To reserve seats, e-mail register@clearvoicecomm.example.",
+        "translation_ja": "クリアボイス・コミュニケーションズ — エグゼクティブ・プレゼン集中講座\n\nプロジェクトリーダーの方々が、顧客向け説明を簡潔で説得力のあるものにするのに苦労していませんか？当社の2日間対面ワークショップでは、スライド構成、厳しい質疑応答への対応、落ち着いた自信ある話し方を習得します。\n\n今後の開催日程（午前9時00分〜午後4時00分）：\n・セッションA：5月8日〜9日（ミッドタウン研修センター）\n・セッションB：5月22日〜23日（ハーバー別館）\n\n受講料：1名480ドル（テキスト、動画フィードバック録画、温かい昼食込み）。同一セッションに4名以上の社員を申し込む団体には15%の団体割引を適用します。お申し込みは register@clearvoicecomm.example まで。"
+      },
+      {
+        "docType": "メール",
+        "title": "法人団体受講の問い合わせメール",
+        "text": "From: Grant Morales <g.morales@meridiantech.example>\nTo: register@clearvoicecomm.example\nSubject: Group Enrollment Inquiry — May 22–23\nDate: April 28\n\nHello,\n\nI manage a team of five product engineers at Meridian Tech, and we would like to enroll all five in your May 22–23 workshop. Two of my engineers have a client audit on May 8, so the earlier dates will not work for us.\n\nCould you send an invoice reflecting the group rate so our finance department can issue a bank transfer by May 5? Also, one attendee is gluten-free; please let me know if your caterer can accommodate that for both lunches.\n\nThank you,\nGrant Morales",
+        "translation_ja": "差出人: グラント・モラレス <g.morales@meridiantech.example>\n宛先: register@clearvoicecomm.example\n件名: 団体受講のお問い合わせ — 5月22日〜23日\n日付: 4月28日\n\nご担当者様\n\nメリディアン・テックで5名の製品エンジニアチームを率いており、5名全員を5月22日〜23日のワークショップに申し込みたいと考えております。エンジニアのうち2名が5月8日に顧客監査を控えているため、早い日程は都合が合いません。\n\n経理部が5月5日までに銀行振込を行えるよう、団体割引を反映した請求書をお送りいただけますでしょうか。また、参加者のうち1名がグルテンフリー食を希望しております。両日の昼食でケータリング対応が可能かお知らせください。\n\nよろしくお願いいたします。\nグラント・モラレス"
+      }
+    ],
+    "questions": [
+      {
+        "question": "What is included in the $480 tuition fee?",
+        "choices": [
+          "Parking at the Midtown Training Center",
+          "Workbooks, recorded video feedback, and lunches",
+          "One-on-one coaching for three months",
+          "Custom slide design for client pitches"
+        ],
+        "choices_ja": [
+          "ミッドタウン研修センターの駐車場",
+          "テキスト、動画フィードバック録画、昼食",
+          "3か月間の個別コーチング",
+          "顧客プレゼン用の特注スライド作成"
+        ],
+        "answer": 1,
+        "evidence": "includes workbooks, video feedback recordings, and hot lunches",
+        "explanation_ja": "広告に「受講料480ドルにはテキスト、動画フィードバック録画、温かい昼食が含まれる」とある。"
+      },
+      {
+        "question": "Where will Mr. Morales's team attend the workshop?",
+        "choices": [
+          "At the Midtown Training Center",
+          "At Meridian Tech's main office",
+          "At the Harbor Annex",
+          "Online via video conference"
+        ],
+        "choices_ja": [
+          "ミッドタウン研修センター",
+          "メリディアン・テックの本社",
+          "ハーバー別館",
+          "オンラインのビデオ会議"
+        ],
+        "answer": 2,
+        "explanation_ja": "メールで5月22日〜23日の回に申し込むと述べており、広告によると5月22日〜23日（セッションB）の会場はハーバー別館（Harbor Annex）。"
+      },
+      {
+        "question": "Why does Meridian Tech qualify for the 15% discount?",
+        "choices": [
+          "It is enrolling five employees in the same session.",
+          "It is paying by bank transfer before May 5.",
+          "It attended a ClearVoice workshop last year.",
+          "It is booking both Session A and Session B."
+        ],
+        "choices_ja": [
+          "同一セッションに5名の社員を申し込むから。",
+          "5月5日までに銀行振込で支払うから。",
+          "昨年もクリアボイスの講座に参加したから。",
+          "セッションAとセッションBの両方を予約するから。"
+        ],
+        "answer": 0,
+        "explanation_ja": "広告に「同一セッションに4名以上申し込む団体は15%割引」とあり、モラレス氏は5名全員を5月22日〜23日に申し込もうとしている。"
+      },
+      {
+        "question": "What special request does Mr. Morales make in his e-mail?",
+        "choices": [
+          "Changing the workshop hours to afternoons",
+          "Reserving a private room for his engineers",
+          "Paying after the workshop finishes",
+          "Providing gluten-free lunches for one attendee"
+        ],
+        "choices_ja": [
+          "講座の時間を午後に変更すること",
+          "エンジニア用の個室を予約すること",
+          "講座終了後に支払うこと",
+          "1名の参加者にグルテンフリーの昼食を用意すること"
+        ],
+        "answer": 3,
+        "evidence": "one attendee is gluten-free; please let me know if your caterer can accommodate that",
+        "explanation_ja": "メール最終段落で「参加者1名がグルテンフリーなので両日の昼食で対応可能か」尋ねている。"
+      }
+    ]
+  },
+  {
+    "id": "s792",
+    "format": "double",
+    "passages": [
+      {
+        "docType": "お知らせ",
+        "title": "市営プール改修に伴うレーン利用変更のお知らせ",
+        "text": "BROOKSIDE AQUATIC CENTER — JULY MAINTENANCE NOTICE\n\nTo replace aging lane-divider anchors and upgrade underwater lighting, Lanes 1 through 4 of our 25-meter indoor pool will be closed from Monday, July 14, through Friday, July 18. Lanes 5 through 8 will remain open on a reduced schedule:\n\n- 6:00 A.M. – 9:00 A.M.: Public lap swimming only\n- 9:00 A.M. – 3:00 P.M.: Youth summer swim camps\n- 3:00 P.M. – 7:00 P.M.: Reserved team practices (by prior approval)\n\nAll eight lanes will reopen Saturday, July 19, at 7:00 A.M. Club coaches needing temporary lane assignments should contact Aquatics Director Brenda Hollis at b.hollis@brooksideparks.example by July 7.",
+        "translation_ja": "ブルックサイド水泳センター — 7月メンテナンスのお知らせ\n\n老朽化したコースロープ固定金具の交換と水中照明の更新のため、25メートル屋内プールの第1〜4レーンは7月14日（月）から7月18日（金）まで閉鎖されます。第5〜8レーンは縮小スケジュールで開放を継続します：\n\n・午前6時00分〜午前9時00分：一般レーン遊泳のみ\n・午前9時00分〜午後3時00分：ジュニア夏季水泳キャンプ\n・午後3時00分〜午後7時00分：予約制チーム練習（事前承認制）\n\n全8レーンは7月19日（土）午前7時00分に再開します。臨時のレーン割り当てが必要なクラブのコーチは、7月7日までに水泳部長ブレンダ・ホリス（b.hollis@brooksideparks.example）までご連絡ください。"
+      },
+      {
+        "docType": "メール",
+        "title": "水泳クラブ練習枠の臨時調整依頼",
+        "text": "From: Coach Darren Sato <d.sato@brooksidemasters.example>\nTo: Brenda Hollis <b.hollis@brooksideparks.example>\nSubject: Lane Request for July 14–18\nDate: July 3\n\nHi Brenda,\n\nThanks for sending the July maintenance notice early. Our Brookside Masters adult squad normally uses three lanes from 6:30 A.M. to 8:00 A.M. on Mondays, Wednesdays, and Fridays, which conflicts with the public-only morning block that week.\n\nCould we temporarily shift our three practices that week to 5:30 P.M. – 7:00 P.M. and use two lanes instead of three? I already polled our fourteen swimmers, and twelve can make the evening slot.\n\nBest,\nDarren",
+        "translation_ja": "差出人: ダレン・サトウ コーチ <d.sato@brooksidemasters.example>\n宛先: ブレンダ・ホリス <b.hollis@brooksideparks.example>\n件名: 7月14日〜18日のレーン利用依頼\n日付: 7月3日\n\nブレンダさん、こんにちは。\n\n7月のメンテナンス案内を早めに送ってくれてありがとうございます。当クラブのブルックサイド・マスターズ成人チームは通常、月・水・金の午前6時30分〜8時00分に3レーンを使用していますが、その週は朝の一般遊泳専用枠と重なってしまいます。\n\nその週の3回の練習を臨時に午後5時30分〜午後7時00分へ移し、3レーンではなく2レーンで利用させていただくことは可能でしょうか。すでに部員14名に確認したところ、12名が夕方の枠に参加できます。\n\nよろしくお願いいたします。\nダレン"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Why will Lanes 1 through 4 be closed from July 14 to July 18?",
+        "choices": [
+          "To host a regional swimming competition",
+          "To replace lane anchors and upgrade underwater lights",
+          "To repaint the locker rooms and pool deck",
+          "To drain the entire pool for chemical cleaning"
+        ],
+        "choices_ja": [
+          "地域の水泳大会を開催するため",
+          "コース固定金具の交換と水中照明の更新のため",
+          "更衣室とプールサイドを塗り直すため",
+          "薬品清掃のためプール全体の水を抜くため"
+        ],
+        "answer": 1,
+        "evidence": "replace aging lane-divider anchors and upgrade underwater lighting",
+        "explanation_ja": "お知らせの冒頭に「老朽化したコースロープ固定金具の交換と水中照明の更新のため」とある。"
+      },
+      {
+        "question": "Why can't Coach Sato's squad practice at its regular morning time during maintenance week?",
+        "choices": [
+          "The pool does not open until 9:00 A.M.",
+          "Youth summer swim camps occupy the morning hours.",
+          "Only public lap swimming is allowed from 6:00 to 9:00 A.M.",
+          "Most of his swimmers are away on vacation."
+        ],
+        "choices_ja": [
+          "プールが午前9時まで開かないから。",
+          "ジュニア夏季水泳キャンプが午前中を占有しているから。",
+          "午前6時〜9時は一般レーン遊泳のみに限定されるから。",
+          "部員の大半が休暇で不在だから。"
+        ],
+        "answer": 2,
+        "explanation_ja": "お知らせで午前6時〜9時は「一般レーン遊泳のみ（Public lap swimming only）」とされ、メールでも通常の朝枠がその枠と重なると述べている。"
+      },
+      {
+        "question": "How many lanes does Coach Sato ask to reserve for the evening sessions?",
+        "choices": [
+          "Two",
+          "Three",
+          "Four",
+          "Eight"
+        ],
+        "choices_ja": [
+          "2レーン",
+          "3レーン",
+          "4レーン",
+          "8レーン"
+        ],
+        "answer": 0,
+        "evidence": "use two lanes instead of three",
+        "explanation_ja": "メールで「3レーンではなく2レーンで利用させてほしい（use two lanes instead of three）」と依頼している。"
+      },
+      {
+        "question": "What is true about Coach Sato's request?",
+        "choices": [
+          "It was submitted after the July 7 deadline.",
+          "It falls outside the reserved team practice hours.",
+          "It asks to practice on Saturday, July 19.",
+          "It was sent before the July 7 deadline and fits the team practice window."
+        ],
+        "choices_ja": [
+          "7月7日の締切後に提出された。",
+          "予約制チーム練習の時間帯から外れている。",
+          "7月19日（土）の練習を依頼している。",
+          "7月7日の締切前に送られ、チーム練習の時間帯にも合っている。"
+        ],
+        "answer": 3,
+        "explanation_ja": "メールの日付は7月3日（締切7月7日の前）であり、希望時間帯5:30〜7:00 P.M.もお知らせのチーム練習枠（3:00〜7:00 P.M.）に収まっている。"
+      }
+    ]
+  },
+  {
+    "id": "s793",
+    "format": "double",
+    "passages": [
+      {
+        "docType": "求人広告",
+        "title": "植物園ギフトショップ販売スタッフ募集",
+        "text": "HIRING: Part-Time Conservatory Shop Associate — Fernbrook Gardens\n\nFernbrook Gardens seeks a friendly part-time associate (20–24 hours/week) for our greenhouse gift shop, which sells potted herbs, ceramic planters, and botanical prints.\n\nRequirements:\n- At least one year of customer-service or retail cashier experience\n- Ability to lift 25-pound bags of potting soil and water display plants\n- Availability on both Saturdays and Sundays (weekday shifts are flexible)\n\nPay starts at $19/hour plus a 25% employee discount on shop merchandise. E-mail your résumé to jobs@fernbrookgardens.example and indicate which weekday shifts you prefer.",
+        "translation_ja": "求人募集：植物温室ギフトショップ パートタイム販売スタッフ — ファーンブルック植物園\n\nファーンブルック植物園では、ハーブ鉢植え、陶器プランター、植物版画などを扱う温室ギフトショップのパートタイム販売スタッフ（週20〜24時間）を募集しています。\n\n応募要件：\n・1年以上の接客または小売レジ業務経験\n・25ポンドの培養土袋の持ち上げおよび展示植物の水やりができること\n・土曜日・日曜日の両方に勤務可能であること（平日シフトは柔軟に対応）\n\n時給19ドルから、ショップ商品25%社員割引あり。履歴書を jobs@fernbrookgardens.example まで送り、希望する平日シフトをお知らせください。"
+      },
+      {
+        "docType": "メール",
+        "title": "ギフトショップ販売職への応募メール",
+        "text": "From: Tessa Lind <t.lind@mailbox.example>\nTo: jobs@fernbrookgardens.example\nSubject: Application — Part-Time Conservatory Shop Associate\nDate: March 14\n\nDear Hiring Manager,\n\nI am excited to apply for the Conservatory Shop Associate position. For the past two years, I worked as a sales clerk at Meadow Nurseries, where I ran the cash register, assisted customers with indoor herb care, and restocked heavy soil bags daily.\n\nI am currently studying horticulture at Riverton Community College on Monday and Wednesday mornings, so I am fully available all day Tuesdays, Thursdays, Saturdays, and Sundays. My résumé is attached, and I would welcome the chance to interview at your convenience.\n\nSincerely,\nTessa Lind",
+        "translation_ja": "差出人: テッサ・リンド <t.lind@mailbox.example>\n宛先: jobs@fernbrookgardens.example\n件名: 応募 — 植物温室ギフトショップ パートタイム販売スタッフ\n日付: 3月14日\n\n採用ご担当者様\n\n植物温室ギフトショップ販売スタッフの職に応募いたします。過去2年間、メドウ園芸店にて販売員として勤務し、レジ業務、室内ハーブの育て方に関する接客、重い培養土袋の毎日の品出しを担当してまいりました。\n\n現在、月曜日と水曜日の午前にリバートン・コミュニティカレッジで園芸学を学んでいるため、火曜・木曜・土曜・日曜は終日勤務可能です。履歴書を添付いたしましたので、ご都合のよい際に面接の機会をいただけますと幸いです。\n\n敬具\nテッサ・リンド"
+      }
+    ],
+    "questions": [
+      {
+        "question": "What benefit is offered to Fernbrook Gardens shop associates?",
+        "choices": [
+          "Paid college tuition",
+          "A 25% discount on shop items",
+          "Free weekend parking downtown",
+          "Guaranteed full-time hours"
+        ],
+        "choices_ja": [
+          "大学の学費補助",
+          "ショップ商品の25%割引",
+          "ダウンタウンの週末無料駐車",
+          "フルタイム勤務の保証"
+        ],
+        "answer": 1,
+        "evidence": "25% employee discount on shop merchandise",
+        "explanation_ja": "求人広告に「ショップ商品25%の社員割引あり（25% employee discount on shop merchandise）」とある。"
+      },
+      {
+        "question": "Why is Ms. Lind unavailable on Monday and Wednesday mornings?",
+        "choices": [
+          "She works at Meadow Nurseries.",
+          "She takes horticulture classes at a local college.",
+          "She volunteers at another botanical garden.",
+          "She delivers potted herbs to cafes."
+        ],
+        "choices_ja": [
+          "メドウ園芸店で働いているから。",
+          "地元のカレッジで園芸学の授業を受けているから。",
+          "別の植物園でボランティアをしているから。",
+          "カフェへハーブ鉢植えを配達しているから。"
+        ],
+        "answer": 1,
+        "evidence": "studying horticulture at Riverton Community College on Monday and Wednesday mornings",
+        "explanation_ja": "応募メール第2段落に「月曜と水曜の午前はリバートン・コミュニティカレッジで園芸学を学んでいる」とある。"
+      },
+      {
+        "question": "Which qualification in the job posting is directly matched by Ms. Lind's background?",
+        "choices": [
+          "She has designed ceramic planters professionally.",
+          "She has managed a greenhouse budget.",
+          "She has over a year of cashier experience and can work weekends.",
+          "She can work every morning Monday through Friday."
+        ],
+        "choices_ja": [
+          "プロとして陶器プランターを設計した経験がある。",
+          "温室の予算管理を行ったことがある。",
+          "1年以上のレジ経験があり週末も勤務できる。",
+          "月曜から金曜の毎朝勤務できる。"
+        ],
+        "answer": 2,
+        "explanation_ja": "求人は1年以上のレジ経験と土日勤務を求めており、テッサは2年間の販売・レジ経験があり、土日も終日勤務可能と述べている。"
+      },
+      {
+        "question": "Which weekday shifts does Ms. Lind say she can work?",
+        "choices": [
+          "Mondays and Wednesdays",
+          "Wednesdays and Fridays",
+          "Fridays only",
+          "Tuesdays and Thursdays"
+        ],
+        "choices_ja": [
+          "月曜日と水曜日",
+          "水曜日と金曜日",
+          "金曜日のみ",
+          "火曜日と木曜日"
+        ],
+        "answer": 3,
+        "evidence": "fully available all day Tuesdays, Thursdays, Saturdays, and Sundays",
+        "explanation_ja": "応募メールに「火曜・木曜・土曜・日曜は終日勤務可能」と明記されている。"
+      }
+    ]
+  },
+  {
+    "id": "s794",
+    "format": "double",
+    "passages": [
+      {
+        "docType": "レビュー",
+        "title": "陶芸カフェの来訪者レビュー",
+        "text": "ONLINE REVIEW — Kiln & Cup Pottery Cafe (3/5 Stars)\nPosted by Derek N. on October 12\n\nI brought my niece here Saturday afternoon to paint ceramic mugs while having hot chocolate. The studio itself is bright and well organized, and the staff explained the glazing colors clearly. Our cocoa and lemon scones were fresh and reasonably priced.\n\nHowever, I was disappointed by the wait to pick up our finished mugs. The sign near the register said fired items are ready in seven days, yet when we paid, the clerk told us kiln backlog meant we would have to wait fourteen days. Because my niece is visiting from out of town, I now have to pay extra to mail her mug home.",
+        "translation_ja": "オンラインレビュー — キルン＆カップ陶芸カフェ（星3/5）\n投稿者：Derek N.（10月12日）\n\n土曜日の午後、ホットチョコレートを飲みながら陶器マグカップの絵付けをするため姪を連れて行きました。スタジオ自体は明るく整理整頓されており、スタッフも釉薬の色の説明がわかりやすかったです。ココアとレモンスコーンも新鮮で手頃な価格でした。\n\nただ、完成したマグカップの受け取りまでの待ち時間にはがっかりしました。レジ横の案内には焼き上がりは7日後と書いてあったのに、会計時に店員から窯の混雑で14日待つことになると言われたのです。姪は遠方から遊びに来ているため、彼女のマグカップを自宅へ郵送する追加費用を払わなければならなくなりました。"
+      },
+      {
+        "docType": "メール",
+        "title": "陶芸カフェ店主からの返信メール",
+        "text": "From: Clara Bennett, Owner <owner@kilnandcup.example>\nTo: Derek N. <d.norton@mailbox.example>\nSubject: Your October 12 Visit & Mug Shipping\nDate: October 14\n\nDear Derek,\n\nThank you for your honest review and for bringing your niece to Kiln & Cup. You are completely right—we should have updated our counter sign as soon as our autumn school-group bookings doubled our kiln schedule.\n\nWe have already replaced the sign to reflect accurate wait times. More importantly, I would like to ship your niece's finished mug directly to her address at our expense once it comes out of the kiln on October 25. Please reply with her mailing address and your claim ticket number so I can arrange free insured shipping.\n\nWarm regards,\nClara Bennett",
+        "translation_ja": "差出人: クララ・ベネット（店主）<owner@kilnandcup.example>\n宛先: デレク・N <d.norton@mailbox.example>\n件名: 10月12日のご来店とマグカップ発送について\n日付: 10月14日\n\nデレク様\n\n率直なレビューをお寄せいただき、また姪御様とキルン＆カップへご来店いただきありがとうございます。おっしゃるとおり、秋の学校団体の予約で窯の稼働予定が2倍になった時点で、すぐにカウンターの案内を書き換えるべきでした。\n\n正確な待ち時間を反映するよう、すでに案内表示を交換いたしました。何より、10月25日に窯から焼き上がりましたら、当店負担にて姪御様のご住所へ直接マグカップをお送りいたします。無料の保険付き配送を手配いたしますので、ご住所と引換券番号をご返信ください。\n\n敬具\nクララ・ベネット"
+      }
+    ],
+    "questions": [
+      {
+        "question": "What did Derek N. praise about Kiln & Cup Pottery Cafe?",
+        "choices": [
+          "The rapid kiln turnaround time",
+          "The bright studio, helpful staff, and cafe snacks",
+          "The free nationwide shipping policy",
+          "The discounted weekend mug prices"
+        ],
+        "choices_ja": [
+          "迅速な窯焼きの仕上がり期間",
+          "明るいスタジオ、親切なスタッフ、カフェの軽食",
+          "全国送料無料のポリシー",
+          "週末限定のマグカップ割引価格"
+        ],
+        "answer": 1,
+        "evidence": "studio itself is bright and well organized, and the staff explained the glazing colors clearly",
+        "explanation_ja": "レビュー第1段落で、明るいスタジオ、わかりやすいスタッフの説明、新鮮で手頃なココアとスコーンを褒めている。"
+      },
+      {
+        "question": "What caused the longer kiln wait time?",
+        "choices": [
+          "One of the studio's kilns broke down.",
+          "A delivery of glazing supplies was delayed.",
+          "Autumn school-group bookings doubled the kiln workload.",
+          "The cafe was closed for a national holiday."
+        ],
+        "choices_ja": [
+          "スタジオの窯の1基が故障した。",
+          "釉薬の納品が遅れた。",
+          "秋の学校団体の予約で窯の稼働予定が2倍になった。",
+          "カフェが祝日で休業していた。"
+        ],
+        "answer": 2,
+        "evidence": "autumn school-group bookings doubled our kiln schedule",
+        "explanation_ja": "店主のメール第1段落に「秋の学校団体の予約で窯の稼働予定が2倍になった」とある。"
+      },
+      {
+        "question": "What does Clara Bennett offer to do for Derek?",
+        "choices": [
+          "Refund the price of both ceramic mugs",
+          "Mail his niece's mug free of charge",
+          "Give him two complimentary hot chocolates",
+          "Fire his mugs ahead of the school groups"
+        ],
+        "choices_ja": [
+          "マグカップ2個分の代金を返金する",
+          "姪のマグカップを無料で郵送する",
+          "無料のホットチョコレートを2杯進呈する",
+          "学校団体より先に彼のマグを焼く"
+        ],
+        "answer": 1,
+        "evidence": "ship your niece's finished mug directly to her address at our expense",
+        "explanation_ja": "店主は「10月25日に焼き上がったら当店負担で姪の住所へ直接発送する」と申し出ている。"
+      },
+      {
+        "question": "What does Ms. Bennett ask Derek to send in his reply?",
+        "choices": [
+          "A copy of his online review",
+          "A photo of the outdated counter sign",
+          "His niece's address and his claim ticket number",
+          "His credit card number for shipping insurance"
+        ],
+        "choices_ja": [
+          "オンラインレビューの写し",
+          "古いカウンター案内の写真",
+          "姪の郵送先住所と引換券番号",
+          "配送保険用のクレジットカード番号"
+        ],
+        "answer": 2,
+        "evidence": "reply with her mailing address and your claim ticket number",
+        "explanation_ja": "メール最終文に「姪の郵送先住所と引換券番号を返信してほしい」とある。"
+      }
+    ]
+  },
+  {
+    "id": "s795",
+    "format": "double",
+    "passages": [
+      {
+        "docType": "案内",
+        "title": "地域デザイン会議 参加者ガイド",
+        "text": "NORTHCOAST PRODUCT DESIGN FORUM — ATTENDEE GUIDE\nSaturday, November 8 | Harborview Pavilion\n\nCheck-In & Badges: Registration desks open at 8:15 A.M. in the Atrium. Wear your lanyard at all times; green lanyards indicate full-day pass holders (including afternoon workshops), while blue lanyards are for morning keynote attendees only.\n\nWorkshop Materials: Afternoon hands-on sessions require a charged laptop. Power strips are installed beneath every table in Rooms 201 and 202. Coffee and pastries are available in the Atrium between sessions.\n\nNetworking Reception: Full-day attendees are invited to a rooftop reception at 4:45 P.M. featuring light appetizers.",
+        "translation_ja": "ノースコースト・プロダクトデザイン・フォーラム — 参加者ガイド\n11月8日（土）| ハーバービュー・パビリオン\n\n受付とバッジ：アトリウムの受付デスクは午前8時15分に開きます。ネックストラップは常に着用してください。緑のストラップは終日パス保持者（午後のワークショップ含む）、青のストラップは午前の基調講演のみの参加者を示します。\n\nワークショップ準備物：午後の実践セッションには充電済みのノートパソコンが必要です。201号室および202号室の各テーブル下には電源タップが設置されています。セッション間の休憩にはアトリウムでコーヒーと焼き菓子をご利用いただけます。\n\n交流レセプション：終日パスの参加者は、午後4時45分からの軽食付き屋上レセプションにご参加いただけます。"
+      },
+      {
+        "docType": "スケジュール表",
+        "title": "土曜セッション予定表",
+        "text": "SATURDAY, NOVEMBER 8 — PROGRAM SCHEDULE\n\n9:00 A.M. – 10:15 A.M. | Main Hall: Opening Keynote — Designing Durable Packaging (Dr. Kenji Ohashi)\n10:30 A.M. – 11:45 A.M. | Main Hall: Panel — Cutting Plastic Waste in Consumer Electronics\n12:00 P.M. – 1:15 P.M. | Atrium: Boxed Lunch & Exhibitor Booths\n1:30 P.M. – 3:00 P.M. | Room 201: Hands-On Workshop — Prototyping Recycled Materials\n1:30 P.M. – 3:00 P.M. | Room 202: Hands-On Workshop — Accessible Mobile Layouts\n3:15 P.M. – 4:30 P.M. | Main Hall: Closing Fireside Chat & Design Awards\n4:45 P.M. – 6:00 P.M. | Rooftop Terrace: Closing Networking Reception",
+        "translation_ja": "11月8日（土）— プログラム予定表\n\n9:00 A.M. – 10:15 A.M. | メインホール：開会基調講演 — 耐久性のあるパッケージ設計（オオハシ・ケンジ博士）\n10:30 A.M. – 11:45 A.M. | メインホール：パネル討論 — 家電製品におけるプラスチック廃棄物の削減\n12:00 P.M. – 1:15 P.M. | アトリウム：ランチボックス配布＆出展ブース見学\n1:30 P.M. – 3:00 P.M. | 201号室：実践ワークショップ — 再生素材の試作\n1:30 P.M. – 3:00 P.M. | 202号室：実践ワークショップ — アクセシブルなモバイル画面設計\n3:15 P.M. – 4:30 P.M. | メインホール：クロージング対談＆デザイン賞授賞式\n4:45 P.M. – 6:00 P.M. | 屋上テラス：クロージング交流レセプション"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Who is allowed to attend the 4:45 P.M. rooftop reception?",
+        "choices": [
+          "Attendees wearing green lanyards",
+          "Attendees wearing blue lanyards",
+          "Exhibitor booth staff only",
+          "Keynote speakers and award winners only"
+        ],
+        "choices_ja": [
+          "緑色のストラップを着けた参加者",
+          "青色のストラップを着けた参加者",
+          "出展ブースのスタッフのみ",
+          "基調講演者と受賞者のみ"
+        ],
+        "answer": 0,
+        "explanation_ja": "ガイドに「終日パス保持者は緑のストラップ」かつ「終日パス参加者は4:45の屋上レセプションに招待される」とある。"
+      },
+      {
+        "question": "What should participants bring to the 1:30 P.M. session in Room 202?",
+        "choices": [
+          "Recycled packaging samples",
+          "Their own extension cords",
+          "A boxed lunch from the Atrium",
+          "A charged laptop computer"
+        ],
+        "choices_ja": [
+          "再生パッケージのサンプル",
+          "持参の延長コード",
+          "アトリウムのランチボックス",
+          "充電済みのノートパソコン"
+        ],
+        "answer": 3,
+        "explanation_ja": "予定表によると1:30 P.M.の202号室は午後の実践ワークショップであり、ガイドに「午後の実践セッションには充電済みのノートパソコンが必要」とある。"
+      },
+      {
+        "question": "Where will the Design Awards ceremony take place?",
+        "choices": [
+          "In the Atrium",
+          "In Room 201",
+          "On the Rooftop Terrace",
+          "In the Main Hall"
+        ],
+        "choices_ja": [
+          "アトリウム",
+          "201号室",
+          "屋上テラス",
+          "メインホール"
+        ],
+        "answer": 3,
+        "evidence": "Main Hall: Closing Fireside Chat & Design Awards",
+        "explanation_ja": "予定表の3:15–4:30に「Main Hall: Closing Fireside Chat & Design Awards」と明記されている。"
+      },
+      {
+        "question": "What time does registration open on November 8?",
+        "choices": [
+          "8:15 A.M.",
+          "9:00 A.M.",
+          "10:30 A.M.",
+          "12:00 P.M."
+        ],
+        "choices_ja": [
+          "午前8時15分",
+          "午前9時00分",
+          "午前10時30分",
+          "正午"
+        ],
+        "answer": 0,
+        "evidence": "Registration desks open at 8:15 A.M. in the Atrium",
+        "explanation_ja": "ガイド冒頭に「アトリウムの受付デスクは午前8時15分に開く」とある。"
+      }
+    ]
+  },
+  {
+    "id": "s796",
+    "format": "double",
+    "passages": [
+      {
+        "docType": "請求書・フォーム",
+        "title": "オフィス観葉植物メンテナンス請求書",
+        "text": "EVERGREEN INTERIOR BOTANICALS — MONTHLY INVOICE\nInvoice #: EG-5519 | Billing Period: August 1–31 | Issued: September 2\n\nClient: Silverline Legal Group (12th Floor, 400 Pine Street)\n\nServices:\n- Weekly watering, pruning, and leaf care for 18 office planters — $270.00\n- Seasonal rotation of 4 lobby orchid arrangements (August 15) — $140.00\n- Replacement of 2 ceramic saucers cracked during move — $36.00\n\nTotal Due: $446.00 (Due by September 20)\nBilling inquiries: billing@evergreenbotanicals.example",
+        "translation_ja": "エバーグリーン・インテリア・ボタニカルズ — 月次請求書\n請求書番号：EG-5519 | 対象期間：8月1日〜31日 | 発行日：9月2日\n\n顧客：シルバーライン法律事務所（パイン通り400番地 12階）\n\nサービス明細：\n・オフィス用鉢植え18鉢の週次水やり・剪定・葉の手入れ — $270.00\n・ロビーのラン鉢4点の季節入れ替え（8月15日） — $140.00\n・移転時にひび割れた陶器製受け皿2枚の交換 — $36.00\n\nご請求合計：$446.00（支払期限：9月20日）\n請求に関するお問い合わせ：billing@evergreenbotanicals.example"
+      },
+      {
+        "docType": "メール",
+        "title": "請求内容の確認メール",
+        "text": "From: Arthur Delgado <a.delgado@silverlinelegal.example>\nTo: billing@evergreenbotanicals.example\nSubject: Question about Invoice #EG-5519\nDate: September 4\n\nHello,\n\nI am reviewing Invoice #EG-5519 for Silverline Legal Group before approving payment. Everything looks accurate except for the $140 charge for rotating four lobby orchids on August 15.\n\nOur lobby was closed for carpet replacement from August 12 to August 18, so your technician only refreshed two orchids in our reception alcove and told me the remaining two would be swapped in September instead. Could you issue a revised invoice reducing that line to $70? Once we receive it, we will pay promptly before September 20.\n\nThank you,\nArthur Delgado, Office Manager",
+        "translation_ja": "差出人: アーサー・デルガド <a.delgado@silverlinelegal.example>\n宛先: billing@evergreenbotanicals.example\n件名: 請求書 #EG-5519 についてのお問い合わせ\n日付: 9月4日\n\nご担当者様\n\n支払い承認の前に、シルバーライン法律事務所宛ての請求書 #EG-5519 を確認しております。8月15日のロビーのラン鉢4点の入れ替え費用140ドルを除き、すべて正確に見えます。\n\n当事務所のロビーは8月12日から8月18日までカーペット張替えのため閉鎖されていたため、貴社の担当者は受付横のスペースにある2鉢のみを交換し、残り2鉢は代わりに9月に交換するとおっしゃっていました。この項目を70ドルに減額した修正版請求書を発行していただけますでしょうか。届き次第、9月20日前に速やかにお支払いいたします。\n\nよろしくお願いいたします。\nアーサー・デルガド（オフィスマネージャー）"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Why did Mr. Delgado contact Evergreen Interior Botanicals?",
+        "choices": [
+          "To cancel the weekly plant-care contract",
+          "To request a correction to an invoice amount",
+          "To report two cracked ceramic saucers",
+          "To schedule carpet replacement in the lobby"
+        ],
+        "choices_ja": [
+          "週次の植物管理契約を解約するため",
+          "請求金額の修正を依頼するため",
+          "ひび割れた陶器受け皿2枚を報告するため",
+          "ロビーのカーペット張替えを手配するため"
+        ],
+        "answer": 1,
+        "evidence": "Could you issue a revised invoice reducing that line to $70?",
+        "explanation_ja": "デルガド氏はラン鉢入れ替え費用を140ドルから70ドルへ減額した修正版請求書の発行を依頼している。"
+      },
+      {
+        "question": "Why were only two lobby orchids rotated on August 15?",
+        "choices": [
+          "Two orchids were still in full bloom.",
+          "The supplier ran out of seasonal flowers.",
+          "The lobby was closed for carpet replacement.",
+          "The office moved to the twelfth floor that day."
+        ],
+        "choices_ja": [
+          "2鉢のランがまだ満開だったから。",
+          "仕入先の季節の花が品切れだったから。",
+          "カーペット張替えのためロビーが閉鎖されていたから。",
+          "その日にオフィスが12階へ移転したから。"
+        ],
+        "answer": 2,
+        "evidence": "lobby was closed for carpet replacement from August 12 to August 18",
+        "explanation_ja": "メール第2段落に「8月12日〜18日はカーペット張替えでロビーが閉鎖されていたため2鉢のみ交換された」とある。"
+      },
+      {
+        "question": "What should the revised total on Invoice #EG-5519 be?",
+        "choices": [
+          "$306.00",
+          "$340.00",
+          "$376.00",
+          "$410.00"
+        ],
+        "choices_ja": [
+          "306.00ドル",
+          "340.00ドル",
+          "376.00ドル",
+          "410.00ドル"
+        ],
+        "answer": 2,
+        "explanation_ja": "元の合計446ドルから、140ドルを70ドルへ減額（-70ドル）すると、446 - 70 = 376.00ドルになる。"
+      },
+      {
+        "question": "Which charge on the invoice does Mr. Delgado NOT dispute?",
+        "choices": [
+          "The $36 charge for ceramic saucers",
+          "The $140 charge for four lobby orchids",
+          "A late fee for September",
+          "The cost of moving office planters"
+        ],
+        "choices_ja": [
+          "陶器製受け皿の36ドル",
+          "ロビーのラン4点の140ドル",
+          "9月分の遅延損害金",
+          "オフィス鉢植えの移動費用"
+        ],
+        "answer": 0,
+        "explanation_ja": "メールで「140ドルのラン入れ替えを除きすべて正確」と述べており、36ドルの陶器製受け皿交換費は異議を唱えていない。"
+      }
+    ]
+  },
+  {
+    "id": "s797",
+    "format": "triple",
+    "passages": [
+      {
+        "docType": "記事",
+        "title": "人気ベーカリーが港沿いに旗艦カフェを開店",
+        "text": "Bramble Hearth Bakehouse to Open Flagship Waterfront Cafe\n\nPORT WESTON — After six years of supplying artisan sourdough to regional grocery stores from a small industrial oven, Bramble Hearth Bakehouse will open its first sit-down cafe at 118 Wharf Street on Saturday, May 3. Founder Clara Kowalski said the renovated brick corner space will seat forty guests indoors and feature an open pastry window facing the harbor walk.",
+        "translation_ja": "ブランブル・ハース・ベイクハウス、港沿いに旗艦カフェを開店へ\n\n【ポート・ウェストン】小規模な業務用オーブンで地域の食料品店へ職人サワードウパンを供給してきたブランブル・ハース・ベイクハウスが、6年の歩みを経て5月3日（土）、ワーフ通り118番地に初の着席型カフェを開店します。創業者のクララ・コワルスキー氏によると、改装されたレンガ造りの角地店舗は店内40席を備え、港の遊歩道に面したオープンな焼き菓子販売窓を設けます。"
+      },
+      {
+        "docType": "お知らせ",
+        "title": "開店記念週末イベントのご案内",
+        "text": "BRAMBLE HEARTH — GRAND OPENING WEEKEND (MAY 3–4)\nHours: 7:00 A.M. – 4:00 P.M.\n\n- First 50 guests each morning receive a complimentary drip coffee with any pastry purchase.\n- Saturday 11:00 A.M.: Live sourdough shaping demonstration by Head Baker Leo Cho.\n- Sunday 1:00 P.M. – 3:00 P.M.: Corporate & Wholesale Tasting Table (sample breakfast boxes, mini scones, and savory quiches; RSVP to catering@bramblehearth.example).",
+        "translation_ja": "ブランブル・ハース — グランドオープン記念週末（5月3日〜4日）\n営業時間：午前7時00分〜午後4時00分\n\n・各日朝の先着50名様に、焼き菓子購入でドリップコーヒー1杯を無料進呈。\n・土曜日 午前11時00分：チーフベーカーのレオ・チョーによるサワードウ成形ライブ実演。\n・日曜日 午後1時00分〜午後3時00分：法人・卸売向け試食テーブル（朝食ボックス、ミニスコーン、キッシュの試食。参加予約は catering@bramblehearth.example まで）。"
+      },
+      {
+        "docType": "メール",
+        "title": "法人向け朝食ボックスの試食予約メール",
+        "text": "From: Simon Park <s.park@bayviewforum.example>\nTo: catering@bramblehearth.example\nSubject: RSVP for Sunday Tasting Table & May 16 Order\nDate: April 29\n\nHello Ms. Kowalski,\n\nCongratulations on your new Wharf Street cafe! I coordinate hospitality for the Bayview Regional Logistics Forum, and we need eighty individual breakfast boxes delivered to the Civic Hall on Friday, May 16, at 7:45 A.M.\n\nI would love to attend your Sunday tasting table with my assistant, Mei Lin, to sample the savory quiches and scones before finalizing our order. Could you also bring your wholesale price sheet for orders of fifty boxes or more?\n\nBest regards,\nSimon Park",
+        "translation_ja": "差出人: サイモン・パーク <s.park@bayviewforum.example>\n宛先: catering@bramblehearth.example\n件名: 日曜試食テーブル参加予約および5月16日のご注文について\n日付: 4月29日\n\nコワルスキー様\n\nワーフ通りの新カフェ開店おめでとうございます！ベイビュー地域物流フォーラムの接遇を担当しておりますが、5月16日（金）午前7時45分に市民ホールへ個包装の朝食ボックス80個を配達していただく必要がございます。\n\n正式発注の前にキッシュとスコーンを試食するため、アシスタントのメイ・リンとともに日曜日の試食テーブルへぜひ参加させていただきたいです。50箱以上の注文向けの卸売価格表もお持ちいただけますでしょうか。\n\nよろしくお願いいたします。\nサイモン・パーク"
+      }
+    ],
+    "questions": [
+      {
+        "question": "How has Bramble Hearth Bakehouse operated for the past six years?",
+        "choices": [
+          "By running a chain of waterfront cafes",
+          "By supplying bread to regional grocery stores",
+          "By teaching weekend baking workshops",
+          "By operating a mobile pastry food truck"
+        ],
+        "choices_ja": [
+          "ウォーターフロント沿いにカフェチェーンを展開していた",
+          "地域の食料品店へパンを卸していた",
+          "週末のパン作り講座を運営していた",
+          "移動式の焼き菓子フードトラックを営業していた"
+        ],
+        "answer": 1,
+        "evidence": "supplying artisan sourdough to regional grocery stores from a small industrial oven",
+        "explanation_ja": "記事に「6年間、小規模な業務用オーブンから地域の食料品店へサワードウパンを供給してきた」とある。"
+      },
+      {
+        "question": "What is scheduled for Saturday at 11:00 A.M.?",
+        "choices": [
+          "A wholesale breakfast box tasting",
+          "A ribbon-cutting ceremony with the mayor",
+          "Free coffee for all afternoon guests",
+          "A sourdough shaping demonstration"
+        ],
+        "choices_ja": [
+          "卸売向けの朝食ボックス試食会",
+          "市長を招いたテープカット式典",
+          "午後の来店客全員への無料コーヒー",
+          "サワードウ成形のライブ実演"
+        ],
+        "answer": 3,
+        "evidence": "Live sourdough shaping demonstration by Head Baker Leo Cho",
+        "explanation_ja": "お知らせに「土曜日11:00 A.M.：レオ・チョーによるサワードウ成形ライブ実演」とある。"
+      },
+      {
+        "question": "On what date will Simon Park visit the new cafe?",
+        "choices": [
+          "April 29",
+          "May 3",
+          "May 4",
+          "May 16"
+        ],
+        "choices_ja": [
+          "4月29日",
+          "5月3日",
+          "5月4日",
+          "5月16日"
+        ],
+        "answer": 2,
+        "explanation_ja": "お知らせによると開店記念週末は5月3日（土）〜4日（日）であり、試食テーブルは日曜日（5月4日）に開催される。"
+      },
+      {
+        "question": "What does Mr. Park ask Ms. Kowalski to bring on Sunday?",
+        "choices": [
+          "A sample contract for Civic Hall",
+          "A bulk wholesale price list",
+          "Eighty empty cardboard boxes",
+          "Recipes for the savory quiches"
+        ],
+        "choices_ja": [
+          "市民ホール用の契約書見本",
+          "大口注文向けの卸売価格表",
+          "80個の空き段ボール箱",
+          "キッシュのレシピ"
+        ],
+        "answer": 1,
+        "evidence": "bring your wholesale price sheet for orders of fifty boxes or more",
+        "explanation_ja": "メール最終段落で「50箱以上の注文向けの卸売価格表を持ってきてほしい」と依頼している。"
+      },
+      {
+        "question": "Where will the 80 breakfast boxes be delivered if Mr. Park places the order?",
+        "choices": [
+          "To 118 Wharf Street",
+          "To the harbor walk",
+          "To regional grocery stores",
+          "To the Civic Hall"
+        ],
+        "choices_ja": [
+          "ワーフ通り118番地",
+          "港の遊歩道",
+          "地域の食料品店",
+          "市民ホール"
+        ],
+        "answer": 3,
+        "evidence": "eighty individual breakfast boxes delivered to the Civic Hall",
+        "explanation_ja": "メール第1段落に「5月16日午前7時45分に市民ホール（Civic Hall）へ80個配達」と明記されている。"
+      }
+    ]
+  },
+  {
+    "id": "s798",
+    "format": "triple",
+    "passages": [
+      {
+        "docType": "広告",
+        "title": "シェア商業キッチン会員プランのご案内",
+        "text": "COPPERLINE CULINARY COLLECTIVE — SHARED COMMERCIAL KITCHEN\n\nGrow your food business without signing a costly storefront lease! Our state-inspected kitchen offers convection ovens, commercial mixers, and walk-in cold storage.\n\nMonthly Membership Plans:\n- Off-Peak Plan ($320/month): 20 kitchen hours/month, valid 6:00 P.M. – 6:00 A.M. only\n- Standard Plan ($540/month): 35 kitchen hours/month, 24/7 access + 1 dry-storage rack\n- Dedicated Cold-Shelf Add-On: $65/month\n\nAll new members pay a refundable $250 security deposit. Book a tour at copperlinekitchen.example.",
+        "translation_ja": "コッパーライン・カリナリー・コレクティブ — シェア商業キッチン\n\n高額な路面店リースを結ばずに食品ビジネスを成長させましょう！州の検査認証済みキッチンに、コンベクションオーブン、業務用ミキサー、大型ウォークイン冷蔵庫を備えています。\n\n月額会員プラン：\n・オフピークプラン（月額320ドル）：月20時間、午後6時00分〜午前6時00分のみ利用可\n・スタンダードプラン（月額540ドル）：月35時間、24時間年中無休＋常温保管ラック1台\n・専用冷蔵棚オプション：月額65ドル\n\n新規会員は返金可能な保証金250ドルが必要です。見学予約は copperlinekitchen.example まで。"
+      },
+      {
+        "docType": "メール",
+        "title": "シェアキッチン見学と利用条件の問い合わせ",
+        "text": "From: Lydia Takahashi <l.takahashi@orchardjam.example>\nTo: info@copperlinekitchen.example\nSubject: Membership Inquiry — Orchard Jam Co.\nDate: July 10\n\nHello,\n\nI make small-batch fruit preserves sold at two weekend farmers' markets. Because I hold a daytime office job, I cook strictly between 6:30 P.M. and 10:30 P.M. on weekdays, totaling about eighteen hours per month.\n\nI will also need chilled space for fresh berries before cooking. Could I tour the kitchen on Thursday, July 17, at 5:30 P.M., and do I need to bring my food-handler certificate to the tour?\n\nThanks,\nLydia Takahashi",
+        "translation_ja": "差出人: リディア・タカハシ <l.takahashi@orchardjam.example>\n宛先: info@copperlinekitchen.example\n件名: 入会に関するお問い合わせ — オーチャード・ジャム社\n日付: 7月10日\n\nご担当者様\n\n週末のファーマーズマーケット2か所で販売する小ロットのフルーツジャムを作っています。昼間はオフィス勤務をしているため、調理は平日の午後6時30分から10時30分の間のみ、月に計18時間ほど行います。\n\n調理前の新鮮なベリー類を保管する冷蔵スペースも必要です。7月17日（木）午後5時30分にキッチンを見学できますでしょうか。また、見学時に食品取扱資格証を持参する必要がありますか。\n\nよろしくお願いいたします。\nリディア・タカハシ"
+      },
+      {
+        "docType": "メール",
+        "title": "シェアキッチン見学確認とプラン提案",
+        "text": "From: Greg Sato <g.sato@copperlinekitchen.example>\nTo: Lydia Takahashi <l.takahashi@orchardjam.example>\nSubject: Re: Membership Inquiry — Orchard Jam Co.\nDate: July 11\n\nHi Lydia,\n\nThursday, July 17, at 5:30 P.M. works great for a tour—just ring the bell at Loading Door B. Based on your weekday evening schedule, our Off-Peak Plan paired with the Dedicated Cold-Shelf Add-On will fit your needs nicely.\n\nYou don't need your food-handler certificate just to tour, though we'll need a copy before your first kitchen shift. Also, anyone who signs up during July pays only a $100 security deposit instead of the regular rate.\n\nSee you Thursday!\nGreg Sato, Kitchen Director",
+        "translation_ja": "差出人: グレッグ・サトウ <g.sato@copperlinekitchen.example>\n宛先: リディア・タカハシ <l.takahashi@orchardjam.example>\n件名: Re: 入会に関するお問い合わせ — オーチャード・ジャム社\n日付: 7月11日\n\nリディア様\n\n7月17日（木）午後5時30分の見学で承知いたしました。到着されましたらB搬入口の呼び鈴を押してください。平日の夜間スケジュールからしますと、オフピークプランに専用冷蔵棚オプションを組み合わせるのがぴったりです。\n\n見学だけであれば食品取扱資格証は不要ですが、初回利用前までに写しをご提出いただきます。また、7月中に入会される方は通常の保証金ではなく100ドルのみとなります。\n\n木曜日にお待ちしております！\nグレッグ・サトウ（キッチンディレクター）"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Why does Lydia Takahashi cook only on weekday evenings?",
+        "choices": [
+          "She works a daytime office job.",
+          "Her farmers' markets operate on weekday mornings.",
+          "The kitchen is closed during the afternoon.",
+          "Fresh berries are delivered only at night."
+        ],
+        "choices_ja": [
+          "昼間はオフィス勤務をしているから。",
+          "ファーマーズマーケットが平日の午前に開かれるから。",
+          "キッチンが午後は閉まっているから。",
+          "新鮮なベリーが夜間にしか配達されないから。"
+        ],
+        "answer": 0,
+        "evidence": "Because I hold a daytime office job, I cook strictly between 6:30 P.M. and 10:30 P.M.",
+        "explanation_ja": "リディアのメールに「昼間はオフィス勤務をしているため、平日の18:30〜22:30のみ調理する」とある。"
+      },
+      {
+        "question": "How much will Ms. Takahashi pay each month if she chooses Greg Sato's recommendation?",
+        "choices": [
+          "$320",
+          "$385",
+          "$540",
+          "$605"
+        ],
+        "choices_ja": [
+          "320ドル",
+          "385ドル",
+          "540ドル",
+          "605ドル"
+        ],
+        "answer": 1,
+        "explanation_ja": "グレッグが勧めたのはオフピークプラン（$320/月）＋専用冷蔵棚オプション（$65/月）なので、合計 $385/月。"
+      },
+      {
+        "question": "How much will Ms. Takahashi save on the security deposit if she signs up in July?",
+        "choices": [
+          "$65",
+          "$100",
+          "$120",
+          "$150"
+        ],
+        "choices_ja": [
+          "65ドル",
+          "100ドル",
+          "120ドル",
+          "150ドル"
+        ],
+        "answer": 3,
+        "explanation_ja": "広告の通常保証金は250ドルで、7月中に入会すれば100ドルのみになるため、差額は 250 - 100 = 150ドル節約できる。"
+      },
+      {
+        "question": "What does Greg Sato say about the food-handler certificate?",
+        "choices": [
+          "It must be brought to the July 17 tour.",
+          "It is not needed until before her first cooking shift.",
+          "It can be obtained directly through Copperline.",
+          "It is waived for farmers' market vendors."
+        ],
+        "choices_ja": [
+          "7月17日の見学時に持参しなければならない。",
+          "初回のキッチン利用前までに提出すればよい。",
+          "コッパーラインを通じて直接取得できる。",
+          "ファーマーズマーケット出店者は免除される。"
+        ],
+        "answer": 1,
+        "evidence": "don't need your food-handler certificate just to tour, though we'll need a copy before your first kitchen shift",
+        "explanation_ja": "グレッグの返信に「見学だけなら不要だが、初回利用前までに写しが必要」とある。"
+      },
+      {
+        "question": "Where should Ms. Takahashi go when she arrives on July 17?",
+        "choices": [
+          "To the front reception lobby",
+          "To the walk-in cold storage area",
+          "To the farmers' market pavilion",
+          "To Loading Door B"
+        ],
+        "choices_ja": [
+          "正面受付ロビー",
+          "ウォークイン冷蔵室",
+          "ファーマーズマーケット会場",
+          "B搬入口"
+        ],
+        "answer": 3,
+        "evidence": "just ring the bell at Loading Door B",
+        "explanation_ja": "グレッグの返信に「B搬入口の呼び鈴を押してください（ring the bell at Loading Door B）」とある。"
+      }
+    ]
+  },
+  {
+    "id": "s799",
+    "format": "triple",
+    "passages": [
+      {
+        "docType": "案内",
+        "title": "新人技術者向け安全認定研修のご案内",
+        "text": "CRESTLINE INSTRUMENTS — NEW ENGINEER SAFETY CERTIFICATION\n\nAll newly hired field engineers must complete our two-day Electrical & Lab Safety Certification within their first sixty days before servicing client equipment alone. Both days must be completed, though employees with unavoidable medical conflicts may attend Day 2 during the next monthly cycle (held the first Thursday and Friday of each month) with HR approval.\n\nParticipants must bring steel-toe boots for Day 2 lab drills; classroom notebooks are provided.",
+        "translation_ja": "クレストライン・インスツルメンツ — 新人技術者向け安全認定研修\n\n新しく採用されたすべてのフィールドエンジニアは、顧客機器の単独保守を行う前に、入社後60日以内に2日間の電気・実験室安全認定研修を修了しなければなりません。両日の受講が必須ですが、やむを得ない医療上の予定がある社員は、人事部の承認を得て翌月の定期開催回（毎月第1木曜・金曜実施）の2日目を受講できます。\n\n2日目の実習には安全靴（つま先保護付き）を持参してください。講義用ノートは支給されます。"
+      },
+      {
+        "docType": "スケジュール表",
+        "title": "安全認定研修 2日間日程表（10月2日〜3日）",
+        "text": "OCTOBER CERTIFICATION TIMETABLE (Building C)\n\nDay 1 — Thursday, October 2 (Classroom 104)\n- 9:00 A.M. – 11:30 A.M.: Voltage Lockout & Tagout Standards\n- 1:15 P.M. – 3:45 P.M.: Chemical Handling & Emergency Shutoffs\n\nDay 2 — Friday, October 3 (Testing Lab B)\n- 9:00 A.M. – 11:30 A.M.: Hands-On Meter Calibration Drill\n- 1:00 P.M. – 2:30 P.M.: Written Certification Exam (80% passing score required)",
+        "translation_ja": "10月度 認定研修時間割（C棟）\n\n1日目 — 10月2日（木）（104講義室）\n・午前9時00分〜午前11時30分：電圧ロックアウト・タグアウト基準\n・午後1時15分〜午後3時45分：化学物質の取扱いと緊急停止手順\n\n2日目 — 10月3日（金）（試験ラボB）\n・午前9時00分〜午前11時30分：計器校正の実技訓練\n・午後1時00分〜午後2時30分：筆記認定試験（合格ライン80%）"
+      },
+      {
+        "docType": "メール",
+        "title": "研修2日目の日程振替依頼メール",
+        "text": "From: Liam Kowalski <l.kowalski@crestlineinst.example>\nTo: HR Training Desk <training@crestlineinst.example>\nSubject: Safety Certification — Day 2 Reschedule Request\nDate: September 24\n\nHello HR Team,\n\nI started as a field engineer on September 15 and am signed up for the October 2–3 safety certification. I can attend all of Day 1 on October 2 without any issue, but I have a minor oral surgery scheduled for 9:30 A.M. on Friday, October 3.\n\nMay I complete Day 2 during the November cycle instead? That would still fall well inside my sixty-day onboarding window, and I have already ordered my steel-toe boots for the lab drill.\n\nThank you,\nLiam Kowalski",
+        "translation_ja": "差出人: リアム・コワルスキー <l.kowalski@crestlineinst.example>\n宛先: 人事研修窓口 <training@crestlineinst.example>\n件名: 安全認定研修 — 2日目振替のお願い\n日付: 9月24日\n\n人事研修ご担当者様\n\n9月15日にフィールドエンジニアとして入社し、10月2日〜3日の安全認定研修に申し込んでおります。10月2日の1日目は問題なく終日出席できますが、10月3日（金）の午前9時30分に軽微な口腔外科手術の予定が入っております。\n\n代わりに11月度の開催回で2日目を受講させていただけますでしょうか。それでも入社後60日以内の期間に十分収まりますし、実習用の安全靴もすでに注文済みです。\n\nよろしくお願いいたします。\nリアム・コワルスキー"
+      }
+    ],
+    "questions": [
+      {
+        "question": "What must newly hired field engineers finish before servicing client equipment alone?",
+        "choices": [
+          "A two-day safety certification",
+          "Sixty days of shadowed field visits",
+          "An online chemical supplier course",
+          "A solo meter-calibration audit"
+        ],
+        "choices_ja": [
+          "2日間の安全認定研修",
+          "60日間の同行現場訪問",
+          "オンラインの化学物質供給講座",
+          "単独の計器校正監査"
+        ],
+        "answer": 0,
+        "evidence": "complete our two-day Electrical & Lab Safety Certification within their first sixty days before servicing client equipment alone",
+        "explanation_ja": "案内に「単独保守を行う前に、入社後60日以内に2日間の電気・実験室安全認定研修を修了しなければならない」とある。"
+      },
+      {
+        "question": "What score is needed to pass the written certification exam?",
+        "choices": [
+          "60%",
+          "70%",
+          "75%",
+          "80%"
+        ],
+        "choices_ja": [
+          "60%",
+          "70%",
+          "75%",
+          "80%"
+        ],
+        "answer": 3,
+        "evidence": "80% passing score required",
+        "explanation_ja": "日程表の2日目午後に「筆記認定試験（合格ライン80%：80% passing score required）」と明記されている。"
+      },
+      {
+        "question": "Which session will Liam Kowalski miss on October 3?",
+        "choices": [
+          "Voltage Lockout & Tagout Standards",
+          "Hands-On Meter Calibration Drill",
+          "Chemical Handling & Emergency Shutoffs",
+          "New Employee Orientation"
+        ],
+        "choices_ja": [
+          "電圧ロックアウト・タグアウト基準",
+          "計器校正の実技訓練",
+          "化学物質の取扱いと緊急停止手順",
+          "新入社員オリエンテーション"
+        ],
+        "answer": 1,
+        "explanation_ja": "リアムは10月3日（金）9:30 A.M.に手術があるため、日程表の10月3日9:00〜11:30の「計器校正の実技訓練（Hands-On Meter Calibration Drill）」に出席できない。"
+      },
+      {
+        "question": "On which day of the week will Mr. Kowalski take Day 2 in November?",
+        "choices": [
+          "Monday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "choices_ja": [
+          "月曜日",
+          "水曜日",
+          "木曜日",
+          "金曜日"
+        ],
+        "answer": 3,
+        "explanation_ja": "案内に「毎月第1木曜・金曜に開催」とあり、1日目が木曜、2日目が金曜日（Friday）である。"
+      },
+      {
+        "question": "What item has Mr. Kowalski already ordered for Day 2?",
+        "choices": [
+          "Classroom notebooks",
+          "A voltage meter",
+          "Chemical safety goggles",
+          "Steel-toe boots"
+        ],
+        "choices_ja": [
+          "講義用ノート",
+          "電圧計",
+          "化学用保護ゴーグル",
+          "安全靴（つま先保護付きブーツ）"
+        ],
+        "answer": 3,
+        "evidence": "already ordered my steel-toe boots for the lab drill",
+        "explanation_ja": "メール最終段落に「実習用の安全靴（steel-toe boots）はすでに注文済み」とある。"
+      }
+    ]
+  },
+  {
+    "id": "s800",
+    "format": "triple",
+    "passages": [
+      {
+        "docType": "請求書・フォーム",
+        "title": "業務用エスプレッソマシン修理請求書",
+        "text": "SILVERCREST BEVERAGE EQUIPMENT — SERVICE INVOICE\nInvoice #: SB-4092 | Service Date: October 6 | Issued: October 8\n\nCustomer: Linden Street Cafe (Attn: Beatrice Osei)\nMachine Model: EspressoPro Dual-Boiler (Serial #EP-7741)\n\nCharges:\n- Technician on-site service call fee — $75.00\n- Replacement steam boiler valve (Part #BV-22) — $160.00\n- Full mineral descaling & gasket flush — $110.00\n- Technician labor (2 hours @ $70/hour) — $140.00\n\nTotal Due: $485.00 (Due October 22)",
+        "translation_ja": "シルバークレスト飲料機器 — 修理サービス請求書\n請求書番号：SB-4092 | 作業日：10月6日 | 発行日：10月8日\n\nお客様：リンデン通りカフェ（ベアトリス・オセイ様）\n機種：EspressoPro デュアルボイラー（製造番号 #EP-7741）\n\n料金明細：\n・技術者出張基本料 — $75.00\n・交換用スチームボイラーバルブ（部品番号 #BV-22） — $160.00\n・内部カルキ除去＆ガスケット洗浄一式 — $110.00\n・技術者作業費（2時間 × 時給70ドル） — $140.00\n\nご請求合計：$485.00（支払期限：10月22日）"
+      },
+      {
+        "docType": "メール",
+        "title": "部品保証の適用確認メール",
+        "text": "From: Beatrice Osei <b.osei@lindenstreetcafe.example>\nTo: service@silvercrestbev.example\nSubject: Warranty Question — Invoice #SB-4092\nDate: October 9\n\nHello,\n\nThank you for fixing our espresso machine so quickly on October 6—it has been steaming smoothly ever since. Before I pay Invoice #SB-4092, could you check our warranty status?\n\nWe purchased Machine #EP-7741 brand new from Silvercrest on November 12 last year, and our purchase agreement included a twelve-month replacement-parts warranty. Since the valve failed before November 12, shouldn't the $160 part charge be covered?\n\nBest regards,\nBeatrice Osei",
+        "translation_ja": "差出人: ベアトリス・オセイ <b.osei@lindenstreetcafe.example>\n宛先: service@silvercrestbev.example\n件名: 保証適用のご確認 — 請求書 #SB-4092\n日付: 10月9日\n\nご担当者様\n\n10月6日にエスプレッソマシンを素早く修理していただきありがとうございました。おかげさまでそれ以来スチームも快調です。請求書 #SB-4092 のお支払い前に、保証状況をご確認いただけますでしょうか。\n\n製造番号 #EP-7741 のマシンは昨年11月12日にシルバークレスト様から新品で購入しており、購入契約に12か月間の交換部品保証が含まれていました。11月12日より前にバルブが故障しましたので、部品代160ドルは保証対象になるのではないでしょうか。\n\nよろしくお願いいたします。\nベアトリス・オセイ"
+      },
+      {
+        "docType": "メール",
+        "title": "保証適用に伴う請求書訂正のご返信",
+        "text": "From: Marcus Dunn, Service Manager <m.dunn@silvercrestbev.example>\nTo: Beatrice Osei <b.osei@lindenstreetcafe.example>\nSubject: Re: Warranty Question — Invoice #SB-4092\nDate: October 10\n\nDear Ms. Osei,\n\nYou are absolutely right—thank you for catching that! I verified Serial #EP-7741 in our sales records, and your parts warranty runs through November 12 of this year. Our billing clerk overlooked the warranty flag when entering the work order.\n\nI have removed the $160 charge for Part #BV-22 and attached your revised invoice. Because the standard warranty covers replacement parts only, the service call, descaling, and labor lines remain unchanged. As an apology for the error, I have extended your payment due date to October 29.\n\nSincerely,\nMarcus Dunn",
+        "translation_ja": "差出人: マーカス・ダン（サービスマネージャー）<m.dunn@silvercrestbev.example>\n宛先: ベアトリス・オセイ <b.osei@lindenstreetcafe.example>\n件名: Re: 保証適用のご確認 — 請求書 #SB-4092\n日付: 10月10日\n\nオセイ様\n\nおっしゃるとおりでございます。ご指摘ありがとうございます！販売記録で製造番号 #EP-7741 を確認いたしましたところ、部品保証は今年11月12日まで有効でした。請求担当者が作業伝票を入力する際に保証フラグを見落としておりました。\n\n部品 #BV-22 の160ドルを削除し、修正版請求書を添付いたしました。標準保証は交換部品のみを対象としているため、出張基本料、カルキ除去、および作業費はそのままとなります。このたびの手違いのお詫びとして、お支払期限を10月29日まで延長いたしました。\n\n敬具\nマーカス・ダン"
+      }
+    ],
+    "questions": [
+      {
+        "question": "When did Linden Street Cafe buy the EspressoPro machine?",
+        "choices": [
+          "November 12 of last year",
+          "October 6 of this year",
+          "October 22 of last year",
+          "October 29 of last year"
+        ],
+        "choices_ja": [
+          "昨年の11月12日",
+          "今年の10月6日",
+          "昨年の10月22日",
+          "昨年の10月29日"
+        ],
+        "answer": 0,
+        "evidence": "purchased Machine #EP-7741 brand new from Silvercrest on November 12 last year",
+        "explanation_ja": "オセイ氏のメールに「昨年11月12日にシルバークレストから新品で購入した」とある。"
+      },
+      {
+        "question": "Why did the original invoice include the $160 valve charge?",
+        "choices": [
+          "The valve had been damaged by improper cleaning.",
+          "A billing clerk missed the warranty flag on the order.",
+          "The cafe's warranty had already expired.",
+          "Part #BV-22 is excluded from standard warranties."
+        ],
+        "choices_ja": [
+          "不適切な清掃によってバルブが破損していたから。",
+          "請求担当者が伝票入力時に保証フラグを見落としたから。",
+          "カフェの保証期限がすでに切れていたから。",
+          "部品 #BV-22 は標準保証の対象外だから。"
+        ],
+        "answer": 1,
+        "evidence": "billing clerk overlooked the warranty flag when entering the work order",
+        "explanation_ja": "サービスマネージャーの返信に「請求担当者が作業伝票入力時に保証フラグを見落としていた」とある。"
+      },
+      {
+        "question": "What is the new total on the revised invoice?",
+        "choices": [
+          "$160.00",
+          "$250.00",
+          "$325.00",
+          "$410.00"
+        ],
+        "choices_ja": [
+          "160.00ドル",
+          "250.00ドル",
+          "325.00ドル",
+          "410.00ドル"
+        ],
+        "answer": 2,
+        "explanation_ja": "元の合計485ドルから部品代160ドルを削除すると、485 - 160 = 325.00ドルになる。"
+      },
+      {
+        "question": "Which charge is NOT covered by the twelve-month warranty?",
+        "choices": [
+          "Part #BV-22",
+          "Replacement steam boiler valves",
+          "Factory-defective metal fittings",
+          "Technician labor and descaling"
+        ],
+        "choices_ja": [
+          "部品 #BV-22",
+          "交換用スチームボイラーバルブ",
+          "工場出荷時の不良金属部品",
+          "技術者作業費およびカルキ除去"
+        ],
+        "answer": 3,
+        "evidence": "service call, descaling, and labor lines remain unchanged",
+        "explanation_ja": "返信に「標準保証は交換部品のみ対象なので、出張基本料、カルキ除去、作業費はそのまま」とある。"
+      },
+      {
+        "question": "What gesture does Marcus Dunn make to apologize for the billing error?",
+        "choices": [
+          "He waives the $75 service call fee.",
+          "He adds six months to the parts warranty.",
+          "He offers a free descaling visit next spring.",
+          "He extends the invoice payment deadline to October 29."
+        ],
+        "choices_ja": [
+          "75ドルの出張基本料を免除する。",
+          "部品保証期間を6か月延長する。",
+          "来春のカルキ除去訪問を無料提供する。",
+          "請求書の支払期限を10月29日まで延長する。"
+        ],
+        "answer": 3,
+        "evidence": "extended your payment due date to October 29",
+        "explanation_ja": "返信最終文に「手違いのお詫びとしてお支払期限を10月29日まで延長した」とある。"
+      }
+    ]
+  }
+]
