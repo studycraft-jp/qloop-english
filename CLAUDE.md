@@ -63,18 +63,15 @@ img/p1/                  Part 1 の写真（出典は data/part1.json に記載�
   - Part 2：`python scripts/generate_part2_mp3.py all`
   - Part 3・4：`python scripts/generate_part34_mp3.py all`
   - 模試：`python scripts/generate_mock_mp3.py all`
-  - 単語（英語）：`python scripts/generate_vocab_en_mp3.py all`
-  - 単語（日本語）：下の「単語の日本語音声」の手順を使う（`generate_vocab_ja_voicevox.py` は旧い声 No.7 用なので**使わない**）
+  - 単語（英語・日本語・例文）：下の「単語の音声」の手順を使う
 
-### 単語の日本語音声
+### 単語の音声
 
-- 声と設定：VOICEVOX Nemo 女声6（`style_id=10006`）、1.3倍速、-16 LUFS、モノラル MP3 24kHz 48kbps。VOICEVOX Nemo エンジン（`http://127.0.0.1:50121`）を起動しておく。
-- 生成は `scripts/regenerate_all_audio.py`。**必ず ID を指定**して、直す・追加する語だけを作る（指定しないと全5,000本が対象になる）。
-  1. 対象確認：`python scripts/regenerate_all_audio.py --section vocab_ja --ids v001,v002 --dry-run`（ファイルで渡すなら `--id-file <ファイル>`）
-  2. 生成：同じ指定で `--dry-run` を外し、`--out-dir <空のフォルダ>` を付ける
-  3. できた `ja/*.mp3` を `audio/ja/` にコピーする。新しい ID は `data/vocab-audio.json` にも登録する（このスクリプトは書き換えない）
-- 読み間違いは `scripts/vocab_ja_overrides.json`（ID別：`word`・`meaning`・読み上げ `text`・任意の休止秒数 `pause`）で直す。表示用の `meaning` は変えない。`meaning` を変えた語は上書き表も見直す（食い違うと生成がエラーになる）。
-- 整形規則を変えたら `python scripts/test_clean_ja_meaning.py` を実行する（上書きの件数もテストしているので、増やしたら件数を直す）。
+- 1語1ファイルではなく、10語ずつ `audio/vocab/{en,ja,ex}-001.mp3` にまとめる（ファイル数の上限のため）。場所と区間は `data/vocab-audio-v2.json`。まとめるのは `scripts/bundle_vocab_audio.py`。
+- 声と設定：英語・例文は Piper `en_US-ljspeech-medium`、日本語は VOICEVOX Nemo 女声6（`style_id=10006`）。どれも1.3倍速、-16 LUFS。まとめた後は 64kbps。VOICEVOX Nemo エンジン（`http://127.0.0.1:50121`）を起動しておく。
+- 直す・追加する語は `scripts/vocab_audio_pending.json` に ID を書いて `python scripts/rerecord_vocab.py --show`（文と読みの確認）、続けて `python scripts/rerecord_vocab.py`（録り直して差し替え）。新しい単語は `data/vocab.json` の末尾に続きの ID で足す。
+- 日本語の読み間違いは `scripts/vocab_ja_overrides.json`、英語の読み分け（動詞と名詞など）は `scripts/vocab_en_overrides.json`（`[[音素]]` を含む文）で直す。表示用の文は変えない。元の文を変えた語は上書き表も見直す（食い違うと生成がエラーになる）。
+- 確認：`python scripts/test_vocab_audio.py`。整形規則や日本語の上書きを変えたら `python scripts/test_clean_ja_meaning.py` も実行する（上書きの件数もテストしている）。
 
 ## 動作確認
 

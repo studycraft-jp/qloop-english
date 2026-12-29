@@ -2,14 +2,12 @@ import { stopSpeech, speechSupported, playSegments, unlockAudio } from './speech
 import { getKnownWords, checkedTest, setKnownWord, getMyWords, removeMyWord, removeMyWords, restoreMyWord } from './storage.js';
 import { toast } from './motion.js';
 import { ask, nil } from './sheet.js';
+import { vocabClips } from './vocabclips.js';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 let vocabAudio = {};
-fetch('data/vocab-audio.json', { cache: 'no-cache' })
-  .then(r => (r.ok ? r.json() : {}))
-  .then(m => { if (m && typeof m === 'object') vocabAudio = m; })
-  .catch(() => {});
+vocabClips().then(m => { vocabAudio = m; });
 
 const PAGE = 48;
 const STATUS = [['all', 'すべて'], ['unsure', 'チェック'], ['known', '覚えた']];
@@ -432,10 +430,10 @@ export function renderVocabList(el, words, onBack, initialStatus = 'all', range 
   }
   function say(w) {
     if (!speechSupported) return;
-    const enSrc = vocabAudio[w.id]?.en;
-    if (enSrc) unlockAudio();
+    const clip = vocabAudio[w.id]?.en;
+    if (clip) unlockAudio();
     // 収録音声のない単語も同じ順番で流し、前の単語の読み込み中でも重ならないようにする。
-    playSegments([{ text: w.word, ...(enSrc && { audio: { src: enSrc } }), gap: 0 }]);
+    playSegments([{ text: w.word, ...(clip && { audio: clip }), gap: 0 }]);
   }
   // 単語の詳細（下から出る）
   let detail = null;

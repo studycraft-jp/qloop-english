@@ -66,6 +66,7 @@ let audioCtx = null;
 const audioBufferCache = new Map();
 const LOAD_TIMEOUT = 10000;
 const CACHE_MAX = 24; // 展開した音声は大きいので、最近使った分だけ残す
+const VOCAB_CACHE_MAX = 9; // 単語のまとめファイルは長いので、さらに少なく
 
 // iOSは、タップの中で一度読み上げておかないと、あとから（タップなしで）声を出せないことがある。
 // 収録音声のあとに端末の読み上げを使う画面は、再生ボタンのタップから呼ぶ。
@@ -126,14 +127,20 @@ async function getDecodedAudio(fullUrl) {
   const buffer = audioBufferCache.get(fullUrl);
   audioBufferCache.delete(fullUrl);
   audioBufferCache.set(fullUrl, buffer);
+  const vocab = [...audioBufferCache.keys()].filter(k => k.includes('/audio/vocab/'));
+  if (vocab.length > VOCAB_CACHE_MAX) audioBufferCache.delete(vocab[0]);
   if (audioBufferCache.size > CACHE_MAX) audioBufferCache.delete(audioBufferCache.keys().next().value);
   return buffer;
 }
 
 // 収録音声の長さ（秒）。先に読み込んでもおくので、続けて流すときの途切れも減る。
-export async function clipSeconds(src) {
-  if (!src) return null;
-  try { return (await getDecodedAudio(new URL(src, location.href).href))?.duration ?? null; } catch { return null; }
+// clip は { src, start?, end? }。1ファイルに何語も入っているときは、その区間の長さ。
+export async function clipSeconds(clip) {
+  if (!clip?.src) return null;
+  try {
+    const buffer = await getDecodedAudio(new URL(clip.src, location.href).href);
+    return buffer ? (clip.end ?? buffer.duration) - (clip.start ?? 0) : null;
+  } catch { return null; }
 }
 
 function playAudioClip(src, start, end, { rate } = {}) {

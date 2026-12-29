@@ -48,6 +48,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 DEFAULT_OUT_DIR = ROOT / "audio_new"
 JA_OVERRIDES = ROOT / "scripts" / "vocab_ja_overrides.json"
+EN_OVERRIDES = ROOT / "scripts" / "vocab_en_overrides.json"
+VOCAB_SECTIONS = {"vocab_en", "vocab_ja", "vocab_ex"}
 
 DEFAULT_WORDS_MODELS = Path(r"C:\Users\22aoi\OneDrive\デスクトップ\Q loop Words\音声移行\models")
 DEFAULT_TEMP_KOKORO = Path(os.environ.get("TEMP", "")) / "kokoro-models"
@@ -146,11 +148,22 @@ def set_pause(query: dict, seconds: float) -> None:
         mora["vowel_length"] = seconds
 
 
+def en_override(table: dict, wid: str, key: str, original: str) -> str:
+    """読み分けを間違える語は、vocab_en_overrides.json の [[音素]] 入りの文で作る。"""
+    o = table.get(wid)
+    if o is None:
+        return original
+    if o[key] != original:
+        raise ValueError(f"{wid}: vocab_en_overrides.json の {key} が vocab.json と違います")
+    return o["text"]
+
+
 def build_jobs(sections: set[str]) -> list[dict]:
     jobs: list[dict] = []
 
-    if "vocab_en" in sections or "vocab_ja" in sections:
+    if sections & VOCAB_SECTIONS:
         vocab = json.loads((DATA_DIR / "vocab.json").read_text("utf-8"))
+        en_overrides = json.loads(EN_OVERRIDES.read_text("utf-8"))
         if "vocab_en" in sections:
             for w in vocab:
                 wid = w["id"]
@@ -159,7 +172,19 @@ def build_jobs(sections: set[str]) -> list[dict]:
                     "id": wid,
                     "rel_path": f"en/{wid}.mp3",
                     "voice": "ljspeech",
-                    "text": w["word"],
+                    "text": en_override(en_overrides["word"], wid, "word", w["word"]),
+                    "sr": 22050,
+                    "bitrate": "48k",
+                })
+        if "vocab_ex" in sections:
+            for w in vocab:
+                wid = w["id"]
+                jobs.append({
+                    "section": "vocab_ex",
+                    "id": wid,
+                    "rel_path": f"ex/{wid}.mp3",
+                    "voice": "ljspeech",
+                    "text": en_override(en_overrides["ex"], wid, "example", w["example"].strip()),
                     "sr": 22050,
                     "bitrate": "48k",
                 })
@@ -370,7 +395,7 @@ def main(argv: list[str]) -> None:
         "--section",
         nargs="+",
         default=["all"],
-        choices=["all", "en", "vocab_en", "vocab_ja", "part1", "part2", "part34", "mock"],
+        choices=["all", "en", "vocab_en", "vocab_ja", "vocab_ex", "part1", "part2", "part34", "mock"],
     )
     parser.add_argument("--out-dir", type=Path, default=DEFAULT_OUT_DIR)
     parser.add_argument("--ljspeech-dir", type=Path, default=DEFAULT_WORDS_MODELS)
@@ -379,8 +404,8 @@ def main(argv: list[str]) -> None:
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
     ids_group = parser.add_mutually_exclusive_group()
-    ids_group.add_argument("--ids", help="対象の単語IDをカンマ区切りで指定（--section vocab_ja 専用）")
-    ids_group.add_argument("--id-file", type=Path, help="対象の単語IDを書いたファイル（--section vocab_ja 専用）")
+    ids_group.add_argument("--ids", help="対象の単語IDをカンマ区切りで指定（単語の section 専用）")
+    ids_group.add_argument("--id-file", type=Path, help="対象の単語IDを書いたファイル（単語の section 専用）")
     parser.add_argument("--report-name", default="generation_report.json")
     args = parser.parse_args(argv)
 
@@ -395,8 +420,8 @@ def main(argv: list[str]) -> None:
 
     wanted: list[str] | None = None
     if args.ids is not None or args.id_file is not None:
-        if sections != {"vocab_ja"}:
-            parser.error("--ids / --id-file は --section vocab_ja と一緒に使ってください")
+        if len(sections) != 1 or not sections <= VOCAB_SECTIONS:
+            parser.error("--ids / --id-file は単語の --section を1つだけ指定して使ってください")
         raw = args.ids if args.ids is not None else args.id_file.read_text("utf-8")
         wanted = [x for x in re.split(r"[,\s]+", raw) if x]
         if not wanted:
@@ -423,8 +448,9 @@ def main(argv: list[str]) -> None:
         sys.exit(1)
     if args.dry_run:
         if wanted is not None:
-            n_over = sum(j["id"] in load_ja_overrides() for j in jobs)
-            print(f"対象: {len(jobs)}件（clean_ja_meaning {len(jobs) - n_over} / ID別上書き {n_over}）")
+            if sections == {"vocab_ja"}:
+                n_over = sum(j["id"] in load_ja_overrides() for j in jobs)
+                print(f"対象: {len(jobs)}件（clean_ja_meaning {len(jobs) - n_over} / ID別上書き {n_over}）")
             print(",".join(j["id"] for j in jobs))
         return
 

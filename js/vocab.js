@@ -6,6 +6,7 @@ import { finishHtml } from './finish.js';
 import { renderHomePlan } from './plan.js';
 import { renderVocabList, rangeOptions, inRange, priorityLabel, rangeLabel, BLOCK, priorityOptions } from './vocablist.js';
 import { renderVocabListen } from './vocabaudio.js';
+import { vocabClips } from './vocabclips.js';
 import { formLink } from './forms.js';
 import { staggerOnce } from './intro.js';
 import { refocusSelect, still, put, move, swipe } from './motion.js';
@@ -13,10 +14,7 @@ import { refocusSelect, still, put, move, swipe } from './motion.js';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 let vocabAudio = {};
-fetch('data/vocab-audio.json', { cache: 'no-cache' })
-  .then(r => (r.ok ? r.json() : {}))
-  .then(m => { if (m && typeof m === 'object') vocabAudio = m; })
-  .catch(() => {});
+vocabClips().then(m => { vocabAudio = m; });
 
 const icon = path => `<svg class="word-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="${path}"/></svg>`;
 const check = icon('M5 12l4 4L19 6');
@@ -346,8 +344,8 @@ export function renderVocab(el, data, part) {
       audioStatus.textContent = '';
       audioStatus.classList.remove('audio-error');
     }
-    const segment = (text, src) => (src ? { text, gap: 0, audio: { src } } : { text, gap: 0 });
-    async function playVocab(text, btn, src = null) {
+    const segment = (text, clip) => (clip ? { text, gap: 0, audio: clip } : { text, gap: 0 });
+    async function playVocab(text, btn, clip = null) {
       if (!text) return;
       const again = activeBtn === btn;
       quiet();
@@ -358,7 +356,7 @@ export function renderVocab(el, data, part) {
       else btn.textContent = '■ 停止';
       btn.setAttribute('aria-pressed', 'true');
       unlockAudio();
-      const ok = await playSegments([segment(text, src)], { alive: () => gen === audioGen && el.isConnected }).catch(() => false);
+      const ok = await playSegments([segment(text, clip)], { alive: () => gen === audioGen && el.isConnected }).catch(() => false);
       if (gen !== audioGen || !btn.isConnected) return;
       activeBtn = null;
       if (ok === false) {

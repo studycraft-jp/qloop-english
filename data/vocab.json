@@ -4325,7 +4325,7 @@
   "pos": "形",
   "meaning": "気配りの行き届いた",
   "example": "The waiter was attentive throughout the evening without being intrusive.",
-  "example_ja": "給仕は一晩中、出しゃばらず気配りが行き届いていた。",
+  "example_ja": "給仕はその晩ずっと、出しゃばることなく気配りが行き届いていた。",
   "priority": 1,
   "tags": [
    "営業・販促"
@@ -5465,7 +5465,7 @@
   "pos": "動",
   "meaning": "封をする",
   "example": "Seal the carton securely with tape before labeling it.",
-  "example_ja": "ラベルを貼る前に、箱をテープでしっかり封をしてください。",
+  "example_ja": "ラベルを貼る前に、箱にテープでしっかり封をしてください。",
   "priority": 2,
   "tags": [
    "製造・物流"
@@ -7491,7 +7491,7 @@
   "id": "v625",
   "word": "exhibit",
   "pos": "名",
-  "meaning": "展示品",
+  "meaning": "展示会、展示品",
   "example": "The new exhibit features tools from the ancient era.",
   "example_ja": "新しい展示では古代の道具が紹介されている。",
   "priority": 1,
@@ -11429,7 +11429,7 @@
   "pos": "副",
   "meaning": "伝えられるところでは",
   "example": "The factory will reportedly close its doors by the end of June.",
-  "example_ja": "その工場は報道によれば6月末に閉鎖されるという。",
+  "example_ja": "その工場は報道によれば6月末までに閉鎖されるという。",
   "priority": 2,
   "tags": [
    "ビジネス"
@@ -20763,7 +20763,7 @@
   "id": "v1731",
   "word": "cutlery",
   "pos": "名",
-  "meaning": "刃物類、食器類",
+  "meaning": "カトラリー（ナイフ・フォーク・スプーン類）",
   "example": "The cutlery is arranged neatly on each table.",
   "example_ja": "各テーブルにカトラリーがきちんと並べられている。",
   "priority": 2,
@@ -21148,8 +21148,8 @@
   "word": "rest on",
   "pos": "熟",
   "meaning": "〜の上に置かれている",
-  "example": "A ladder is resting on the side of the building.",
-  "example_ja": "はしごが建物の側面に立てかけられている。",
+  "example": "A laptop is resting on the edge of the desk.",
+  "example_ja": "ノートパソコンが机の端に置かれている。",
   "priority": 2,
   "tags": [
    "日常生活"
@@ -25301,7 +25301,7 @@
   "pos": "名",
   "meaning": "ごみ、くず",
   "example": "Please put your trash in the bins provided before leaving the picnic area.",
-  "example_ja": "立ち去る前に、ごみは用意された容器に入れてください。",
+  "example_ja": "ピクニック場を立ち去る前に、ごみは用意された容器に入れてください。",
   "priority": 2,
   "tags": [
    "施設・環境"
@@ -28169,7 +28169,7 @@
   "pos": "名",
   "meaning": "指導、コーチング",
   "example": "Individual coaching is available for managers who want to improve their leadership skills.",
-  "example_ja": "リーダーシップを高めたい管理職には、個別指導が受けられる。",
+  "example_ja": "リーダーシップを高めたい管理職は、個別指導を受けられる。",
   "priority": 2,
   "tags": [
    "人事"
@@ -33569,7 +33569,7 @@
   "pos": "形",
   "meaning": "相対的な、関連した",
   "example": "The relative cost of shipping depends on the size of the package.",
-  "example_ja": "送料は荷物の大きさによって相対的に変わる。",
+  "example_ja": "相対的な送料は荷物の大きさによって決まる。",
   "priority": 2,
   "tags": [
    "製造・物流"
@@ -35357,7 +35357,7 @@
   "pos": "動",
   "meaning": "遂行する、演じる",
   "example": "Employees are evaluated on how well they perform their assigned duties.",
-  "example_ja": "従業員は割り当てられた職務をどれだけ遂行したかで評価される。",
+  "example_ja": "従業員は割り当てられた職務をどれだけうまく遂行したかで評価される。",
   "priority": 2,
   "tags": [
    "人事"
@@ -40840,7 +40840,7 @@
   "word": "displace",
   "pos": "動",
   "meaning": "取って代わる、立ち退かせる",
-  "example": "Automation has displaced many workers in the assembly line.",
+  "example": "Automation has displaced many workers on the assembly line.",
   "example_ja": "自動化で組立ラインの多くの労働者が職を失った。",
   "priority": 2,
   "tags": [
@@ -45027,7 +45027,7 @@
   "id": "v3753",
   "word": "overbooking",
   "pos": "名",
-  "meaning": "二重予約",
+  "meaning": "過剰予約、オーバーブッキング",
   "example": "Overbooking left several guests without rooms that night.",
   "example_ja": "オーバーブッキングで、その夜は数人の客が部屋を取れなかった。",
   "priority": 2,
@@ -48197,7 +48197,7 @@
   "pos": "熟",
   "meaning": "失望させる、期待を裏切る",
   "example": "We apologize if the service let you down.",
-  "example_ja": "サービスにご期待に沿えなかった場合はお詫びします。",
+  "example_ja": "サービスがご期待に沿えなかった場合はお詫びします。",
   "priority": 2,
   "tags": [
    "日常生活"
@@ -48315,7 +48315,7 @@
   "id": "v4027",
   "word": "proceedings",
   "pos": "名",
-  "meaning": "議事録、議事",
+  "meaning": "議事録、（学会の）論文集",
   "example": "The proceedings of the conference will be published next spring.",
   "example_ja": "その会議の論文集は来春に出版される。",
   "priority": 2,
@@ -48447,7 +48447,7 @@
   "id": "v4038",
   "word": "subside",
   "pos": "動",
-  "meaning": "収まる、おさまる",
+  "meaning": "収まる、静まる",
   "example": "Customer complaints subsided once the glitch was fixed.",
   "example_ja": "不具合が直ると、顧客の苦情は収まった。",
   "priority": 2,
@@ -52012,7 +52012,7 @@
   "word": "differentiate",
   "pos": "動",
   "meaning": "区別する、差別化する",
-  "example": "We must differentiate our service from those of larger competitors.",
+  "example": "We must differentiate our services from those of larger competitors.",
   "example_ja": "当社はサービスを大手競合のものと差別化しなければならない。",
   "priority": 2,
   "tags": [
@@ -54052,8 +54052,8 @@
   "word": "chief",
   "pos": "名",
   "meaning": "長、最高責任者",
-  "example": "The chief financial officer presented the quarterly results to investors.",
-  "example_ja": "最高財務責任者が、投資家に四半期決算を発表した。",
+  "example": "The fire chief explained the new safety rules to the residents.",
+  "example_ja": "消防署長は住民に新しい安全規則を説明した。",
   "priority": 2,
   "tags": [
    "人事"
@@ -57125,7 +57125,7 @@
   "pos": "名",
   "meaning": "大学院生",
   "example": "Postgraduates may apply for research assistant positions in the department.",
-  "example_ja": "大学院生は研究助手の職に応募できる。",
+  "example_ja": "大学院生は学科の研究助手の職に応募できる。",
   "priority": 2,
   "tags": [
    "日常生活"
@@ -59643,7 +59643,7 @@
   "id": "v4971",
   "word": "time zone",
   "pos": "名",
-  "meaning": "時間帯、時差",
+  "meaning": "時間帯、標準時間帯",
   "example": "The meeting time is hard to set across three time zones.",
   "example_ja": "3つの時間帯にまたがる会議の時間設定は難しい。",
   "priority": 2,

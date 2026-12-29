@@ -2,6 +2,7 @@
 // 間隔反復と日別ログには書き込まない。「チェック」「覚えた」を押したときだけ、その単語の状態を変える。
 import { getKnownWords, checkedTest, setKnownWord, getSettings, setSettings } from './storage.js';
 import { playSegments, stopSpeech, speechSupported, unlockAudio, unlockSpeech, clipSeconds } from './speech.js';
+import { vocabClips } from './vocabclips.js';
 import { BLOCK, rangeLabel, priorityOptions, priorityLabel } from './vocablist.js';
 import { put, move, still } from './motion.js';
 
@@ -51,16 +52,7 @@ function shuffled(list, avoidFirstId = null) {
 const forJapanese = text => String(text ?? '').replace(/[〜～~]/g, '').replace(/[／/;；]/g, '、');
 
 let vocabAudio = {};
-let vocabAudioPromise = null;
-function loadVocabAudio() {
-  if (!vocabAudioPromise) {
-    vocabAudioPromise = fetch('data/vocab-audio.json', { cache: 'no-cache' })
-      .then(r => (r.ok ? r.json() : {}))
-      .then(m => { vocabAudio = m && typeof m === 'object' ? m : {}; return vocabAudio; })
-      .catch(() => vocabAudio);
-  }
-  return vocabAudioPromise;
-}
+const loadVocabAudio = () => vocabClips().then(m => { vocabAudio = m; return m; });
 loadVocabAudio();
 
 const symbol = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
@@ -375,12 +367,12 @@ export function renderVocabListen(el, words, onBack, initialOrder) {
         { text: forJapanese(w.meaning), lang: 'ja-JP', gap: example ? 600 : 1200 },
       ];
       if (example) segments.push({ text: w.example, gap: 1200, optional: true });
-      ['en', 'ja', 'ex'].forEach((k, i) => { if (segments[i] && fixed?.[k]) segments[i].audio = { src: fixed[k] }; });
+      ['en', 'ja', 'ex'].forEach((k, i) => { if (segments[i] && fixed?.[k]) segments[i].audio = fixed[k]; });
       const next = vocabAudio[list[index + 1]?.id];
       // 線の長さの目安。収録音声の長さがわからないときは、文字の数から見積もる
       const seconds = async i => {
         const s = segments[i];
-        return (await clipSeconds(s.audio?.src) ?? Math.max(0.8, s.text.length / (i === 1 ? 7 : 13))) / speed();
+        return (await clipSeconds(s.audio) ?? Math.max(0.8, s.text.length / (i === 1 ? 7 : 13))) / speed();
       };
       const onStart = async k => {
         if (token !== session) return;

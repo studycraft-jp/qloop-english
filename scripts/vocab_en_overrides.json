@@ -1,0 +1,20 @@
+{
+ "word": {
+  "v677": {"word": "deliberate", "text": "[[dᵻlˈɪbɚɹˌeɪt]]"},
+  "v891": {"word": "graduate", "text": "[[ɡɹˈædʒuːˌeɪt]]"},
+  "v1057": {"word": "conduct", "text": "[[kəndˈʌkt]]"},
+  "v1996": {"word": "buffet", "text": "[[bəfˈeɪ]]"},
+  "v2157": {"word": "present", "text": "[[pɹɪzˈɛnt]]"},
+  "v2274": {"word": "progress", "text": "[[pɹəɡɹˈɛs]]"},
+  "v2478": {"word": "attribute", "text": "[[ɐtɹˈɪbjuːt]]"},
+  "v2786": {"word": "object", "text": "[[əbdʒˈɛkt]]"},
+  "v2926": {"word": "project", "text": "[[pɹədʒˈɛkt]]"},
+  "v3369": {"word": "extract", "text": "[[ɛkstɹˈækt]]"},
+  "v3864": {"word": "record", "text": "[[ɹᵻkˈɔːɹd]]"},
+  "v4064": {"word": "moderate", "text": "[[mˈɑːdɚɹˌeɪt]]"}
+ },
+ "ex": {
+  "v2926": {"example": "Analysts project that demand will level off next year.", "text": "Analysts [[pɹədʒˈɛkt]] that demand will level off next year."},
+  "v3369": {"example": "The firm extracts lithium from salt flats in the north.", "text": "The firm [[ɛkstɹˈækts]] lithium from salt flats in the north."}
+ }
+}

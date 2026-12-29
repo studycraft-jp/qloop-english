@@ -250,11 +250,6 @@
   "meaning": "空の、空いている",
   "text": "からの、空いている"
  },
- "v4971": {
-  "word": "time zone",
-  "meaning": "時間帯、時差",
-  "text": "時間たい、時差"
- },
  "v2616": {
   "word": "either",
   "meaning": "〜もまた（ない）、どちらか",
@@ -294,5 +289,95 @@
   "word": "edition",
   "meaning": "版、号",
   "text": "版、ごう"
+ },
+ "v845": {
+  "word": "as of",
+  "meaning": "～の時点で、～付けで",
+  "text": "時点で、ずけで"
+ },
+ "v1138": {
+  "word": "result in",
+  "meaning": "～という結果になる",
+  "text": "という結果になる"
+ },
+ "v1392": {
+  "word": "provided",
+  "meaning": "もし〜ならば",
+  "text": "もし、なになにならば"
+ },
+ "v1616": {
+  "word": "merchant",
+  "meaning": "商人、商店主",
+  "text": "商人、しょうてんしゅ"
+ },
+ "v2101": {
+  "word": "throughout",
+  "meaning": "〜の間ずっと、〜中に",
+  "text": "間ずっと、ちゅうに"
+ },
+ "v2367": {
+  "word": "provided that",
+  "meaning": "〜という条件で",
+  "text": "という条件で"
+ },
+ "v2403": {
+  "word": "on the condition that",
+  "meaning": "〜という条件で",
+  "text": "という条件で"
+ },
+ "v2515": {
+  "word": "even if",
+  "meaning": "たとえ〜でも",
+  "text": "たとえ、なになにでも"
+ },
+ "v2540": {
+  "word": "now that",
+  "meaning": "今や〜なので",
+  "text": "今や、なになになので"
+ },
+ "v2980": {
+  "word": "no later than",
+  "meaning": "遅くとも〜までに",
+  "text": "遅くとも、なになにまでに"
+ },
+ "v3642": {
+  "word": "end up",
+  "meaning": "結局〜になる",
+  "text": "結局、なになにになる"
+ },
+ "v4649": {
+  "word": "approximate",
+  "meaning": "おおよそ〜になる",
+  "text": "おおよそ、なになにになる"
+ },
+ "v4726": {
+  "word": "compel",
+  "meaning": "強いる、余儀なくさせる",
+  "text": "しいる、余儀なくさせる"
+ },
+ "v4745": {
+  "word": "in celebration of",
+  "meaning": "〜を祝って",
+  "text": "いわって"
+ },
+ "v1634": {
+  "word": "wheelbarrow",
+  "meaning": "手押し車",
+  "text": "ておしぐるま"
+ },
+ "v1642": {
+  "word": "countertop",
+  "meaning": "カウンター天板",
+  "text": "カウンターてんばん"
+ },
+ "v3620": {
+  "word": "mold",
+  "meaning": "型、金型",
+  "text": "かた、かながた"
+ },
+ "v3809": {
+  "word": "undertaking",
+  "meaning": "事業、大仕事",
+  "text": "事業、おおしごと"
  }
 }
