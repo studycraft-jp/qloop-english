@@ -4849,5 +4849,2854 @@
         ]
       }
     ]
+  },
+  {
+    "id": "s664",
+    "docType": "メール",
+    "title": "オンラインセミナー録画の共有",
+    "passage": "To: Registered Attendees\nFrom: Clara Lindstrom, Veridian Analytics\nSubject: Recording and slides from yesterday's webinar\nDear Attendee,\nThank you for joining our live session on forecasting seasonal retail demand. A full video recording and the presentation slides are now [1] on our resource portal. [2] Simply log in with the e-mail address you used during registration to download both files. Because several participants asked about our spreadsheet templates, we have also [3] two sample workbooks for your team to test. Our analysts are also offering brief consultations from October 20 to 24. Because all time slots will be assigned in advance, please reply [4] that week begins if you would like one.\nBest regards,\nClara Lindstrom",
+    "translation_ja": "宛先: 登録参加者の皆様\n差出人: クララ・リンドストロム、ヴェリディアン・アナリティクス\n件名: 昨日のウェビナーの録画とスライド資料について\n参加者の皆様\n季節ごとの小売需要予測に関するライブセッションにご参加いただき、ありがとうございました。録画映像の全編とプレゼンテーション資料が、リソースポータルで閲覧可能になりました。これらの資料は11月末まで引き続き公開されます。登録時に使用されたメールアドレスでログインするだけで、両方のファイルをダウンロードできます。表計算テンプレートについて複数の参加者からご質問をいただいたため、貴社チームでお試しいただけるサンプルのワークブックも2点添付いたしました。弊社のアナリストによる短い個別相談も10月20日から24日まで実施します。時間枠はすべて事前に割り当てますので、ご希望の場合はその週が始まる前にご返信ください。\nよろしくお願いいたします。\nクララ・リンドストロム",
+    "questions": [
+      {
+        "kind": "語彙",
+        "choices": [
+          "available",
+          "crowded",
+          "hesitant",
+          "expired"
+        ],
+        "choices_ja": [
+          "利用可能な",
+          "混雑した",
+          "ためらっている",
+          "期限切れの"
+        ],
+        "answer": 0,
+        "explanation_ja": "録画とスライドがポータルで「利用可能・閲覧可能になった」を表す available が適切。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "The conference room on the third floor is currently being painted.",
+          "These materials will remain posted through the end of November.",
+          "We regret that yesterday's session had to be canceled due to illness.",
+          "Please bring a printed copy of your résumé to the registration desk."
+        ],
+        "choices_ja": [
+          "3階の会議室は現在塗装工事中です。",
+          "これらの資料は11月末まで引き続き公開されます。",
+          "昨日のセッションは体調不良により中止せざるを得ず遺憾です。",
+          "受付に印刷した履歴書をご持参ください。"
+        ],
+        "answer": 1,
+        "explanation_ja": "直前で録画とスライドの公開を伝えており、These materials で受けて公開期間を補足する文が自然に続く。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "attach",
+          "attaching",
+          "attached",
+          "attachment"
+        ],
+        "choices_ja": [
+          "添付する（原形）",
+          "添付すること（動名詞・現在分詞）",
+          "添付した（過去分詞）",
+          "添付ファイル（名詞）"
+        ],
+        "answer": 2,
+        "explanation_ja": "have also の後ろで現在完了形を作る過去分詞 attached が入る。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "after",
+          "once",
+          "before",
+          "whereas"
+        ],
+        "choices_ja": [
+          "～した後に",
+          "～したらすぐに",
+          "～する前に",
+          "～である一方で"
+        ],
+        "answer": 2,
+        "explanation_ja": "時間枠は「事前に割り当てる」とあるので、相談の週が始まる「前に」返信する必要がある。接続詞 before が適切。"
+      }
+    ]
+  },
+  {
+    "id": "s665",
+    "docType": "メール",
+    "title": "音響機材レンタルの返却確認",
+    "passage": "To: Owen Becker <o.becker@crestsound.example>\nFrom: Nadia Al-Mansoor <n.almansoor@brighthall.example>\nSubject: Return of Rental Order #4821\nDear Mr. Becker,\nThank you for returning the portable speakers and wireless microphones you rented for last weekend's symposium. Our technicians have completed a full [1] of the equipment and confirmed that all items are in working order. [2] Consequently, your $200 security deposit will be refunded to your original payment card [3] five business days. Please keep this message for your accounting records, and feel free to contact us whenever your organization [4] audio support for future events.\nSincerely,\nNadia Al-Mansoor",
+    "translation_ja": "宛先: オーウェン・ベッカー <o.becker@crestsound.example>\n差出人: ナディア・アル＝マンスール <n.almansoor@brighthall.example>\n件名: レンタル注文 #4821 の返却について\nベッカー様\n先週末のシンポジウムでレンタルされた携帯用スピーカーとワイヤレスマイクをご返却いただき、ありがとうございます。弊社の技術者が機材の総合点検を完了し、すべての品目が正常に動作することを確認いたしました。ケーブルやキャリングケースもすべて欠品なく確認されました。つきましては、200ドルの保証金を5営業日以内に元の決済カードへ返金いたします。経理記録として本メールを保管していただき、今後のイベントで音響サポートが必要になった際はいつでもお気軽にご連絡ください。\n敬具\nナディア・アル＝マンスール",
+    "questions": [
+      {
+        "kind": "語彙",
+        "choices": [
+          "inspection",
+          "invitation",
+          "subscription",
+          "deduction"
+        ],
+        "choices_ja": [
+          "点検・検査",
+          "招待",
+          "定期購読",
+          "控除"
+        ],
+        "answer": 0,
+        "explanation_ja": "技術者が返却機材の動作を確認したという文脈なので「点検」を意味する inspection が適切。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Unfortunately, one microphone stand was broken during shipping.",
+          "Your rental period begins next Saturday at 9 A.M.",
+          "All cables and carrying cases were also accounted for.",
+          "We are closed every Monday for routine warehouse cleaning."
+        ],
+        "choices_ja": [
+          "残念ながら、マイクスタンド1本が配送中に破損していました。",
+          "レンタル期間は来週土曜日の午前9時から開始します。",
+          "ケーブルやキャリングケースもすべて欠品なく確認されました。",
+          "毎週月曜日は倉庫の定期清掃のため休業しております。"
+        ],
+        "answer": 2,
+        "explanation_ja": "全機材の動作確認に続き、保証金返金（Consequently）へつながるのは、付属品も揃っていたことを述べる文。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "within",
+          "along",
+          "across",
+          "beside"
+        ],
+        "choices_ja": [
+          "～以内に",
+          "～に沿って",
+          "～を横切って",
+          "～のそばに"
+        ],
+        "answer": 0,
+        "explanation_ja": "「5営業日以内に」という期限を表す前置詞 within が入る。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "require",
+          "requiring",
+          "requires",
+          "required"
+        ],
+        "choices_ja": [
+          "必要とする（原形）",
+          "必要とすること（現在分詞）",
+          "必要とする（三単現）",
+          "必要とした（過去形）"
+        ],
+        "answer": 2,
+        "explanation_ja": "主語 your organization は三人称単数で、一般的な今後の条件を表すため現在形 requires が適切。"
+      }
+    ]
+  },
+  {
+    "id": "s666",
+    "docType": "メール",
+    "title": "製品マニュアル翻訳の納期相談",
+    "passage": "To: Taro Fujimoto <t.fujimoto@aldertech.example>\nFrom: Sofia Lindqvist <s.lindqvist@wordcraft.example>\nSubject: Spanish translation timeline\nDear Mr. Fujimoto,\nI am writing with a brief update on the Spanish translation of your new espresso grinder manual. Our translators have already finished the main operating chapters, [1] the engineering team sent six additional safety diagrams yesterday afternoon. [2] To ensure the technical terminology stays accurate throughout the booklet, could we move the final delivery date from Tuesday to Thursday at noon? If that schedule is [3] for your print vendor, we will send the proofread layout directly to them as soon as it is ready. Thank you for your [4].\nBest,\nSofia Lindqvist",
+    "translation_ja": "宛先: フジモト・タロウ <t.fujimoto@aldertech.example>\n差出人: ソフィア・リンドクヴィスト <s.lindqvist@wordcraft.example>\n件名: スペイン語翻訳のスケジュールについて\nフジモト様\n新しいエスプレッソグラインダーのマニュアルのスペイン語翻訳について、簡単な進捗報告をお送りします。翻訳者はすでに主要な操作章を終えていますが、昨日午後に技術チームから安全図表が6点追加で届きました。これらの図表には翻訳と再レイアウトが必要な新しいラベルが含まれています。冊子全体で専門用語の正確さを保つため、最終納品日を火曜日から木曜日の正午へ変更させていただけないでしょうか。その日程で貴社の印刷業者様にとって差し支えなければ、校正済みのレイアウトが完成次第、直接お送りいたします。ご理解に感謝いたします。\nよろしくお願いいたします。\nソフィア・リンドクヴィスト",
+    "questions": [
+      {
+        "kind": "文法",
+        "choices": [
+          "nor",
+          "or",
+          "but",
+          "for"
+        ],
+        "choices_ja": [
+          "～もまた…ない",
+          "または",
+          "しかし",
+          "というのも"
+        ],
+        "answer": 2,
+        "explanation_ja": "主要章は終わったが「しかし」昨日追加の図表が届いた、という逆接の接続詞 but が適切。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "The grinder will be sold exclusively in domestic stores.",
+          "Our office recently moved to a larger building downtown.",
+          "These diagrams contain new labels that must be translated and reformatted.",
+          "We have attached the invoice for last year's website project."
+        ],
+        "choices_ja": [
+          "このグラインダーは国内店舗のみで販売されます。",
+          "弊社は最近ダウンタウンのより広いビルへ移転しました。",
+          "これらの図表には翻訳と再レイアウトが必要な新しいラベルが含まれています。",
+          "昨年のウェブサイト案件の請求書を添付いたしました。"
+        ],
+        "answer": 2,
+        "explanation_ja": "追加で届いた6点の図表を These diagrams で受け、納期延長を依頼する理由につながる文が自然。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "acceptable",
+          "crowded",
+          "fragile",
+          "silent"
+        ],
+        "choices_ja": [
+          "受け入れ可能な・差し支えない",
+          "混雑した",
+          "壊れやすい",
+          "静かな"
+        ],
+        "answer": 0,
+        "explanation_ja": "印刷業者にとってその日程が「問題ない・受け入れ可能であれば」の意味で acceptable が適切。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "patient",
+          "patiently",
+          "patience",
+          "patients"
+        ],
+        "choices_ja": [
+          "忍耐強い（形容詞）",
+          "辛抱強く（副詞）",
+          "忍耐・ご理解（名詞）",
+          "患者たち（複数名詞）"
+        ],
+        "answer": 2,
+        "explanation_ja": "所有格 your の後ろには名詞が必要で、お待たせする際の「ご理解・ご辛抱」を表す patience が入る。"
+      }
+    ]
+  },
+  {
+    "id": "s667",
+    "docType": "メール",
+    "title": "物流センター見学の安全案内",
+    "passage": "To: Visiting Business Students\nFrom: Hector Vargas, Summit Cold Logistics\nSubject: Safety guidelines for Friday's tour\nDear Visitors,\nWe look forward to welcoming your class to our automated distribution center this Friday at 10 A.M. [1] Because forklifts operate continuously along the main aisles, all guests must wear closed-toe shoes with flat soles; sandals and high heels are strictly [2]. Upon arrival at the security gate, our staff will provide high-visibility vests and lightweight safety glasses, [3] must be worn throughout the facility. Please arrive fifteen minutes early so everyone can [4] a visitor badge before the tour starts.\nWarm regards,\nHector Vargas",
+    "translation_ja": "宛先: 見学予定のビジネス専攻学生の皆様\n差出人: ヘクター・バルガス、サミット・コールド・ロジスティクス\n件名: 金曜日の見学に向けた安全ガイドライン\n見学者の皆様\n今週金曜日の午前10時に、皆様のクラスを弊社の自動物流センターへお迎えできるのを楽しみにしております。安全で円滑な見学のため、ご来場前に以下の規則をご確認ください。主要通路ではフォークリフトが絶えず稼働しているため、見学者は全員つま先が覆われた平底の靴を着用する必要があり、サンダルやハイヒールは厳禁です。警備ゲートへご到着の際、スタッフが反射ベストと軽量保護眼鏡をお渡ししますので、施設内では常に着用してください。ツアー開始前に全員が見学者バッジを受け取れるよう、15分前にご到着ください。\nよろしくお願いいたします。\nヘクター・バルガス",
+    "questions": [
+      {
+        "kind": "文挿入",
+        "choices": [
+          "To ensure a safe and smooth visit, please review the following rules before you arrive.",
+          "Our cold-storage trucks deliver fresh produce to twelve regional supermarkets.",
+          "Thank you for submitting your final exam papers ahead of schedule.",
+          "Parking permits may be purchased online for $20 per month."
+        ],
+        "choices_ja": [
+          "安全で円滑な見学のため、ご来場前に以下の規則をご確認ください。",
+          "弊社の冷蔵トラックは12の地域スーパーへ生鮮食品を配送しています。",
+          "期末試験のレポートを予定より早くご提出いただきありがとうございます。",
+          "駐車許可証はオンラインで月額20ドルにて購入できます。"
+        ],
+        "answer": 0,
+        "explanation_ja": "歓迎の挨拶の後、直後に続く靴やベストなどの安全規則の導入となる文が最適。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "encouraged",
+          "discounted",
+          "prohibited",
+          "invented"
+        ],
+        "choices_ja": [
+          "奨励された",
+          "割引された",
+          "禁止された",
+          "発明された"
+        ],
+        "answer": 2,
+        "explanation_ja": "つま先のある靴が必須である対比として、サンダルとハイヒールは「厳禁」を意味する prohibited が適切。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "who",
+          "where",
+          "which",
+          "whose"
+        ],
+        "choices_ja": [
+          "誰（人）",
+          "どこ（場所）",
+          "それ（物・非制限用法）",
+          "誰の（所有格）"
+        ],
+        "answer": 2,
+        "explanation_ja": "先行詞が vests and lightweight safety glasses（物）で、カンマの後に続く非制限用法の関係代名詞 which が入る。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "collect",
+          "cancel",
+          "repair",
+          "return"
+        ],
+        "choices_ja": [
+          "受け取る",
+          "取り消す",
+          "修理する",
+          "返却する"
+        ],
+        "answer": 0,
+        "explanation_ja": "ツアーの開始前に、到着した見学者がバッジを「受け取る」の意味で collect が自然。まだ持っていないので return（返却する）は合わない。"
+      }
+    ]
+  },
+  {
+    "id": "s668",
+    "docType": "お知らせ",
+    "title": "屋上庭園の夜間開放延長",
+    "passage": "Notice to Building Tenants\nBeginning Monday, June 2, the rooftop terrace garden on the twelfth floor will remain open until 9 P.M. on weekdays. Previously, the space closed at 6 P.M., [1] many employees working late hours were unable to enjoy it. New solar walkway lanterns have been [2] along the perimeter paths to keep the area well lit after sunset. [3] Please remember to carry out any food wrappers or cups, and keep conversation volume low near the west conference rooms. We hope this [4] schedule makes the garden even more welcoming this summer.\nBuilding Management",
+    "translation_ja": "ビル入居者各位\n6月2日（月）より、12階の屋上テラス庭園は平日の午後9時まで開放時間を延長いたします。以前は午後6時に閉鎖されていたため、遅くまで働く多くの社員が利用できませんでした。日没後も十分な明るさを保つため、外周の歩道沿いに新しいソーラー式ランタンを設置いたしました。強風や雷雨の際は、安全のため庭園のドアが自動的に施錠されます。食品の包装紙やカップは必ずお持ち帰りいただき、西側会議室の近くでは会話の音量を抑えてください。この延長スケジュールにより、この夏、庭園がさらに心地よい場所になることを願っております。\nビル管理事務所",
+    "questions": [
+      {
+        "kind": "文法",
+        "choices": [
+          "so",
+          "unless",
+          "whether",
+          "until"
+        ],
+        "choices_ja": [
+          "そのため",
+          "～しない限り",
+          "～かどうか",
+          "～まで"
+        ],
+        "answer": 0,
+        "explanation_ja": "以前は6時に閉まっていた「そのため」遅くまで働く社員は利用できなかった、という因果の so が適切。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "install",
+          "installing",
+          "installed",
+          "installation"
+        ],
+        "choices_ja": [
+          "設置する（原形）",
+          "設置している（現在分詞）",
+          "設置された（過去分詞）",
+          "設置（名詞）"
+        ],
+        "answer": 2,
+        "explanation_ja": "have been の後ろで現在完了受動態「設置された」を作る過去分詞 installed が入る。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "The twelfth-floor elevator will not stop at the basement garage.",
+          "During high winds or thunderstorms, the garden doors will lock automatically for safety.",
+          "Tenants must renew their mailbox keys at the front desk by Friday.",
+          "Monthly parking rates will increase by $5 in July."
+        ],
+        "choices_ja": [
+          "12階行きエレベーターは地下駐車場には止まりません。",
+          "強風や雷雨の際は、安全のため庭園のドアが自動的に施錠されます。",
+          "入居者は金曜日までに受付で郵便受けの鍵を更新する必要があります。",
+          "7月から月極駐車料金が5ドル値上げされます。"
+        ],
+        "answer": 1,
+        "explanation_ja": "照明の設置に続き、庭園の利用にかかわる悪天候時の安全規則を補足する文が文脈に合う。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "extended",
+          "canceled",
+          "delayed",
+          "narrowed"
+        ],
+        "choices_ja": [
+          "延長された",
+          "中止された",
+          "遅延した",
+          "狭められた"
+        ],
+        "answer": 0,
+        "explanation_ja": "開放時間が6時から9時へ「延長された」スケジュールを指す extended が適切。"
+      }
+    ]
+  },
+  {
+    "id": "s669",
+    "docType": "お知らせ",
+    "title": "市営駐輪ロッカーの定期更新",
+    "passage": "Municipal Bike-Locker Renewal Notice\nCurrent annual permits for the enclosed bicycle lockers at Westfield Transit Station will expire on August 31. Permit holders who wish to keep their [1] locker for the coming year must submit the online renewal form and the $40 annual fee no later than August 20. [2] Any lockers not renewed by that deadline will be offered to commuters on the waiting list on a first-come, first-served basis. Riders who are no longer commuting by bicycle are asked to [3] their keys at the station kiosk so their $10 key deposit can be refunded [4].\nWestfield Transit Authority",
+    "translation_ja": "市営自転車ロッカー更新のお知らせ\nウェストフィールド交通駅の屋内自転車ロッカーの現行年間許可証は、8月31日に有効期限を迎えます。来年度も現在お使いのロッカーを継続利用したい許可証保持者は、8月20日までにオンライン更新フォームと年会費40ドルを提出してください。更新手続きは、クレジットカードまたはデビットカードを使って24時間オンラインで行えます。期限までに更新されないロッカーは、キャンセル待ちの通勤者に先着順で提供されます。自転車通勤を終えられた方は、10ドルの鍵保証金を速やかに返還できるよう、駅の窓口へ鍵をご返却ください。\nウェストフィールド交通局",
+    "questions": [
+      {
+        "kind": "語彙",
+        "choices": [
+          "assigned",
+          "expired",
+          "damaged",
+          "distant"
+        ],
+        "choices_ja": [
+          "割り当てられた",
+          "期限切れの",
+          "破損した",
+          "遠い"
+        ],
+        "answer": 0,
+        "explanation_ja": "現在自分に「割り当てられている」ロッカーを継続利用する、の意味で assigned が適切。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "New bicycle lanes are being painted along Oak Street this fall.",
+          "Renewals can be completed online twenty-four hours a day by credit or debit card.",
+          "Commuters must purchase a separate rail pass for express buses.",
+          "The station coffee shop will close early on Sunday afternoons."
+        ],
+        "choices_ja": [
+          "今秋、オーク通り沿いに新しい自転車レーンが整備されます。",
+          "更新手続きは、クレジットカードまたはデビットカードを使って24時間オンラインで行えます。",
+          "通勤者は急行バス用に別途鉄道パスを購入する必要があります。",
+          "駅構内のカフェは日曜日の午後に早く閉店します。"
+        ],
+        "answer": 1,
+        "explanation_ja": "直前のオンライン更新フォームと年会費の支払いに続けて、支払い手段と受付時間を説明する文が自然。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "return",
+          "purchase",
+          "duplicate",
+          "hide"
+        ],
+        "choices_ja": [
+          "返却する",
+          "購入する",
+          "複製する",
+          "隠す"
+        ],
+        "answer": 0,
+        "explanation_ja": "自転車通勤をやめた利用者が鍵保証金を返してもらうために鍵を「返却する」ので return が適切。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "prompt",
+          "promptly",
+          "promptness",
+          "prompted"
+        ],
+        "choices_ja": [
+          "迅速な（形容詞）",
+          "速やかに（副詞）",
+          "迅速さ（名詞）",
+          "促された（過去分詞）"
+        ],
+        "answer": 1,
+        "explanation_ja": "動詞 be refunded を修飾する副詞 promptly（速やかに）が入る。"
+      }
+    ]
+  },
+  {
+    "id": "s670",
+    "docType": "お知らせ",
+    "title": "地域の古本交換会のお知らせ",
+    "passage": "Neighborhood Book Swap — Saturday, May 10\nBring your gently used novels, cookbooks, and children's stories to the Cedarbrook Park Pavilion between 10 A.M. and 2 P.M. for our annual spring book swap! For every book you donate, you will receive one ticket [1] for any book on the exchange tables. [2] Please note that we cannot accept magazines, outdated textbooks, or volumes with missing pages. Local volunteers will sort all [3] by genre throughout the morning to make browsing easy. Any books left unclaimed at the end of the afternoon will be donated [4] local senior centers.\nCedarbrook Friends Group",
+    "translation_ja": "地域の古本交換会 — 5月10日（土）\n恒例の春の古本交換会のため、午前10時から午後2時の間に、状態の良い小説、料理本、児童書をシダーブルック公園パビリオンへお持ちください！1冊ご寄付いただくごとに、交換テーブルの本1冊と引き換えられるチケットを1枚お渡しします。チケットは何枚でも獲得できますが、使えるのは当日のみです。雑誌、古い教科書、ページの欠落した本はお受けできませんのでご了承ください。地元のボランティアが午前中を通じてすべての寄贈本をジャンル別に仕分けし、探しやすいようにします。午後終了時に引き取り手のない本は、地域の高齢者センターへ寄付されます。\nシダーブルック・フレンズ・グループ",
+    "questions": [
+      {
+        "kind": "語彙",
+        "choices": [
+          "heavy",
+          "valid",
+          "nervous",
+          "remote"
+        ],
+        "choices_ja": [
+          "重い",
+          "有効な",
+          "緊張した",
+          "遠い"
+        ],
+        "answer": 1,
+        "explanation_ja": "交換テーブルの本と引き換えに「有効な」チケットを表す valid が適切。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "The park swimming pool will reopen for the season in late June.",
+          "You may earn as many tickets as you like, but they can be used only on the day of the event.",
+          "Parking tickets must be paid at the municipal courthouse within ten days.",
+          "The winners of last year's bookmark design contest were announced at a city council meeting in March."
+        ],
+        "choices_ja": [
+          "公園のプールは6月下旬に今シーズンの営業を再開します。",
+          "チケットは何枚でも獲得できますが、使えるのは当日のみです。",
+          "駐車違反切符は10日以内に市裁判所で支払う必要があります。",
+          "昨年のしおりデザインコンテストの受賞者は、3月の市議会で発表されました。"
+        ],
+        "answer": 1,
+        "explanation_ja": "直前の「1冊につきチケット1枚」の説明を受け、チケットの枚数と使える日の条件を補足する文が自然。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "complaints",
+          "invoices",
+          "passengers",
+          "donations"
+        ],
+        "choices_ja": [
+          "苦情",
+          "請求書",
+          "乗客",
+          "寄贈品"
+        ],
+        "answer": 3,
+        "explanation_ja": "ボランティアがジャンル別に仕分けするのは持ち寄られた「寄贈本・寄贈品（donations）」。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "to",
+          "from",
+          "off",
+          "under"
+        ],
+        "choices_ja": [
+          "～へ",
+          "～から",
+          "～から離れて",
+          "～の下に"
+        ],
+        "answer": 0,
+        "explanation_ja": "donate A to B（AをBに寄付する）の受動態で、寄付先を示す前置詞 to が入る。"
+      }
+    ]
+  },
+  {
+    "id": "s671",
+    "docType": "お知らせ",
+    "title": "オフィス複合機の定期メンテナンス",
+    "passage": "Scheduled Printer Maintenance — Wednesday Morning\nAll networked multifunction printers on floors two through five will undergo routine firmware updates and roller cleaning this Wednesday from 7 A.M. to 9 A.M. [1] During this two-hour window, printing, scanning, and copying will be [2] unavailable on those floors. Employees who need urgent printouts before 9 A.M. may use the backup copier located in the first-floor mailroom, [3] will remain fully operational. Please retrieve any personal documents left in output trays by Tuesday evening, [4] technicians begin servicing the machines.\nIT Support Team",
+    "translation_ja": "複合機の定期メンテナンス予定 — 水曜午前\n2階から5階のネットワーク接続されたすべての複合機は、今週水曜日の午前7時から午前9時まで定期ファームウェア更新およびローラー清掃を実施いたします。このメンテナンスにより、印刷品質が向上し紙詰まりが減少します。この2時間の作業中は、対象フロアでの印刷、スキャン、コピーが一時的にご利用いただけなくなります。午前9時前に緊急の印刷が必要な社員は、通常どおり稼働する1階メール室の予備コピー機をご利用ください。技術者が機器の点検を始める前に、火曜日の夕方までに排紙トレイに残っている個人書類を必ず回収してください。\nITサポートチーム",
+    "questions": [
+      {
+        "kind": "文挿入",
+        "choices": [
+          "This maintenance will improve print quality and reduce paper jams.",
+          "New employee badges can be picked up at the reception desk.",
+          "The cafeteria will serve a hot breakfast starting at 7:30 A.M.",
+          "All laptops must be returned to the IT office before Friday."
+        ],
+        "choices_ja": [
+          "このメンテナンスにより、印刷品質が向上し紙詰まりが減少します。",
+          "新しい社員証は受付デスクでお受け取りいただけます。",
+          "社員食堂では午前7時30分から温かい朝食を提供します。",
+          "すべてのノートパソコンは金曜日までにIT部門へ返却する必要があります。"
+        ],
+        "answer": 0,
+        "explanation_ja": "ファームウェア更新とローラー清掃の実施に続き、その目的・効果を説明する文が自然。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "temporary",
+          "temporarily",
+          "temper",
+          "tempting"
+        ],
+        "choices_ja": [
+          "一時的な（形容詞）",
+          "一時的に（副詞）",
+          "気性（名詞）",
+          "魅力的な（形容詞）"
+        ],
+        "answer": 1,
+        "explanation_ja": "形容詞 unavailable を修飾する副詞 temporarily（一時的に）が入る。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "what",
+          "that",
+          "who",
+          "which"
+        ],
+        "choices_ja": [
+          "何",
+          "それ（制限用法のみ）",
+          "誰（人）",
+          "それは（非制限用法）"
+        ],
+        "answer": 3,
+        "explanation_ja": "カンマの後ろに続く非制限用法の関係代名詞で、先行詞は the backup copier（物）なので which が正解（that は不可）。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "despite",
+          "unless",
+          "although",
+          "before"
+        ],
+        "choices_ja": [
+          "～にもかかわらず",
+          "～しない限り",
+          "～だけれども",
+          "～の前に"
+        ],
+        "answer": 3,
+        "explanation_ja": "「技術者が点検を始める前に」書類を回収するよう求める接続詞 before が適切。"
+      }
+    ]
+  },
+  {
+    "id": "s672",
+    "docType": "お知らせ",
+    "title": "公民館のWi-Fi設備更新のお知らせ",
+    "passage": "Public Wi-Fi Upgrade at Elmhurst Civic Center\nWe are pleased to announce that new high-speed wireless routers have been installed across all meeting rooms and reading lounges at Elmhurst Civic Center. Visitors can now connect to the \"Elmhurst-Guest\" network [1] entering a daily paper voucher code. [2] Faster download speeds will make video calls, online coursework, and digital library access much more [3] for everyone. If you experience any trouble connecting your tablet or laptop, please stop by the front information counter, where staff members are happy to [4] you.\nCivic Center Administration",
+    "translation_ja": "エルムハースト公民館の公衆Wi-Fi設備更新のお知らせ\nエルムハースト公民館のすべての会議室および閲覧ラウンジに、新しい高速無線ルーターを設置いたしましたのでお知らせします。来館者の皆様は、日替わりの紙のバウチャーコードを入力することなく「Elmhurst-Guest」ネットワークに接続できるようになりました。ブラウザ画面で簡単な利用規約に同意するだけでオンラインに接続できます。ダウンロード速度が向上したことで、ビデオ通話やオンライン講座、電子図書館の利用がどなたにとってもはるかに快適で安定したものになります。タブレットやノートパソコンの接続でお困りの際は、正面案内カウンターまでお立ち寄りいただければ、スタッフが喜んでお手伝いいたします。\n公民館事務局",
+    "questions": [
+      {
+        "kind": "文法",
+        "choices": [
+          "toward",
+          "except",
+          "between",
+          "without"
+        ],
+        "choices_ja": [
+          "～へ向かって",
+          "～を除いて",
+          "～の間に",
+          "～することなく"
+        ],
+        "answer": 3,
+        "explanation_ja": "動名詞 entering の前で「紙のコードを入力することなく」接続できるという意味になる without が適切。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Paper vouchers are still sold at the vending machine for $2.",
+          "The civic center swimming pool is closed every Tuesday morning.",
+          "Simply accept the brief usage terms on your browser screen to get online.",
+          "Meeting rooms must be booked at least three weeks in advance."
+        ],
+        "choices_ja": [
+          "紙のバウチャーは引き続き自動販売機で2ドルで販売されています。",
+          "公民館のプールは毎週火曜日の午前中に閉鎖されます。",
+          "ブラウザ画面で簡単な利用規約に同意するだけでオンラインに接続できます。",
+          "会議室は少なくとも3週間前までに予約する必要があります。"
+        ],
+        "answer": 2,
+        "explanation_ja": "バウチャーコード不要になったことに続き、新しい簡単な接続手順を説明する文が適切。紙のバウチャーを販売中とする文は前文と合わない。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "crowded",
+          "fragile",
+          "expensive",
+          "reliable"
+        ],
+        "choices_ja": [
+          "混雑した",
+          "壊れやすい",
+          "高価な",
+          "安定した・信頼できる"
+        ],
+        "answer": 3,
+        "explanation_ja": "高速化によってビデオ通話やオンライン講座がより「安定した・信頼できる」ものになる、の reliable が適切。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "delay",
+          "assist",
+          "charge",
+          "replace"
+        ],
+        "choices_ja": [
+          "遅らせる",
+          "手伝う・支援する",
+          "請求する",
+          "交換する"
+        ],
+        "answer": 1,
+        "explanation_ja": "接続で困った際にスタッフが喜んで「お手伝いする」ので assist が適切。"
+      }
+    ]
+  },
+  {
+    "id": "s673",
+    "docType": "記事",
+    "title": "地元フェリーが電動船を導入",
+    "passage": "Silver Bay Ferry Launches First Electric Vessel\nSILVER BAY — Commuters crossing Silver Bay will soon enjoy a quieter, emission-free ride. Earlier this week, Silver Bay Transit unveiled the Heron, its first fully electric passenger ferry, [1] can carry up to two hundred fifty riders per trip. Built by a regional shipyard, the vessel recharges its high-capacity batteries in just twenty minutes while [2] at the main terminal. [3] Transit officials say the switch will save nearly forty thousand gallons of diesel fuel each year. A second electric ferry is already under [4] and is scheduled to enter service next autumn.",
+    "translation_ja": "シルバーベイ・フェリーが初の電動船を就航\n【シルバーベイ】シルバーベイを横断する通勤客は、まもなくより静かで排出ガスのない乗船を楽しめるようになります。今週初め、シルバーベイ交通は1回の運航で最大250名の乗客を運べる、初の完全電動旅客フェリー「ヘロン号」を公開しました。地域の造船所で建造されたこの船は、メインターミナルに停泊しているわずか20分の間に大容量バッテリーを充電します。一般の乗客は来週月曜日の午前6時30分からヘロン号に乗船できます。交通局の担当者によると、この切り替えにより年間約4万ガロンの軽油を節約できる見込みです。2隻目の電動フェリーもすでに建造中であり、来秋に就航する予定です。",
+    "questions": [
+      {
+        "kind": "文法",
+        "choices": [
+          "which",
+          "who",
+          "where",
+          "when"
+        ],
+        "choices_ja": [
+          "それは（物）",
+          "誰（人）",
+          "どこ（場所）",
+          "いつ（時）"
+        ],
+        "answer": 0,
+        "explanation_ja": "先行詞 the Heron（船・物）を受ける非制限用法の関係代名詞 which が入る。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "dock",
+          "docked",
+          "to dock",
+          "docks"
+        ],
+        "choices_ja": [
+          "停泊する（原形）",
+          "停泊している（過去分詞）",
+          "停泊するために（不定詞）",
+          "停泊する（三単現）"
+        ],
+        "answer": 1,
+        "explanation_ja": "while (it is) docked at the main terminal（停泊している間に）の省略形で、過去分詞 docked が自然。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "The ferry terminal's cafeteria recently added new seafood sandwiches.",
+          "Heavy fog forced ferry operators to cancel three morning crossings during a single week last winter.",
+          "Members of the public can board the Heron beginning next Monday at 6:30 A.M.",
+          "Local fishermen protested plans to narrow the harbor shipping lane."
+        ],
+        "choices_ja": [
+          "フェリーターミナルのカフェテリアでは最近、新しいシーフードサンドイッチを追加しました。",
+          "昨冬、濃い霧のため、フェリー会社は1週間に朝の便を3便欠航せざるを得ませんでした。",
+          "一般の乗客は来週月曜日の午前6時30分からヘロン号に乗船できます。",
+          "地元の漁師たちは港の航路を狭める計画に抗議しました。"
+        ],
+        "answer": 2,
+        "explanation_ja": "電動フェリーの仕様紹介に続き、いつから乗船できるかを示す文が記事の流れに合う。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "construction",
+          "attention",
+          "permission",
+          "protection"
+        ],
+        "choices_ja": [
+          "建造・建設",
+          "注意",
+          "許可",
+          "保護"
+        ],
+        "answer": 0,
+        "explanation_ja": "under construction（建造中・建設中）という定型表現。来秋就航予定という続きとも一致する。"
+      }
+    ]
+  },
+  {
+    "id": "s674",
+    "docType": "記事",
+    "title": "旧郵便局が職人食品市場に再生",
+    "passage": "Historic Post Office Reopens as Artisan Food Hall\nKINGSTON — After standing empty for nearly eight years, Kingston's 1924 brick post office reopened Saturday as the Old Sorting Hall, a lively indoor market featuring fourteen independent food vendors. Developers carefully [1] the building's arched windows, marble counters, and brass mail slots while modernizing the kitchen ventilation. [2] Shoppers can now sample handmade pasta, roasted coffee, and regional cheeses under one roof seven days a week. City planners hope the new market will [3] foot traffic to neighboring shops along Market Street, several of which have struggled [4] recent years.",
+    "translation_ja": "歴史的郵便局が職人食品市場として再オープン\n【キングストン】約8年間空き家となっていたキングストンの1924年築のレンガ造り郵便局が土曜日、14の独立系食品店が集う活気あふれる屋内市場「オールド・ソーティング・ホール」として再オープンしました。開発業者は厨房の換気設備を近代化しつつ、建物のアーチ型の窓、大理石のカウンター、真鍮製の郵便投函口を丁寧に保存しました。開業した週末だけで3,000人以上の住民が訪れました。買い物客は今や年中無休で、一つの屋根の下で手打ちパスタや焙煎コーヒー、地域のチーズを味わえます。市の都市計画担当者は、この新市場が近年苦戦してきたマーケット通り沿いの近隣店舗にも人通りを呼び込むことを期待しています。",
+    "questions": [
+      {
+        "kind": "語彙",
+        "choices": [
+          "exported",
+          "demolished",
+          "ignored",
+          "preserved"
+        ],
+        "choices_ja": [
+          "輸出した",
+          "取り壊した",
+          "無視した",
+          "保存した"
+        ],
+        "answer": 3,
+        "explanation_ja": "歴史的建物の窓や大理石カウンターを丁寧に「保存した」の意味で preserved が適切。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Postal workers will move to a new sorting warehouse near the highway.",
+          "More than three thousand residents visited during the opening weekend alone.",
+          "The city council voted to postpone the street repaving project until spring.",
+          "Parking meters on Market Street will be removed next month."
+        ],
+        "choices_ja": [
+          "郵便局員は高速道路近くの新しい仕分け倉庫へ移転します。",
+          "開業した週末だけで3,000人以上の住民が訪れました。",
+          "市議会は道路の再舗装工事を春まで延期することを可決しました。",
+          "マーケット通りのパーキングメーターは来月撤去されます。"
+        ],
+        "answer": 1,
+        "explanation_ja": "土曜日の再オープンと内装紹介に続き、開業した週末の来場者数を伝える文が記事として最も自然。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "measure",
+          "reduce",
+          "forbid",
+          "boost"
+        ],
+        "choices_ja": [
+          "測る",
+          "減らす",
+          "禁止する",
+          "押し上げる・増やす"
+        ],
+        "answer": 3,
+        "explanation_ja": "苦戦してきた近隣店舗の人通り（foot traffic）を「増やす・押し上げる」の意味で boost が適切。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "in",
+          "at",
+          "on",
+          "of"
+        ],
+        "choices_ja": [
+          "～において（in recent years）",
+          "～に",
+          "～の上に",
+          "～の"
+        ],
+        "answer": 0,
+        "explanation_ja": "「近年」を表す定型表現 in recent years。"
+      }
+    ]
+  },
+  {
+    "id": "s675",
+    "docType": "記事",
+    "title": "農業協同組合が雨水貯留設備を拡大",
+    "passage": "Valley Farm Cooperative Expands Rainwater Storage\nRIDGEWAY — Facing drier summers across the Ridgeway Valley, a coalition of eighteen family orchards has completed a network of lined rainwater-collection ponds. Funded partly by a state conservation grant, the system captures winter runoff from barn roofs and [1] it for summer drip irrigation. [2] Cooperative president Arthur Mendez noted that the stored water should cut groundwater pumping by nearly thirty percent during peak growing months. [3] construction finished two weeks ahead of schedule, the orchards are already filling the basins well before the summer dry season. Neighboring farm groups have expressed strong [4] in adopting a similar design.",
+    "translation_ja": "渓谷農業協同組合が雨水貯留設備を拡大\n【リッジウェイ】リッジウェイ渓谷全体で夏の乾燥化が進む中、18の家族経営果樹園からなる連合体が、防水加工を施した雨水貯留池のネットワークを完成させました。州の保全助成金の支援を一部受けて整備されたこのシステムは、納屋の屋根から流れ落ちる冬の雨水を集め、夏の点滴灌漑用に貯蔵します。各貯留池は最大50万ガロンを貯水でき、蒸発を抑える浮遊カバーを備えています。協同組合のアーサー・メンデス会長は、貯留水によって生育最盛期の地下水くみ上げを約30パーセント削減できる見込みだと述べました。工事が予定より2週間早く完了したため、果樹園では夏の乾季に十分先立って、すでに貯水池への貯水を始めています。近隣の農業団体も同様の設計の導入に強い関心を示しています。",
+    "questions": [
+      {
+        "kind": "文法",
+        "choices": [
+          "store",
+          "stores",
+          "storing",
+          "stored"
+        ],
+        "choices_ja": [
+          "貯蔵する（原形）",
+          "貯蔵する（三単現）",
+          "貯蔵すること（現在分詞）",
+          "貯蔵した（過去形）"
+        ],
+        "answer": 1,
+        "explanation_ja": "the system captures ... and stores it の並列構造で、三単現の現在形 stores が入る。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Apple prices at downtown markets fell slightly last autumn.",
+          "Each pond can hold up to half a million gallons and uses floating covers to limit evaporation.",
+          "State inspectors closed two rural bridges for structural repairs.",
+          "The grant application window for new farm equipment closes in December."
+        ],
+        "choices_ja": [
+          "ダウンタウン市場のリンゴ価格は昨秋わずかに下落しました。",
+          "各貯留池は最大50万ガロンを貯水でき、蒸発を抑える浮遊カバーを備えています。",
+          "州の検査官は構造補修のため地方の橋2本を閉鎖しました。",
+          "新型農業機械向けの助成金申請受付は12月に締め切られます。"
+        ],
+        "answer": 1,
+        "explanation_ja": "雨水を集めて貯蔵するシステムの説明に続き、貯留池の容量と蒸発対策を補足する文が自然。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "Because",
+          "Despite",
+          "Unless",
+          "Until"
+        ],
+        "choices_ja": [
+          "～なので",
+          "～にもかかわらず",
+          "～しない限り",
+          "～するまで"
+        ],
+        "answer": 0,
+        "explanation_ja": "「工事が予定より2週間早く終わったため」すでに貯水を始めている、という理由を表す接続詞 Because が適切。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "interest",
+          "regret",
+          "doubt",
+          "delay"
+        ],
+        "choices_ja": [
+          "関心",
+          "後悔",
+          "疑念",
+          "遅延"
+        ],
+        "answer": 0,
+        "explanation_ja": "express strong interest in ～（～に強い関心を示す）という自然なコロケーション。"
+      }
+    ]
+  },
+  {
+    "id": "s676",
+    "docType": "記事",
+    "title": "市立劇場が聴覚補助システムを導入",
+    "passage": "Civic Theater Installs New Hearing-Loop System\nMORRISON — Audiences at the Morrison Civic Theater will soon experience clearer sound during plays and concerts. Last week, acoustic engineers finished wiring a magnetic hearing-loop system beneath the main auditorium floor, allowing patrons with compatible hearing aids to receive stage audio [1]. [2] Theater director Evelyn Morales said the upgrade was funded through a city accessibility grant and private donations from season subscribers. Guests who do not wear hearing aids may [3] portable headsets at the lobby coat check, as long as they return them at the end of the performance. The system makes its public [4] at Friday's symphony performance.",
+    "translation_ja": "市立劇場が新しい聴覚補助ループシステムを導入\n【モリソン】モリソン市立劇場の観客は、まもなく演劇やコンサートでより鮮明な音響を楽しめるようになります。先週、音響技術者が大ホールの床下に磁気ヒアリングループシステムの配線を完了し、対応する補聴器を使用する来場者が舞台の音声を直接受信できるようになりました。この技術により背景の雑音が抑えられ、どの席からでも台詞が聞き取りやすくなります。劇場のエヴリン・モラレス館長は、この改修は市のアクセシビリティ助成金と定期会員からの寄付金で賄われたと述べました。補聴器を着けていない来場者は、終演時に返却することを条件に、ロビーのクロークで携帯用ヘッドセットを借りられます。このシステムは金曜日の交響楽団公演で一般公開されます。",
+    "questions": [
+      {
+        "kind": "文法",
+        "choices": [
+          "directive",
+          "directly",
+          "direction",
+          "directed"
+        ],
+        "choices_ja": [
+          "指示（名詞）",
+          "直接（副詞）",
+          "方向（名詞）",
+          "指示された（過去分詞）"
+        ],
+        "answer": 1,
+        "explanation_ja": "動詞 receive stage audio を修飾する副詞 directly（直接）が入る。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Tickets for the winter ballet series sold out within two hours.",
+          "The lobby snack bar recently switched to paper beverage cups.",
+          "Acoustic engineers also redesigned the outdoor bandstand in Central Park.",
+          "This technology cuts background noise and makes dialogue easier to hear from any seat."
+        ],
+        "choices_ja": [
+          "冬のバレエ公演のチケットは2時間以内に完売しました。",
+          "ロビーの売店では最近、紙製の飲料カップに切り替えました。",
+          "音響技術者はセントラルパークの屋外音楽堂も再設計しました。",
+          "この技術により背景の雑音が抑えられ、どの席からでも台詞が聞き取りやすくなります。"
+        ],
+        "answer": 3,
+        "explanation_ja": "直前のヒアリングループ導入を受け、その具体的な効果（雑音低減・聞き取りやすさ）を説明する文が自然につながる。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "purchase",
+          "donate",
+          "borrow",
+          "repair"
+        ],
+        "choices_ja": [
+          "購入する",
+          "寄付する",
+          "借りる",
+          "修理する"
+        ],
+        "answer": 2,
+        "explanation_ja": "後ろに「終演時に返却すれば」という条件があるので、ヘッドセットを「借りる」の borrow が適切。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "deposit",
+          "debut",
+          "complaint",
+          "repair"
+        ],
+        "choices_ja": [
+          "預金",
+          "初公開・デビュー",
+          "苦情",
+          "修理"
+        ],
+        "answer": 1,
+        "explanation_ja": "make one's public debut（一般初公開される）という自然な表現。"
+      }
+    ]
+  },
+  {
+    "id": "s677",
+    "docType": "記事",
+    "title": "製紙会社が再生段ボール工場を増設",
+    "passage": "Alderbrook Paper Expands Recycled Packaging Plant\nPORTLAND — Responding to rising demand for plastic-free shipping boxes, Alderbrook Paper announced plans on Tuesday to add a forty-thousand-square-foot wing to its riverside recycling plant. The new production line will turn collected office paper and old cartons into sturdy corrugated mailers [1] cutting water consumption by twenty percent. [2] Company spokesperson David Okonkwo stated that hiring for thirty-five machine-operator and quality-control positions will begin next month. Local economic leaders praised the expansion, [3] it will keep millions of pounds of waste paper out of regional landfills each year. Construction is [4] to wrap up by late spring.",
+    "translation_ja": "アルダーブルック製紙が再生梱包材工場を増設\n【ポートランド】プラスチックを使わない配送箱の需要増加に応え、アルダーブルック製紙は火曜日、川沿いのリサイクル工場に4万平方フィートの新棟を増設する計画を発表しました。新生産ラインでは、回収されたオフィス用紙や古段ボールを丈夫な段ボール製発送箱へ加工しつつ、水使用量を20パーセント削減します。同社はこの新棟に最新の繊維洗浄装置を導入するため1,400万ドルを投じます。広報担当のデイビッド・オコンクウォ氏は、機械オペレーターと品質管理の計35名の採用を来月から開始すると述べました。地域の経済界の指導者たちは、毎年数百万ポンドの古紙を地域の埋立地から減らせるとしてこの増設を高く評価しました。工事は晩春までに完了する見込みです。",
+    "questions": [
+      {
+        "kind": "文法",
+        "choices": [
+          "during",
+          "until",
+          "while",
+          "because"
+        ],
+        "choices_ja": [
+          "～の間（前置詞）",
+          "～まで",
+          "～しながら",
+          "～なので"
+        ],
+        "answer": 2,
+        "explanation_ja": "現在分詞 cutting を導き「水使用量を20%削減しながら」を表す接続詞 while が適切。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "The firm is investing $14 million in modern fiber-cleaning machinery for the wing.",
+          "The riverfront walking trail will reopen after seasonal flood repairs.",
+          "Several downtown bookstores have switched to digital gift cards.",
+          "Postal shipping rates for overseas parcels rose slightly in January."
+        ],
+        "choices_ja": [
+          "同社はこの新棟に最新の繊維洗浄装置を導入するため1,400万ドルを投じます。",
+          "川沿いの遊歩道は季節的な洪水補修の後に再開されます。",
+          "ダウンタウンの複数の書店がデジタルギフトカードへ切り替えました。",
+          "海外小包の郵便配送料は1月にわずかに引き上げられました。"
+        ],
+        "answer": 0,
+        "explanation_ja": "新生産ラインの説明に続き、その投資額と導入設備を補足する文が記事の流れに最も合う。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "note",
+          "noted",
+          "noting",
+          "notable"
+        ],
+        "choices_ja": [
+          "述べる（原形）",
+          "述べた（過去形）",
+          "～と述べながら（現在分詞）",
+          "注目すべき（形容詞）"
+        ],
+        "answer": 2,
+        "explanation_ja": "カンマの後ろで分詞構文「～と指摘して・述べて」を作る現在分詞 noting が入る。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "forbidden",
+          "refused",
+          "forgotten",
+          "expected"
+        ],
+        "choices_ja": [
+          "禁止された",
+          "拒否された",
+          "忘れられた",
+          "見込まれている"
+        ],
+        "answer": 3,
+        "explanation_ja": "be expected to ～（～する見込みである）という定型表現。"
+      }
+    ]
+  },
+  {
+    "id": "s678",
+    "docType": "広告",
+    "title": "夜間簿記・会計資格講座のご案内",
+    "passage": "Advance Your Career with Evening Bookkeeping Classes!\nWhether you manage a small business or want to enter the accounting field, Birchwood Technical Institute offers a practical twelve-week bookkeeping certificate designed for working adults. Classes meet Tuesday and Thursday evenings from 6:30 to 9 P.M., [1] you can keep your daytime job without interruption. [2] Students practice payroll, tax preparation, and cloud accounting software using realistic business case studies. All textbooks and software licenses are [3] in the $500 tuition fee. Enroll by September 5 at birchwoodtech.example to secure your seat—class size is strictly [4] to eighteen students.",
+    "translation_ja": "夜間簿記講座でキャリアアップ！\n小規模事業を経営されている方も、会計分野への転職を目指す方も、バーチウッド技術学院では社会人向けに設計された実践的な12週間の簿記資格講座を開講しています。授業は火曜・木曜の午後6時30分から9時までなので、昼間の仕事を中断することなく受講できます。すべての授業は経験豊富な公認会計士が少人数で指導します。受講生は実務に即した事例を使って、給与計算、税務申告準備、クラウド会計ソフトを実践します。500ドルの受講料にはすべての教科書とソフト利用権が含まれています。定員は18名に厳しく制限されていますので、9月5日までに birchwoodtech.example からお申し込みください。",
+    "questions": [
+      {
+        "kind": "文法",
+        "choices": [
+          "unless",
+          "despite",
+          "so",
+          "although"
+        ],
+        "choices_ja": [
+          "～しない限り",
+          "～にもかかわらず",
+          "なので・そのため",
+          "～だけれども"
+        ],
+        "answer": 2,
+        "explanation_ja": "夜間に開講する「そのため」昼間の仕事を続けられる、という結果を表す接続詞 so が適切。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "The campus cafeteria closes at 4 P.M. on weekdays.",
+          "Parking permits for day students are sold in the main office.",
+          "Every class is taught in small groups by experienced certified accountants.",
+          "Graduates from last year's culinary program opened three local cafes."
+        ],
+        "choices_ja": [
+          "学内のカフェテリアは平日午後4時に閉店します。",
+          "昼間部学生向けの駐車許可証は事務室で販売されています。",
+          "すべての授業は経験豊富な公認会計士が少人数で指導します。",
+          "昨年の調理課程の卒業生は地元に3軒のカフェを開きました。"
+        ],
+        "answer": 2,
+        "explanation_ja": "授業時間割の説明に続き、講師陣と少人数指導という講座の強みを紹介する文が自然につながる。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "canceled",
+          "replaced",
+          "excluded",
+          "included"
+        ],
+        "choices_ja": [
+          "取り消された",
+          "交換された",
+          "除外された",
+          "含まれている"
+        ],
+        "answer": 3,
+        "explanation_ja": "教科書とソフト利用権が500ドルの受講料に「含まれている（included in）」という広告の定番表現。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "widened",
+          "doubled",
+          "limited",
+          "delayed"
+        ],
+        "choices_ja": [
+          "広げられた",
+          "2倍にされた",
+          "制限された",
+          "遅延した"
+        ],
+        "answer": 2,
+        "explanation_ja": "定員が18名に厳しく「制限されている（limited to eighteen students）」が文脈に合う。"
+      }
+    ]
+  },
+  {
+    "id": "s679",
+    "docType": "広告",
+    "title": "家庭用太陽光蓄電池の無料診断",
+    "passage": "Keep the Lights On with Sunward Home Battery Storage!\nTired of unexpected power outages disrupting your work-from-home day? Sunward Energy's compact wall-mounted battery stores excess daytime energy from your rooftop solar panels and automatically powers your home [1] the local grid goes down. Unlike noisy gas generators, our silent system requires zero fuel and virtually no routine [2]. [3] Every unit is backed by a ten-year performance warranty and monitored through an easy-to-use smartphone app. Call 555-0193 by June 30 to schedule a free home energy assessment and receive a $300 [4] on installation.",
+    "translation_ja": "サンワード家庭用蓄電池で停電時も安心！\n予期せぬ停電で在宅勤務が中断されることにうんざりしていませんか？サンワード・エナジーのコンパクトな壁掛け蓄電池は、屋根の太陽光パネルが昼間に発電した余剰電力を蓄え、地域の電力網が停止した瞬間に自動で自宅へ給電します。騒音の出るガス発電機とは異なり、当社の静音システムは燃料不要で、日常のメンテナンスもほとんどかかりません。認定技術者が通常1日で設置作業全体を完了します。すべての機種に10年間の性能保証が付いており、使いやすいスマートフォンアプリで状態を確認できます。6月30日までに555-0193へお電話のうえ無料診断をご予約いただくと、設置費用が300ドル割引になります。",
+    "questions": [
+      {
+        "kind": "文法",
+        "choices": [
+          "during",
+          "whenever",
+          "unless",
+          "despite"
+        ],
+        "choices_ja": [
+          "～の間",
+          "～するときはいつでも",
+          "～しない限り",
+          "～にもかかわらず"
+        ],
+        "answer": 1,
+        "explanation_ja": "「電力網が停止するときはいつでも」自動給電する、という接続詞 whenever が適切。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "permission",
+          "furniture",
+          "luggage",
+          "maintenance"
+        ],
+        "choices_ja": [
+          "許可",
+          "家具",
+          "手荷物",
+          "メンテナンス・保守"
+        ],
+        "answer": 3,
+        "explanation_ja": "燃料不要で日常の「メンテナンス（routine maintenance）」もほとんどかからない、が自然。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Certified technicians typically complete the entire installation in a single day.",
+          "Utility bills typically rise during the coldest weeks of January.",
+          "Our downtown showroom is closed on national holidays.",
+          "Commercial wind turbines are manufactured at our northern facility."
+        ],
+        "choices_ja": [
+          "認定技術者が通常1日で設置作業全体を完了します。",
+          "光熱費は通常、1月の最も寒い時期に上昇します。",
+          "ダウンタウンのショールームは祝日に休業いたします。",
+          "商業用風力タービンは北部の工場で製造されています。"
+        ],
+        "answer": 0,
+        "explanation_ja": "製品の利点説明に続き、導入の手軽さ（1日で設置完了）を述べる文が保証・申込案内へ自然につながる。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "penalty",
+          "invoice",
+          "signature",
+          "discount"
+        ],
+        "choices_ja": [
+          "違約金",
+          "請求書",
+          "署名",
+          "割引"
+        ],
+        "answer": 3,
+        "explanation_ja": "6月30日までの予約特典として設置費用の300ドル「割引（discount）」が文脈に合う。"
+      }
+    ]
+  },
+  {
+    "id": "s680",
+    "docType": "広告",
+    "title": "オフィス観葉植物レンタルサービス",
+    "passage": "Bring Natural Greenery to Your Workplace — Without the Hassle!\nStudies show that indoor plants brighten lobbies, reduce stress, and make meeting rooms more inviting for visiting clients. With Verdant Office Rentals, you never have to worry about watering, pruning, or replacing fading leaves. Our plant specialists visit your building once a week to keep every container healthy and [1]. [2] Monthly plans start at $95 for six medium potted plants, with custom ceramic planters available to match your interior design. Visit verdantoffice.example today to request a free on-site [3] and receive your first month at half [4].",
+    "translation_ja": "手間いらずで職場に自然な緑を！\n研究によると、観葉植物はロビーを明るくし、ストレスを和らげ、来訪する顧客にとって会議室をより心地よい空間にします。ヴァーダント・オフィス・レンタルなら、水やりや剪定、傷んだ葉の交換を心配する必要は一切ありません。当社の植物専門スタッフが週1回貴社を訪問し、すべての鉢植えを健康で生き生きとした状態に保ちます。万が一植物が弱ってしまった場合も、追加料金なしで速やかに交換いたします。月額プランは中型鉢植え6鉢で95ドルからで、内装に合わせた特注の陶器プランターもご用意しています。今すぐ verdantoffice.example で無料の現地相談をご依頼いただくと、初月半額でご利用いただけます。",
+    "questions": [
+      {
+        "kind": "語彙",
+        "choices": [
+          "fragile",
+          "vibrant",
+          "noisy",
+          "empty"
+        ],
+        "choices_ja": [
+          "壊れやすい",
+          "生き生きとした",
+          "騒がしい",
+          "空の"
+        ],
+        "answer": 1,
+        "explanation_ja": "keep every container healthy and vibrant（健康で生き生きとした状態に保つ）が最も自然。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Outdoor lawn mowing is offered from April through October.",
+          "Ceramic pots are shipped from our warehouse in three business days.",
+          "Office furniture must be cleared before carpet cleaning begins.",
+          "If any plant ever declines, we replace it promptly at no extra charge."
+        ],
+        "choices_ja": [
+          "屋外の芝刈りサービスは4月から10月まで提供しています。",
+          "陶器製の鉢は3営業日以内に倉庫から発送されます。",
+          "カーペット清掃を始める前にオフィス家具を移動する必要があります。",
+          "万が一植物が弱ってしまった場合も、追加料金なしで速やかに交換いたします。"
+        ],
+        "answer": 3,
+        "explanation_ja": "週1回のメンテナンス訪問に続き、植物が弱った際の無料交換保証を伝える文が自然につながる。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "complaint",
+          "consultation",
+          "departure",
+          "deduction"
+        ],
+        "choices_ja": [
+          "苦情",
+          "相談・コンサルテーション",
+          "出発",
+          "控除"
+        ],
+        "answer": 1,
+        "explanation_ja": "無料の現地「相談（on-site consultation）」を申し込む、が広告として適切。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "price",
+          "speed",
+          "height",
+          "weight"
+        ],
+        "choices_ja": [
+          "価格",
+          "速度",
+          "高さ",
+          "重さ"
+        ],
+        "answer": 0,
+        "explanation_ja": "at half price（半額で）という定型表現。"
+      }
+    ]
+  },
+  {
+    "id": "s681",
+    "docType": "広告",
+    "title": "季節タイヤ交換・保管サービス",
+    "passage": "Switch to Winter Tires Faster at Northstar Auto Care!\nDon't wait until the first snowfall to get your car ready for icy roads. At Northstar Auto Care, our certified mechanics can swap your all-season tires for winter treads in under forty-five minutes while you relax in our Wi-Fi lounge. Short on garage space at home? For just $50 per season, we clean, label, and [1] your off-season set in our climate-controlled warehouse [2] spring arrives. [3] Book your weekday appointment online at northstarauto.example and save $15 on a full four-tire changeover, plus receive a complimentary battery and brake [4].",
+    "translation_ja": "ノーススター・オートケアで冬用タイヤへの交換をもっと手軽に！\n初雪が降るまで、凍結路面への備えを先延ばしにしないでください。ノーススター・オートケアでは、Wi-Fi完備のラウンジでおくつろぎいただいている間に、認定整備士が45分未満でオールシーズンタイヤから冬用タイヤへ交換いたします。ご自宅のガレージに収納スペースが足りませんか？1シーズンわずか50ドルで、オフシーズン用タイヤを洗浄してラベルを付け、春が来るまで空調管理された倉庫で保管いたします。つまり、汚れて重いタイヤをもう二度とトランクに積み込む必要はありません。northstarauto.example から平日予約をしていただくと、4本交換が15ドル引きになり、無料のバッテリー・ブレーキ点検も付いてきます。",
+    "questions": [
+      {
+        "kind": "語彙",
+        "choices": [
+          "cancel",
+          "borrow",
+          "store",
+          "rent"
+        ],
+        "choices_ja": [
+          "取り消す",
+          "借りる",
+          "保管する",
+          "貸す"
+        ],
+        "answer": 2,
+        "explanation_ja": "自宅の収納スペース不足に応え、倉庫でオフシーズン用タイヤを「保管する（store）」が文脈に合う。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "since",
+          "during",
+          "among",
+          "until"
+        ],
+        "choices_ja": [
+          "～以来",
+          "～の間",
+          "～の中で",
+          "～まで"
+        ],
+        "answer": 3,
+        "explanation_ja": "「春が来るまで」倉庫で保管する、を表す接続詞 until が適切。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "All customers must bring their own spare wheel nuts to the shop.",
+          "We also sell bicycle helmets and camping lanterns at the front counter.",
+          "Winter wiper blades are currently out of stock until December.",
+          "That means you never have to lift dirty, heavy tires into your trunk again."
+        ],
+        "choices_ja": [
+          "お客様は全員、予備のホイールナットをご持参ください。",
+          "正面カウンターでは自転車用ヘルメットやキャンプ用ランタンも販売しています。",
+          "冬用ワイパーブレードは12月まで在庫切れとなっております。",
+          "つまり、汚れて重いタイヤをもう二度とトランクに積み込む必要はありません。"
+        ],
+        "answer": 3,
+        "explanation_ja": "直前のタイヤ保管サービスの紹介を受け、そのメリット（重いタイヤを自分で運ばずに済む）を述べる文が自然につながる。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "refund",
+          "delivery",
+          "inspection",
+          "donation"
+        ],
+        "choices_ja": [
+          "返金",
+          "配送",
+          "点検",
+          "寄付"
+        ],
+        "answer": 2,
+        "explanation_ja": "無料のバッテリー・ブレーキ「点検（inspection）」という自動車整備の定番表現。"
+      }
+    ]
+  },
+  {
+    "id": "s682",
+    "docType": "広告",
+    "title": "小規模事業者向けクラウド請求書ソフト",
+    "passage": "Get Paid Faster with LedgerBee Invoicing!\nSpending your Sunday afternoons chasing overdue client invoices? LedgerBee is a lightweight cloud invoicing tool built specifically for freelancers, studios, and small consultancies. Create branded estimates in seconds, convert approved quotes into invoices with one click, and set up polite automatic payment [1] so you never feel awkward following up. [2] LedgerBee syncs [3] with all major business bank accounts and exports tax-ready quarterly summaries for your accountant. Try every feature free for thirty days at ledgerbee.example—no credit card is [4] to start.",
+    "translation_ja": "レジャービー請求書ソフトで入金をもっとスムーズに！\n日曜日の午後を、期限切れの顧客請求書の催促に費やしていませんか？レジャービーは、フリーランスや制作スタジオ、小規模コンサルティング会社向けに特別設計された軽快なクラウド請求書ツールです。ロゴ入りの見積書を数秒で作成し、承認された見積もりをワンクリックで請求書へ変換、丁寧な自動支払いリマインダーを設定できるため、催促に気まずさを感じる必要はありません。クライアントは請求書リンクから直接、カードや銀行振込で安全に支払えます。レジャービーは主要な法人口座すべてとシームレスに連携し、税理士向けの四半期集計も出力できます。ledgerbee.example で全機能を30日間無料でお試しください（開始時にクレジットカードの登録は不要です）。",
+    "questions": [
+      {
+        "kind": "語彙",
+        "choices": [
+          "penalties",
+          "complaints",
+          "reminders",
+          "barriers"
+        ],
+        "choices_ja": [
+          "罰金",
+          "苦情",
+          "リマインダー・催促通知",
+          "障壁"
+        ],
+        "answer": 2,
+        "explanation_ja": "丁寧な自動支払い「リマインダー（payment reminders）」を設定できる、が文脈に合う。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Clients can pay securely by card or bank transfer right from the invoice link.",
+          "Our printed desk calendars are shipped nationwide every November.",
+          "Freelancers must file their annual returns before the April deadline.",
+          "LedgerBee offices are located on the fifth floor of the Harbor Tower."
+        ],
+        "choices_ja": [
+          "クライアントは請求書リンクから直接、カードや銀行振込で安全に支払えます。",
+          "当社の印刷版卓上カレンダーは毎年11月に全国発送されます。",
+          "フリーランスは4月の締切までに年次確定申告を行う必要があります。",
+          "レジャービーのオフィスはハーバータワーの5階にあります。"
+        ],
+        "answer": 0,
+        "explanation_ja": "請求書作成・自動リマインダーの機能紹介に続き、顧客側の支払い方法の簡便さを伝える文が自然につながる。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "seamless",
+          "seams",
+          "seaming",
+          "seamlessly"
+        ],
+        "choices_ja": [
+          "シームレスな（形容詞）",
+          "継ぎ目（複数名詞）",
+          "縫うこと",
+          "シームレスに（副詞）"
+        ],
+        "answer": 3,
+        "explanation_ja": "動詞 syncs を修飾する副詞 seamlessly（シームレスに・途切れなく）が入る。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "refunded",
+          "forgiven",
+          "required",
+          "delayed"
+        ],
+        "choices_ja": [
+          "返金された",
+          "許された",
+          "必要な",
+          "遅延した"
+        ],
+        "answer": 2,
+        "explanation_ja": "無料体験の開始にクレジットカードは「不要である（no credit card is required）」という定型表現。"
+      }
+    ]
+  },
+  {
+    "id": "s683",
+    "docType": "社内文書",
+    "title": "社用車の給油カード運用ルール",
+    "passage": "MEMORANDUM\nTo: All Field Sales Staff\nFrom: Fleet Operations\nDate: April 7\nSubject: Updated Company Fuel-Card Procedure\nStarting April 14, all employees driving company vehicles must use the new green FleetPass card whenever purchasing fuel. Each card is linked to a specific vehicle rather than an individual driver, [1] please keep it inside the glove compartment at all times. [2] At the pump, you will be prompted to enter your four-digit employee PIN and the vehicle's current odometer reading. Paper gas receipts are no longer needed for monthly expense reports, as transactions appear [3] on our accounting dashboard. Your old blue card will remain active as a backup [4] Friday, April 18; after that date, please return it to Fleet Operations.",
+    "translation_ja": "社内通達\n宛先: 外勤営業スタッフ各位\n差出人: 車両管理課\n日付: 4月7日\n件名: 社用車給油カード運用手順の改定について\n4月14日より、社用車を運転する全社員は給油の際、新しい緑色のフリートパス・カードを使用してください。各カードは運転者個人ではなく特定の車両に紐づいているため、常にグローブボックス内に保管してください。このカードは燃料購入専用であり、洗車や軽食には使用できません。給油機では、4桁の社員暗証番号と車両の現在の走行距離を入力するよう求められます。取引は経理ダッシュボードに自動で反映されるため、月次経費報告への紙のガソリン領収書の添付は不要となります。古い青いカードは予備として4月18日（金）まで有効ですが、その日を過ぎましたら車両管理課へご返却ください。",
+    "questions": [
+      {
+        "kind": "文法",
+        "choices": [
+          "but",
+          "or",
+          "so",
+          "yet"
+        ],
+        "choices_ja": [
+          "しかし",
+          "または",
+          "そのため",
+          "それでも"
+        ],
+        "answer": 2,
+        "explanation_ja": "特定の車両に紐づいている「そのため」常にグローブボックスに保管してほしい、という因果の so が適切。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Parking spaces in the north garage will be repainted this weekend.",
+          "New sales representatives must complete a defensive-driving course.",
+          "Fuel prices at highway rest stops tend to rise during summer holidays.",
+          "The card is strictly for fuel purchases and may not be used for car washes or snacks."
+        ],
+        "choices_ja": [
+          "北駐車場の駐車区画は今週末に塗り直されます。",
+          "新入りの営業担当者は安全運転講習を修了する必要があります。",
+          "高速道路のサービスエリアの燃料価格は夏休み期間に上昇しがちです。",
+          "このカードは燃料購入専用であり、洗車や軽食には使用できません。"
+        ],
+        "answer": 3,
+        "explanation_ja": "カードの保管ルールの後、利用範囲の制限を補足する文が給油機での操作手順へ自然につながる。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "automatic",
+          "automation",
+          "automate",
+          "automatically"
+        ],
+        "choices_ja": [
+          "自動の（形容詞）",
+          "自動化（名詞）",
+          "自動化する（動詞）",
+          "自動的に（副詞）"
+        ],
+        "answer": 3,
+        "explanation_ja": "動詞 appear を修飾する副詞 automatically（自動的に）が入る。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "by",
+          "from",
+          "until",
+          "since"
+        ],
+        "choices_ja": [
+          "～までに（期限）",
+          "～から",
+          "～まで（継続）",
+          "～以来"
+        ],
+        "answer": 2,
+        "explanation_ja": "remain active（有効であり続ける）という状態が4月18日「まで」続くので until が適切。by は「～までに」と動作の期限を表すため合わない。"
+      }
+    ]
+  },
+  {
+    "id": "s684",
+    "docType": "社内文書",
+    "title": "会議室予約の延長と引き継ぎ",
+    "passage": "MEMORANDUM\nTo: All Headquarters Staff\nFrom: Workplace Services\nSubject: Extending Meeting-Room Bookings\nSeveral teams have told us that they often need a few more minutes to finish a meeting but do not know whether another group is waiting. Starting next Monday, the wall screen in each meeting room will let you [1] your booking on the spot. Ten minutes before your meeting is due to end, the screen will show whether the room is free for the next half hour. [2] If another team has booked the room, however, the screen will display that team's name, and you will need to [3] the room on time. Before you go, please wipe the whiteboard and put the chairs back in place so that everything is [4] for the next group.",
+    "translation_ja": "社内通達\n宛先: 本社社員各位\n差出人: 職場環境サービス課\n件名: 会議室予約の延長について\n会議を終えるのにあと数分必要なことがよくあるものの、次のグループが待っているかどうかがわからない、という声が複数のチームから寄せられています。来週月曜日より、各会議室の壁面画面で、その場で予約を延長できるようになります。会議の終了予定時刻の10分前に、その後の30分間に部屋が空いているかどうかが画面に表示されます。空いている場合は、画面を1回タップするだけで予約が30分延長されます。一方、別のチームが予約している場合は、画面にそのチーム名が表示されますので、時間どおりに部屋を空けてください。退室の前に、次のグループのためにすべての準備が整った状態になるよう、ホワイトボードを拭き、椅子を元の位置に戻してください。",
+    "questions": [
+      {
+        "kind": "文法",
+        "choices": [
+          "extends",
+          "extending",
+          "extend",
+          "extension"
+        ],
+        "choices_ja": [
+          "延長する（三単現）",
+          "延長すること（動名詞・現在分詞）",
+          "延長する（原形）",
+          "延長（名詞）"
+        ],
+        "answer": 2,
+        "explanation_ja": "let＋人＋動詞の原形（人が～できるようにする）の形なので、原形 extend が入る。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Video projectors in Rooms A and B were replaced with brighter models at the end of last winter.",
+          "Visitors from partner firms must sign in at the lobby security desk.",
+          "If it is, one tap on the screen adds thirty minutes to your booking.",
+          "As a result, meetings may no longer be held on that floor in the afternoon."
+        ],
+        "choices_ja": [
+          "会議室AとBのプロジェクターは、昨冬の終わりに、より明るい機種に交換されました。",
+          "提携企業の来訪者はロビーの警備デスクで受付をする必要があります。",
+          "空いている場合は、画面を1回タップするだけで予約が30分延長されます。",
+          "その結果、午後にその階で会議を開くことはできなくなります。"
+        ],
+        "answer": 2,
+        "explanation_ja": "直前の「部屋が空いているかどうか」を If it is（空いている場合は）で受け、直後の「別のチームが予約している場合は、一方で」と対になる文が自然につながる。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "decorate",
+          "reserve",
+          "inspect",
+          "vacate"
+        ],
+        "choices_ja": [
+          "飾りつける",
+          "予約する",
+          "点検する",
+          "（部屋などを）空ける"
+        ],
+        "answer": 3,
+        "explanation_ja": "次のチームの予約が入っている場合なので、時間どおりに部屋を「空ける」の vacate が適切。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "ready",
+          "famous",
+          "responsible",
+          "similar"
+        ],
+        "choices_ja": [
+          "準備ができた",
+          "有名な",
+          "責任がある",
+          "似ている"
+        ],
+        "answer": 0,
+        "explanation_ja": "ホワイトボードを拭き椅子を戻すのは、次のグループのために「準備ができた」状態にするためなので ready が適切。"
+      }
+    ]
+  },
+  {
+    "id": "s685",
+    "docType": "社内文書",
+    "title": "取引先からの贈答品受領ガイドライン",
+    "passage": "MEMORANDUM\nTo: All Employees\nFrom: Legal and Compliance Office\nSubject: Annual Reminder on Vendor Gifts\nAs the year-end holiday season approaches, we would like to remind everyone of our policy regarding gifts from suppliers and clients. Employees may accept modest promotional items—such as calendars, pens, or shared office snacks—valued at $50 or [1]. Cash, gift cards, and event tickets, [2], must always be politely declined regardless of their dollar amount. [3] If an item exceeding our limit arrives by courier, please notify the Compliance Office so we can return it with a courteous note or donate it to our company charity drive. Thank you for helping uphold our [4] standards.",
+    "translation_ja": "社内通達\n宛先: 全社員各位\n差出人: 法務・コンプライアンス室\n件名: 取引先からの贈答品に関する年次リマインダー\n年末のホリデーシーズンが近づくにあたり、仕入先や顧客からの贈答品に関する社内規定を改めてお知らせいたします。社員は、カレンダー、ペン、職場で分け合う菓子など、50ドル以下のささやかな販促品であれば受け取ることができます。しかしながら、現金、ギフトカード、イベントチケットは金額にかかわらず常に丁重にお断りしなければなりません。迷った場合は、品物を受け取る前に上司または当室へご相談ください。上限を超える品が宅配便で届いた場合は、丁重な手紙を添えて返送するか社内チャリティ活動へ寄付できるよう、コンプライアンス室へお知らせください。当社の倫理基準の維持にご協力いただきありがとうございます。",
+    "questions": [
+      {
+        "kind": "文法",
+        "choices": [
+          "few",
+          "less",
+          "least",
+          "lesser"
+        ],
+        "choices_ja": [
+          "少ない（可算）",
+          "以下・より少ない（or less）",
+          "最も少ない",
+          "より小さい（限定形容詞）"
+        ],
+        "answer": 1,
+        "explanation_ja": "$50 or less（50ドル以下）という金額を表す定型表現。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "therefore",
+          "besides",
+          "however",
+          "similarly"
+        ],
+        "choices_ja": [
+          "したがって",
+          "その上",
+          "しかしながら",
+          "同様に"
+        ],
+        "answer": 2,
+        "explanation_ja": "前文の「受け取れるもの」と対比して、現金・ギフトカード等は「しかしながら」常に断る必要がある、の however が適切。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "The annual company holiday dinner will be held on December 12.",
+          "Supplier invoices for December must be submitted before the twentieth.",
+          "Whenever you are uncertain, please consult your manager or our office before accepting an item.",
+          "Our charity drive collected over two hundred winter coats last year."
+        ],
+        "choices_ja": [
+          "恒例の社内忘年会は12月12日に開催されます。",
+          "12月分の取引先請求書は20日までに提出する必要があります。",
+          "迷った場合は、品物を受け取る前に上司または当室へご相談ください。",
+          "昨年のチャリティ活動では200着以上の冬用コートが集まりました。"
+        ],
+        "answer": 2,
+        "explanation_ja": "受領可否の基準を示した直後に、判断に迷った際の相談先を案内する文が自然につながる。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "seasonal",
+          "mechanical",
+          "tropical",
+          "ethical"
+        ],
+        "choices_ja": [
+          "季節的な",
+          "機械的な",
+          "熱帯の",
+          "倫理的な"
+        ],
+        "answer": 3,
+        "explanation_ja": "法務・コンプライアンス室の贈答品規定の締めくくりとして「倫理基準（ethical standards）」が最も適切。"
+      }
+    ]
+  },
+  {
+    "id": "s686",
+    "docType": "社内文書",
+    "title": "悪天候時のリモート勤務方針",
+    "passage": "MEMORANDUM\nTo: All Regional Office Staff\nFrom: Human Resources\nSubject: Severe Weather Remote-Work Guidelines\nWith winter storms forecast over the coming weeks, we want to clarify how weather closures are handled at our regional offices. Employee safety always comes first. Whenever local transit agencies suspend rail service or issue a severe road advisory, all office-based staff are [1] to work remotely for the day without using paid leave. [2] Closure decisions will be announced by 6:30 A.M. via our text alert system and posted on the staff portal. Employees whose duties require on-site equipment should coordinate with their supervisors to [3] their on-site shifts to a later date. Please verify that your mobile number is up to [4] in the HR directory today.",
+    "translation_ja": "社内通達\n宛先: 地域オフィス全社員各位\n差出人: 人事部\n件名: 悪天候時のリモート勤務ガイドライン\n今後数週間にわたり冬の嵐が予報されているため、各地域オフィスでの荒天時閉鎖の扱いについて明確にお知らせいたします。社員の安全が常に最優先です。地元の交通機関が鉄道運行を見合わせるか、重大な道路警報を発令した場合、オフィス勤務の全社員は有給休暇を消化することなく、その日はリモート勤務することが推奨されます。悪天候が予報されているときは、社用ノートパソコンと充電器を忘れずに自宅へ持ち帰ってください。閉鎖の判断は午前6時30分までにSMS通知システムおよび社員ポータルで発表されます。現場の機器が必要な業務の社員は、現場でのシフトを後日に延期できるよう上司と調整してください。本日中に人事ディレクトリの携帯電話番号が最新であることをご確認ください。",
+    "questions": [
+      {
+        "kind": "語彙",
+        "choices": [
+          "forbidden",
+          "charged",
+          "encouraged",
+          "delayed"
+        ],
+        "choices_ja": [
+          "禁止されている",
+          "請求される",
+          "推奨される",
+          "遅らされる"
+        ],
+        "answer": 2,
+        "explanation_ja": "安全最優先のため、悪天候時は有給を使わずリモート勤務することが「推奨される（encouraged）」が文脈に合う。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "The building's heating system is inspected every October.",
+          "Paid vacation requests for spring should be submitted in February.",
+          "Snow shovels and rock salt are stored beside the loading dock.",
+          "Please remember to take your work laptop and charger home whenever rough weather is forecast."
+        ],
+        "choices_ja": [
+          "ビルの暖房設備は毎年10月に点検されています。",
+          "春の有給休暇申請は2月中に提出してください。",
+          "雪かきスコップと融雪塩は荷捌き場の横に保管されています。",
+          "悪天候が予報されているときは、社用ノートパソコンと充電器を忘れずに自宅へ持ち帰ってください。"
+        ],
+        "answer": 3,
+        "explanation_ja": "悪天候時のリモート勤務方針に続き、事前の準備（ノートパソコンと充電器の持ち帰り）を呼びかける文が自然。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "postpone",
+          "cancel",
+          "ignore",
+          "publish"
+        ],
+        "choices_ja": [
+          "延期する",
+          "取り消す",
+          "無視する",
+          "公開する"
+        ],
+        "answer": 0,
+        "explanation_ja": "後ろに to a later date（後日に）があるので、現場でのシフトを後日に「延期する」の postpone が適切。cancel（取り消す）では「後日に」とつながらない。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "time",
+          "day",
+          "date",
+          "hour"
+        ],
+        "choices_ja": [
+          "時間",
+          "日",
+          "日付（up to date＝最新の）",
+          "時"
+        ],
+        "answer": 2,
+        "explanation_ja": "up to date（最新の状態である）という定型表現。"
+      }
+    ]
+  },
+  {
+    "id": "s687",
+    "docType": "社内文書",
+    "title": "社内メンター制度の参加者募集",
+    "passage": "MEMORANDUM\nTo: All Full-Time Employees\nFrom: Talent Development Team\nSubject: Spring Peer Mentorship Program\nApplications are now open for our annual six-month Peer Mentorship Program, which pairs experienced staff members with colleagues eager to develop new career skills. Participating pairs commit to meeting for at least one hour each month—either in person or over video—to discuss project goals, leadership habits, and cross-department [1]. [2] Both mentors and mentees consistently report stronger workplace connections and higher job satisfaction after completing the cycle. Anyone who has been with the company for at least six months is [3] to apply. Please complete the brief matching survey on the intranet [4] March 21.",
+    "translation_ja": "社内通達\n宛先: 正社員各位\n差出人: 人材開発チーム\n件名: 春季ピア・メンター制度のご案内\n経験豊富な社員と新しいキャリアスキルの習得を目指す同僚をペアにする、恒例の6か月間ピア・メンター制度の応募受付を開始しました。参加ペアは、対面またはビデオ通話で毎月最低1時間面談し、プロジェクト目標やリーダーシップの習慣、部門横断の連携について話し合います。当チームは各ペアを支援するため、毎月、話題のヒントと短い振り返りガイドを提供します。メンター・メンティーの双方から、プログラム修了後に職場のつながりが強まり仕事への満足度が高まったとの声が継続的に寄せられています。勤続6か月以上の社員であればどなたでも応募資格があります。3月21日までにイントラネット上の簡単なマッチングアンケートにご回答ください。",
+    "questions": [
+      {
+        "kind": "語彙",
+        "choices": [
+          "collaboration",
+          "construction",
+          "transportation",
+          "refrigeration"
+        ],
+        "choices_ja": [
+          "連携・協働",
+          "建設",
+          "輸送",
+          "冷蔵"
+        ],
+        "answer": 0,
+        "explanation_ja": "cross-department collaboration（部門横断の連携）が社内メンター制度の話題として最も自然。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Annual performance bonuses are distributed during the final week of December.",
+          "Our team provides monthly conversation prompts and brief reflection guides to support each pair.",
+          "New interns will attend a separate orientation session in early June.",
+          "Video conferencing rooms on the fourth floor require a key card."
+        ],
+        "choices_ja": [
+          "年次業績賞与は12月の最終週に支給されます。",
+          "当チームは各ペアを支援するため、毎月、話題のヒントと短い振り返りガイドを提供します。",
+          "新しいインターンは6月初旬に別のオリエンテーションに参加します。",
+          "4階のビデオ会議室にはカードキーが必要です。"
+        ],
+        "answer": 1,
+        "explanation_ja": "月1時間の面談内容の説明に続き、人材開発チームからの支援（話題のヒント等）を紹介する文が自然につながる。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "crowded",
+          "fragile",
+          "eligible",
+          "silent"
+        ],
+        "choices_ja": [
+          "混雑した",
+          "壊れやすい",
+          "資格がある",
+          "静かな"
+        ],
+        "answer": 2,
+        "explanation_ja": "be eligible to apply（応募資格がある）という定型表現。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "during",
+          "until",
+          "since",
+          "by"
+        ],
+        "choices_ja": [
+          "～の間",
+          "～まで（継続）",
+          "～以来",
+          "～までに（期限）"
+        ],
+        "answer": 3,
+        "explanation_ja": "アンケートの回答期限「3月21日までに」を表す前置詞 by が適切。"
+      }
+    ]
+  },
+  {
+    "id": "s688",
+    "docType": "案内",
+    "title": "科学館プラネタリウム来館案内",
+    "passage": "Visitor Guide: Starlight Planetarium Dome\nWelcome to the Starlight Planetarium at the Brookfield Science Museum! Shows run every hour on the half hour from 10:30 A.M. to 4:30 P.M. Because the theater doors close [1] when the projection begins, please arrive in the waiting lobby at least ten minutes early. [2] Seating is unassigned, and all rows offer a clear view of the overhead dome. To preserve the dark viewing environment, guests are asked to switch mobile phones to silent mode and keep screens turned [3] throughout the forty-minute program. Strollers may be parked in the supervised area [4] the dome entrance.",
+    "translation_ja": "来館案内：スターライト・プラネタリウムドーム\nブルックフィールド科学館のスターライト・プラネタリウムへようこそ！上映は午前10時30分から午後4時30分まで、毎時30分に開始します。投影が始まると劇場のドアが時間どおりに閉まるため、開始の少なくとも10分前までに待機ロビーへお越しください。ドームの照明が暗くなった後の途中入場はできません。座席は自由席で、どの列からも頭上のドームをはっきりとご覧いただけます。暗い鑑賞環境を保つため、40分間のプログラム中は携帯電話をマナーモードにし、画面を消したままにしてください。ベビーカーはドーム入口の外側にある係員常駐エリアにお預けいただけます。",
+    "questions": [
+      {
+        "kind": "文法",
+        "choices": [
+          "prompt",
+          "prompting",
+          "promptness",
+          "promptly"
+        ],
+        "choices_ja": [
+          "迅速な（形容詞）",
+          "促すこと",
+          "迅速さ（名詞）",
+          "時間どおりに（副詞）"
+        ],
+        "answer": 3,
+        "explanation_ja": "動詞 close を修飾する副詞 promptly（時間どおりに・きっかりに）が入る。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "The museum gift shop carries astronomy books and glow-in-the-dark star maps.",
+          "Annual science memberships include free admission to traveling exhibits.",
+          "Outdoor telescope viewing is held on clear Friday nights in July.",
+          "Late entry is not permitted once the dome lights dim."
+        ],
+        "choices_ja": [
+          "ミュージアムショップでは天文学の本や蓄光星図を販売しています。",
+          "年間科学会員には特別展の無料入場が含まれます。",
+          "晴れた7月の金曜夜には屋外天体望遠鏡観察会が開かれます。",
+          "ドームの照明が暗くなった後の途中入場はできません。"
+        ],
+        "answer": 3,
+        "explanation_ja": "投影開始と同時にドアが閉まるため10分前到着を求める直後に、途中入場不可を補足する文が自然につながる。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "off",
+          "up",
+          "under",
+          "along"
+        ],
+        "choices_ja": [
+          "消して（turned off）",
+          "上へ",
+          "下へ",
+          "沿って"
+        ],
+        "answer": 0,
+        "explanation_ja": "暗い鑑賞環境を保つため、画面を「消したまま（turned off）」にする、が適切。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "among",
+          "during",
+          "outside",
+          "between"
+        ],
+        "choices_ja": [
+          "～の中で",
+          "～の間",
+          "～の外側に",
+          "～の間に"
+        ],
+        "answer": 2,
+        "explanation_ja": "ベビーカーをドーム入口の「外側の（outside）」エリアに停める、が文脈に合う。"
+      }
+    ]
+  },
+  {
+    "id": "s689",
+    "docType": "案内",
+    "title": "陶芸スタジオ初心者体験教室の案内",
+    "passage": "Getting Ready for Your Intro to Wheel-Throwing Class\nWe are excited to welcome you to Clayworks Studio for your two-hour beginner pottery session! All clay, tools, and cotton aprons are [1] at your workbench, so you do not need to bring any supplies. Because wheel throwing can get splashy, we recommend wearing comfortable clothing with short sleeves and tying back long hair. [2] At the end of class, you will pick your favorite piece for our technicians to glaze and kiln-fire. Finished bowls or mugs are typically ready for [3] within three weeks, and we will notify you [4] e-mail as soon as yours can be collected at our front desk.",
+    "translation_ja": "ろくろ入門体験教室への準備案内\nクレイワークス・スタジオの2時間初心者陶芸セッションへお迎えできることを楽しみにしております！粘土、道具、綿のエプロンはすべて作業台にご用意していますので、持ち物は不要です。ろくろ作業では水しぶきが飛ぶことがあるため、半袖の動きやすい服装でお越しいただき、長い髪はまとめることをお勧めします。ざらついた粘土で傷つかないよう、指輪や腕時計も外してください。教室の最後に、スタッフが施釉して窯焼きするお気に入りの1点をお選びいただきます。完成したボウルやマグカップは通常3週間以内に受け取り可能となり、フロントでお受け取りいただけるようになり次第、メールでお知らせいたします。",
+    "questions": [
+      {
+        "kind": "語彙",
+        "choices": [
+          "canceled",
+          "provided",
+          "borrowed",
+          "charged"
+        ],
+        "choices_ja": [
+          "取り消された",
+          "用意されている",
+          "借りられた",
+          "請求された"
+        ],
+        "answer": 1,
+        "explanation_ja": "持ち物不要とあるため、粘土や道具はすべて作業台に「用意されている（provided）」が適切。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Advanced ceramic artists may rent private shelving by the month.",
+          "Please also remove rings and wristwatches so they do not get scratched by gritty clay.",
+          "Our studio gift certificates never expire and can be redeemed online.",
+          "Local cafes use handmade mugs crafted by our senior instructors."
+        ],
+        "choices_ja": [
+          "上級陶芸家は月単位で専用の棚を借りることができます。",
+          "ざらついた粘土で傷つかないよう、指輪や腕時計も外してください。",
+          "スタジオのギフト券に有効期限はなく、オンラインで利用できます。",
+          "地元のカフェでは当スタジオの上級講師が作ったマグカップを使用しています。"
+        ],
+        "answer": 1,
+        "explanation_ja": "服装と髪型の注意事項に続き、指輪・腕時計を外すよう促す文が自然な流れになる。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "admission",
+          "refund",
+          "repair",
+          "pickup"
+        ],
+        "choices_ja": [
+          "入場",
+          "返金",
+          "修理",
+          "受け取り"
+        ],
+        "answer": 3,
+        "explanation_ja": "作品をフロントで受け取れるようになったら知らせるとあるので、3週間以内に「受け取り可能（ready for pickup）」になる、が適切。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "in",
+          "by",
+          "on",
+          "to"
+        ],
+        "choices_ja": [
+          "～の中に",
+          "～で（手段）",
+          "～の上に",
+          "～へ"
+        ],
+        "answer": 1,
+        "explanation_ja": "notify ～ by e-mail（メールで～に知らせる）という、連絡手段を表す前置詞 by が入る。"
+      }
+    ]
+  },
+  {
+    "id": "s690",
+    "docType": "案内",
+    "title": "市民ハーフマラソン大会ランナー受付案内",
+    "passage": "Runner Packet Pickup Guide — Autumn River Half Marathon\nCongratulations on registering for Sunday's Autumn River Half Marathon! All participants must pick up their race bib, timing chip, and commemorative shirt at the Riverfront Convention Hall on Friday or Saturday between 10 A.M. and 6 P.M. [1] Please bring a valid photo ID and your digital confirmation barcode to speed up check-in. If you cannot attend in person, a friend may [2] your packet by presenting a signed permission note along with a copy of your ID. On race morning, gear-check trucks will open at 6 A.M. [3] the starting corral and close [4] fifteen minutes before the 7:30 A.M. start.",
+    "translation_ja": "ランナー受付キット受け取り案内 — オータム・リバー・ハーフマラソン\n日曜日のオータム・リバー・ハーフマラソンへのご登録おめでとうございます！参加者は全員、金曜日または土曜日の午前10時から午後6時の間に、リバーフロント・コンベンションホールにてゼッケン、計測チップ、記念Tシャツを受け取ってください。大会当日の朝には受付キットの配布は行いませんのでご注意ください。受付をスムーズにするため、有効な写真付き身分証明書とデジタル確認バーコードをご持参ください。ご本人が来場できない場合は、署名入りの委任状と身分証のコピーを提示すればご友人が代理で受け取ることができます。当日朝は、手荷物預かりトラックが午前6時にスタートエリア付近で受付を開始し、7時30分のスタートのちょうど15分前に締め切られます。",
+    "questions": [
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Water stations will be positioned every two miles along the riverfront course.",
+          "Local hotels offer late checkout for visiting marathon participants.",
+          "Finishers will receive an engraved medal and fresh fruit past the finish line.",
+          "Please note that no race packets will be distributed on race morning."
+        ],
+        "choices_ja": [
+          "川沿いのコースには2マイルごとに給水所が設置されます。",
+          "地元のホテルでは遠方からのマラソン参加者にレイトチェックアウトを提供しています。",
+          "完走者にはフィニッシュラインの先で刻印入りメダルと新鮮な果物が贈られます。",
+          "大会当日の朝には受付キットの配布は行いませんのでご注意ください。"
+        ],
+        "answer": 3,
+        "explanation_ja": "金曜・土曜の受け取り日時の案内に続き、当日朝の受け取り不可を明記する文が自然につながる。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "collect",
+          "delay",
+          "design",
+          "cancel"
+        ],
+        "choices_ja": [
+          "受け取る",
+          "遅らせる",
+          "設計する",
+          "取り消す"
+        ],
+        "answer": 0,
+        "explanation_ja": "本人が来られない場合、友人が代理でキットを「受け取る（collect）」ことができる。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "until",
+          "near",
+          "during",
+          "without"
+        ],
+        "choices_ja": [
+          "～まで",
+          "～の近くに",
+          "～の間",
+          "～なしで"
+        ],
+        "answer": 1,
+        "explanation_ja": "スタートエリア「付近（near the starting corral）」に手荷物預かりトラックが開く、という場所の前置詞。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "exact",
+          "exactly",
+          "exacting",
+          "exactness"
+        ],
+        "choices_ja": [
+          "正確な（形容詞）",
+          "ちょうど（副詞）",
+          "厳しい（形容詞）",
+          "正確さ（名詞）"
+        ],
+        "answer": 1,
+        "explanation_ja": "fifteen minutes before を修飾する副詞 exactly（ちょうど15分前に）が入る。"
+      }
+    ]
+  },
+  {
+    "id": "s691",
+    "docType": "案内",
+    "title": "歴史地区の夜間ランタンツアー案内",
+    "passage": "Old Town Evening Lantern Walk — Guest Information\nThank you for booking our ninety-minute Evening Lantern Walk through Old Town's cobblestone alleys! Your tour departs from the stone fountain in Guild Square at 7 P.M. sharp, rain or shine. Because the route covers roughly one and a half miles over uneven brick paths, we strongly [1] wearing sturdy walking shoes and bringing a light jacket. Each guest will be handed a battery-powered brass lantern to illuminate the historic plaques along the way. [2] Tour groups are limited [3] fifteen participants so everyone can hear our historian's stories without crowding. Tickets may be rescheduled free of charge up to twenty-four hours [4] departure.",
+    "translation_ja": "旧市街ナイト・ランタンウォーク — 参加者案内\n旧市街の石畳の路地を巡る90分間のナイト・ランタンウォークをご予約いただき、ありがとうございます！ツアーは雨天決行で、午後7時ちょうどにギルド広場の石の噴水前から出発します。コースは凹凸のあるレンガ道を約1.5マイル歩くため、歩きやすい丈夫な靴を履き、薄手の上着をお持ちになることを強くお勧めします。参加者全員に電池式の真鍮ランタンをお渡しし、道中の歴史銘板を照らしながら進みます。ガイドがこれらの銘板のいくつかで立ち止まり、そこに記された出来事を解説します。混雑せず全員が歴史ガイドの話を聞けるよう、各グループの定員は15名までに制限されています。チケットは出発24時間前まで無料で日程変更が可能です。",
+    "questions": [
+      {
+        "kind": "語彙",
+        "choices": [
+          "refuse",
+          "recommend",
+          "cancel",
+          "postpone"
+        ],
+        "choices_ja": [
+          "断る",
+          "勧める",
+          "取り消す",
+          "延期する"
+        ],
+        "answer": 1,
+        "explanation_ja": "凹凸のある道を歩くため丈夫な靴と上着を強く「お勧めする（strongly recommend）」が自然。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Your guide will stop at several of these plaques to explain the events they commemorate.",
+          "Local bakeries open at 6 A.M. with fresh sourdough.",
+          "Parking garages near the square, including the one beside the town hall, close at midnight on Sundays.",
+          "The city ferry terminal is located six blocks south of Guild Square."
+        ],
+        "choices_ja": [
+          "ガイドがこれらの銘板のいくつかで立ち止まり、そこに記された出来事を解説します。",
+          "地元のベーカリーは朝6時に焼きたてのサワードウで開店します。",
+          "町役場の隣を含む広場近くの立体駐車場は、日曜日の深夜0時に閉まります。",
+          "市営フェリーターミナルはギルド広場から南へ6ブロックの所にあります。"
+        ],
+        "answer": 0,
+        "explanation_ja": "直前の the historic plaques を these plaques で受け、ガイドの解説を述べて次文の our historian's stories につながる文が自然。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "by",
+          "at",
+          "for",
+          "to"
+        ],
+        "choices_ja": [
+          "～によって",
+          "～で",
+          "～のために",
+          "～に（limited to）"
+        ],
+        "answer": 3,
+        "explanation_ja": "be limited to ～（～に制限されている）という定型表現。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "after",
+          "during",
+          "among",
+          "before"
+        ],
+        "choices_ja": [
+          "～の後",
+          "～の間",
+          "～の中で",
+          "～の前に"
+        ],
+        "answer": 3,
+        "explanation_ja": "出発の24時間「前まで（up to twenty-four hours before departure）」無料で変更できる。"
+      }
+    ]
+  },
+  {
+    "id": "s692",
+    "docType": "手紙",
+    "title": "月刊誌の定期購読更新のご案内",
+    "passage": "Northern Trail Magazine\n410 Pinecrest Way, Duluth\nDear Subscriber,\nYour twelve-month print and digital subscription to Northern Trail Magazine is set to expire with the upcoming October issue. We hope you have enjoyed our seasonal hiking maps, gear reviews, and conservation features throughout the year. [1] To continue receiving every monthly edition without [2], please renew by September 25 using the enclosed postage-paid card or by visiting northerntrailmag.example. Subscribers who renew for two years will save twenty percent on the standard annual rate and receive our pocket regional trail guide [3] no additional cost. Thank you for [4] a loyal reader.\nWarmly,\nHannah Lind, Circulation Director",
+    "translation_ja": "ノーザン・トレイル・マガジン\nダルース、パインクレスト・ウェイ410番地\n定期購読者の皆様へ\nノーザン・トレイル・マガジンの12か月間の紙版・デジタル版定期購読は、次号の10月号をもって満了となります。この1年間、季節のハイキング地図、ギアレビュー、自然保護特集をお楽しみいただけていれば幸いです。来年の号では、まったく新しい国立公園の地図や冬季キャンプガイドを特集します。毎月の号を途切れることなく引き続きお受け取りいただくため、同封の切手不要ハガキまたは northerntrailmag.example にて9月25日までに更新手続きを行ってください。2年契約で更新された購読者様には、通常年会費の20パーセント割引に加え、追加料金なしでポケット版地域トレイルガイドを進呈いたします。日頃のご愛読に感謝申し上げます。\n敬具\nハンナ・リンド、販売局長",
+    "questions": [
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Next year's issues will feature brand-new national park maps and winter camping guides.",
+          "Our printing press was relocated to a new warehouse in 2018.",
+          "Advertisers must submit camera-ready artwork six weeks before publication.",
+          "Back issues from previous decades are archived at the city library."
+        ],
+        "choices_ja": [
+          "来年の号では、まったく新しい国立公園の地図や冬季キャンプガイドを特集します。",
+          "当社の印刷工場は2018年に新しい倉庫へ移転しました。",
+          "広告主は発行6週間前までに完全版下データを提出する必要があります。",
+          "過去のバックナンバーは市立図書館に保管されています。"
+        ],
+        "answer": 0,
+        "explanation_ja": "今年の特集を楽しんだか尋ねた直後に、来年の見どころを伝えて更新意欲を高める文が最も自然。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "permission",
+          "reservation",
+          "luggage",
+          "interruption"
+        ],
+        "choices_ja": [
+          "許可",
+          "予約",
+          "手荷物",
+          "中断"
+        ],
+        "answer": 3,
+        "explanation_ja": "without interruption（途切れることなく）定期購読を継続する、という定型表現。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "on",
+          "in",
+          "at",
+          "by"
+        ],
+        "choices_ja": [
+          "～の上に",
+          "～の中に",
+          "～で（at no additional cost）",
+          "～によって"
+        ],
+        "answer": 2,
+        "explanation_ja": "at no additional cost（追加料金なしで）という定型表現。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "be",
+          "been",
+          "to be",
+          "being"
+        ],
+        "choices_ja": [
+          "原形",
+          "過去分詞",
+          "不定詞",
+          "動名詞（for being）"
+        ],
+        "answer": 3,
+        "explanation_ja": "前置詞 for の後ろには動名詞 being が入る。"
+      }
+    ]
+  },
+  {
+    "id": "s693",
+    "docType": "手紙",
+    "title": "クレジットカード旅行特典改定のお知らせ",
+    "passage": "Meridian National Bank\n75 Harbor Boulevard, Suite 400\nDear Cardmember,\nWe are writing to inform you of several improvements coming to your Meridian Horizon Credit Card starting November 1. First, all foreign transaction fees on international purchases will be [1] eliminated, making overseas business trips and vacations simpler. Second, cardmembers will earn triple reward points on rail, ferry, and airline tickets booked directly with travel carriers. [2] Your current card number, interest rate, and monthly billing date will remain [3], so no action is required on your part. For full benefit terms, please visit meridianbank.example or call the number printed [4] the back of your card.\nSincerely,\nCardmember Services",
+    "translation_ja": "メリディアン・ナショナル銀行\nハーバー大通り75番地 スイート400\nカード会員の皆様へ\n11月1日より、メリディアン・ホライズン・クレジットカードに追加される複数の特典改善についてお知らせいたします。まず、海外でのご利用にかかる外貨取扱手数料が完全に撤廃され、海外出張やご旅行がより便利になります。次に、交通機関から直接予約された鉄道、フェリー、航空券のお支払いでポイントが3倍貯まります。さらに、世界中の提携空港ラウンジを年間4回無料でご利用いただけるようになります。現在のカード番号、金利、毎月の請求日は変わりませんので、お客様側でのお手続きは不要です。特典の詳細規約は meridianbank.example をご覧いただくか、カード裏面に記載の番号までお電話ください。\n敬具\nカード会員サービス部",
+    "questions": [
+      {
+        "kind": "文法",
+        "choices": [
+          "completely",
+          "complete",
+          "completion",
+          "completed"
+        ],
+        "choices_ja": [
+          "完全に（副詞）",
+          "完全な（形容詞）",
+          "完了（名詞）",
+          "完了した（過去分詞）"
+        ],
+        "answer": 0,
+        "explanation_ja": "過去分詞 eliminated を修飾する副詞 completely（完全に撤廃される）が入る。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Branch lobbies are closed on federal banking holidays.",
+          "Lost or stolen cards should be reported to our hotline immediately.",
+          "In addition, you will receive four complimentary visits per year to partner airport lounges worldwide.",
+          "Mortgage applicants can upload income statements through our online portal."
+        ],
+        "choices_ja": [
+          "支店の窓口は連邦銀行休業日に休業いたします。",
+          "紛失・盗難に遭ったカードは直ちに専用窓口へご連絡ください。",
+          "さらに、世界中の提携空港ラウンジを年間4回無料でご利用いただけるようになります。",
+          "住宅ローン申込者はオンラインポータルから収入証明書を提出できます。"
+        ],
+        "answer": 2,
+        "explanation_ja": "First, Second に続く3つ目の旅行特典（In addition, ...）を紹介する文が最も自然につながる。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "unavailable",
+          "unchanged",
+          "unpaid",
+          "unfamiliar"
+        ],
+        "choices_ja": [
+          "利用できない",
+          "変わらない",
+          "未払いの",
+          "なじみのない"
+        ],
+        "answer": 1,
+        "explanation_ja": "手続き不要とあるので、番号などは「変わらない」の unchanged が適切。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "at",
+          "on",
+          "from",
+          "to"
+        ],
+        "choices_ja": [
+          "～に",
+          "～の表面に（on the back）",
+          "～から",
+          "～へ"
+        ],
+        "answer": 1,
+        "explanation_ja": "カードの裏面に印刷された番号を表す on the back of your card。"
+      }
+    ]
+  },
+  {
+    "id": "s694",
+    "docType": "手紙",
+    "title": "集合住宅の給湯設備交換工事のご案内",
+    "passage": "Birchwood Apartments Management\n220 Linden Street, Office 1A\nDear Resident,\nTo improve hot-water reliability and lower building energy use, we will replace the central boiler system in Birchwood Apartments on Thursday, May 15. Plumbers will begin work at 8:30 A.M., and hot water will be [1] off across all apartments until approximately 3 P.M. Cold water service will continue normally throughout the day. [2] We apologize for any temporary inconvenience this may cause and appreciate your cooperation while our crew completes the upgrade. If you have questions or expect to have special household needs during the [3], please contact the management office at 555-0158 [4] noon on Wednesday, May 14.\nSincerely,\nDiane Holloway, Property Manager",
+    "translation_ja": "バーチウッド・アパートメント管理事務所\nリンデン通り220番地 オフィス1A\n入居者の皆様へ\n給湯の安定性向上と建物全体の省エネルギー化のため、5月15日（木）にバーチウッド・アパートメントの中央ボイラー設備を交換いたします。配管業者は午前8時30分に作業を開始し、午後3時ごろまで全住戸で給湯が停止されます。水道水（冷水）の供給は終日通常どおり継続いたします。作業員が個別の住戸へ立ち入る必要はないため、ご在宅の必要はありません。一時的なご不便をおかけいたしますが、改修完了までご協力をお願いいたします。ご質問がある場合や、給湯停止中にご家庭で特別な配慮が必要になる見込みの場合は、5月14日（水）の正午までに管理事務所（555-0158）へご連絡ください。\n敬具\nダイアン・ホロウェイ、物件管理人",
+    "questions": [
+      {
+        "kind": "語彙",
+        "choices": [
+          "paid",
+          "sold",
+          "sent",
+          "shut"
+        ],
+        "choices_ja": [
+          "支払われた",
+          "売られた",
+          "送られた",
+          "止められた（shut off）"
+        ],
+        "answer": 3,
+        "explanation_ja": "給湯が「停止される（be shut off）」という水道・ガス・電気の定番表現。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "The laundry room on the basement level now accepts contactless cards.",
+          "Residents must renew their parking stickers before the end of June.",
+          "Technicians will not need to enter individual apartments, so you do not need to be home.",
+          "Trash collection will move from Friday to Saturday during holiday weeks."
+        ],
+        "choices_ja": [
+          "地下階のランドリールームでは非接触型カードが使えるようになりました。",
+          "入居者は6月末までに駐車ステッカーを更新する必要があります。",
+          "作業員が個別の住戸へ立ち入る必要はないため、ご在宅の必要はありません。",
+          "祝日のある週はゴミ収集が金曜日から土曜日へ変更になります。"
+        ],
+        "answer": 2,
+        "explanation_ja": "給湯停止時間の案内に続き、入居者が気になる「立ち会い・室内立ち入りの要否」を伝える文が自然。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "festival",
+          "delivery",
+          "outage",
+          "banquet"
+        ],
+        "choices_ja": [
+          "祭り",
+          "配達",
+          "（給湯・電気などの）停止",
+          "晩餐会"
+        ],
+        "answer": 2,
+        "explanation_ja": "給湯の「停止中（during the outage）」に特別な配慮が必要になる見込みの場合、が文脈に合う。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "since",
+          "by",
+          "during",
+          "among"
+        ],
+        "choices_ja": [
+          "～以来",
+          "～までに",
+          "～の間",
+          "～の中で"
+        ],
+        "answer": 1,
+        "explanation_ja": "木曜の工事に備えて「水曜日の正午までに」連絡する期限の by が適切。正午は一時点なので during は使えない。"
+      }
+    ]
+  },
+  {
+    "id": "s695",
+    "docType": "手紙",
+    "title": "地域奨学金の採択通知",
+    "passage": "Westside Civic Foundation\n180 Oakridge Avenue\nDear Ms. Delgado,\nOn behalf of the Westside Civic Foundation selection committee, I am delighted to inform you that you have been [1] the 2026 Community Leadership Scholarship in the amount of $3,000. Our reviewers were deeply impressed by your volunteer tutoring work at the neighborhood youth center and your thoughtful essay on urban sustainability. [2] To accept this award, please sign and return the enclosed acceptance form by May 30, along with proof of fall enrollment from your university. Funds will be sent [3] to your school's financial aid office in early August. Once again, congratulations on this well-deserved [4].\nWarm regards,\nArthur Lin, Foundation Chair",
+    "translation_ja": "ウェストサイド市民財団\nオークリッジ通り180番地\nデルガド様\nウェストサイド市民財団の選考委員会を代表し、2026年度コミュニティ・リーダーシップ奨学金（3,000ドル）の受給者に選出されましたことを謹んでお知らせ申し上げます。審査員一同、地域の青少年センターでのボランティア学習支援のご活動と、都市の持続可能性に関する思慮深い小論文に深く感銘を受けました。6月14日に市庁舎で開かれる表彰式にも、ご家族とご一緒にお招きいたします。本奨学金をお受け取りになるには、同封の受諾書にご署名のうえ、大学の秋学期在籍証明書を添えて5月30日までにご返送ください。奨学金は8月初旬に大学側の奨学金窓口へ直接送金されます。改めて、この栄誉あるご受賞を心よりお祝い申し上げます。\n敬具\nアーサー・リン、財団理事長",
+    "questions": [
+      {
+        "kind": "語彙",
+        "choices": [
+          "charged",
+          "awarded",
+          "fined",
+          "rented"
+        ],
+        "choices_ja": [
+          "請求された",
+          "授与された",
+          "罰金を科された",
+          "借りられた"
+        ],
+        "answer": 1,
+        "explanation_ja": "奨学金を「授与された（have been awarded the scholarship）」が最も自然。"
+      },
+      {
+        "kind": "文挿入",
+        "choices": [
+          "You and your family are also invited to our awards reception at City Hall on June 14.",
+          "Applications for next year's summer internship open in November.",
+          "Library study rooms must be reserved forty-eight hours in advance.",
+          "The foundation's annual charity golf outing was rained out last month."
+        ],
+        "choices_ja": [
+          "6月14日に市庁舎で開かれる表彰式にも、ご家族とご一緒にお招きいたします。",
+          "来年度の夏季インターンシップの応募受付は11月に始まります。",
+          "図書館の学習室は48時間前までに予約する必要があります。",
+          "財団の恒例チャリティゴルフ大会は先月雨天中止になりました。"
+        ],
+        "answer": 0,
+        "explanation_ja": "選考理由の称賛に続き、表彰式への招待を伝える文が受諾手続きの案内へ自然につながる。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "directly",
+          "directed",
+          "direction",
+          "director"
+        ],
+        "choices_ja": [
+          "直接（副詞）",
+          "向けられた（過去分詞）",
+          "方向（名詞）",
+          "責任者（名詞）"
+        ],
+        "answer": 0,
+        "explanation_ja": "動詞 be sent を修飾する副詞 directly（直接送金される）が入る。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "complaint",
+          "delay",
+          "honor",
+          "expense"
+        ],
+        "choices_ja": [
+          "苦情",
+          "遅延",
+          "栄誉",
+          "出費"
+        ],
+        "answer": 2,
+        "explanation_ja": "well-deserved honor（受賞にふさわしい栄誉）を祝福する結びの表現。"
+      }
+    ]
+  },
+  {
+    "id": "s696",
+    "docType": "レビュー",
+    "title": "軽量コードレス掃除機の購入レビュー",
+    "passage": "Customer Review: BreezeVac Compact Cordless Vacuum (5/5 Stars)\nI bought the BreezeVac three months ago to clean my two-bedroom apartment, and it has completely replaced my heavy upright vacuum. Weighing less than four pounds, it is effortless to carry up the stairs and maneuver under low sofas. [1] The rechargeable battery lasts about thirty-five minutes on standard power, [2] is more than enough to finish my hardwood floors and kitchen rugs in one go. Emptying the dustbin takes a single click without getting dust on my hands. My only minor wish is that it came with a wall-mount bracket [3] of a floor stand, though overall it offers [4] value for the price.",
+    "translation_ja": "購入者レビュー：ブリーズバック コンパクト・コードレス掃除機（星5/5）\n2ベッドルームのアパートの掃除用に3か月前にブリーズバックを購入しましたが、重い縦型掃除機の代わりとして完全に定着しました。重さは4ポンド未満なので、階段を運んだり低いソファの下を動かしたりするのがとても楽です。さらに印象的なのは、静音モーターのおかげで隣人に気兼ねなく夜でも掃除機をかけられる点です。充電式バッテリーは標準モードで約35分持ち、フローリングとキッチンのラグを一度で掃除し終えるのに十分すぎる長さです。ダストボックスはワンクリックで手を汚さずにゴミ捨てができます。唯一のささやかな希望は床置きスタンドの代わりに壁掛けブラケットが付いていればよかったことですが、総合的には価格に対して非常に優れた買い得品です。",
+    "questions": [
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Even more impressive, the quiet motor lets me vacuum in the evening without disturbing my neighbors.",
+          "The apartment complex recently repainted all hallway doors.",
+          "Replacement vacuum bags are sold in packs of twelve at hardware stores.",
+          "I plan to hire a professional carpet-cleaning service next spring."
+        ],
+        "choices_ja": [
+          "さらに印象的なのは、静音モーターのおかげで隣人に気兼ねなく夜でも掃除機をかけられる点です。",
+          "アパートの管理会社は最近、廊下のドアをすべて塗り直しました。",
+          "交換用の掃除機紙パックはホームセンターで12枚入りで販売されています。",
+          "来春は専門のカーペット清掃業者を雇う予定です。"
+        ],
+        "answer": 0,
+        "explanation_ja": "軽さと取り回しの良さを褒めた直後に、もう一つの長所（静音性）を挙げる文が自然に続く。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "who",
+          "which",
+          "where",
+          "when"
+        ],
+        "choices_ja": [
+          "誰（人）",
+          "それは（非制限用法）",
+          "どこ",
+          "いつ"
+        ],
+        "answer": 1,
+        "explanation_ja": "前節の内容（35分持つこと）を先行詞とする非制限用法の関係代名詞 which が入る。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "because",
+          "despite",
+          "along",
+          "instead"
+        ],
+        "choices_ja": [
+          "～なので",
+          "～にもかかわらず",
+          "～に沿って",
+          "～の代わりに（instead of）"
+        ],
+        "answer": 3,
+        "explanation_ja": "instead of a floor stand（床置きスタンドの代わりに）という熟語。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "excellent",
+          "crowded",
+          "nervous",
+          "fragile"
+        ],
+        "choices_ja": [
+          "非常に優れた",
+          "混雑した",
+          "緊張した",
+          "壊れやすい"
+        ],
+        "answer": 0,
+        "explanation_ja": "星5/5の高評価レビューの締めくくりとして、価格に対して「非常に優れた」価値がある、の excellent が自然。"
+      }
+    ]
+  },
+  {
+    "id": "s697",
+    "docType": "レビュー",
+    "title": "メッシュ製ワークチェアの購入レビュー",
+    "passage": "Product Review: ErgoLine Mesh Task Chair (4/5 Stars)\nAfter I switched to remote work full time, my old dining chair left my lower back aching every afternoon. I ordered the ErgoLine Mesh Chair last month, and the difference was noticeable within the first week. The breathable mesh backrest keeps me cool during long video calls, and the lumbar support slides smoothly to match my height. [1] Assembly took about twenty-five minutes using the included hex wrench and clear illustrated instructions. My only [2] is that the armrests adjust up and down [3] do not pivot sideways. Still, for anyone spending eight hours a day at a desk, this chair is [4] worth considering.",
+    "translation_ja": "製品レビュー：エルゴライン メッシュ・タスクチェア（星4/5）\nフルタイムのリモートワークに切り替えてから、古いダイニングチェアでは毎日午後に腰が痛くなっていました。先月エルゴライン・メッシュチェアを注文したところ、最初の1週間で違いを実感しました。通気性のよいメッシュの背もたれのおかげで長時間のビデオ通話でも蒸れず、ランバーサポートも身長に合わせて滑らかに動きます。キャスターも木製フローリングの上を傷つけずに静かに転がります。組み立ては付属の六角レンチとわかりやすい図解説明書を使って約25分で終わりました。唯一の不満は、肘掛けが上下には動くものの横方向には回転しない点です。それでも、1日8時間をデスクで過ごす人なら、この椅子は間違いなく検討する価値があります。",
+    "questions": [
+      {
+        "kind": "文挿入",
+        "choices": [
+          "The casters also glide quietly across my wooden floor without leaving marks.",
+          "Our office downtown recently installed standing desks on the third floor.",
+          "Dining tables made of solid oak require polishing twice a year.",
+          "The shipping box arrived two days before my internet router was installed."
+        ],
+        "choices_ja": [
+          "キャスターも木製フローリングの上を傷つけずに静かに転がります。",
+          "ダウンタウンのオフィスでは最近3階にスタンディングデスクを導入しました。",
+          "無垢材のオーク製ダイニングテーブルは年2回の磨きが必要です。",
+          "配送箱はインターネットルーター設置の2日前に届きました。"
+        ],
+        "answer": 0,
+        "explanation_ja": "背もたれとランバーサポートの長所に続けて、キャスターの良さ（also）を述べる文が自然につながる。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "discount",
+          "complaint",
+          "receipt",
+          "benefit"
+        ],
+        "choices_ja": [
+          "割引",
+          "不満・苦情",
+          "領収書",
+          "利点"
+        ],
+        "answer": 1,
+        "explanation_ja": "星4/5の理由として「唯一の不満（My only complaint）」を述べる文脈に合う。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "so",
+          "or",
+          "for",
+          "but"
+        ],
+        "choices_ja": [
+          "だから",
+          "または",
+          "というのも",
+          "しかし"
+        ],
+        "answer": 3,
+        "explanation_ja": "上下には調整できる「しかし」横には回転しない、という逆接の but が適切。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "definite",
+          "definitely",
+          "definition",
+          "define"
+        ],
+        "choices_ja": [
+          "明確な（形容詞）",
+          "間違いなく（副詞）",
+          "定義（名詞）",
+          "定義する（動詞）"
+        ],
+        "answer": 1,
+        "explanation_ja": "形容詞 worth considering を強める副詞 definitely（間違いなく）が入る。"
+      }
+    ]
+  },
+  {
+    "id": "s698",
+    "docType": "レビュー",
+    "title": "近所のブランチ＆ベーカリーの口コミ",
+    "passage": "Dining Review: Clover & Crumb Cafe (5/5 Stars)\nMy sister and I visited Clover & Crumb Cafe for Sunday brunch after hearing coworkers rave about its lemon ricotta pancakes. Although the dining room was bustling at 10:30, the host seated us on the sunny back patio within ten minutes. [1] The pancakes arrived piping hot with fresh blueberries, and my sister's smoked salmon tartine was equally [2]. Our server refilled our coffee mugs before we even had to ask and checked back once to make sure everything tasted right. Because the cafe does not take weekend reservations and a line usually starts to form at 10 A.M., arriving [3] then is your best bet if you want to [4] a long wait.",
+    "translation_ja": "レストラン口コミ：クローバー＆クラム・カフェ（星5/5）\n同僚たちがレモンリコッタパンケーキを絶賛していたので、姉と日曜ブランチにクローバー＆クラム・カフェを訪れました。10時30分には店内がにぎわっていましたが、案内係が10分以内に日当たりのよい裏のパティオ席へ通してくれました。パティオの椅子には柔らかなひざ掛けが掛けられ、鉢植えのハーブが心地よい香りを漂わせていました。パンケーキは新鮮なブルーベリー添えで熱々のまま運ばれ、姉のスモークサーモン・タルティーヌも同様に絶品でした。店員さんは頼む前にコーヒーをおかわりしてくれて、味に問題がないかも一度確認しに来てくれました。このカフェは週末の予約を受け付けておらず、たいてい午前10時に列ができ始めるため、長い待ち時間を避けたいならその前に到着するのが一番です。",
+    "questions": [
+      {
+        "kind": "文挿入",
+        "choices": [
+          "The bookstore across the street hosts poetry readings on Thursdays.",
+          "Soft blankets were draped over the patio chairs, and potted herbs added a lovely scent.",
+          "We forgot to bring our reusable grocery bags to the farmers' market.",
+          "Parking meters downtown are free on national holidays."
+        ],
+        "choices_ja": [
+          "向かいの書店では木曜日に詩の朗読会が開かれます。",
+          "パティオの椅子には柔らかなひざ掛けが掛けられ、鉢植えのハーブが心地よい香りを漂わせていました。",
+          "ファーマーズマーケットへエコバッグを持って行くのを忘れました。",
+          "ダウンタウンのパーキングメーターは祝日に無料になります。"
+        ],
+        "answer": 1,
+        "explanation_ja": "直前で裏のパティオ席に通されたと述べており、パティオの雰囲気を描写する文が最も自然。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "delicious",
+          "noisy",
+          "empty",
+          "crowded"
+        ],
+        "choices_ja": [
+          "とても美味しい",
+          "騒がしい",
+          "空の",
+          "混雑した"
+        ],
+        "answer": 0,
+        "explanation_ja": "パンケーキに続いて姉の料理も同様に「とても美味しかった（equally delicious）」が適切。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "after",
+          "before",
+          "during",
+          "among"
+        ],
+        "choices_ja": [
+          "～の後に",
+          "～の前に",
+          "～の間に",
+          "～の中で"
+        ],
+        "answer": 1,
+        "explanation_ja": "午前10時に列ができ始めるとあるので、待ち時間を避けるにはその「前に（before then）」着くのがよい。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "extend",
+          "enjoy",
+          "repeat",
+          "avoid"
+        ],
+        "choices_ja": [
+          "延長する",
+          "楽しむ",
+          "繰り返す",
+          "避ける"
+        ],
+        "answer": 3,
+        "explanation_ja": "長い待ち時間を「避けたい（avoid a long wait）」なら早めに行くのがよい。"
+      }
+    ]
+  },
+  {
+    "id": "s699",
+    "docType": "レビュー",
+    "title": "出張用ハードキャリーケースのレビュー",
+    "passage": "Verified Buyer Review: HorizonLite Carry-On Suitcase (5/5 Stars)\nAs a regional consultant who flies twice a month, I have worn out three suitcases in five years. I switched to the HorizonLite hard-shell carry-on six months ago, and it still looks brand new after twelve trips. The polycarbonate shell shrugs off scuffs, and the four dual-spinner wheels roll smoothly even over thick airport carpet. [1] Inside, a zippered mesh divider keeps dress shirts [2] separated from shoes and toiletries. Best of all, the case fits easily into smaller commuter-jet overhead bins [3] I pack for a four-day conference. I would gladly [4] it to any frequent traveler.",
+    "translation_ja": "購入確認済みレビュー：ホライズンライト 機内持ち込みスーツケース（星5/5）\n月に2回飛行機に乗る地域コンサルタントとして、5年間でスーツケースを3台使い潰してきました。6か月前にホライズンライトのハードシェル機内持ち込みケースに乗り換えたところ、12回の出張を経た今でも新品同様に見えます。ポリカーボネート製の外装は擦り傷に強く、4つのダブルスピナー車輪は厚手の空港カーペットの上でも滑らかに転がります。伸縮ハンドルもガタつかず、3段階の高さでしっかり固定されます。内部はファスナー付きのメッシュ仕切りのおかげで、ワイシャツと靴・洗面用具をきちんと分けて収納できます。何より、4日間の学会向けに荷造りしても、小型の地域旅客機の頭上収納棚に余裕で収まります。出張の多い方ならどなたにも喜んでお勧めします。",
+    "questions": [
+      {
+        "kind": "文挿入",
+        "choices": [
+          "The telescoping handle also locks firmly at three heights without wobbling.",
+          "Airport security lines tend to move faster before 7 A.M.",
+          "My next consulting assignment will be in Vancouver this October.",
+          "Most airlines charge an extra fee for checked bags over fifty pounds."
+        ],
+        "choices_ja": [
+          "伸縮ハンドルもガタつかず、3段階の高さでしっかり固定されます。",
+          "空港の保安検査の列は朝7時前の方が早く進む傾向があります。",
+          "私の次のコンサルティング案件は今年10月のバンクーバーです。",
+          "ほとんどの航空会社は50ポンドを超える預け荷物に追加料金を課します。"
+        ],
+        "answer": 0,
+        "explanation_ja": "外装と車輪の使い勝手を述べた直後に、ハンドルの使いやすさを付け加える文が自然につながる。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "neat",
+          "neatly",
+          "neatness",
+          "neater"
+        ],
+        "choices_ja": [
+          "きちんとした（形容詞）",
+          "きちんと（副詞）",
+          "整然さ（名詞）",
+          "よりきちんとした（比較級）"
+        ],
+        "answer": 1,
+        "explanation_ja": "過去分詞 separated を修飾する副詞 neatly（きちんと分けられた状態に保つ）が入る。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "because of",
+          "despite",
+          "during",
+          "even when"
+        ],
+        "choices_ja": [
+          "～のせいで（前置詞句）",
+          "～にもかかわらず",
+          "～の間",
+          "～するときでさえ"
+        ],
+        "answer": 3,
+        "explanation_ja": "「4日間の学会向けに荷造りするときでさえ（even when）」小型機の収納棚に余裕で収まる、が自然。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "cancel",
+          "recommend",
+          "borrow",
+          "repair"
+        ],
+        "choices_ja": [
+          "取り消す",
+          "勧める",
+          "借りる",
+          "修理する"
+        ],
+        "answer": 1,
+        "explanation_ja": "出張の多い人に喜んで「お勧めする（gladly recommend it）」というレビューの定番結び。"
+      }
+    ]
+  },
+  {
+    "id": "s700",
+    "docType": "レビュー",
+    "title": "語学学習音声アプリのレビュー",
+    "passage": "App Store Review: EchoLingo Audio Coach (5/5 Stars)\nI started using EchoLingo four months ago to brush up on my French before a client project in Montreal, and it has quickly become my favorite daily commute habit. Instead of endless flashcard tapping, every fifteen-minute episode walks you through realistic workplace dialogues at a natural pace. [1] You can download lessons over Wi-Fi so they play seamlessly on the subway [2] there is no internet connection. I especially appreciate the slow-playback toggle, which lets me catch tricky endings [3] losing audio clarity. If you want practical listening practice that fits into a busy schedule, this app is well worth the modest monthly [4].",
+    "translation_ja": "アプリストア・レビュー：エコリンゴ 音声コーチ（星5/5）\nモントリオールでの顧客プロジェクトに備えてフランス語を磨き直すため、4か月前にエコリンゴを使い始めましたが、あっという間に毎日の通勤のお気に入り習慣になりました。延々と単語カードをタップする代わりに、1回15分のエピソードごとに自然な速さの実践的な職場会話を通して学べます。各エピソードには新しい表現を定着させる短い書き起こしと3問のクイズも付いています。Wi-Fi環境でレッスンをダウンロードしておけば、地下鉄でインターネット接続がなくても途切れずに再生できます。特に気に入っているのは低速再生の切り替え機能で、音質を落とさずに聞き取りにくい語尾を確認できます。忙しい予定の合間に実践的なリスニング練習をしたい方なら、手頃な月額料金を払う価値が十分にあります。",
+    "questions": [
+      {
+        "kind": "文挿入",
+        "choices": [
+          "Subway fares in my city increased by twenty-five cents last January.",
+          "Montreal's winter festival attracts thousands of international tourists.",
+          "Wireless earbuds should be charged overnight before long flights.",
+          "Each episode also includes a brief transcript and a three-question quiz to reinforce new phrases."
+        ],
+        "choices_ja": [
+          "私の住む市の地下鉄運賃は昨年1月に25セント値上がりしました。",
+          "モントリオールの冬祭りには何千人もの外国人観光客が訪れます。",
+          "ワイヤレスイヤホンは長距離フライトの前に一晩充電しておくべきです。",
+          "各エピソードには新しい表現を定着させる短い書き起こしと3問のクイズも付いています。"
+        ],
+        "answer": 3,
+        "explanation_ja": "15分の職場会話エピソードの紹介に続き、付属の書き起こしとクイズ機能を補足する文が自然。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "even if",
+          "despite",
+          "so that",
+          "during"
+        ],
+        "choices_ja": [
+          "たとえ～でも",
+          "～にもかかわらず（前置詞）",
+          "～するように",
+          "～の間（前置詞）"
+        ],
+        "answer": 0,
+        "explanation_ja": "後ろが there is ... の文なので接続詞が入る。Wi-Fiでダウンロードしておけば「接続がなくても」再生できる、の even if が適切。"
+      },
+      {
+        "kind": "文法",
+        "choices": [
+          "except",
+          "without",
+          "toward",
+          "between"
+        ],
+        "choices_ja": [
+          "～を除いて",
+          "～することなく",
+          "～へ向かって",
+          "～の間に"
+        ],
+        "answer": 1,
+        "explanation_ja": "音質を「落とすことなく（without losing audio clarity）」低速再生できる。"
+      },
+      {
+        "kind": "語彙",
+        "choices": [
+          "luggage",
+          "penalty",
+          "weather",
+          "fee"
+        ],
+        "choices_ja": [
+          "手荷物",
+          "罰金",
+          "天気",
+          "料金"
+        ],
+        "answer": 3,
+        "explanation_ja": "modest monthly fee（手頃な月額料金）を払う価値がある、が自然。"
+      }
+    ]
   }
 ]
