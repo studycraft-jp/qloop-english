@@ -1,0 +1,182 @@
+# 追加問題下書き（drafts/add150）講評
+
+## 全体所見・`check.py` の結果
+- `python drafts/add150/check.py` はエラー 0 件。各 Part 50/50 セット完備、正解位置の偏りなし（Part 3: A37/B38/C38/D37、Part 4: A36/B37/C39/D38、Part 6: 各50、Part 7: A47/B46/C46/D45）、正解が単独で最長の割合も全 Part で 30% 以下（Part 3: 6/150、Part 4: 10/150、Part 6: 37/200、Part 7: 10/184）、意図設問数は Part 3 が 16、Part 4 が 23。
+- `answer`・解説・訳を伏せた状態で全 200 セット・全 684 問を解いて突き合わせた結果、公式解答との不一致および明白な別解（複数正解）は 0 件だった。
+- 既存問題（`data/part34.json`, `part6.json`, `part7.json`, `mock01.json`〜`mock10.json`）および下書き同士で、場面・筋まで酷似する明確な重複はなかった（近い題材のみ「好みの程度のもの」に記載）。
+- 主な修正対象は、(1) 誤訳・訳漏れ・誤字・本文／タイトル／解説の小さな食い違い、(2) Part 3/4 の意図設問で引用発言単体や消去法だけで前後の文脈なしに解けてしまうもの、(3) Part 6 文挿入や一部設問で誤答が反常識的すぎて本文精読なしで消去できるもの、(4) Part 3 の意図設問 8 件で話者が `the man`/`the woman` でなく `the speaker` になっている表記不統一。
+
+## 直すべきもの
+形式：`id | 設問番号 | 何が問題か | 直す案`
+
+- c403 | Q2 | 設問の afternoon sunlight と正解Aの glare problem の結びつきが強く、他選択肢が日差しと無関係なため本文なしでAが選べてしまう。 | 誤答にも日差しや光に関わる内容（色あせや室温の確認など）を含め、文脈を聞かないと判別できないようにする。
+- c411 | Q2 | 引用発言「We don't need a scavenger hunt.」だけでC（見つけやすくしたい）が推測でき、Bは逆の意味・Aは文字通りの罠のため文脈なしでも解けやすい。 | 誤答にも「探す手間を省く」と整合する別文脈の解釈を入れ、本文の流れを聞かないと正解に絞れないようにする。
+- c411 | 本文 | 3行目で男性が「画面上の20件の注文を探す(on the screen)」と言うが、直前は「各自の控え(on their own copy)」、直後は「ページをめくる(turn a page)」で紙と画面が矛盾している。 | 3行目の "on the screen" を "in their copies" や "in the packet" など手元資料を指す表現に改め、和訳も揃える。
+- c412 | Q3 | 引用発言「That sounds like ours.」に対してAのみが "probably"（〜のようだ）と意図的設置で呼応し、B〜Dは発言と無関係な事実記述のため文脈なしでもAに絞れる。 | 誤答にも「自分たちの物らしい」と両立する別解釈（例：作業員がうっかり流した備品かもしれない等）を入れ、文脈理解を必須にする。
+- c426 | Q2 | 誤答B〜Dが語呂合わせ（stand）や不自然な内容のため、前後の文脈なしでも発言単体と消去法でAを選びやすく、設問も「the man」でなく「the speaker」になっている。 | 設問を「Why does the man say...」に改め、誤答B〜Dも文脈を聞かないと排除できない自然な内容に差し替える。
+- c426 | Q2 | 選択肢Bの「orange entry sheets」が「投票用のオレンジの紙」と訳されており、本文・Q3の「entry sheet＝入場用紙」と訳語がずれている。 | 選択肢Bをそのまま使う場合は「オレンジ色の入場用紙」と訳語を統一する。
+- c426 | Q3 | 選択肢Aの日本語訳に「チーム用投票票の色」と誤字（「投票票」）がある。 | 「チーム用投票用紙の色」に修正する。
+- c441 | Q2 | 2人会話なのに設問が「the speaker」で「Why」と文形式の選択肢が不整合なうえ、「heading」に意味が繋がるのがDのみで文脈なしでも解ける。 | 設問を「What does the woman mean when she says, ...?」に変え、誤答にも見出しや表記変更に関わる選択肢を混ぜて前後文脈が必須になるようにする。
+- c441 | 訳 | 全文訳の最終文に「古い掲示板を直し直す前に」という不自然な重複表現がある。 | 「古い掲示板をやり直す前に」または「古い掲示板を書き直す前に」に修正する。
+- c445 | 訳 | 全文訳およびQ1・Q2の選択肢訳で「bench」が「長机」と誤訳されている。 | 全文訳およびQ1・Q2の選択肢訳の「長机」を「ベンチ」または「長椅子」に修正する。
+- c450 | Q2 | NOT設問でA(simulated)・C(for training)・D(practice drawer)に練習用の手がかり語が並び、B(real sales proceeds)だけが実物という仲間外れ構造で本文なしでも解けてしまう。 | A・C・Dから練習・模擬を示す修飾語を外して「前シフトのレシート」「硬貨」「紙幣」等にするか、NOT設問をやめて別の問い方にする。
+- t502 | Q2 | 引用発言「You might want to measure twice.」の慣用的意味から、前後の文脈を聞かなくてもCが容易に選べてしまう。 | 誤答も確認・計測に関連する内容にして文脈なしでは絞れないようにするか、引用を文脈依存度の高い表現に変える。
+- t507 | Q2 | 引用文「The whole zipper may not be the problem.」単体から正解D（小さな修理で解決するかもしれない）が直接の言い換えとして推測でき、前後の文脈を聞かなくても解けてしまう。 | 正解を「その場で短時間に直せる場合があると伝えるため」など後続の文脈を踏まえた内容に変えるか、文脈なしでは意図が定まらない別の発言を引用対象にする。
+- t516 | Q2 | 設問 "Where will the gap in the clouds reach first?" は他動詞 reach に疑問副詞 Where を合わせており語法上不自然。 | 設問を "Which area will the gap in the clouds reach first?" に修正する。
+- t517 | Q2 | 意図設問だが、誤答肢A/C/Dが「来店前に角を確認する理由」として不自然・唐突で、前後文脈なしでもBが選べてしまう。 | 誤答肢も「来店前に角を確認する理由」として一見あり得る内容（店頭での確認時間短縮、角の破損防止など）に差し替える。
+- t525 | Q2 | 「Bigger isn't always better.」の発言単体で「小さい方に利点がある」とわかり、その方向性に合う選択肢がAしかないため前後の文脈なしで解けてしまう。 | 誤答B〜Dも「小さい枠の利点」や「大きい枠の欠点」（例：材料を節約できる、大きすぎて動かせない等）に揃え、本文の根拠を聞いて判断させる。
+- t527 | Q2 | 「That's as far as it goes.」は機能の限界を示す表現だが、選択肢中で限界・否定を述べるのがB（cannot secure...）のみのため前後文脈なしで絞れてしまう。 | 誤答にも「別のドアには移し替えられない」「写真だけでは幅を確認できない」など制約を表す選択肢を混ぜ、本文の文脈を聞かないと選べないようにする。
+- t528 | Q2 | 引用文単体で「見た目だけで判断するな」の比喩が明確な一方、B・Dはvoteを文字通りに取った誤答、Cは無関係なため、前後の文脈なしでAが選べてしまう。 | 引用を「Don't cast your vote yet.」に短くするか、誤答も「判断を待つべき別の理由」に揃えて本文の正面・側面からの見え方の話を聞かないと解けないようにする。
+- t532 | Q2 | 誤答C（修正済み）・D（取消し）が引用発言「Let's give it time to show up.」自体と矛盾しAも無関係なため、文脈なしで消去法によりBが解けてしまう。 | C・Dのいずれかを「待つ必要がある」という発言内容と矛盾しない別理由（例：会計責任者の確認待ち等）に差し替える。
+- t534 | 本文 | 最終文「It may show a reservation...」のItが2文前のthe little screenを指しており、間に無関係な文が挟まって指示語のつながりが破綻している。 | 第2段落の第3文と第4文を入れ替え、「Check the little screen...」の直後に「It may show...」を続ける（日本語訳も連動）。
+- t537 | Q2 | 「Carry it like a tray.」の発言単体から「傾けると中身が崩れる(D)」が推測でき、他選択肢も常識的に除外しやすいため前後の文脈なしで解けてしまう。 | 文脈がないと意図が分かりにくい発言（例："The cover is only for bumps."）に変えるか、他選択肢もトレイのように運ぶもっともらしい理由にする。
+- t539 | Q3 | 選択肢Dの英文「With the day's delivery records」に対し、choices_jaが「その日の分を整理する封筒の中」と本文側の表現になっており英文と不一致。 | choices_jaのDを「その日の配達記録と一緒に」など英文に忠実な訳に修正する。
+- t543 | Q3 | 設問が「When should...」なのに選択肢がすべて目的を表す「To + 動詞」で構文が一致していない。 | 設問を「Why should a shopper ask for assistance?」にするか、選択肢を「When comparing...」等の条件表現に統一する。
+- t543 | Q3 | 選択肢Cの日本語訳「灰色の取っ手の機種の方が高い定格電力を確かめたいとき」が文として破綻している。 | choices_jaのCを「灰色の取っ手の機種のより高い定格電力を確かめたいとき」に修正する。
+- t544 | Q3 | 誤答A〜C（荷物室内・画面の左欄のみ・閉鎖後の乗降所）が質問場所として不自然で本文なしでもD一択で解け、また本文のblue kioskがmarked information boothに飛躍している。 | 誤答を切符売り場や出発ゲートなど現実的な場所に変更し、正解もblue kioskに即した表現（例：At a blue desk / kiosk）にする。
+- t545 | Q3 | 選択肢Bの日本語訳「次の段をチョークで印を付ける。」で助詞「を」が重複している。 | choices_jaのBを「次の段にチョークで印を付ける。」に修正する。
+- t548 | Q2 | 引用文 "Pay attention to the gaps, not just the thread." 単体の「隙間と糸」の対比からDが推測でき、前後の文脈を聞かなくても解けてしまう。 | 引用文を "You don't have to pull on them yet." 等に変えるか、本文の前後関係がないと意味が特定できない発言・選択肢に差し替える。
+- s902 | Q2 | explanation_jaに「袋に既存のラベルがあるという話も出ていません。」とあるが、4選択肢のどれにも既存のラベルに関する記述がない。 | 該当文を削除し、C（袋の外の容器のみ対象）やD（透明ビニール前提でopaque bagと矛盾）の消去理由に書き換える。
+- s906 | 本文 | title が「台本閲覧用ヘッドセットの使い方」となっているが、本文はリストストラップを付ける手持ち型の script reader（訳では「台本閲覧機」）で矛盾している。 | title を「台本閲覧機の使い方」に変更する。
+- s912 | 本文 | 最終文で単数の the stand / its を受けているにもかかわらず、文末が putting them away と複数代名詞になっており数が不一致。 | putting them away を putting it away に修正する。
+- s914 | Q1 | 誤答選択肢Bの whether or は not が欠けた未完成の句で選択肢として不自然（whether 単体だと別解になるための回避と思われる）。 | whether or を what や which など単独で自然な語に差し替える。
+- s918 | Q3 | choices_ja で選択肢D because が「～するために」と誤訳されている。 | 「～なので」または「～だから」に修正する。
+- s919 | 訳 | to mark samples for the courier（目的）を「宅配便に渡す見本に付けました」と完了した行為として誤訳している。 | 「宅配便に渡す見本に貼るため、両方のロールを梱包場所に置きました。」に修正する。
+- s927 | Q2 | 誤答B/C/Dがいずれも店舗の手紙として非常識（受取票を家に置く・破棄するなど）で、本文を読まずに選択肢だけでA一択になる。 | 誤答を営業時間・保管期間・連絡先など店舗の案内として自然だが次文の The ticket に繋がらない文に差し替える。
+- s930 | Q2 | 誤答A/B/Cがすべて広告としてあり得ない不親切・不自然な内容で、本文を読まずに選択肢だけでD一択になる。 | 誤答を料金・持ち込み可能な傘の種類・仕上げの選択肢など広告として自然な文にし、次文の This lets you choose との接続で選ばせる。
+- s934 | 訳 | translation_ja で 'The pegs will still keep the plate level.' を「皿の中心の高さは保たれます」と誤訳している（level＝水平）。 | 「それでも留め具が皿を水平に保ちます。」のように level の意味を正確に訳す。
+- s938 | Q2 | 解説で「次文の With the board centered」とあるが、空所[2]の直後の文は "I slid it back to the middle." であり、With the board centered は2文後である。 | 「直後の I slid it back to the middle. とそれに続く With the board centered は底板を中央に戻す流れなので、最初に角へ寄っていた状態を説明するBが適切」のように修正する。
+- s941 | 本文 | タイトルが「先に送る連絡」となっているが、本文には別便で送る（separately）としか書かれておらず先送りの記述がない。 | タイトルを「試験用の引き手を別便で送る連絡」などに修正する。
+- s946 | Q2 | 誤答A・B・Dがいずれも「模型を傷つける／板を外す」という反常識的な逆の指示ばかりで、文脈精読なしで容易に消去できてしまう。 | 棚の利用ルールに関するもっともらしい別事項（板の保管場所や受け取り手順など）を誤答に差し替える。
+- s947 | Q2 | 誤答D（差出人が顧客の箱の印を消した）が状況と矛盾するなど、誤答A・B・Dがいずれも不自然かつ that reading と無関係で消去が容易すぎる。 | 印や写真の内容に触れつつ、後続の「新ロゴ承認前」の推測と論理的に噛み合わないもっともらしい誤答に差し替える。
+- s948 | Q2 | 誤答A・B・Dがいずれも後続の After I switched loops と正面衝突する極端な行動ばかりで消去が容易すぎ、正解Cも後続文と内容がやや重複する。 | ループやケーブルの扱いに関する現実的な別行動を誤答にし、正解Cと後続文の重複感も整理する。
+- s949 | Q2 | 誤答A・B・Dがいずれも前文の制約や顧客要望に真っ向から反する不合理な内容（特にD「さらに高くする」）で、消去が容易すぎる。 | カートの運用変更や棚の寸法調整など、一見もっともらしいが後続文と整合しない誤答に差し替える。
+- s949 | 訳 | 本文訳で on the opposite side of the alcove が「壁の反対側に」と誤訳されており、選択肢訳（「くぼみの反対側に」）とも食い違っている。 | 本文訳を「くぼみの反対側に」に修正し、選択肢訳と統一する。
+- s950 | Q2 | 誤答A（文内矛盾）やC（テープで覆う）・D（目印を削る）がいずれも非現実的すぎて、文脈精読なしで容易に消去できてしまう。 | 手袋を外す・別の指で押すなど、あり得る操作だが後続文と噛み合わない現実的な誤答に差し替える。
+- s950 | Q4 | I would still [4] it over a table the first time you take it off. は主語 I と後半の you の人称が噛み合わず不自然で、訳（「試すことを勧めます」）ともズレている。 | You should still [4] it over a table the first time you take it off. に改め、訳も「机の上で試すのがよいでしょう」等に合わせる。
+- s811 | 訳 | 原文の "public battery bins" が「家庭用電池の回収箱」と訳されており、public（公共の）の意味が落ちている。 | 「公共の電池回収箱」または「路上設置の電池回収箱」に改める。
+- s816 | Q2 | 誤答B・C・Dが数値の丸め（rounding）の結果として物理的・常識的にあり得ず、本文を読まずに消去法でAを選べてしまう。 | 誤答を「測定値の記録に手間がかかる」「トレー番号と混同しやすい」「次の指導者が計算をやり直す必要がある」など、丸め処理の妥当な弊害に差し替える。
+- s818 | Q1 | 解説に「仕様表ではD18です」とあるが、文書1は文章形式の広告であり表形式ではない。 | 解説の「仕様表では」を「広告の仕様説明では」に改める。
+- s835 | Q3 | 「最初の音が消えるまで待つ理由」に対しC（音を別々に聞くため）が一般常識だけで一択となり本文を読まずに解け、本文・evidenceにも理由の明示がない。 | 設問を「2本を比較する際に見学者が求められていることは何か」に変え、誤答も展示のルールとしてあり得る行動に差し替える。
+- s838 | 本文 | 文書1の日本語タイトル「印刷版の寄稿者用ページの利用規則」の「寄稿者用ページ」が本文（年刊工芸案内の訂正規則）とずれている。 | タイトルを「年刊工芸案内の訂正規則」などに修正する。
+- s840 | 本文 | 文書1の日本語タイトル「ワークショップの窓から見える通りの看板」が、本文（公会堂の窓際展示区画の予約案内）とずれている。 | タイトルを「公会堂の窓際展示区画の予約案内」などに修正する。
+
+## 好みの程度のもの
+形式：`id | 設問番号 | 何が問題か | 直す案`
+
+- c401 | Q2 | 2人会話の意図設問で話者が the man ではなく the speaker になっており、選択肢の He とも表記が不統一。 | 設問を Why does the man say, "Then let's give them a fair shot."?（訳も「男性はなぜ〜」）に改める。
+- c401 | Q3 | 選択肢A（Next to a basin）の和訳「水を流す鉢のそば」が不自然な直訳になっている。 | 「流し台のそば」や「洗面台のそば」など自然な日本語に改める。
+- c402 | Q2 | 引用発言 The clock's on your side. は一般的な慣用表現 Time's on your side. に比べてやや不自然。 | 本文と設問の引用を Time's on your side. に改める。
+- c404 | Q3 | 所要時間が20分長い話を正解Dで a short delay（短い遅れ）と言い換えており、遅延ではなく移動時間増なのでニュアンスがややずれる。 | It allows extra travel time. など、移動時間の余裕を表す表現に改める。
+- c410 | Q2 | 誤答A・C・Dが「架空の商品を使う理由」として不自然なため、本文なしでも消去法でBを推測しやすい。 | 機密保持や社外秘の回避など、架空の商品を使う理由として一応成立しそうな誤答を混ぜるとよい。
+- c411 | Q2 | 男女1名ずつの会話で選択肢の主語もすべてSheなのに、設問文が "the woman" ではなく "the speaker" になっている。 | TOEICの慣例に合わせ、設問文を "Why does the woman say, ..."（和訳も「女性はなぜ〜」）に統一する。
+- c414 | Q2 | 3人会話だが男性話者は1名のみのため、設問文を "the speaker" とするより "the man" とする方がTOEICの形式として自然。 | 設問文を "Why does the man say, \"Then that's our stop.\"?"（和訳も「男性はなぜ〜」）に改める。
+- c419 | Q1 | 正解Aの "window covering" は英語では通常ブラインドやカーテンを指すことが多く、本文にblindsも登場するためわずかに紛らわしい（"coming unstuck" でフィルムと特定は可能）。 | "An adhesive sheet on a window is coming unstuck." や "A display decal is coming unstuck." のように言い換えるとより自然。
+- c421 | Q2 | Part 3の会話問題だが設問文が "the speaker" と話者を特定していない（他設問では男女を明示）。 | 設問文を "Why does the woman say, \"So we'd just trade one question for another.\"?"（和訳も「女性はなぜ〜」）に改める。
+- c425 | Q2 | Part 3の会話問題だが設問文が "the speaker" と話者を特定していない（他設問では男女を明示）。 | 設問文を "Why does the woman say, \"That changes things.\"?"（和訳も「女性はなぜ〜」）に改める。
+- c426 | 本文 | 第1文の「before the audience arrived」が過去形で到着後のように読めるが、受付用紙をこれから修正する準備中の流れと時制がやや噛み合わない。 | 「before the audience arrives」に改め、開場前の準備場面として時制を統一する。
+- c427 | Q3 | 正解D（A support component）だけ他の選択肢より極端に短く抽象的で、長さの偏りがある。 | Dに簡潔な修飾を足すか他選択肢を短くし、4選択肢の語数・具体度を揃える。
+- c428 | Q3 | 設問の「that basket」が直前のQ2（one of the baskets）に依存しており、設問単体で独立していない。 | 「from that basket」を「from the wrapped basket」または「from the gluten-free basket」に改める。
+- c430 | Q3 | 設問の「arrangement」が「勤務形態」と訳されているが、正解A（両班と話す）や誤答B・Dは勤務形態ではなく取り決め全般の内容になっている。 | 設問訳を「選ばれた人にはどのような取り決めが提案されますか。」に改める。
+- c431 | Q2 | 男女2名のPart 3会話にもかかわらず設問文が "the speaker" となっており、Part 4の書式になっている。 | "Why does the woman say, \"One is plenty.\"?"（和訳も「女性はなぜ〜」）に改める。
+- c433 | Q3 | 設問文の "the final brush head" はブラシが2本しかない文脈で「最後のヘッド」と響きやや不自然。 | "How is the recommended brush's head removed?"（和訳「勧められたブラシの頭は〜」）などに改める。
+- c434 | Q2 | 正解B "Access hours affect the choice more than the walk." は意図設問の言い換えとしてやや抽象的。 | "The north path will not be open when they arrive." のように発言の具体的意図に近い表現にする。
+- c438 | Q3 | 設問がWhat will happen...で誤答3択もwillなのに、正解AだけStaff can install a replacement.（訳：取り付けられる）となっており呼応が不自然。 | 正解AをStaff will install a replacement.（訳：客室係が交換品を取り付ける。）に改める。
+- c438 | 本文 | 男性が「中央にフックが2つない」と述べた直後に女性が「それなら浴槽用の短いカーテンだ」と結論づけており、フック欠如と因果が噛み合わずその後も触れられない。 | フック欠如の文を削除するか、「中央がたわんでも底に届かないほど短い」など丈不足とつながる描写に変える。
+- c440 | Q2 | 引用発言のdo the teachingに対応する指導・学習の要素が正解A（prompt direct measuring）にしかなく、誤答3択から消去法でAを絞り込みやすい。 | 誤答にも「作業スペースを広く取れば見習いが学びやすい」など指導・学習に絡めた選択肢を混ぜて識別力を高める。
+- c444 | 全体 | 同パートのc404と「長距離バスに仕事用ケースを積もうとして制限に引っかかり別手段で解決する」筋が近い。 | c444の交通手段をフェリーや鉄道の手荷物手続きに変えて差別化する。
+- c444 | 本文 | 2個で止まった直後に男性1が「Is there a limit of one case per passenger?」と尋ねており、3人いるという後続文との論理的繋がりがやや不自然。 | 「Isn't the limit one case per passenger?」または「I thought the limit was one case per passenger.」のように修正する。
+- c446 | Q2 | 正解C（平均点で決まる）は直前の男性発言の要約に近く、女性発言「人数が多いチームが初めから有利にならないように」の意図（公平性の確認）からわずかにずれる。 | 正解を「Teams of different sizes will be judged fairly.」のように公平性を確認する意図に沿った表現にするとより自然。
+- t504 | Q2 | 原文にない「画面」を引用訳に補っているため、日本語訳だけで正解B（画面を見分ける）が推測しやすくなっている。 | translation_jaとquestion_jaを「上部の緑色の帯を探してください」のように「画面」を補わない訳にする。
+- t505 | 本文 | 新しい支柱のセンチメートル目盛りに触れた直後に「the numbers」と言い、次文で「The old marks」に戻るため指示対象がやや紛らわしい。 | 「Take those old readings with a grain of salt.」のように古い印を指すことが分かる表現にすると流れが明快になる。
+- t506 | Q3 | 正解A「The equipment was piloted elsewhere at the depot.」の訳「処理場の別の入口で〜」が、英文のelsewhereを超えて本文のentranceを補っている。 | choices_jaを「処理場の別の場所で機器が試験導入された。」に改める。
+- t508 | Q1 | 正解A「Introducing a guest contributor」の訳「ゲストの活動を紹介して話を引き継ぐ」が、英文にない「話を引き継ぐ」まで補いすぎている。 | choices_jaを「ゲストの協力者（登壇者）を紹介する」など英文に忠実な訳に調整する。
+- t510 | Q1 | 正解Bの「remotely」は館外からの遠隔手続きを指す語感だが、本文は館内の無人棚（unattended shelves）での貸出であり、日本語訳「窓口に行かずに」ともずれる。 | 正解Bを「Check out an item by phone.」または「Check out an item without staff assistance.」に改める。
+- t510 | Q2 | 自動音声ガイダンスで「The calendar can change things.」と曖昧かつ口語的に前置きするのは不自然で、意図設問のために挿入した印象が強い。 | 自動音声らしい自然な表現（例：「Please note that due dates may vary.」など）に改めるか、自然な発話箇所を意図設問の対象にする。
+- t512 | 本文 | 留守番電話の冒頭が "this is the agent at Zorvaven Exchange" と個人名なしでやや不自然。 | "this is [人名] from Zorvaven Exchange" のように個人名を名乗る形にすると留守電として自然。
+- t512 | 本文 | "look for a name beside the date on the ticket"（訳「券の日付の横に」）は手帳内ではなく券面を見るようにも読めて曖昧。 | 英文を "look for a name beside that date"、訳を「手帳にあるその日付の横に」とすると意図が明確になる。
+- t514 | 全体 | 既存Part 4のt478と「列車編成の変更→ホーム表示とのズレ注意→指定席の扱い」の構成が近い（原因と対処は異なる）。 | 許容範囲だが、差別化するなら路面電車やフェリーの乗降案内に変える。
+- t515 | 訳 | 本文訳の「等身大の手すり」は人以外の物に対してやや不自然（解説の「本物大」とも不統一）。 | 「実物大の手すり」に修正する。
+- t518 | Q3 | 選択肢Aの "the speaker" が司会者ではなく講演者を指しており、Q1・Q2の "presenter" と不統一で紛らわしい。 | 選択肢Aを "The first drawing the presenter submitted" に統一する。
+- t519 | Q2 | 誤答肢B "They stay dry for more than five minutes." は設問の "damp cloths" と自己矛盾しており、本文なしでも除外しやすい。 | 選択肢Bを "They dry completely within five minutes." など湿った布と矛盾しない表現に直す。
+- t521 | 訳 | 「locked recycling bin」の「施錠された再資源化箱」や「sketch」の「下絵」（前文では「図」）がやや不自然で表記も揺れている。 | 「鍵付きのリサイクルボックス（回収箱）」「図（スケッチ）」など自然で統一された訳にする。
+- t524 | Q2 | 本文は「reverses the two parts of a compound surname」だが、正解Dと解説が「stored incorrectly（誤って保存される）」と保存処理に限定している。 | 正解Dを「recorded incorrectly」または「processed incorrectly」とし、解説も「逆順に記録（処理）される」に合わせる。
+- t524 | 本文 | 冒頭の「Attention at Runavel Airport.」は空港の場内アナウンスの呼びかけとしてやや唐突で不自然。 | 「Attention, Runavel Airport passengers.」など一般的なアナウンス表現にする。
+- t527 | 本文 | 第1段落末の「写真を持参してください」の直後に「That's as far as it goes.」が続いており、クリップの機能制限の話への接続が唐突。 | 「Bring a photo of your handle so we can check its width.」を第2段落の購入前案内の位置へ移し、機能説明の直後に「That's as far as it goes.」を続ける。
+- t529 | Q3 | 「細長い紙がずれたら（shifts）→元に戻す（put it back in place）」が常識で推測しやすく、誤答（照明を端へ置く等）も関連が薄く消去しやすい。 | 誤答を「別の細長い紙に交換する」「指で押さえたまま払い続ける」など、紙のずれへの対処としてあり得そうな内容に差し替える。
+- t532 | 本文 | 連続する2文で「show up」が反復されており、顧客への留守電で「Let's give it time to show up.」と切り出すのもやや不自然。 | 引用文を「We'll wait for it to post first.」や「Let's hold off on changing it.」など自然な話し言葉に整える（Q2も連動）。
+- t533 | Q3 | 正解B「On the service surface」は本文「on the counter」の言い換えとして不自然で硬い英語表現。 | 「At the staff counter」や「On the front desk」など自然な言い換えに変更する。
+- t539 | Q2 | 選択肢C「Capturing package information without lifting it」のitが修飾語packageを指しており、直前の名詞informationとやや紛らわしい。 | 「Capturing package information without lifting the parcel」のように名詞を明示すると明確になる。
+- t540 | Q2 | 自動音声案内としては「Ready isn't always ready to take.」がややキャッチフレーズ調で不自然に響く。 | 「"Ready" does not always mean ready for pickup.」など自動音声らしい自然な表現に調整する。
+- t540 | Q3 | 動詞句の選択肢（A〜D）の末尾にピリオドが付いており、他の類似設問（t538 Q1等）と表記が不統一。 | A〜Dの英文・和訳の末尾ピリオドを削除して他設問と統一する。
+- t540 | 全体 | 同パートのt530と「自動音声で進捗ステータス表示が実際の状態とズレる注意喚起」のオチ構造が似ている。 | 気になる場合は片方をステータス誤解以外の案内（予約変更・返却手順など）に変える。
+- t541 | Q1 | 選択肢Bの「in a new display」が「別の展示に」と訳されており、newの意味とずれている。 | choices_jaのBを「新しい展示に使えるから。」に修正する。
+- t542 | Q1 | 設問訳「何はすでに試しましたか。」が日本語としてやや不自然。 | question_jaを「すでに試したのは何ですか。」または「何がすでに試されましたか。」に直す。
+- t543 | 訳 | 定格電力や電源・台座がある電気製品（kettle）を「やかん」と訳しており違和感がある。 | translation_jaの「やかん」を「電気ケトル」に変更する。
+- t545 | Q2 | 誤答B（レンガをやわらかくする）・C（来館者が壁に触れるのを防ぐ）が歴史的な製造理由として不自然で正解Aに絞りやすい。 | 排水や装飾、積み上げ時の接着強化など、レンガの溝の用途としてあり得る誤答に差し替える。
+- t547 | Q2 | 誤答A〜CはすべてIt主語だが正解DのみThe base主語になっており、構文の不揃いが正解の手がかりになり得る。 | Dを "It keeps the base stable during one-handed use." のようにIt主語に揃える。
+- t548 | Q2 | 設問が "Why does the speaker say...?" なのに選択肢が平叙文で、TOEIC標準の理由表現（To不定詞）と形式が噛み合っていない。 | 選択肢を "To emphasize that hole spacing may affect seam strength." のようにTo不定詞で揃えるか、設問を "What does the speaker mean when she says...?" に改める。
+- t550 | Q3 | 正解C "Follow the version they're studying from." は本文の「その本のコードを使う」という具体的指示に対してやや抽象的。 | "Use the code from the edition they're studying from." のように、コード入力の指示であることが伝わる表現にする。
+- s902 | Q1 | placed a roll of blank labels beside the refrigerator handle は垂直な取っ手の横にロールを「置く」表現で物理的に不自然。 | on the counter beside the refrigerator や beside the refrigerator など、ロールを置ける自然な場所表現に改める。
+- s905 | Q2 | hooks that are already used by someone else は使用中の状態を表すにはやや不自然で、Q3とも受動態過去分詞の出題が重複している。 | occupied に差し替えるか、already in use を問うなど別ポイントの問題に変更すると自然でQ3との重複も解消できる。
+- s906 | Q2 | 誤答A（最後の場面まで待つ）とD（見本文が出たら画面を消す）が常識的に不自然で、文脈なしでも消去しやすい。 | A・Dをカウンターでの事前設定や画面調整に関するもっともらしい誤答に差し替える。
+- s907 | Q2 | 解説に「元の台座は保管し、展示には別の台を使うという文が合います」とあるが、正解文C自体は元の台座の保管には触れていない。 | 「直後の新しい支持台の説明につながる、展示には別の支持台を使うという文が合います」に修正する。
+- s907 | 訳 | 同じ語 conservator の訳が「保管担当者」（Q2-C・訳文）と「保存修復（の）担当者」（Q2-D・訳文末尾）で揺れており、別の職種に見える。 | conservator の日本語訳を「保存修復担当者」に統一する。
+- s909 | Q2 | 誤答Dの The western sample had already pooled on top は土の試料自体が表面にたまる表現になっており英語として不自然（日本語訳は「水が」を補っている）。 | Dを Water had already pooled on top of the western sample before we added any. 等、Water を主語にした英文に修正する。
+- s912 | 本文 | in the store は英英語の倉庫の用法だが、TOEIC文脈では「店舗」と誤読されやすくやや不自然。 | in the storage room または in the storeroom に改める。
+- s913 | Q2 | 前後が現在形（uses / keeps / can now separate）なのに対し、正解文Bの動詞が過去形（created）で時制にわずかなズレがある。 | This created を This creates（または This has created）に修正する。
+- s914 | Q2 | 正解文D（既存の接触箇所は触らない）と後続の by contrast（駒への圧力）の対比がやや唐突で、誤答A〜Cも前後と真っ向から矛盾し消去が容易。 | by contrast を削除・調整して前後を自然につなぎ、誤答も一見もっともらしい内容に改める。
+- s915 | Q2 | 誤答A（細断してから再スキャン）やD（承認後に最初のスキャン）は手順自体が破綻しており、文挿入の誤答として消去が容易すぎる。 | 誤答を画質調整や別フォルダへの保存など、現実的で一見もっともらしい業務手順に差し替える。
+- s917 | Q2 | 選択肢Dの choices_ja に原文にない接続詞「そこで、」が補われている。 | 原文に合わせて「左手の手袋だけ向きを変えることを提案します。」に修正する。
+- s917 | 訳 | from the inside, where the stitches form an uneven row を「縫い目が不ぞろいなので内側から見えます」と因果関係として訳している。 | 「内側から見ることができ、そこでは縫い目が不ぞろいな列になっています。」のように場所の補足として訳す。
+- s919 | Q2 | 誤答A（確認前に印刷会社の控えを処分せよ）は業務上明らかに不合理で消去しやすい。 | 印刷会社への確認を不要とするような、より現実的な別案（例：別部署の在庫確認など）に差し替える。
+- s922 | 訳 | "onto a new bracket" が「新たに、ポスト列の上の金具に」と訳されており、new が bracket にかかる点がやや曖昧。 | 「ポスト列の上の新しい金具に取り付けます」と訳すと次文の「新しい金具でも」と綺麗につながる。
+- s923 | Q3 | Q3の選択肢D(louder)の訳が「より大きな音で」と副詞的になっており、文中の補語用法や他選択肢の形容詞訳と品詞が揃っていない。 | 「より音が大きい」に揃えると他選択肢（「音が大きい」等）および本文の構文と一致する。
+- s926 | Q2 | 誤答B/C/Dがいずれもステージに接触させる正反対の指示になっており、内容の方向性だけで消去しやすい。 | 振動対策とは別軸の自然な案内文（例：録音機材の電源や座席利用の注意など、次文の The separation に繋がらない文）を誤答に混ぜる。
+- s928 | Q2 | 誤答C/Dが改善結果と真逆の不自然な行動（改造せず湿った場所へ移す、帯を外す）で消去しやすい。 | C/Dを踏み台の保管場所やデザインへの言及など、レビュー文として自然だが次文の that small change に繋がらない文にする。
+- s929 | Q2 | 誤答B/Dが直前・直後と正反対の内容で、Cも初出の the frame を用いており消去しやすい。 | B/C/Dを案内板の設置時期や清掃頻度など記事として自然だが次文の The bright band の説明に繋がらない文に改める。
+- s932 | Q3 | 誤答の downloaded / blamed / prescribed が棚の配置と無関係すぎて、文脈を読まずに消去できてしまう。 | 誤答を stacked / stored / repaired など棚や物理的配置の場面に合う動詞に差し替える。
+- s933 | Q3 | the wash cycle を目的語に取れる動詞が shorten しかなく、後続文を読まずに局所的に解けてしまう。 | 誤答を interrupt / replace / repeat など wash cycle と結合し得る動詞に変え、後続文との対比で選ばせる。
+- s936 | 全体 | Part 4のt545と「展示施設で触察できる石材／レンガの目印を指で確認する」題材が近い。 | パートが異なるため優先度は低いが、気になる場合は触察対象を木彫りや織物見本に変える。
+- s937 | Q3 | 空所[3]（The other cabinet is ___ for tools）に対し、誤答の boiled・subtracted がコロケーションとして著しく不自然でディストラクタとして弱い。 | inspected や repaired、labeled など、戸棚に対して語法上は自然だが文脈に合わない過去分詞に差し替える。
+- s939 | Q2 | 正解Bの "its curved handle" の its が2文前の the short drawer を指しており、直前文の a dry sheet（it）と干渉して指示先が分かりにくい。 | "We've put a yellow strip around that drawer's curved handle." のように引き出しを明示する。
+- s940 | Q2 | 文挿入の誤答Cがリボンに触れない別話題であり、B・Dも後続文と真っ向から矛盾するため消去しやすい。 | Cもリボンや気流確認に触れつつ、取り付け位置や用途が文脈とずれる紛らわしい文に変更する。
+- s940 | Q3 | 空所[3]の目的語 "the angle of the fan" に対し、誤答の paint・weigh が意味的に結びつかず消去が容易すぎる。 | measure や record、reverse など、angle とコロケーションが成立しうるが文脈に合わない動詞に差し替える。
+- s941 | Q4 | grind the back with a file は、手やすり（file）を使う動作に対して grind のコロケーションがやや不自然。 | with a power tool 等にするか、動詞を scrape や file down 系に調整する。
+- s942 | 本文 | The box を受けて When it reopens としているが、箱自体が reopen する表現はやや不自然。 | When it is opened again や When pickup resumes にするとより自然。
+- s945 | Q3 | s942 Q1・s943 Q3・s944 Q1・s945 Q3の4問がいずれも「be動詞＋過去分詞（受動態）」の同型問題で偏っている。 | 一部を接続詞・前置詞や品詞（形容詞・副詞）など別の文法項目に差し替えるとバランスが良い。
+- s945 | 本文 | When a booth finishes a dusty task は無生物（ブース）が作業を終える形になっておりやや不自然。 | When a dusty task in a booth finishes や When you finish a dusty task in a booth にする。
+- s946 | Q3 | 誤答Cの locked away は名詞の前置修飾（a locked away shelf）として文法的に不自然で、語法だけで除外されやすい。 | locked や reserved など、名詞前修飾として文法的に成立する形容詞に差し替える。
+- s946 | 訳 | Q2正解の a storage box が本文訳・選択肢訳ともに「もう一つ箱」と訳されており、前に箱の言及がないため不自然。 | 本文訳・選択肢訳ともに「保管箱を模型の上に置く必要があれば」に修正する。
+- s947 | Q1 | 直後の前置詞 from と呼応する語が different のみのため、文脈を読まずに語法だけで即答できてしまう。 | from との固定的な呼応に頼らず文脈判断が必要な構文・選択肢に見直す。
+- s948 | Q1 | 誤答B・C・D（wide / thick / bulky）がすべて「太い・大きい」方向で、正解A（thin）だけ逆の意味のため選択肢構成から浮きやすい。 | short や stiff など別軸の形容詞を混ぜ、意味の偏りだけで正解が浮かないようにする。
+- s801 | Q2 | evidenceに「Leave the empty tray on it」が含まれておらず、トレーの重さを除く根拠が不足している。 | evidenceを「Leave the empty tray on it and press the zero button before you add the scraps」に広げる。
+- s804 | Q3 | 本文の「map」の言い換えとして正解選択肢の「A diagram of the area」はやや不自然。 | 「A layout of the path」や「A map of the shoreline」等（直語を避けるなら「A chart of the area」）に調整する。
+- s805 | Q1 | evidenceが「whether the air is too warm」のみで、離れて読み取れる根拠部分が抜けている。 | evidenceを「From across the room I can see whether the air is too warm」に広げる。
+- s806 | Q2 | 選択肢Cの英文は "Existing upright supports" だが、choices_ja が本文の "railings" を補って「既存の支柱や手すり」と訳している。 | choices_ja を「既存の直立した支柱類」など英文に忠実な訳にするか、英文を "Existing structural supports" 等に合わせる。
+- s807 | Q4 | evidence が "add a note under the chart" で途切れており、正解B（変更点の説明）の直接根拠である "to explain the change" が抜けている。 | evidence を "add a note under the chart to explain the change" に広げる。
+- s810 | Q1 | 本文と誤答Dに "public entrance" が登場するため、正解Aの "by the entrance" が一般用入口とやや紛らわしい。 | 正解Aを "Use the phone mounted by the gate." などにすると side gate の門柱であることが明確になる。
+- s810 | Q4 | 選択肢Dの英文は "Once the freight has been placed indoors" だが、choices_ja に本文由来の「台に」が足されている。 | choices_ja を「荷物を屋内に置いてから」など英文に沿った訳にする。
+- s813 | Q2 | evidence が "often crouch to replenish the boxes on the bottom shelf" のみで、正解(C)の直接根拠（立位では気づかない窮屈さの指摘）を含んでいない。 | 後続文 "They should make a note if a shoe pinches when they do that, even if it feels fine while they are standing." を evidence に含める。
+- s815 | Q3 | evidence が "We can correct the order of the messages at that point." のみで、"at that point" が指す配置案確認の記述が含まれていない。 | 前の2文（"receives a layout preview" や "before you approve it" の部分）まで含めて evidence とする。
+- s816 | 全体 | 同パートのs801と「はかりで重さを測り表の同じ行に記録する」手順の型が近い（目的・場面は異なる）。 | 気になる場合は乾燥の判定基準を重量以外の指標（水分計など）に変える。
+- s820 | 本文 | 文書1の "cable outlet" は通常同軸ケーブル口や配線孔を指し、電動モーター用の電源コンセントとしては不自然。 | 文書1の "cable outlet" を "power outlet" または "electrical outlet" に変更する。
+- s822 | Q2 | choices_jaのA「ある種類の容器の底の隙間」に、英文「Openings in one kind of container」にない「底の」が補われている。 | 英文に忠実に「ある種類の容器にある隙間（穴）」とするとより自然。
+- s828 | Q1 | 誤答A/B/Cが「完成ページのチェック時期」として不自然で、本文を読まなくても常識的にD（印刷に出す前）を推測しやすい。 | 誤答を編集・校正工程上の別タイミング（例：After the digital proof is printed など）に差し替えて文脈依存度を高める。
+- s828 | Q2 | 選択肢Cの "A new entire body profile" は形容詞の語順がやや不自然。 | "An entirely new body profile was introduced." に改める。
+- s828 | 本文 | 文書1の日本語タイトル「標本写真の再利用と再撮影の手順」の「標本写真」が工具マニュアルの文脈にやや不自然。 | 「既存写真の再利用と再撮影の手順」などに改める。
+- s831 | 訳 | 計量所の外（outside）にある屋外展示なのに、translation_jaでVisitorsを「来館者」と訳している（選択肢訳では「見学者」）。 | 「来館者」を「見学者」または「通行人・訪問者」に改め、本文の場面および選択肢訳と統一する。
+- s835 | Q2 | 正解Aの "on an illustration" の根拠となる "on the drawing displayed there" がevidenceから抜けている。 | evidenceを "mark the length of the longest pipe on the drawing displayed there" に広げる。
+- s836 | 本文 | パッセージの日本語タイトル「灰色の原稿と公開用写しの区別」が、本文の「原図に灰色の点がある」内容とややずれている。 | タイトルを「原図の灰色の点と公開用写しの区別」などに修正する。
+- s838 | Q2 | Yes/No形式の設問（Does the sender need...?）は本番TOEIC Part 7ではほぼ見られない形式である。 | What is true about the sender's request? のような疑問詞設問にするとより本番形式に近づく。
+- s839 | 訳 | 文書2訳の「一方はゆっくり聞きたい方向けです」で、Q2の根拠となる "with a slower delivery"（話す速度が遅い版）の訳が省かれている。 | 「一方はゆっくり聞きたい方向けに話す速度を落とした版です」のように補う。
+- s845 | 訳 | translation_jaの「通常客が注文するとき」が「通常客」という名詞句に読め、原文の "normally see when ordering" の意図とずれやすい。 | 「ウェブサイトで注文する際にお客様が普段見るのと同じ大きさで」のように語順と読点を整える。
+- s847 | 本文 | チャット7:47の "The tallest stand" は7:44の "The tall stand" を指しているが、最上級になっており訳（「高い台」）やQ4（"the tall stand"）とも微妙にずれている。 | チャット7:47の "The tallest stand" を "The tall stand" に統一する。
+- s849 | 本文 | Doc 1で掲示板の下（under）に置いたじょうろの注ぎ口の水が板の裏を伝い落ちる（run down its back）という描写は位置関係としてやや不自然。 | "under" を "against" に変えるか、湿気が未処理の木材に悪影響を与える旨の自然な表現に整える。
+
+## 確認したセット数
+- Part 3：50 / 50 セット（c401〜c450）
+- Part 4：50 / 50 セット（t501〜t550）
+- Part 6：50 / 50 セット（s901〜s950）
+- Part 7：50 / 50 セット（s801〜s850）
+- 合計：200 / 200 セット（全 684 問）
