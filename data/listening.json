@@ -3885,7 +3885,7 @@
  {
   "id": "l183",
   "type": "talk",
-  "script": "Thanks for coming to the workshop on customer service. One simple rule is to always greet people within ten seconds of their arrival. Even if you're busy with another customer, a smile and a quick hello makes visitors feel welcome. Now, let's practice in pairs.",
+  "script": "Thanks for coming to the workshop on customer service. One simple rule is to always greet people within ten seconds of their arrival. Even if you're busy with another customer, a smile and a quick hello make visitors feel welcome. Now, let's practice in pairs.",
   "question": "What will the listeners do next?",
   "choices": [
    "Work with partners",
@@ -5064,16 +5064,16 @@
   "choices": [
    "We need at least seventy-five to qualify for the lower rate.",
    "She stood near the reception desk.",
-   "Don't count on it."
+   "The discount store closes at nine."
   ],
   "readChoices": true,
   "answer": 0,
-  "explanation_ja": "50台の注文で大口割引が受けられるかに対し、No と言わずに「最低75台必要」と条件を示して否定する応答。stood／desk や discount／count の音のひっかけは誤り。",
+  "explanation_ja": "50台の注文で大口割引が受けられるかに対し、No と言わずに「最低75台必要」と条件を示して否定する応答。stood／standing・desk の音や、discount の繰り返しによるひっかけは誤り。",
   "script_ja": "昇降デスクを50台注文すれば、大口割引の対象になりますか。",
   "choices_ja": [
    "割引価格の適用には少なくとも75台は必要です。",
    "彼女は受付デスクの近くに立っていました。",
-   "当てにしないでください。"
+   "そのディスカウントストアは9時に閉まります。"
   ]
  },
  {
@@ -6003,16 +6003,16 @@
   "question": "最も適切な応答を選びましょう。",
   "choices": [
    "The project was finished.",
-   "Yes, it's very bright.",
+   "Turn right at the next corner.",
    "Please leave it on; we're not done."
   ],
   "readChoices": true,
   "answer": 2,
-  "explanation_ja": "許可を求める質問に、まだ使うと答える。projector と project の音のひっかけ。",
+  "explanation_ja": "許可を求める質問に、まだ使うと答える。projector と project の音や、turn の繰り返しによるひっかけ。",
   "script_ja": "プロジェクターを消しましょうか。",
   "choices_ja": [
    "そのプロジェクトは終わりました。",
-   "はい、とても明るいです。",
+   "次の角を右に曲がってください。",
    "つけたままにしてください。まだ終わっていません。"
   ]
  },
