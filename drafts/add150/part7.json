@@ -81,17 +81,17 @@
       {
         "choices": [
           "Insufficient shade over the chessboard",
-          "Damage to the stone caused by cabinetmakers",
+          "Disturbance to nearby residents",
           "A decline in weekly game participation",
-          "Disturbance to nearby residents"
+          "Damage to the stone caused by cabinetmakers"
         ],
         "choices_ja": [
           "チェス盤の上の日陰が不十分なこと",
-          "家具職人が石を破損したこと",
+          "近隣住民への騒音",
           "週1回の対局への参加者の減少",
-          "近隣住民への騒音"
+          "家具職人が石を破損したこと"
         ],
-        "answer": 3,
+        "answer": 1,
         "explanation_ja": "駒が台に当たる音が近くの集合住宅まで届くため、町が対策を依頼しました。",
         "question": "What concern prompted the trial?",
         "evidence": "The sound carries into the flats overlooking the square"
@@ -218,16 +218,16 @@
         "choices": [
           "To measure the length of the promenade",
           "To identify the size of replacement railings",
-          "To assign each bench a place in the shelter",
-          "To help locate reported defects"
+          "To help locate reported defects",
+          "To assign each bench a place in the shelter"
         ],
         "choices_ja": [
           "遊歩道の全長を測るため",
           "交換用手すりの寸法を特定するため",
-          "待避所の中で各ベンチの場所を指定するため",
-          "通報された不具合の場所を特定するため"
+          "通報された不具合の場所を特定するため",
+          "待避所の中で各ベンチの場所を指定するため"
         ],
-        "answer": 3,
+        "answer": 2,
         "explanation_ja": "番号が管理班の地図に対応し、通報箇所を特定しやすくします。",
         "question": "What is the purpose of the numbers?",
         "evidence": "They correspond to locations on the maintenance team's map."
@@ -455,16 +455,16 @@
         "choices": [
           "As two visits within the same shift",
           "As two readings omitted until the next month",
-          "As a sample return without a visit",
-          "As a single visit"
+          "As a single visit",
+          "As a sample return without a visit"
         ],
         "choices_ja": [
           "同じシフト中の2回の来室として",
           "翌月まで除外される2回の読み取りとして",
-          "来室を伴わない見本の返却として",
-          "1回の来室として"
+          "1回の来室として",
+          "来室を伴わない見本の返却として"
         ],
-        "answer": 3,
+        "answer": 2,
         "explanation_ja": "6分は15分以内なので、同じ社員証なら報告では1回と数えます。",
         "question": "How will scans six minutes apart on the same badge appear in the usage report?",
         "evidence": "within fifteen minutes as one visit"
@@ -1994,16 +1994,16 @@
         "choices": [
           "The amount left in the center's water supply",
           "The time until the tap next opens",
-          "The volume dispensed during the current use",
-          "The total volume a bottle can hold"
+          "The total volume a bottle can hold",
+          "The volume dispensed during the current use"
         ],
         "choices_ja": [
           "センターの給水施設に残っている水の量",
           "次に栓が開くまでの時間",
-          "今回の利用で出た水の量",
-          "ボトル全体の容量"
+          "ボトル全体の容量",
+          "今回の利用で出た水の量"
         ],
-        "answer": 2,
+        "answer": 3,
         "explanation_ja": "栓を開けてから給水口が出した水量の目安です。",
         "question": "What does the display estimate?",
         "evidence": "water has gone into a bottle since the tap opened"
@@ -2171,17 +2171,17 @@
       {
         "choices": [
           "The grip no longer displays any marking.",
-          "A release control was moved.",
+          "A different arrow was added to every model.",
           "A new entire body profile was introduced.",
-          "A different arrow was added to every model."
+          "A release control was moved."
         ],
         "choices_ja": [
           "持ち手に表示がなくなった。",
-          "解除用の操作部が移動した。",
+          "すべてのモデルに異なる矢印が付いた。",
           "本体全体の側面形状が変わった。",
-          "すべてのモデルに異なる矢印が付いた。"
+          "解除用の操作部が移動した。"
         ],
-        "answer": 1,
+        "answer": 3,
         "explanation_ja": "左手用モデルでは解除レバーが逆側にあります。",
         "question": "How did the tool change?",
         "evidence": "the lever is on the opposite side"
@@ -2245,16 +2245,16 @@
         "choices": [
           "Directly behind the buffet near the back",
           "Outside the room until their names are called",
-          "Near the front, along the central passage",
-          "Anywhere bags have been placed on chairs"
+          "Anywhere bags have been placed on chairs",
+          "Near the front, along the central passage"
         ],
         "choices_ja": [
           "後方のビュッフェのすぐ後ろ",
           "名前が呼ばれるまで部屋の外",
-          "前方の中央通路沿い",
-          "椅子にバッグが置かれている場所ならどこでも"
+          "椅子にバッグが置かれている場所ならどこでも",
+          "前方の中央通路沿い"
         ],
-        "answer": 2,
+        "answer": 3,
         "explanation_ja": "表彰を受ける人は前2列にある中央通路の脇に着席する案内です。",
         "question": "Where should certificate recipients sit?",
         "evidence": "beside the center aisle in the first two rows"
@@ -2897,8 +2897,8 @@
       {
         "docType": "広告",
         "title": "名前の代わりに色でカップを見分ける札",
-        "text": "Make your own set of cup markers\nThe studio at Reyvenza Clay offers small-group sessions in which friends make a set of colored ceramic markers for cups. Each marker has a shaped notch that sits over the edge of the cup. The workshop price includes the materials for six markers and covers the firing of every completed piece.\nBring one cup whose rim you want the markers to fit. You will use its edge to check the notch before the pieces go into the kiln. Clay shrinks as it dries, so the guide will show you how much space to leave rather than copying the cup's width exactly.\nThe markers will be ready for collection one week after your visit. If you want to recognize them at a glance, choose different glaze colors for different markers. The colors are marked on the jars, since some glazes look different before firing.",
-        "translation_ja": "カップの識別札を作る\nレイヴェンザ・クレイの工房では、友人同士でカップ用の陶製の色札一式を作る少人数講座を開いています。各札にはカップの縁に引っ掛ける形の切り込みがあります。講座料金に札6個分の材料と完成品すべての焼成が含まれます。\n札を合わせたいカップを1個持参してください。窯に入れる前にカップの縁で切り込みを確かめます。粘土は乾くと縮むので、カップの幅をそのままなぞるのではなく、どれだけ余裕を取るか指導者が示します。\n札は来店の1週間後に引き取れます。一目で見分けたいなら、札ごとに違う色の釉薬を選んでください。焼く前は違う色に見える釉薬もあるため、瓶に色を表示してあります。"
+        "text": "Make your own set of cup markers\nThe studio at Reyvenza Clay offers small-group sessions in which friends make a set of colored ceramic markers for cups. Each marker has a shaped notch that sits over the edge of the cup. The workshop price includes the materials for six markers and covers the firing of every completed piece.\nBring one cup whose rim you want the markers to fit. You will use its edge to check the notch before the pieces go into the kiln. Clay shrinks as it dries, so the guide will show you how much space to leave rather than copying the cup's width exactly.\nThe markers will be ready for collection one week after your visit. If you want to recognize them at a glance, choose different glaze colors for different markers. The colors are marked on the jars, since some glazes look different before firing. If two people plan to use similar shades, add a distinctive mark beside the notch.",
+        "translation_ja": "カップの識別札を作る\nレイヴェンザ・クレイの工房では、友人同士でカップ用の陶製の色札一式を作る少人数講座を開いています。各札にはカップの縁に引っ掛ける形の切り込みがあります。講座料金に札6個分の材料と完成品すべての焼成が含まれます。\n札を合わせたいカップを1個持参してください。窯に入れる前にカップの縁で切り込みを確かめます。粘土は乾くと縮むので、カップの幅をそのままなぞるのではなく、どれだけ余裕を取るか指導者が示します。\n札は来店の1週間後に引き取れます。一目で見分けたいなら、札ごとに違う色の釉薬を選んでください。焼く前は違う色に見える釉薬もあるため、瓶に色を表示してあります。似た色を使う人が2人いる場合は、切り込みの横に見分けやすい印を付けます。"
       }
     ],
     "questions": [

@@ -149,18 +149,18 @@
     "questions": [
       {
         "choices": [
-          "A producer picking recordings",
-          "A presenter hosting today's show",
           "A person contributing audio",
+          "A presenter hosting today's show",
+          "A producer picking recordings",
           "A station employee leaving work"
         ],
         "choices_ja": [
-          "放送する録音を選ぶプロデューサー",
-          "今日の番組を担当する司会者",
           "音声素材を提供する人",
+          "今日の番組を担当する司会者",
+          "放送する録音を選ぶプロデューサー",
           "退勤する放送局員"
         ],
-        "answer": 2,
+        "answer": 0,
         "explanation_ja": "父親の話を録音し、番組への提供について問い合わせています。",
         "question": "Who most likely is the woman?",
         "question_ja": "女性はおそらくどのような人ですか。"
@@ -375,18 +375,18 @@
       },
       {
         "choices": [
-          "The driver will charge for his suitcase.",
-          "The coach reaches the docks after lunch.",
           "The cases might tip over.",
+          "The coach reaches the docks after lunch.",
+          "The driver will charge for his suitcase.",
           "The van has no room for bulky bags."
         ],
         "choices_ja": [
-          "運転手がスーツケースの料金を取るから。",
-          "バスが昼食後に船着き場に着くから。",
           "箱が倒れるおそれがあるから。",
+          "バスが昼食後に船着き場に着くから。",
+          "運転手がスーツケースの料金を取るから。",
           "バンに大きなかばんを置く場所がないから。"
         ],
-        "answer": 2,
+        "answer": 0,
         "explanation_ja": "見本箱は立てたままにする必要があります。頭上棚には載せにくい大きさで、荷物室では横倒しにされて中身がこぼれるおそれがあります。",
         "question": "Why does the man say, \"I wouldn't try it.\"?",
         "question_ja": "男性はなぜ「やめておきます」と言いますか。"
@@ -497,16 +497,16 @@
         "choices": [
           "Put the toolbox back on top.",
           "Remove the handle from the bench.",
-          "Reset the bench height.",
-          "Place the pin beside the middle mark."
+          "Place the pin beside the middle mark.",
+          "Reset the bench height."
         ],
         "choices_ja": [
           "工具箱を天板に戻す。",
           "作業台からハンドルを外す。",
-          "作業台の高さを元に戻す。",
-          "真ん中の目盛りのそばにピンを置く。"
+          "真ん中の目盛りのそばにピンを置く。",
+          "作業台の高さを元に戻す。"
         ],
-        "answer": 2,
+        "answer": 3,
         "explanation_ja": "女性は次の利用者のために天板を真ん中の目盛りに戻すよう頼んでいます。",
         "question": "What does the woman ask the man to do after use?",
         "question_ja": "女性は使用後に何をするよう頼みますか。"
@@ -2721,34 +2721,34 @@
         "choices": [
           "The carrier cannot collect two cartons at once.",
           "The square cartons will not fit on the bench.",
-          "The extra cardboard belongs to the client.",
-          "The recipient needs to view a series together."
+          "The recipient needs to view a series together.",
+          "The extra cardboard belongs to the client."
         ],
         "choices_ja": [
           "運送業者が一度に2箱受け取れない。",
           "正方形の箱が作業台に載らない。",
-          "予備の段ボールが顧客の所有物である。",
-          "受取人が一続きの見本をまとめて見る必要がある。"
+          "受取人が一続きの見本をまとめて見る必要がある。",
+          "予備の段ボールが顧客の所有物である。"
         ],
-        "answer": 3,
+        "answer": 2,
         "explanation_ja": "顧客は番号が連続するボトルを箱に入った状態で比較する必要があります。",
         "question": "Why do the speakers want to avoid using two cartons?",
         "question_ja": "話し手たちはなぜ箱を2つ使うのを避けたいのですか。"
       },
       {
         "choices": [
-          "Their lower portions put more load on the box.",
-          "Their numbers will rub off on the dividers.",
           "Their bases are too wide for the bench.",
+          "Their numbers will rub off on the dividers.",
+          "Their lower portions put more load on the box.",
           "Their color may look different in separate rooms."
         ],
         "choices_ja": [
-          "下部の重みが箱にかかりやすい。",
-          "瓶の番号が仕切りにこすれて消える。",
           "底の幅が作業台より広すぎる。",
+          "瓶の番号が仕切りにこすれて消える。",
+          "下部の重みが箱にかかりやすい。",
           "別々の部屋では色が違って見えるかもしれない。"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_ja": "底が厚く重いため、箱の継ぎ目が下に来るのは避けたいと言っています。",
         "question": "What concern does the woman mention about the bottles?",
         "question_ja": "女性はボトルの何を懸念していますか。"
@@ -3149,18 +3149,18 @@
       },
       {
         "choices": [
-          "The group only needs a single voting marker.",
-          "The cabinet contains only one mug with a handle.",
           "Each person will be offered only one drink.",
+          "The cabinet contains only one mug with a handle.",
+          "The group only needs a single voting marker.",
           "There is only room for one shift in the break room."
         ],
         "choices_ja": [
-          "班には投票用の目印が一つあればよいから。",
-          "戸棚には持ち手のあるマグが一つしかないから。",
           "一人につき飲み物が1杯しか提供されないから。",
+          "戸棚には持ち手のあるマグが一つしかないから。",
+          "班には投票用の目印が一つあればよいから。",
           "休憩室には1シフト分の場所しかないから。"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_ja": "持参の目的は班員の飲み物ではなく各班の目印なので、一人一つではなく一班一つで足ります。",
         "question": "Why does the speaker say, \"One is plenty.\"?",
         "question_ja": "話し手はなぜ「一つで十分です」と言いますか。"

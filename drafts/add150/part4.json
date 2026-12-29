@@ -119,18 +119,18 @@
       },
       {
         "choices": [
-          "The buyer should check that the setup will fit.",
-          "The studio needs to order another wooden stand.",
           "The drawing gives conflicting measurements for the table.",
+          "The studio needs to order another wooden stand.",
+          "The buyer should check that the setup will fit.",
           "The desk is too heavy to lift off its base."
         ],
         "choices_ja": [
-          "買い手は設置に必要な寸法を確認すべきだから。",
-          "スタジオは別の木製の台を発注する必要があるから。",
           "図面のテーブル寸法の記載が矛盾しているから。",
+          "スタジオは別の木製の台を発注する必要があるから。",
+          "買い手は設置に必要な寸法を確認すべきだから。",
           "卓は重すぎて台から外せないから。"
         ],
-        "answer": 0,
+        "answer": 2,
         "explanation_ja": "台は付属せず、底面にケーブルを差すので、設置場所に必要な空間があるか事前に確認してほしいという意味です。",
         "question": "Why does the speaker say, \"You might want to measure twice.\"?",
         "question_ja": "話し手はなぜ「寸法は念入りに確認したほうがいいですよ」と言いますか。"
@@ -179,18 +179,18 @@
     "questions": [
       {
         "choices": [
-          "Customers exchanging used gear",
+          "Shoppers looking for a serial number label",
           "Staff organizing the battery inventory",
           "Photographers renting lenses for the day",
-          "Shoppers looking for a serial number label"
+          "Customers exchanging used gear"
         ],
         "choices_ja": [
-          "中古機材を下取りに出す客",
+          "製造番号のラベルを探している客",
           "バッテリーの在庫を整理するスタッフ",
           "その日だけレンズを借りる撮影者",
-          "製造番号のラベルを探している客"
+          "中古機材を下取りに出す客"
         ],
-        "answer": 0,
+        "answer": 3,
         "explanation_ja": "店にカメラの下取りを申し込んでいる人への案内です。",
         "question": "Who is the announcement intended for?",
         "question_ja": "誰に向けた放送ですか。"
@@ -1973,18 +1973,18 @@
     "questions": [
       {
         "choices": [
-          "How many buses run during the morning",
+          "When particular areas are swept",
           "What types of mechanical sweepers are used",
           "Where queues can form near schools",
-          "When particular areas are swept"
+          "How many buses run during the morning"
         ],
         "choices_ja": [
-          "朝に運行するバスの台数",
+          "特定の区域を清掃する時刻",
           "使う機械清掃車の種類",
           "学校付近で列を作れる場所",
-          "特定の区域を清掃する時刻"
+          "朝に運行するバスの台数"
         ],
-        "answer": 3,
+        "answer": 0,
         "explanation_ja": "バス停付近を通る清掃のタイミングを朝の混雑後に変えました。",
         "question": "What has the town changed?",
         "question_ja": "町は何を変更しましたか。"
@@ -2129,18 +2129,18 @@
     "questions": [
       {
         "choices": [
-          "Wooden frames for public windows",
-          "Voting tables for local elections",
           "Structural supports for monuments",
+          "Voting tables for local elections",
+          "Wooden frames for public windows",
           "Repairs to sculptures' painted surfaces"
         ],
         "choices_ja": [
-          "公共の窓の木枠",
-          "地方選挙の投票用机",
           "記念像を支える構造物",
+          "地方選挙の投票用机",
+          "公共の窓の木枠",
           "彫刻の塗装面の補修"
         ],
-        "answer": 2,
+        "answer": 0,
         "explanation_ja": "公共の像を載せる台座の設計を手掛けています。",
         "question": "What does the guest work on?",
         "question_ja": "登壇者は何を手掛けていますか。"

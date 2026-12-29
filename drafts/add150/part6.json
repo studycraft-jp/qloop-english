@@ -311,8 +311,8 @@
     "id": "s905",
     "docType": "社内文書",
     "title": "倉庫のサンプル品の貸出記録",
-    "passage": "Procedure: Reference samples\nProduction staff may borrow color samples from the inspection cabinet. Each sample has a hook and a numbered card. [1] That lets the next shift see which sample is out and whom to contact about it. Do not remove cards from hooks that are already [2] by someone else.\nIf the sample is returned before the paperwork has been [3], erase your name only after the inspection lead confirms that no further comparison is needed. Samples should hang straight down. Do not [4] them into a small space, as a sharp crease can change how the surface reflects light.",
-    "translation_ja": "手順：比較用見本\n製造担当者は検査用の戸棚から色見本を借りられます。各見本にはフックと番号付きカードが付いています。見本を借りるときは、カードに名前を書いて同じフックに掛けてください。そうすれば次のシフトの担当者は持ち出し中の見本と連絡すべき相手が分かります。他の人がすでに使っているフックからカードを外さないでください。\n手続きが完了する前に見本を戻した場合は、検査責任者が追加の比較は不要と確認してから、名前を消してください。見本はまっすぐ下に垂らします。折り目が付くと表面の光の反射が変わることがあるので、狭い場所に折り曲げて入れないでください。",
+    "passage": "Procedure: Reference samples\nStaff may borrow color samples from the inspection cabinet. Each sample has a hook and a numbered card. [1] That lets the next shift see which sample is out and whom to contact about it. Do not remove cards from hooks that are already [2] by someone else.\nIf the sample is returned before the paperwork has been [3], erase your name only after the inspection lead confirms that no further comparison is needed. Do not [4] the hanging samples. Creases can change how the surface reflects light.",
+    "translation_ja": "手順：比較用見本\n担当者は検査用の戸棚から色見本を借りられます。各見本にはフックと番号付きカードが付いています。見本を借りるときは、カードに名前を書いて同じフックに掛けてください。そうすれば次のシフトの担当者は持ち出し中の見本と連絡すべき相手が分かります。他の人がすでに使っているフックからカードを外さないでください。\n手続きが完了する前に見本を戻した場合は、検査責任者が追加の比較は不要と確認してから、名前を消してください。つるした見本は折り曲げないでください。折り目によって表面での光の反射が変わることがあります。",
     "questions": [
       {
         "choices": [
@@ -379,7 +379,7 @@
           "陳列する"
         ],
         "answer": 1,
-        "explanation_ja": "折り目が付いて光の反射が変わるのを防ぐため、折り曲げて入れないようにしています。",
+        "explanation_ja": "折り目で光の反射が変わるため、つるした見本を折り曲げないようにしています。",
         "kind": "語彙"
       }
     ]
@@ -1235,8 +1235,8 @@
     "id": "s917",
     "docType": "手紙",
     "title": "補修跡が見える手袋の展示",
-    "passage": "Dear Mr. Revaldor,\nThank you for lending your father's work gloves for our exhibition. As requested, we have removed them from the display case for a closer inspection. The left glove has an old repair that is [1] from the inside, where the stitches form an uneven row. The right glove has no stitching in the same area.\n[2] Displaying the left glove with the lining up would allow visitors to see the repair. If you [3] with that arrangement, we will make a shallow support for it so the lining doesn't collapse. We plan to leave the right glove [4] in its current position to show the outside.",
-    "translation_ja": "レヴァルドー様\nお父様の作業用手袋を展示に貸してくださり、ありがとうございます。ご依頼のとおり、詳しく調べるため展示ケースから取り出しました。左手の手袋には古い補修があり、縫い目が不ぞろいなので内側から見えます。右手の同じ場所には縫い目がありません。\nそこで、左手の手袋だけ向きを変えることを提案します。左手の裏地を上にして展示すると、来館者が補修跡を見られます。その配置にご同意いただければ、裏地がつぶれないように浅い支持具を作ります。右手は表面が見えるよう、現在の向きのままで変更しない予定です。",
+    "passage": "Dear Mr. Revaldor,\nThank you for lending your father's work gloves for our exhibition. As requested, we removed them to inspect them closely. The left glove has an old repair that is [1] from the inside, where the stitches form an uneven row. The right glove has no stitching in the same area.\n[2] Displaying the left glove with the lining up would allow visitors to see the repair. If you [3] with that arrangement, we will make a shallow support for it so the lining doesn't collapse. We plan to leave the right glove [4] in its current position to show the outside.",
+    "translation_ja": "レヴァルドー様\nお父様の作業用手袋を展示に貸してくださり、ありがとうございます。ご依頼のとおり、詳しく調べるため展示から外しました。左手の手袋には古い補修があり、縫い目が不ぞろいなので内側から見えます。右手の同じ場所には縫い目がありません。\nそこで、左手の手袋だけ向きを変えることを提案します。左手の裏地を上にして展示すると、来館者が補修跡を見られます。その配置にご同意いただければ、裏地がつぶれないように浅い支持具を作ります。右手は表面が見えるよう、現在の向きのままで変更しない予定です。",
     "questions": [
       {
         "choices": [
@@ -1312,8 +1312,8 @@
     "id": "s918",
     "docType": "レビュー",
     "title": "出先での名刺用乾燥スタンプ",
-    "passage": "I bought this portable stamp to print my contact details on the backs of blank cards at markets. It comes with a solid case, and the ink cartridge does not leak when the case is carried sideways. The ink takes a few seconds to [1], though. This matters when I need to make several cards in a hurry.\n[2] A second card left on top too soon picks up parts of the first card's letters. Now I fan the stamped cards out across the table [3] stacking them. That small change has reduced the number of cards I have had to [4] because the writing rubbed off.",
-    "translation_ja": "市場で無地のカードの裏に連絡先を印刷するため、この携帯スタンプを買いました。硬いケース付きで、横向きで運んでもカートリッジからインクが漏れません。ただし、インクは乾くまでに数秒かかります。急いでカードを何枚も作るときはこれが問題になります。\n最初は押したばかりのカードをすぐ重ねていました。早く上に載せすぎた次のカードに、前のカードの文字が一部移ります。今は重ねる前にスタンプを押したカードを机に広げています。少しやり方を変えただけで、文字がこすれて使えず廃棄するカードが減りました。",
+    "passage": "I bought this portable stamp to print my contact details on the backs of blank cards at markets. It comes with a solid case, and the ink cartridge does not leak when the case is carried sideways. The ink takes a few seconds to [1], though. That matters when I'm in a hurry.\n[2] A second card left on top too soon picks up parts of the first card's letters. Now I fan the stamped cards out across the table [3] stacking them. That small change has reduced the number of cards I have had to [4] because the writing rubbed off.",
+    "translation_ja": "市場で無地のカードの裏に連絡先を印刷するため、この携帯スタンプを買いました。硬いケース付きで、横向きで運んでもカートリッジからインクが漏れません。ただし、インクは乾くまでに数秒かかります。急いでいるときはこれが問題になります。\n最初は押したばかりのカードをすぐ重ねていました。早く上に載せすぎた次のカードに、前のカードの文字が一部移ります。今は重ねる前にスタンプを押したカードを机に広げています。少しやり方を変えただけで、文字がこすれて使えず廃棄するカードが減りました。",
     "questions": [
       {
         "choices": [
@@ -1543,8 +1543,8 @@
     "id": "s921",
     "docType": "メール",
     "title": "会場の床面に残る台車の跡",
-    "passage": "Subject: Casters for the temporary display\nThe display units will be moved across the hall several times each day. The original wheels have a narrow tread that can leave tracks on the soft floor. We've requested a set of wider wheels [1] the weight of each unit is spread over a larger area. [2] No marks appeared during that test.\nPlease attach the spare wheels to one unit first and make sure all four are firmly [3] on their mounts before loading it. If the fastening holes do not line up, do not [4] the new wheels onto the bolts. Our supplier can provide a different mounting plate.",
-    "translation_ja": "件名：仮設展示台のキャスター\n展示台は毎日、会場の床を何度も横切って移動します。元の車輪は接地面が細く、柔らかい床に跡を残す場合があります。各台の重さを広い範囲に分散させるよう、幅の広い車輪を手配しました。昨日、そのような車輪を一組借りて、展示台に荷物を積んだ状態で床材の見本上を動かしました。試験では跡が付きませんでした。\nまず予備車輪を展示台1台に付け、荷物を積む前に4つすべてが取付部にしっかりと固定されているか確認してください。固定穴の位置が合わなければ、新しい車輪をボルトに無理にねじ込まないでください。納入業者が別の取付板を用意できます。",
+    "passage": "Subject: Casters for the temporary display\nThe displays will cross the hall several times daily. The original wheels have a narrow tread that can leave tracks on the soft floor. We've requested a set of wider wheels [1] the weight of each unit is spread over a larger area. [2] No marks appeared during that test.\nFit the wheels to one unit first. Check that all four are firmly [3] before loading it. If the fastening holes do not line up, do not [4] the new wheels onto the bolts. Our supplier can provide a different mounting plate.",
+    "translation_ja": "件名：仮設展示台のキャスター\n展示台は毎日、会場を何度も横切ります。元の車輪は接地面が細く、柔らかい床に跡を残す場合があります。各台の重さを広い範囲に分散させるよう、幅の広い車輪を手配しました。昨日、そのような車輪を一組借りて、展示台に荷物を積んだ状態で床材の見本上を動かしました。試験では跡が付きませんでした。\nまず車輪を展示台1台に付けます。荷物を積む前に4つすべてがしっかり固定されているか確認してください。固定穴の位置が合わなければ、新しい車輪をボルトに無理にねじ込まないでください。納入業者が別の取付板を用意できます。",
     "questions": [
       {
         "choices": [
@@ -1583,15 +1583,15 @@
       {
         "choices": [
           "portable",
-          "flexible",
+          "sewn",
           "secure",
-          "visible"
+          "unbolted"
         ],
         "choices_ja": [
           "持ち運びできる",
-          "曲げられる",
+          "縫い付けられた",
           "しっかり固定された",
-          "見える状態の"
+          "ボルトを外された"
         ],
         "answer": 2,
         "explanation_ja": "荷物を積む前に取り付け状態を確認するため、車輪がしっかり固定されていることを示す secure が適切です。",
@@ -2236,21 +2236,21 @@
     "id": "s930",
     "docType": "広告",
     "title": "傘の布を使った丸型の袋",
-    "passage": "We turn worn umbrellas into round drawstring pouches at Trenavell Stitch Studio. We can use the original fabric even when the frame is broken, provided the fabric is [1] enough to form an unbroken circle. Any tear in the selected circle rules that piece out. Bring the complete umbrella to your first visit. We will open it on a wide table and mark the largest circle we can cut. [2] This lets you choose which portion of the print goes at the front.\nOnce you have [3] a layout, we can stitch the pouch in three days. We do not use the damaged frame, but we'll [4] it to you if you want to keep the parts.",
-    "translation_ja": "トレナヴェル縫製工房では、使い古した傘を丸い巾着に作り替えます。骨が折れていても、欠けのない円を取れるほど布が傷んでいなければ、元の生地を使えます。使う円の内側に破れが一つでもあれば、その部分は使えません。初回は傘を丸ごとお持ちください。広い机で開き、切り出せる最大の円に印を付けます。切る前に、円をどこへずらせるかもお見せします。そうすれば、柄のどの部分を正面にするか選べます。\n配置案を選んでから3日で巾着に縫い上げます。壊れた骨は使いませんが、部品を取っておきたければお返しします。",
+    "passage": "We turn worn umbrellas into round drawstring pouches at Trenavell Stitch Studio. Even if the frame is broken, the fabric must be [1] and free of holes within the chosen circle. Bring the whole umbrella on your first visit. We'll spread it on a table and mark the largest possible circle. [2] This lets you choose which portion of the print goes at the front.\nOnce you have [3] a layout, we can stitch the pouch in three days. We do not use the damaged frame, but we'll [4] it to you if you want to keep the parts.",
+    "translation_ja": "トレナヴェル縫製工房では、使い古した傘を丸い巾着に作り替えます。骨が折れていても使えますが、切り取る円の内側の生地は傷んでおらず、穴がない必要があります。初回は傘を丸ごとお持ちください。机に広げ、取れる最大の円に印を付けます。切る前に、円をどこへずらせるかもお見せします。そうすれば、柄のどの部分を正面にするか選べます。\n配置案を選んでから3日で巾着に縫い上げます。壊れた骨は使いませんが、部品を取っておきたければお返しします。",
     "questions": [
       {
         "choices": [
-          "bright",
-          "thick",
+          "torn",
+          "perforated",
           "intact",
-          "stiff"
+          "dissolved"
         ],
         "choices_ja": [
-          "鮮やかな",
-          "厚い",
+          "破れた",
+          "穴を空けられた",
           "傷や欠けがない",
-          "硬い"
+          "溶けた"
         ],
         "answer": 2,
         "explanation_ja": "穴や欠けのない円を切り出すために、生地が十分無傷であることが条件です。",
