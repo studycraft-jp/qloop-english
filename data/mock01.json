@@ -684,7 +684,7 @@
             },
             {
               "en": "Make a badge easier to scan at the door",
-              "ja": "入口での読み取りを容易にする"
+              "ja": "入口で会員証を読み取りやすくする"
             }
           ],
           "answer": 1
@@ -1357,7 +1357,7 @@
             },
             {
               "en": "Visitors receive a free chart of book prices.",
-              "ja": "本の価格表を無料で配る。"
+              "ja": "来場者が本の価格表を無料でもらう。"
             },
             {
               "en": "A box of books is sold for a fixed price.",
@@ -2188,8 +2188,8 @@
               "ja": "厨房の入口にある紙の名簿に登録する"
             },
             {
-              "en": "Pay a parking charge",
-              "ja": "駐輪料金を払う"
+              "en": "Book a free tire repair lesson at the counter",
+              "ja": "カウンターで無料のタイヤ修理講習を予約する"
             },
             {
               "en": "Call the mechanic directly during café hours",

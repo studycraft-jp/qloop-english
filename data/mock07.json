@@ -945,7 +945,7 @@
           "choices": [
             {
               "en": "An advance copy of the spring travel anthology",
-              "ja": "春の旅行作品集の見本。"
+              "ja": "春の旅行作品集の刊行前の見本。"
             },
             {
               "en": "A later printing date",
@@ -1821,12 +1821,12 @@
               "ja": "著者は今年はもう本を書かないことにしました。"
             },
             {
-              "en": "The painters will choose the color of the walls themselves before they begin the work.",
-              "ja": "塗装業者は作業を始める前に、壁の色を自分たちで選びます。"
+              "en": "Those who have not finished the book will not be able to attend the March meeting.",
+              "ja": "まだ本を読み終えていない方は、3月の会に参加できません。"
             },
             {
-              "en": "We will therefore stop selling novels at the front counter until the meeting is over.",
-              "ja": "そのため、会合が終わるまで店頭カウンターでの小説の販売をやめます。"
+              "en": "We will therefore move straight on to a second novel and skip the discussion of this one.",
+              "ja": "そのため、この作品の話し合いは飛ばして次の小説に進みます。"
             }
           ],
           "answer": 0

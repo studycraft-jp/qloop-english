@@ -2554,7 +2554,7 @@
     },
     {
       "part": 7,
-      "source": "NORTHERN LOGISTICS FORUM — AFTERNOON BREAKOUT SESSIONS (OCT 16)\n\n- 1:30–2:30 P.M. | Room 2A: Cold-Chain Packaging Standards — Speaker: Dr. Kenji Watanabe\n- 1:30–2:30 P.M. | Room 2B: Urban Micro-Hubs for Last-Mile Delivery — Speaker: Carla Santoro\n- 2:45–3:45 P.M. | Room 2A: Port Customs Automation — Speaker: Samuel Boateng\n- 2:45–3:45 P.M. | Room 2B: Electric Fleet Charging Schedules — Speaker: Elena Rostova\n- 4:00–5:00 P.M. | Main Auditorium: Closing Panel & Networking Reception\n\nAll breakout slide decks will be posted to the forum portal within 48 hours of the event. Continuing-education certificates are emailed automatically to attendees who scan their badge at two or more breakout rooms.\n\n--- Email ---\nTo: programs@northernlogisticsforum.example\nFrom: d.miller@northstarfreight.example\nDate: October 17\nSubject: Badge Scan & Slide Deck Question\n\nHello Forum Organizers,\n\nThank you for hosting such a practical conference yesterday. I attended Carla Santoro's session on urban micro-hubs at 1:30 and then went to Elena Rostova's talk on electric fleet charging at 2:45, both of which gave our dispatch team great ideas.\n\nWhen I entered Room 2B for the 2:45 talk, the volunteer's handheld badge scanner battery had just died, so she wrote my name and registration ID (#NLF-309) on a paper clipboard instead. Could you make sure that manual check-in gets recorded so I still receive my continuing-education certificate? Also, I had to miss Dr. Watanabe's 1:30 talk since it overlapped with Ms. Santoro's—will his cold-chain slides be available to all registered attendees on the portal?\n\nBest regards,\nDavid Miller",
+      "source": "NORTHERN LOGISTICS FORUM — AFTERNOON BREAKOUT SESSIONS (OCT 16)\n\n- 1:30–2:30 P.M. | Room 2A: Cold-Chain Packaging Standards — Speaker: Dr. Kenji Watanabe\n- 1:30–2:30 P.M. | Room 2B: Urban Micro-Hubs for Last-Mile Delivery — Speaker: Carla Santoro\n- 2:45–3:45 P.M. | Room 2A: Port Customs Automation — Speaker: Samuel Boateng\n- 2:45–3:45 P.M. | Room 2B: Electric Fleet Charging Schedules — Speaker: Elena Rostova\n- 4:00–5:00 P.M. | Main Auditorium: Closing Panel & Networking Reception\n\nAll breakout slide decks will be posted to the forum portal within 48 hours of the event. Continuing-education certificates are emailed automatically to attendees who scan their badges for two or more breakout sessions.\n\n--- Email ---\nTo: programs@northernlogisticsforum.example\nFrom: d.miller@northstarfreight.example\nDate: October 17\nSubject: Badge Scan & Slide Deck Question\n\nHello Forum Organizers,\n\nThank you for hosting such a practical conference yesterday. I attended Carla Santoro's session on urban micro-hubs at 1:30 and then went to Elena Rostova's talk on electric fleet charging at 2:45, both of which gave our dispatch team great ideas.\n\nWhen I entered Room 2B for the 2:45 talk, the volunteer's handheld badge scanner battery had just died, so she wrote my name and registration ID (#NLF-309) on a paper clipboard instead. Could you make sure that manual check-in gets recorded so I still receive my continuing-education certificate? Also, I had to miss Dr. Watanabe's 1:30 talk since it overlapped with Ms. Santoro's—will his cold-chain slides be available to all registered attendees on the portal?\n\nBest regards,\nDavid Miller",
       "translation": "北部物流フォーラム — 午後分科会プログラム（10月16日）\n\n・13:30〜14:30｜2A室：コールドチェーン包装基準 — 講師：渡辺健二博士\n・13:30〜14:30｜2B室：ラストマイル配送向け都市型マイクロハブ — 講師：カルラ・サントロ\n・14:45〜15:45｜2A室：港湾通関の自動化 — 講師：サミュエル・ボアテング\n・14:45〜15:45｜2B室：電動車両の充電スケジュール設計 — 講師：エレナ・ロストワ\n・16:00〜17:00｜大講堂：閉会パネルおよびネットワーキング懇親会\n\nすべての分科会スライド資料はイベント終了後48時間以内にフォーラムポータルへ掲載されます。継続教育修了証は、2つ以上の分科会室でバッジをスキャンした参加者に自動メール送信されます。\n\n--- メール ---\n宛先：programs@northernlogisticsforum.example\n差出人：d.miller@northstarfreight.example\n日付：10月17日\n件名：バッジスキャンとスライド資料についてのお問い合わせ\n\nフォーラム運営ご担当者様\n\n昨日は非常に実践的な会議を開催していただきありがとうございました。13時30分のカルラ・サントロ氏の都市型マイクロハブ講演と、14時45分のエレナ・ロストワ氏の電動車両充電講演に参加し、どちらも配車チームにとって素晴らしいヒントになりました。\n\n14時45分の講演で2B室に入室した際、ボランティアの方の携帯バッジスキャナーの電池がちょうど切れており、代わりに紙のクリップボードに私の氏名と登録ID（#NLF-309）を記入してくれました。継続教育修了証を受け取れるよう、その手書き受付が確実に登録されるかご確認いただけますでしょうか。また、サントロ氏の講演と時間が重なったため渡辺博士の13時30分の講演に参加できなかったのですが、コールドチェーンのスライドも登録参加者全員がポータルで閲覧できますか。\n\nよろしくお願いいたします。\nデビッド・ミラー",
       "questions": [
         {
@@ -2611,7 +2611,7 @@
           "id": "m05-098",
           "prompt": "Why is Mr. Miller concerned about the manual check-in?",
           "translation": "ミラーさんが手書き受付の記録を気にかけている理由は何ですか。",
-          "explanation": "継続教育修了証は2つ以上の分科会でバッジスキャンした参加者に自動送信されるため、2つ目の出席が反映されないと修了証が届かない恐れがあるためです。",
+          "explanation": "継続教育修了証は2つ以上の分科会でバッジをスキャンした参加者に自動送信されるため、2つ目の出席が反映されないと修了証が届かない恐れがあるためです。",
           "choices": [
             {
               "en": "He needs two recorded sessions to receive a certificate.",
@@ -2626,8 +2626,8 @@
               "ja": "閉会パネルに招待されたいため。"
             },
             {
-              "en": "His registration ID was misspelled on his conference badge.",
-              "ja": "会議用バッジの登録IDがつづり間違いだったため。"
+              "en": "His registration ID was printed incorrectly on his conference badge.",
+              "ja": "会議用バッジの登録IDが誤って印刷されていたため。"
             }
           ],
           "answer": 0

@@ -8185,13 +8185,13 @@
         "choices": [
           "To introduce new leather patterns next month",
           "To introduce more detailed waste tracking",
-          "To replace the tablet used at the roll rack",
+          "To replace the tablet at the roll rack",
           "To assign someone to remove full sacks"
         ],
         "choices_ja": [
           "来月から新しい革の型を導入するため",
           "端材の発生量をより細かい単位で記録するため",
-          "ロール棚のそばのタブレットを交換するため",
+          "ロール棚のタブレットを交換するため",
           "満杯の袋を撤去する担当者を決めるため"
         ],
         "answer": 1,
@@ -8201,14 +8201,14 @@
       {
         "choices": [
           "Move the scale.",
-          "Transfer the scraps to a full sack.",
-          "Save the pattern code on a separate row.",
+          "Put them in a full sack.",
+          "Change the template.",
           "Exclude the tray's weight."
         ],
         "choices_ja": [
           "はかりを移動する。",
-          "端材をいっぱいになった袋に移す。",
-          "別の行に型のコードを保存する。",
+          "端材を満杯の袋に入れる。",
+          "型紙を変更する。",
           "トレー自体の重さを差し引く。"
         ],
         "answer": 3,
@@ -8338,14 +8338,14 @@
         "choices": [
           "It obstructs the full measurement.",
           "It does not match the frames.",
-          "It prevents the public from viewing the sketches at closing time.",
-          "It is used to cover items carried to the workshop."
+          "It will be moved to the office.",
+          "It is used to wrap the frames."
         ],
         "choices_ja": [
           "寸法を端まで測る妨げになるから。",
-          "額の色と合っていないから。",
-          "閉店時に通行人が作品を見られなくなるから。",
-          "工房へ運ぶ品を覆うために使うから。"
+          "額に合っていない。",
+          "事務所へ移される予定だから。",
+          "額を包むのに使われるから。"
         ],
         "answer": 0,
         "explanation_ja": "閉じたカーテンで出っ張り部分の奥の端が隠れてしまいます。",
@@ -8491,13 +8491,13 @@
       {
         "choices": [
           "Someone who stores paper models in a cabinet",
-          "Someone who checks the dial before opening a window",
+          "Someone who checks a dial each morning",
           "Someone who needs to read humidity from far away",
           "Someone who prefers a display without a power cord"
         ],
         "choices_ja": [
           "戸棚に紙模型を保管する人",
-          "窓を開ける前に計器を確認する人",
+          "毎朝計器を確認する人",
           "離れたところから湿度を把握したい人",
           "電源コードのない表示器を好む人"
         ],
@@ -8539,16 +8539,16 @@
       },
       {
         "choices": [
-          "A drawing that shows wind direction",
-          "Measurements taken at two heights",
+          "A wind direction drawing",
+          "Readings at two heights",
           "Guidance on building permits",
-          "Readings from a test screen"
+          "Test screen comparisons"
         ],
         "choices_ja": [
           "風向きを示す図",
-          "2つの高さでの測定",
+          "2つの高さでの測定値",
           "建築許可についての助言",
-          "試験用の幕での測定値"
+          "試験用の幕との比較"
         ],
         "answer": 2,
         "explanation_ja": "図、2つの高さでの記録、追加料金での試験用の幕との比較は書かれているが、設置と建築許可の助言は含まれないとある。",
@@ -8608,14 +8608,14 @@
         "choices": [
           "It is expected to show fewer visits.",
           "It will be issued a week late.",
-          "It will name the people who took samples.",
-          "It will leave out visits for large samples."
+          "It will list who handled samples.",
+          "It will exclude large samples."
         ],
         "choices_ja": [
           "訪問の数が減って見える見込みである。",
           "1週間遅れて発行される。",
-          "見本を持ち出した人の名前が載る。",
-          "大きな見本のための訪問は除かれる。"
+          "見本を扱った人の名前が載る。",
+          "大きな見本は除かれる。"
         ],
         "answer": 0,
         "explanation_ja": "短い間隔の2回の読み取りを1回と数えるようになり、今月は合計が下がる見込みだと述べている。",
@@ -8624,14 +8624,14 @@
       },
       {
         "choices": [
-          "As two visits within the same shift",
-          "As two readings omitted until the next month",
+          "As two visits",
+          "As zero visits",
           "As a single visit",
           "As an error"
         ],
         "choices_ja": [
-          "同じシフト中の2回の来室として",
-          "翌月まで除外される2回の読み取りとして",
+          "2回の来室として",
+          "0回の来室として",
           "1回の来室として",
           "エラーとして"
         ],
@@ -8728,15 +8728,15 @@
       },
       {
         "choices": [
-          "All of the printed material will be remounted.",
+          "The printed labels will be remounted.",
           "The translator will record all three trades alone.",
-          "The panels will be cleaned.",
+          "The relief panels will be cleaned.",
           "The wording will be tried with listeners."
         ],
         "choices_ja": [
-          "印刷物をすべて取り付け直す。",
+          "印刷されたラベルを取り付け直す。",
           "翻訳者が3つの職種名を単独で録音する。",
-          "パネルが清掃される。",
+          "レリーフパネルが清掃される。",
           "来館者に聞いてもらい言い回しを試す。"
         ],
         "answer": 3,
@@ -8784,9 +8784,9 @@
       },
       {
         "choices": [
-          "The station called Brienna",
+          "The Brienna station",
           "The Alba station",
-          "The one named Colvern",
+          "The Colvern station",
           "Any available webcam station"
         ],
         "choices_ja": [
@@ -9137,13 +9137,13 @@
       },
       {
         "choices": [
-          "They will be used to hold small parts.",
-          "They have no codes printed on them.",
+          "They will be used to store parts.",
+          "They do not have printed codes.",
           "They must be sent back to the suppliers.",
           "They may not match the shoes inside."
         ],
         "choices_ja": [
-          "小さな部品を入れるのに使われる。",
+          "部品の保管に使われる。",
           "番号が印刷されていない。",
           "納入業者に送り返さなければならない。",
           "中の靴と合っていないことがある。"
@@ -9291,13 +9291,13 @@
       {
         "choices": [
           "While reviewing the proposed layout",
-          "After the recipient signs for the delivery",
+          "After the recipient gets the card",
           "Before all contributors are sent a private link",
           "After the card has gone to print"
         ],
         "choices_ja": [
           "配置案を確認している間に",
-          "受取人が受領署名した後に",
+          "受取人がカードを受け取った後に",
           "全員に専用リンクを送る前に",
           "カードの印刷が始まった後に"
         ],
@@ -9339,16 +9339,16 @@
     "questions": [
       {
         "choices": [
-          "The instructor's next collection time",
+          "The next collection time",
           "The initial mass of the sheet",
           "The supplier's name",
-          "The number of available tray positions"
+          "The number of empty trays"
         ],
         "choices_ja": [
-          "指導者が次に回収する時刻",
+          "次に回収する時刻",
           "紙の最初の重さ",
           "紙の仕入先の名前",
-          "空いているトレーの位置の数"
+          "空いているトレーの数"
         ],
         "answer": 1,
         "explanation_ja": "開始時の重量を左に、時刻を右に書くよう指示しています。",
@@ -9461,13 +9461,13 @@
       {
         "choices": [
           "They contain some errors.",
-          "They were requested by a hotel.",
-          "They are inside the gray case.",
+          "They came from a hotel.",
+          "They are in a gray case.",
           "They were printed recently."
         ],
         "choices_ja": [
           "誤りがいくつかある。",
-          "ホテルから頼まれたものである。",
+          "ホテルから届いたものである。",
           "灰色のケースに入っている。",
           "最近印刷された。"
         ],
@@ -9944,13 +9944,13 @@
         "choices": [
           "It covers the ingredients on both pages.",
           "It is too thick to use.",
-          "Only a cloth recipe envelope can hold it.",
+          "It has to be bought separately.",
           "The clip has no place to keep it."
         ],
         "choices_ja": [
           "両ページの材料欄が隠れる。",
           "厚すぎて使えない。",
-          "布製のレシピ封筒でしか保管できない。",
+          "別に購入しなければならない。",
           "クリップ本体にしまう場所がない。"
         ],
         "answer": 3,
@@ -10181,16 +10181,16 @@
       },
       {
         "choices": [
-          "approve",
+          "permit",
           "go blank",
-          "move aside",
-          "make sense"
+          "go by",
+          "tidy"
         ],
         "choices_ja": [
-          "承認する",
+          "許可する",
           "表示が消える",
-          "脇によける",
-          "意味が通じる"
+          "通り過ぎる",
+          "片付ける"
         ],
         "answer": 1,
         "explanation_ja": "前の人の数字が30秒残るので、画面の表示が消えるのを待つという文脈である。",
@@ -10199,16 +10199,16 @@
       },
       {
         "choices": [
-          "Turn the switches behind the screen off and on.",
+          "Press the filler's rear switches.",
           "Try a different bottle.",
           "Identify the outlet and tell staff.",
-          "Wait thirty seconds before closing the tap."
+          "Wait for thirty seconds."
         ],
         "choices_ja": [
-          "画面の裏のスイッチを切って入れ直す。",
+          "給水器の裏のスイッチを押す。",
           "別のボトルで試す。",
           "使用した給水口を明らかにして職員に伝える。",
-          "栓を閉める前に30秒待つ。"
+          "30秒間待つ。"
         ],
         "answer": 2,
         "explanation_ja": "水が流れても表示がない場合はどの栓かを控え、総合窓口に報告します。",
@@ -10269,14 +10269,14 @@
         "choices": [
           "The department's name",
           "The contributor's identity",
-          "The question for the operations lead",
-          "The editor's notice about a written reply"
+          "The question being asked",
+          "The notice about a written reply"
         ],
         "choices_ja": [
           "部署の名前",
           "寄稿者自身の名前",
-          "運営責任者への質問",
-          "編集者による書面回答の案内"
+          "尋ねたい質問",
+          "書面回答であることを知らせる案内"
         ],
         "answer": 1,
         "explanation_ja": "質問を録音する人自身の氏名は音声に入れません。",
@@ -10361,14 +10361,14 @@
         "choices": [
           "Request a fresh close-up of the release control.",
           "Flip the existing photo with the arrow in it.",
-          "Order a new set of photographs of the entire tool.",
-          "Keep the old release picture and turn the printed page sideways."
+          "Order new photographs of the entire tool.",
+          "Print the old photo sideways on the page."
         ],
         "choices_ja": [
           "解除操作部の新しい接写を依頼する。",
           "矢印の写った既存写真を反転する。",
-          "工具全体を写す写真一式を新たに依頼する。",
-          "旧写真を残し印刷ページを横向きにする。"
+          "工具全体の新しい写真を依頼する。",
+          "旧写真をページに横向きに印刷する。"
         ],
         "answer": 0,
         "explanation_ja": "規定では矢印入り写真は反転できません。メールによると変更はレバー周辺だけなので、新しい接写1枚を頼む方法が合います。",
@@ -10450,15 +10450,15 @@
       {
         "choices": [
           "Send it by post.",
-          "Give it to the colleague at the welcome.",
+          "Give it to a colleague.",
           "Frame it.",
-          "Present it at the start of the buffet."
+          "Reprint it."
         ],
         "choices_ja": [
           "郵送する。",
-          "歓迎の挨拶で同僚に渡す。",
+          "同僚に渡す。",
           "額に入れる。",
-          "ビュッフェ開始時に手渡す。"
+          "刷り直す。"
         ],
         "answer": 0,
         "explanation_ja": "対面での受け取りに間に合わないため郵送を頼みました。",
@@ -10469,13 +10469,13 @@
         "choices": [
           "Arriving after the buffet begins",
           "Moving to the back row for the presentation",
-          "Picking up both certificates without attending",
+          "Having her certificate mailed",
           "Keeping the place reserved by the aisle"
         ],
         "choices_ja": [
           "ビュッフェが始まった後に来ること",
           "表彰時に後列へ移動すること",
-          "式に出ずに証書を2枚受け取ること",
+          "証書を郵送してもらうこと",
           "確保済みの通路脇の席を使うこと"
         ],
         "answer": 3,
@@ -10529,14 +10529,14 @@
       {
         "choices": [
           "It was making unwanted noise.",
-          "The printed numbers on the back had faded.",
-          "The group needed receivers with a different guide.",
+          "Its number label had faded.",
+          "The visitor joined a different group.",
           "Its battery had run out."
         ],
         "choices_ja": [
           "不要な雑音が出ていたから。",
-          "背面の番号表示が消えかけていたから。",
-          "組が別の案内役に対応した受信機を必要としたから。",
+          "番号の表示が消えかけていたから。",
+          "来館者が別の組に移ったから。",
           "電池が切れていたから。"
         ],
         "answer": 0,
@@ -10583,14 +10583,14 @@
         "choices": [
           "Mark the transaction complete.",
           "Call the visitor back in.",
-          "Give the spare batteries to the last guide.",
-          "Discard the number printed on the original slip."
+          "Return the spare batteries.",
+          "Discard the original slip."
         ],
         "choices_ja": [
           "貸出を完了扱いにする。",
           "来館者にもう一度来てもらう。",
-          "最後の案内役に予備電池を渡す。",
-          "元の控えに印刷された番号を破棄する。"
+          "予備電池を返却する。",
+          "元の控えを破棄する。"
         ],
         "answer": 0,
         "explanation_ja": "交換後の受信機が見つかれば、案内役の記録をもとに貸出を終了します。",
@@ -10852,13 +10852,13 @@
       {
         "choices": [
           "without charge",
-          "independent",
+          "exempt",
           "loose",
           "available"
         ],
         "choices_ja": [
           "無料の",
-          "独立した",
+          "免除された",
           "ゆるい",
           "手が空いている"
         ],
@@ -10903,14 +10903,14 @@
         "choices": [
           "At its cushioned tip",
           "At its midpoint",
-          "Along the painted line at the far end",
-          "On the wooden block beside its mount"
+          "Along the painted line",
+          "On a wooden block"
         ],
         "choices_ja": [
           "クッションを付けた管の端",
           "管の中央",
-          "一番奥の塗装された線に沿って",
-          "取付部の横の木製ブロック上"
+          "塗装された線に沿って",
+          "木製ブロックの上"
         ],
         "answer": 0,
         "explanation_ja": "クッション付きの端を軽くたたくようにします。",
@@ -10957,14 +10957,14 @@
         "choices": [
           "The length of the sound",
           "The implement used to make the sound",
-          "The colored line visible above each pipe",
-          "The height of both pipes above the padded stand"
+          "The colored line above each pipe",
+          "The size of the pipe being played"
         ],
         "choices_ja": [
           "音が続く長さ",
           "音を出すために使う道具",
-          "各管の上に見える色付き線",
-          "クッション付き台からの両方の管の高さ"
+          "各管の上にある色付き線",
+          "鳴らす管の大きさ"
         ],
         "answer": 1,
         "explanation_ja": "道具による違いを避けるため、同じ木づちで2本を鳴らします。",
@@ -10989,7 +10989,7 @@
         "choices": [
           "It collected the seats itself.",
           "It paid for the service in February.",
-          "It is located close to the workshop.",
+          "It is close to the workshop.",
           "It ordered work on enough seats."
         ],
         "choices_ja": [
@@ -11041,13 +11041,13 @@
       },
       {
         "choices": [
-          "It can be returned for a refund.",
+          "It is eligible for a refund.",
           "It is needed to finish the lobby bench.",
           "It was delivered by mistake.",
           "It will soon be hard to obtain."
         ],
         "choices_ja": [
-          "返品すると返金されるから。",
+          "返金の対象になるから。",
           "ロビーの長椅子を仕上げるのに必要だから。",
           "間違って届けられたから。",
           "もうすぐ手に入りにくくなるから。"
@@ -11336,8 +11336,8 @@
       {
         "choices": [
           "Materials must be suspended from fasteners.",
-          "The shelf may only be used in the afternoon.",
-          "Visitors must enter the bay by a freight lift.",
+          "The shelf is for afternoon use only.",
+          "Visitors must enter by a freight lift.",
           "Direct sunshine reaches it all morning."
         ],
         "choices_ja": [
@@ -11407,14 +11407,14 @@
         "choices": [
           "Merove",
           "Tarnivel",
-          "The station conservator",
-          "The cabinet inspector named in the email"
+          "The conservator",
+          "Frank"
         ],
         "choices_ja": [
           "メローヴ",
           "ターニヴェル",
-          "駅の保存担当者",
-          "メールに名前がある棚の点検担当者"
+          "保存担当者",
+          "フランク"
         ],
         "answer": 1,
         "explanation_ja": "ターニヴェルが点検完了後に荷物用リフトで下りると述べています。",
@@ -11541,14 +11541,14 @@
         "choices": [
           "The written form of a name",
           "The length of a post",
-          "The delivery receipt for the first bench",
-          "The range of repair services at the shop"
+          "A bench delivery receipt",
+          "The shop's repair fees"
         ],
         "choices_ja": [
           "氏名の表記",
           "柱の長さ",
-          "最初のベンチの納品書",
-          "加工店の修理サービスの範囲"
+          "ベンチの納品書",
+          "加工店の修理料金"
         ],
         "answer": 0,
         "explanation_ja": "刻印開始前に、同封した確認用紙の氏名のつづりを調べるよう依頼しています。",
@@ -11743,14 +11743,14 @@
       {
         "choices": [
           "A free gift for customers",
-          "A fifth piece offered to early customers",
-          "A container for returning a damaged set",
+          "A fifth piece for early customers",
+          "A container for returns",
           "An individually sold product"
         ],
         "choices_ja": [
           "お客様への無料の贈り物",
-          "早期購入者に提供する5点目",
-          "破損品の返品用容器",
+          "早期購入者向けの5点目の品",
+          "返品用の容器",
           "単品で販売する商品"
         ],
         "answer": 3,
@@ -11812,13 +11812,13 @@
         "choices": [
           "Its controls are being repaired.",
           "The attendant needs it between groups for photographs.",
-          "It is reserved for people visiting on a later Sunday.",
+          "It is reserved for a later Sunday.",
           "Its wheels cannot clear a part of the track."
         ],
         "choices_ja": [
           "操作装置が修理中だから。",
           "入れ替え時に係員が写真撮影で使うから。",
-          "別の日曜に来る人のために取ってあるから。",
+          "後の日曜のために取ってあるから。",
           "車輪では線路の一部を越えられないから。"
         ],
         "answer": 3,
@@ -11993,13 +11993,13 @@
       {
         "choices": [
           "A paper report after both tests",
-          "A paper report after the first test only",
+          "A paper report after one test",
           "Electronic delivery after skipping the first test",
           "Electronic delivery after both tests"
         ],
         "choices_ja": [
           "両検定後に紙の報告書を受領",
-          "第1検定だけ受けて紙の報告書を受領",
+          "検定を1つだけ受けて紙の報告書を受領",
           "第1検定を飛ばして電子送付",
           "両検定後に電子送付"
         ],

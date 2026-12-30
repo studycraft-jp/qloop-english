@@ -26,17 +26,17 @@
       {
         "kind": "文挿入",
         "choices": [
-          "The bookshelf was damaged during last month's move to our new office.",
-          "We are sorry that you cancelled your order yesterday.",
-          "I visited your store in Chicago last week with two of my colleagues.",
+          "Your bookshelf was delivered to your home yesterday morning.",
+          "We will charge a separate fee for setting up the shelf in your home.",
+          "Please pick up the shelf at our store because we no longer deliver furniture.",
           "Our driver will call you about thirty minutes before arriving."
         ],
         "answer": 3,
-        "explanation_ja": "配送の話の続きで、次の在宅確認の依頼につながるのは運転手の事前連絡。他は話題が外れるか、内容が矛盾する。",
+        "explanation_ja": "配送日の案内の続きで、次の在宅確認の依頼につながるのは運転手の事前連絡。他は、配達がこれからであること、配達チームが追加料金なしで作業することと矛盾する。",
         "choices_ja": [
-          "その本棚は先月の新しい事務所への引っ越しの際に損傷しました。",
-          "昨日ご注文をキャンセルされたとのことで残念です。",
-          "先週、同僚2人と一緒にシカゴの貴店を訪れました。",
+          "本棚は昨日の午前中にご自宅へ配達されました。",
+          "ご自宅での棚の設置には別途料金を頂戴します。",
+          "当店では家具の配達を行わなくなったため、棚は店舗でお受け取りください。",
           "到着の約30分前に運転手からお電話いたします。"
         ]
       },
@@ -106,7 +106,7 @@
           "Last year's session was held in a different city.",
           "The hall was built by a famous architect in 1990.",
           "The session will still begin at 10 A.M., but the doors will open thirty minutes earlier.",
-          "My manager attended a very similar software training course at another company several years ago."
+          "Only employees who registered by Tuesday will be admitted to the session."
         ],
         "answer": 2,
         "explanation_ja": "会場変更の連絡の続きとして開始時間と開場時間を知らせる文が自然で、次の持ち物の指示にもつながる。",
@@ -114,7 +114,7 @@
           "昨年の研修会は別の都市で開催されました。",
           "そのホールは1990年に有名な建築家によって建てられました。",
           "研修会は引き続き午前10時に開始しますが、開場は30分早まります。",
-          "私の上司は数年前、別の会社でよく似たソフトウェア研修を受けました。"
+          "火曜日までに登録した従業員のみ研修に参加できます。"
         ]
       },
       {
@@ -181,17 +181,17 @@
         "kind": "文挿入",
         "choices": [
           "This price applies to stays between September 10 and September 20.",
-          "I am sorry that your flight was cancelled because of the heavy snow yesterday.",
-          "Our restaurant closed permanently last year.",
-          "Thank you for attending our hotel's grand opening ceremony last week."
+          "Unfortunately, we do not have any rooms available for groups in September.",
+          "Guests who want breakfast will have to pay an additional fee of $12 each day.",
+          "As you requested, we have already cancelled your company's reservation."
         ],
         "answer": 0,
-        "explanation_ja": "料金の説明の直後に、その適用期間を示す文が自然。他は話題が外れる。",
+        "explanation_ja": "料金の説明の直後に、その適用期間を示す文が自然。他は、9月の受け入れを申し出ていること、朝食が料金に含まれること、これから予約を確定することとそれぞれ矛盾する。",
         "choices_ja": [
           "この料金は9月10日から9月20日までのご滞在に適用されます。",
-          "昨日の大雪によりご搭乗便が欠航となり申し訳ございません。",
-          "当レストランは昨年永久に閉店いたしました。",
-          "先週の当ホテルのグランドオープン記念式典にご出席いただきありがとうございました。"
+          "申し訳ございませんが、9月は団体のお客様向けの空室がございません。",
+          "朝食をご希望のお客様には、1日につき12ドルの追加料金をお支払いいただきます。",
+          "ご依頼のとおり、貴社のご予約はすでに取り消しいたしました。"
         ]
       },
       {
@@ -334,18 +334,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Rent payments are due on the first day of each month and can be made online or at the front desk.",
-          "Tenants may not keep pets on the upper floors.",
+          "This work was completed last week, so the water supply will not be affected.",
+          "Tenants can continue using their sinks and showers as usual during this time.",
           "This interruption is necessary so that workers can replace an old main pipe in the basement.",
-          "The building's elevators have been replaced twice since last year, and they now run much faster than before."
+          "These containers can be picked up free of charge at the manager's office."
         ],
         "answer": 2,
-        "explanation_ja": "This interruption が前文の断水を指し、その理由を述べるので流れが合う。他は断水と無関係。",
+        "explanation_ja": "This interruption が前文の断水を指し、その理由を述べるので流れが合う。他は、これから断水するという内容と矛盾するか、These containers の指すものが前にない。",
         "choices_ja": [
-          "家賃のお支払いは毎月1日が期限で、オンラインまたは受付で行えます。",
-          "入居者は上層階でペットを飼うことはできません。",
+          "この作業は先週完了したため、給水に影響はありません。",
+          "この時間帯も、入居者は流しやシャワーを通常どおり使用できます。",
           "この中断は、作業員が地下の古い主配管を交換するために必要です。",
-          "この建物のエレベーターは昨年以来2度交換され、今では以前よりずっと速く動いています。"
+          "これらの容器は管理人の事務所で無料で受け取れます。"
         ]
       },
       {
@@ -411,18 +411,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "The Elm Street bridge will be closed for repairs until May.",
+          "However, very few customers have visited the new shop so far.",
           "Since opening day, long lines have formed outside the door every morning.",
-          "Sourdough bread is believed to have originated in ancient Egypt thousands of years ago.",
-          "The university will begin its summer break next week."
+          "The new shop will finally open its doors to customers next month.",
+          "As a result, Ms. Chen has decided to close the Elm Street shop."
         ],
         "answer": 1,
         "explanation_ja": "次の文の To keep up with demand(需要に応えるため)につながるのは、行列ができているという内容。",
         "choices_ja": [
-          "エルム通りの橋は5月まで補修工事のため通行止めになります。",
+          "しかし、これまでに新しい店舗を訪れた客はごくわずかです。",
           "開店初日から、毎朝ドアの外に長い行列ができています。",
-          "サワードウブレッドは数千年前の古代エジプトが発祥だと考えられています。",
-          "大学は来週から夏休みに入ります。"
+          "新しい店舗は来月、いよいよ開店します。",
+          "その結果、チェンさんはエルム通りの店舗を閉めることに決めました。"
         ]
       },
       {
@@ -488,17 +488,17 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Most residents said they had never visited the downtown area.",
-          "No residents have expressed an opinion about the project.",
-          "Bicycle sales fell sharply during the winter months because of unusually heavy snow.",
+          "Nearly all local residents are strongly against the project.",
+          "The new lanes opened to cyclists at the start of this month.",
+          "As a result, the council decided not to build any new lanes.",
           "A recent survey found that two thirds of residents favor the plan."
         ],
         "answer": 3,
         "explanation_ja": "次の Some shop owners, however の however は、賛成の動きとの対比を示すので、住民の賛成を述べる文が合う。",
         "choices_ja": [
-          "ほとんどの住民が中心街を訪れたことがないと言いました。",
-          "その計画について意見を述べた住民はいません。",
-          "冬季には例年にない大雪のため、自転車の売上が急減しました。",
+          "地元住民のほぼ全員がその計画に強く反対しています。",
+          "新しいレーンは今月初めに自転車利用者に開放されました。",
+          "その結果、市議会は新しいレーンを一切建設しないことに決めました。",
           "最近の調査では、住民の3分の2がその計画に賛成していることが分かりました。"
         ]
       },
@@ -565,18 +565,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Our school was closed during the entire month of March because the building was being repaired.",
-          "Teachers must submit their grades by Friday.",
+          "Because our classes are very large, students rarely have a chance to speak with their teachers.",
+          "All of our classes are held on weekday mornings and end before noon.",
           "Each class has no more than eight students, so everyone gets plenty of time to practice.",
-          "Tickets to the concert go on sale next Friday and can be purchased online or at the box office."
+          "At present, Spanish is the only language that we teach at our academy."
         ],
         "answer": 2,
         "explanation_ja": "直前の small classes を受けて、少人数の利点を述べる文が自然。",
         "choices_ja": [
-          "当校は建物の修理のため、3月の間ずっと休校していました。",
-          "講師は金曜日までに成績を提出しなければなりません。",
+          "当校のクラスは非常に大人数のため、受講生が講師と話す機会はほとんどありません。",
+          "当校の授業はすべて平日の午前中に行われ、正午前に終わります。",
           "各クラスは8名以下なので、全員が十分に練習する時間を確保できます。",
-          "コンサートのチケットは来週金曜日に発売され、オンラインまたはチケット売り場で購入できます。"
+          "現在、当校で教えている言語はスペイン語だけです。"
         ]
       },
       {
@@ -642,17 +642,17 @@
       {
         "kind": "文挿入",
         "choices": [
-          "The cafeteria will be closed for the entire week of November 1 for repairs.",
-          "Mr. Wu has recently moved to the Dallas office.",
-          "The old forms will be accepted until the end of next year at all of our offices.",
+          "Employees may continue to submit paper reports if they prefer them to the online system.",
+          "To log in for the first time, you will need to create a new ID and a new password.",
+          "The new system has been in use since last spring, and most employees already know it well.",
           "The new system is faster and easier to use than the old paper process."
         ],
         "answer": 3,
-        "explanation_ja": "新システムの導入を述べた後で、その利点を述べる文が自然。旧書式が使えるとする文は前文と矛盾する。",
+        "explanation_ja": "新システムの導入を述べた後で、その利点を述べる文が自然。他は、11月1日から必ず新システムを使うこと、既存の社員IDでログインできることと矛盾する。",
         "choices_ja": [
-          "カフェテリアは改修のため、11月1日の週は終日休業となります。",
-          "ウー氏は最近ダラス支社に異動しました。",
-          "古い書式は来年末まで、当社のすべての事業所で受け付けられます。",
+          "オンラインシステムより紙の報告書のほうがよい従業員は、引き続き紙で提出してもかまいません。",
+          "初めてログインする際は、新しいIDと新しいパスワードを作成する必要があります。",
+          "新しいシステムは昨年の春から使われており、ほとんどの従業員はすでによく知っています。",
           "新しいシステムは従来の紙の手続きよりも速く、使いやすくなっています。"
         ]
       },
@@ -719,17 +719,17 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Our museum is currently looking for experienced staff to join its accounting department next spring.",
-          "Our company will announce its quarterly profits next week at a meeting for shareholders.",
-          "The captain of the ship was born in a small fishing village.",
+          "The museum does not offer any guided tours, so visitors must explore the galleries alone.",
+          "The museum is open every day of the week, including Mondays.",
+          "Please note that food and drinks are not sold anywhere in the museum.",
           "Audio guides in five languages are available at the front desk for a small fee."
         ],
         "answer": 3,
         "explanation_ja": "来館案内の流れで、次のガイドツアーの話につながるのは音声ガイドの案内。",
         "choices_ja": [
-          "当館では現在、来春から会計部門で働く経験豊富な職員を募集しています。",
-          "当社は来週、株主向けの会議で四半期利益を発表します。",
-          "その船の船長は小さな漁村で生まれました。",
+          "当館ではガイドツアーを行っていないため、来館者は各自で展示室を見学しなければなりません。",
+          "当館は月曜日も含め、毎日開館しています。",
+          "館内では飲食物を一切販売しておりませんので、ご了承ください。",
           "フロントデスクにて少額の料金で5か国語対応の音声ガイドをご利用いただけます。"
         ]
       },
@@ -797,17 +797,17 @@
         "kind": "文挿入",
         "choices": [
           "Everyone on the interview panel was impressed by your experience in product promotion.",
-          "I regret to inform you that the position has been filled by another candidate with more experience.",
-          "Your application will be reviewed by the committee next week, and we will contact you with the result.",
-          "The restaurant will be closed for renovation next month."
+          "We will contact you again after the committee has decided which candidate to hire for the job.",
+          "We regret to inform you that the position has been given to another candidate with more experience.",
+          "As we discussed, the position is unpaid, but it will give you valuable experience in marketing."
         ],
         "answer": 0,
-        "explanation_ja": "採用提示の直後で、その理由を述べる文が自然。他は話題が外れるか、既に採用を提示している内容と矛盾する。",
+        "explanation_ja": "採用提示の直後で、その理由を述べる文が自然。他は、すでに採用を提示していることや、給与が支払われることと矛盾する。",
         "choices_ja": [
           "面接官全員が、製品プロモーションにおけるあなたのご経験に感銘を受けました。",
-          "残念ながら、その職位はより経験豊富な別の候補者に決まりましたことをお知らせいたします。",
-          "あなたのご応募は来週、委員会によって審査され、結果は追ってご連絡いたします。",
-          "そのレストランは来月、改装のため休業いたします。"
+          "委員会がどの候補者を採用するか決定した後、改めてご連絡いたします。",
+          "残念ながら、その職はより経験豊富な別の候補者に決まりましたことをお知らせいたします。",
+          "お話ししたとおり、この職は無給ですが、マーケティングの貴重な経験を積むことができます。"
         ]
       },
       {
@@ -1104,17 +1104,17 @@
       {
         "kind": "文挿入",
         "choices": [
-          "The center has been closed since last winter because of damage to the main swimming pool.",
-          "Applicants must submit a résumé by the end of the month to be considered for the position.",
-          "Parking fees will increase by two dollars per hour.",
+          "As a result, the center will no longer be able to open before 8:00 a.m. on weekdays.",
+          "The swimming pool will be closed to all members from June 1 until the end of the year.",
+          "Fresh towels will still be provided to all members free of charge at the front desk.",
           "These extended hours are intended to help members who work early or late shifts."
         ],
         "answer": 3,
-        "explanation_ja": "直前の開館・閉館時間を受け、その目的を説明する文が自然。他は話題が外れる。",
+        "explanation_ja": "直前の開館・閉館時間を受け、その目的を説明する文が自然。他は、平日は午前5時30分に開くこと、プールは予約すれば使えること、タオルの提供が終了したこととそれぞれ矛盾する。",
         "choices_ja": [
-          "そのセンターはメインプールの損傷のため、昨年の冬から閉鎖されています。",
-          "その職の選考対象となるには、応募者は月末までに履歴書を提出しなければなりません。",
-          "駐車料金は1時間あたり2ドル値上げされます。",
+          "その結果、当センターは平日の午前8時より前に開館することができなくなります。",
+          "プールは6月1日から年末まで、すべての会員の方がご利用いただけなくなります。",
+          "清潔なタオルは引き続き、フロントデスクにてすべての会員の方に無料で提供されます。",
           "この延長時間は、早朝や夜間のシフトで働く会員の方を支援するためのものです。"
         ]
       },
@@ -1258,18 +1258,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "The hotel offers free breakfast to all guests who stay for two nights or more.",
-          "I have never visited this part of town before.",
+          "Unfortunately, every dish we ordered was cold and had very little flavor.",
+          "We could not get a table, so we took our sandwiches back to the office.",
           "The food was freshly prepared and arrived within ten minutes.",
-          "The café plans to open a second branch next year."
+          "The café was almost empty, so we enjoyed a quiet conversation over our meal."
         ],
         "answer": 2,
-        "explanation_ja": "次の文の The grilled salmon sandwich につながる、料理についての文が正解。他は話題が違うか、先週訪れたという内容と矛盾する。",
+        "explanation_ja": "次の文の The grilled salmon sandwich, in particular につながる、料理をほめる文が正解。他は、サンドイッチが最高だったこと、窓際の席に着いたこと、店が混んで騒がしかったことと矛盾する。",
         "choices_ja": [
-          "そのホテルは2泊以上するすべての宿泊客に無料の朝食を提供しています。",
-          "この辺りの地域をこれまで訪れたことがありません。",
+          "残念ながら、注文した料理はどれも冷めていて、ほとんど味がしませんでした。",
+          "席が取れなかったので、サンドイッチを会社に持ち帰りました。",
           "料理は作りたてで、10分以内に運ばれてきました。",
-          "そのカフェは来年2号店をオープンする予定です。"
+          "カフェはほとんど空いていたので、食事をしながら静かに会話を楽しみました。"
         ]
       },
       {
@@ -1335,18 +1335,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Tickets for the concert will go on sale tomorrow at the box office in City Hall.",
-          "Nobody attended the event because of heavy rain throughout the whole weekend.",
+          "The garden has been open to the public since last spring and is very popular.",
+          "Only a handful of people came to help, so the work had to be called off.",
           "The lot had been neglected for almost ten years before the work began.",
-          "The mayor will announce her retirement on Friday."
+          "The city government paid all of the costs, so no fund-raising was needed."
         ],
         "answer": 2,
-        "explanation_ja": "空き地について補足する文が、続く The project への流れに合う。他は話題外か、200人が集まった内容と矛盾する。",
+        "explanation_ja": "空き地について補足する文が、続く The project への流れに合う。他は、庭園の公開が来月であること、200人以上が集まったこと、バザーで資金を集めたこととそれぞれ矛盾する。",
         "choices_ja": [
-          "コンサートのチケットは明日、市役所内のチケット売り場で発売されます。",
-          "週末を通しての大雨のため、イベントには誰も出席しませんでした。",
+          "その庭園は昨年の春から一般に公開されており、とても人気があります。",
+          "手伝いに来た人はほんの数人だったため、作業は中止せざるを得ませんでした。",
           "その区画は作業が始まる前、約10年間放置されていました。",
-          "市長は金曜日に引退を発表する予定です。"
+          "市が費用を全額負担したため、資金集めは必要ありませんでした。"
         ]
       },
       {
@@ -1412,18 +1412,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Please submit your expense reports by the end of this week.",
-          "The company's annual picnic was canceled due to rain and will not be held again this year.",
+          "Only one person from each department may attend because the room is very small.",
+          "Thank you to everyone who attended the workshop and shared such helpful comments.",
           "The session is designed for staff who regularly communicate with clients.",
-          "Mr. Kim started working here as a driver in 2010."
+          "The workshop will focus on accounting software and will not deal with complaints."
         ],
         "answer": 2,
-        "explanation_ja": "ワークショップの対象者を説明し、次の各部門への依頼につながる。他は話題が無関係。",
+        "explanation_ja": "ワークショップの対象者を説明し、次の各部門への依頼につながる。他は、これから開催されること、各部門から2名以上が参加すること、苦情対応を扱うことと矛盾する。",
         "choices_ja": [
-          "経費精算書を今週末までにご提出ください。",
-          "会社の毎年恒例のピクニックは雨のため中止となり、今年は改めて開催されることはありません。",
+          "部屋がとても狭いため、各部門から参加できるのは1名のみです。",
+          "研修会に参加し、大変有益な意見を寄せてくださった皆様に感謝します。",
           "この研修は、普段顧客とやり取りをするスタッフ向けに設計されています。",
-          "キム氏は2010年に運転手としてここで働き始めました。"
+          "この研修会は会計ソフトを中心に扱い、苦情については取り上げません。"
         ]
       },
       {
@@ -1489,18 +1489,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "I joined the firm as a sales agent yesterday, and I am still learning about my job.",
+          "Your policy has already been renewed for another year.",
           "Failing to do so may result in a gap in your protection.",
-          "Our office will be closed on March 31 for renovation.",
-          "Thank you for attending last week's seminar on starting a small business."
+          "Unfortunately, your policy ended in January.",
+          "There is no way to lower the cost of your policy."
         ],
         "answer": 1,
-        "explanation_ja": "直前の「3月15日までに確認を」を受け、do so で確認しない場合の不利益を述べる文が自然。他は話題が外れる。",
+        "explanation_ja": "直前の「3月15日までに確認を」を受け、do so で確認しない場合の不利益を述べる文が自然。他は、契約がまだ更新前であること、期限が3月31日であること、保険料を下げる方法があることとそれぞれ矛盾する。",
         "choices_ja": [
-          "昨日、営業担当者としてその会社に入社し、まだ仕事を覚えているところです。",
+          "お客様の保険契約は、すでにもう1年更新されています。",
           "そうしない場合、補償に空白期間が生じる可能性があります。",
-          "当オフィスは改装のため3月31日に休業いたします。",
-          "先週の小規模ビジネスの起業に関するセミナーにご参加いただきありがとうございました。"
+          "残念ながら、お客様の保険契約は1月に終了しました。",
+          "お客様の保険の費用を下げる方法はありません。"
         ]
       },
       {
@@ -1643,17 +1643,17 @@
       {
         "kind": "文挿入",
         "choices": [
-          "The cafeteria will serve new menu items next month, including several vegetarian dishes.",
-          "Our new factory in Osaka opened ten years ago.",
-          "Customers have never complained about our products in the history of the company.",
+          "From that date, a single inspector will check each batch.",
+          "Customers have not reported any problems with our products this year.",
+          "Inspectors no longer need to record their results, which will save a great deal of time.",
           "We expect this extra step to catch defects before they leave the factory."
         ],
         "answer": 3,
-        "explanation_ja": "2人検査の追加工程の目的を述べる文が前後に合う。苦情が増えたという前文と矛盾する選択肢や無関係な話題は不適切。",
+        "explanation_ja": "2人検査の追加工程の目的を述べる文が前後に合う。他は、検査員が2人になること、苦情が増えたこと、結果をデジタル書式に記入することと矛盾する。",
         "choices_ja": [
-          "カフェテリアでは来月から、ベジタリアン料理数品を含む新メニューを提供します。",
-          "大阪の新工場は10年前に開業しました。",
-          "会社の歴史の中で、顧客から当社の製品について苦情を受けたことは一度もありません。",
+          "その日から、1人の検査員が各ロットを検査します。",
+          "今年、顧客から当社製品の問題は一切報告されていません。",
+          "検査員は結果を記録する必要がなくなり、時間を大幅に節約できます。",
           "この追加工程により、製品が工場を出荷される前に不具合を発見できると見込んでいます。"
         ]
       },
@@ -1874,18 +1874,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Thank you for your recent hotel reservation in Rome for the first week of April.",
-          "We are sorry that you cancelled your enrollment.",
+          "The course will be held online, so you do not need to travel.",
+          "Unfortunately, the class you requested is already full.",
           "Please arrive about ten minutes early to complete registration.",
-          "The course ended last week with a final examination and a small party for the students."
+          "You will need to buy two textbooks before the first session."
         ],
         "answer": 2,
-        "explanation_ja": "初回授業の案内として、早めの来場を促す文が次の持ち物の指示にもつながる。他は矛盾・無関係。",
+        "explanation_ja": "初回授業の案内として、早めの来場を促す文が次の持ち物の指示にもつながる。他は、204号室で授業があること、すでに受講登録が済んでいること、教科書の購入が不要なこととそれぞれ矛盾する。",
         "choices_ja": [
-          "このたびは4月第1週のローマのホテルをご予約いただきありがとうございます。",
-          "受講登録をキャンセルされたとのことで残念です。",
+          "講座はオンラインで行われるため、お越しいただく必要はありません。",
+          "残念ながら、ご希望のクラスはすでに満員です。",
           "登録手続きを済ませるため、開始時刻の約10分前にお越しください。",
-          "その講座は先週、最終試験と受講生のためのささやかなパーティーをもって終了しました。"
+          "初回の授業までに教科書を2冊ご購入いただく必要があります。"
         ]
       },
       {
@@ -1951,17 +1951,17 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Employees must pay the full fee themselves and cannot receive any support from the company.",
-          "Greenfield Fitness Center has permanently closed, and its building will soon be sold.",
-          "The company picnic was held at the park in August.",
+          "Employees who join the center must pay the full monthly fee themselves.",
+          "The program has ended, so the company is no longer accepting applications.",
+          "There is no limit on funding, so every employee who applies will be accepted.",
           "This benefit is part of our effort to support employee health."
         ],
         "answer": 3,
-        "explanation_ja": "会費補助の説明に続けて、目的を述べる文が自然。他は前文と矛盾または無関係。",
+        "explanation_ja": "会費補助の説明に続けて、目的を述べる文が自然。他は、会社が会費の半額を負担すること、申し込みを受け付けていること、資金に限りがあることと矛盾する。",
         "choices_ja": [
-          "従業員は全額を自己負担しなければならず、会社から一切の補助を受けられません。",
-          "グリーンフィールド・フィットネスセンターは恒久的に閉鎖され、その建物は間もなく売却されます。",
-          "会社のピクニックは8月に公園で開催されました。",
+          "同センターに入会する従業員は、月会費の全額を自己負担しなければなりません。",
+          "この制度は終了したため、会社は申し込みをもう受け付けていません。",
+          "資金に上限はないので、申し込んだ従業員は全員承認されます。",
           "この福利厚生は、従業員の健康を支援する取り組みの一環です。"
         ]
       },
@@ -2011,18 +2011,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Our head office recently hired two new accountants to help with the yearly tax reports.",
-          "The island has no hiking trails at all.",
+          "Visitors must explore the island on their own because no guides are available.",
+          "Please bring your own lunch, as no food is served at any point during the trip.",
           "Along the way, you will see rare birds and enjoy views of the mountains.",
-          "Last winter, all tours were cancelled because of snow and strong winds on the lake."
+          "Tours leave only on Saturday afternoons and return early on Sunday morning."
         ],
         "answer": 2,
-        "explanation_ja": "ツアー内容の紹介に続き、道中の魅力を述べる文が自然。ハイキングが含まれるので、トレイルがないとする文は矛盾。",
+        "explanation_ja": "ツアー内容の紹介に続き、道中の魅力を述べる文が自然。他は、ガイド付きであること、昼食が含まれること、毎日午前9時に出発することとそれぞれ矛盾する。",
         "choices_ja": [
-          "本社は最近、年次の税務報告を手伝う新しい会計士を2名採用しました。",
-          "その島にはハイキングコースがまったくありません。",
+          "ガイドがいないため、参加者は各自で島を散策しなければなりません。",
+          "ツアー中に食事の提供は一切ありませんので、昼食は各自ご持参ください。",
           "道中では珍しい鳥を見たり、山々の景色を楽しんだりすることができます。",
-          "昨冬は雪と湖上の強風のため、すべてのツアーが中止されました。"
+          "ツアーは土曜日の午後にのみ出発し、日曜日の早朝に戻ります。"
         ]
       },
       {
@@ -2123,17 +2123,17 @@
         "kind": "文挿入",
         "choices": [
           "These simple changes have lowered electricity consumption significantly.",
-          "Electricity use in private homes has not been measured yet.",
-          "The city council meets on the first Monday of each month to discuss a wide range of local issues.",
-          "Most offices refused to join the program because the new equipment was too expensive."
+          "However, these steps have had no effect on monthly power use.",
+          "The city council plans to launch this program for the first time early next year.",
+          "Unfortunately, most offices have seen their utility bills rise."
         ],
         "answer": 0,
-        "explanation_ja": "直前の照明交換や点検の効果を述べ、次の As a result につながる。他は結果の根拠にならない、または矛盾する。",
+        "explanation_ja": "直前の照明交換や点検の効果を述べ、次の As a result(その結果、光熱費が節約できる)につながる。他は、節約できているという結果や、2年前に始まったという内容と矛盾する。",
         "choices_ja": [
           "これらの簡単な変更により、電力消費量が大幅に削減されました。",
-          "一般家庭での電力使用量はまだ測定されていません。",
-          "市議会は毎月第1月曜日に開かれ、地域の幅広い問題を話し合います。",
-          "新しい設備が高すぎたため、ほとんどのオフィスがそのプログラムへの参加を拒否しました。"
+          "しかし、これらの対策は毎月の電力使用量に何の効果ももたらしていません。",
+          "市議会は来年初めにこのプログラムを初めて開始する予定です。",
+          "残念ながら、ほとんどのオフィスで光熱費が上がっています。"
         ]
       },
       {
@@ -2165,18 +2165,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Mr. Ruiz has already retired from the company and moved to another country.",
-          "Hotel rooms are cheaper in the summer season than at any other time of the year.",
+          "Mr. Ruiz will be unable to attend, so there will be no opening speech this year.",
+          "Attendees will need to bring their own lunch, as no meals will be served.",
           "Please arrive early to collect your name badge and meeting packet.",
-          "The meeting was moved to a different city last year."
+          "The doors will remain closed until 10 a.m. on that day."
         ],
         "answer": 2,
-        "explanation_ja": "受付開始の直後に、早めの来場を促す文が自然で、次の開会時刻にもつながる。他は話題が外れる。",
+        "explanation_ja": "受付開始の直後に、早めの来場を促す文が自然で、次の開会時刻にもつながる。他は、ルイス氏が午前9時15分にスピーチをすること、昼食が用意されること、受付が午前8時30分に始まることとそれぞれ矛盾する。",
         "choices_ja": [
-          "ルイス氏はすでに会社を退職し、別の国へ引っ越しました。",
-          "ホテルの客室は、1年のほかのどの時期よりも夏季のほうが安くなります。",
+          "ルイス氏が出席できないため、今年は開会のスピーチはありません。",
+          "食事の提供はありませんので、出席者は昼食を各自持参する必要があります。",
           "名札と会議用資料を受け取るため、お早めにお越しください。",
-          "その会議は昨年、別の都市に変更されました。"
+          "当日は午前10時まで開場しません。"
         ]
       },
       {
@@ -2259,18 +2259,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Parking was free for all attendees at the last event, which was held in December.",
-          "Last year's workshop on this topic ended at noon.",
+          "Because the session is held entirely online, you can join it from your home.",
+          "The workshop has been moved to the evening of March 15.",
           "Please arrive at least fifteen minutes early to complete check-in.",
-          "Your refund has already been sent to your bank account and should arrive within a week."
+          "We have not yet received your payment, so your seat is not confirmed."
         ],
         "answer": 2,
-        "explanation_ja": "開始時刻の説明の後に、来場時の注意として「15分前に到着して受付を」と続けるのが自然。次の文の at the door(入口で)とも場面がつながる。他の文は過去の話や返金済みなど、この確認メールの流れに合わない。",
+        "explanation_ja": "開始時刻の説明の後に、来場時の注意として「15分前に到着して受付を」と続けるのが自然。次の文の at the door(入口で)とも場面がつながる。他は、3月14日の午前に204号室で行われることや、支払いが受領済みであることと矛盾する。",
         "choices_ja": [
-          "12月に開かれた前回のイベントでは、すべての参加者の駐車料金が無料でした。",
-          "このテーマに関する昨年のワークショップは正午に終了しました。",
+          "講座はすべてオンラインで行われるため、ご自宅から参加できます。",
+          "ワークショップは3月15日の夜に変更されました。",
           "受付を済ませるため、少なくとも15分前にはお越しください。",
-          "返金はすでにお客様の銀行口座へ送金されており、1週間以内に届く見込みです。"
+          "お支払いをまだ確認できていないため、お席は確定していません。"
         ]
       },
       {
@@ -2319,17 +2319,17 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Our building manager has announced that the elevators will be repaired soon by an outside company.",
-          "The cafeteria on the first floor will stay open until six o'clock this week.",
-          "Thank you for attending yesterday's safety training session in the lobby of the main building.",
+          "Our recycling program will continue exactly as before, with one bin for all types of items.",
+          "Last year, we reached our goal of cutting the office's landfill trash by half.",
+          "The office has decided to remove all recycling bins and will no longer collect paper or glass.",
           "Starting Monday, June 2, the office will change how it handles recyclable materials."
         ],
         "answer": 3,
-        "explanation_ja": "直後の As part of this change(この変更の一環として)が指す「変更」を述べた文が必要。事務所のごみの扱い方が変わるという正解だけが、この this change に当たる。他の文は食堂、エレベーター、研修の話で、続く文とつながらない。",
+        "explanation_ja": "直後の As part of this change(この変更の一環として)が指す「変更」を述べた文が必要。資源ごみの取り扱い方法が変わるという正解だけが、分別用の箱の導入につながる。他は、従来どおりとする文、目標をすでに達成したとする文、箱を撤去するとする文で、いずれも続く内容と矛盾する。",
         "choices_ja": [
-          "ビル管理者は、エレベーターが間もなく外部の会社によって修理される予定であると発表しました。",
-          "1階のカフェテリアは今週、6時まで営業を続けます。",
-          "昨日の本館ロビーでの安全研修会にご参加いただきありがとうございました。",
+          "当社のリサイクル制度はこれまでとまったく同じで、すべての品目を1つの箱で回収します。",
+          "昨年、当社はオフィスから出る埋め立てごみを半減させる目標を達成しました。",
+          "オフィスではリサイクル用の箱をすべて撤去し、紙やガラスの回収を今後行わないことにしました。",
           "6月2日（月）より、オフィスでの資源ごみの取り扱い方法が変更されます。"
         ]
       },
@@ -2491,17 +2491,17 @@
         "kind": "文挿入",
         "choices": [
           "Not every position is suitable for remote work, so approval depends on job duties.",
-          "All employees must return their old keys to the front desk.",
-          "Our new branch on Fifth Avenue has a large meeting room that can seat up to fifty people.",
-          "The office will be closed on January 5 for a thorough cleaning of the carpets and windows."
+          "Every employee will work from home on all five days of the week.",
+          "Approval is no longer needed, so you may start working from home at any time.",
+          "The office will not accept any requests to work from home next year."
         ],
         "answer": 0,
-        "explanation_ja": "直後の Those who are approved(承認された人)は、承認の可否を述べた文を受ける表現。「承認は職務内容による」という正解が自然につながる。他の文は在宅勤務の承認と無関係。",
+        "explanation_ja": "直後の Those who are approved(承認された人)は、承認の可否を述べた文を受ける表現。「承認は職務内容による」という正解が自然につながる。他は、在宅勤務が週2日までであること、上司への申請と承認が必要であることと矛盾する。",
         "choices_ja": [
           "すべての職種がリモートワークに適しているわけではないため、承認は業務内容によって決まります。",
-          "すべての従業員は古い鍵をフロントデスクに返却しなければなりません。",
-          "5番街にある新しい支店には、最大50人が座れる大きな会議室があります。",
-          "オフィスはカーペットと窓の徹底清掃のため、1月5日に閉鎖されます。"
+          "全従業員が週5日すべて在宅で勤務することになります。",
+          "承認はもう必要ないので、いつでも在宅勤務を始めてかまいません。",
+          "来年、会社は在宅勤務の申請を一切受け付けません。"
         ]
       },
       {
@@ -2706,7 +2706,7 @@
         "choices": [
           "Many people ask me which brand of laptop I prefer to use.",
           "I spent most of last summer working part-time at a bookstore near my parents' house.",
-          "My sister has been using the same desktop computer at her office for many years.",
+          "I had decided to replace my laptop with a desktop computer.",
           "I travel often for work, so I needed a laptop that is light and reliable."
         ],
         "answer": 3,
@@ -2714,7 +2714,7 @@
         "choices_ja": [
           "多くの人から、どのブランドのノートパソコンを愛用しているのかと尋ねられます。",
           "昨年の夏の大半は、実家の近くの書店でのアルバイトに費やしました。",
-          "姉は何年も職場で同じデスクトップパソコンを使っています。",
+          "私はノートパソコンをデスクトップパソコンに買い替えることにしていました。",
           "仕事で頻繁に出張するため、軽くて信頼性の高いノートパソコンが必要でした。"
         ]
       },
@@ -2798,18 +2798,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Several customers have asked us to clean on weekends as well.",
-          "Our office will be closed on Monday because of the national holiday and will reopen on Tuesday.",
+          "We have checked your invoice and found no errors in it.",
+          "Our records show that our crew visited your office twice in March, as billed.",
           "The mistake happened because one visit was entered twice in our system.",
-          "We hope to add a second cleaning crew to the downtown area before the end of the year."
+          "Please send us an additional payment of $85 to cover the cost of the second visit."
         ],
         "answer": 2,
-        "explanation_ja": "直前で請求と実際の訪問回数のずれを述べ、直後で「請求書を訂正した」と続くので、誤りの原因を説明する文が自然。他は誤りの話と無関係。",
+        "explanation_ja": "直前で請求と実際の訪問回数のずれを述べ、直後で「請求書を訂正した」と続くので、誤りの原因を説明する文が自然。他は、請求に誤りがあったこと、訪問が1回だけだったこと、差額の85ドルは4月の請求で調整されることとそれぞれ矛盾する。",
         "choices_ja": [
-          "数名のお客様から、週末にも清掃してほしいとのご要望をいただいています。",
-          "祝日のため、月曜日は休業とさせていただき、火曜日に営業を再開します。",
+          "請求書を確認いたしましたが、誤りは見つかりませんでした。",
+          "当社の記録では、請求のとおり、3月に清掃チームが貴社を2回訪問しています。",
           "この誤りは、1回の訪問が当社のシステムに二重に登録されたために発生しました。",
-          "年内にダウンタウン地区に2つ目の清掃チームを増員したいと考えています。"
+          "2回目の訪問の費用として、追加で85ドルをお支払いください。"
         ]
       },
       {
@@ -2909,18 +2909,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Water bills will be mailed to all residents on Elm Street next week and must be paid by the end of July.",
+          "Cloudy water must never be sent down the drain, so keep all of your taps turned off.",
           "This is harmless, and it is caused by air that enters the pipes during repairs.",
-          "Crews will begin the next phase of the project on Fifth Avenue in July and finish it in early autumn.",
-          "Residents should call the office to schedule a pipe inspection at home."
+          "Water service will not be affected, so residents do not need to prepare in any way.",
+          "It will remain this way until the old pipe is replaced next year."
         ],
         "answer": 1,
-        "explanation_ja": "直前の「水が濁って見える」を This で受けて原因を説明し、直後の「蛇口を流して澄むまで待つ」という指示へつながる。他は濁りの話と結びつかない。",
+        "explanation_ja": "直前の「水が濁って見える」を This で受けて原因を説明し、直後の「蛇口を流して澄むまで待つ」という指示へつながる。他は、濁りが短時間であること、水を流すよう求めていること、断水があることと矛盾する。",
         "choices_ja": [
-          "水道料金の請求書は来週エルム通りの全住民に郵送され、7月末までにお支払いいただく必要があります。",
+          "濁った水は決して排水口に流してはいけないので、蛇口はすべて閉めたままにしてください。",
           "これは無害であり、修理中に配管へ入った空気が原因です。",
-          "作業員は7月に5番街で工事の次の段階を開始し、初秋に完了させます。",
-          "住民の方は事務所に電話して、自宅の配管点検を予約してください。"
+          "給水に影響はないため、住民の皆様は何も準備する必要はありません。",
+          "来年古い管が交換されるまで、この状態が続きます。"
         ]
       }
     ]
@@ -2936,17 +2936,17 @@
         "kind": "文挿入",
         "choices": [
           "Last Friday, a commuter took the one-millionth ride since the service opened two years ago.",
-          "Many residents have asked the city to build more parking garages downtown, especially near the main shopping streets.",
-          "The city's bus fares will rise by ten percent when the new year begins.",
-          "Cycling clubs in the region hold several long-distance races every autumn, and many riders come from other cities."
+          "The program is expected to reach one million rides sometime next year if its popularity continues.",
+          "However, the city has decided to end the program because so few people use it.",
+          "The number of bicycles has fallen every year since the service started, and many stations have closed."
         ],
         "answer": 0,
         "explanation_ja": "直前の a major milestone（大きな節目）の具体的内容を述べる文が必要。続く The system began with... とも時系列がつながる。",
         "choices_ja": [
-          "先週の金曜日、2年前のサービス開始以来100万回目となる利用がありました。",
-          "多くの住民が、市に対してダウンタウン、特に主要な商店街の近くに立体駐車場を増設するよう求めています。",
-          "市のバス運賃は新年になると10％値上げされます。",
-          "地域のサイクリングクラブは毎年秋にいくつかの長距離レースを開催しており、他の都市からも多くの選手が参加します。"
+          "先週の金曜日、ある通勤客がサービス開始（2年前）から100万回目の利用をしました。",
+          "この人気が続けば、同プログラムの利用回数は来年中に100万回に達する見込みです。",
+          "しかし、利用者が非常に少ないため、市は同プログラムの終了を決定しました。",
+          "サービス開始以来、自転車の台数は毎年減り続けており、多くのステーションが閉鎖されました。"
         ]
       },
       {
@@ -3876,18 +3876,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "My flight to Chicago was delayed because of heavy snow.",
-          "The restaurant will be closed for renovation until next spring, so we were unable to eat there.",
+          "We were seated right away because we had made a reservation.",
+          "It is a pity that the restaurant has no view of the water from any of its tables.",
           "The dining room was bright, and our table had a lovely view of the lake.",
-          "Please send your application to the personnel office by Friday if you are interested in the job."
+          "However, every dish we tried was disappointing and overpriced."
         ],
         "answer": 2,
-        "explanation_ja": "料理の感想に続き、店内の様子と景色を述べるのが自然。他は話題が外れる。",
+        "explanation_ja": "料理の感想に続き、店内の様子と景色を述べるのが自然。他は、料理に感心したこと、席まで20分近く待ったこと、湖畔の眺めをほめていることと矛盾する。",
         "choices_ja": [
-          "シカゴ行きの私の便は大雪のため遅れました。",
-          "そのレストランは来春まで改装のため休業するので、私たちはそこで食事ができませんでした。",
+          "予約をしていたので、すぐに席に案内されました。",
+          "そのレストランのどの席からも水辺の景色が見えないのは残念です。",
           "食堂は明るく、私たちのテーブルからは湖がすてきに見えました。",
-          "この仕事に興味がある方は、応募書類を金曜日までに人事部へお送りください。"
+          "しかし、食べた料理はどれも期待外れで、値段も高すぎました。"
         ]
       },
       {
@@ -4107,18 +4107,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "I would like to cancel my subscription to your magazine because I no longer have time to read it.",
+          "Unfortunately, I have not yet had any experience in marketing or social media.",
           "In that role, I have developed strong skills in writing and data analysis.",
-          "Cortez Foods will relocate its headquarters to Denver next spring.",
-          "Your office is located on the fifth floor of the Harper Building, across from the city library."
+          "I left the company after working there for only six months.",
+          "I have therefore decided to remain at Cortez Foods and withdraw my application."
         ],
         "answer": 1,
-        "explanation_ja": "職務経歴の説明に続き、その経験で得た技能を述べるのが自然。他は応募の手紙の流れに合わない。",
+        "explanation_ja": "職務経歴の説明に続き、その経験で得た技能を述べるのが自然。他は、ソーシャルメディアの運用を担当していること、4年間勤務していること、この手紙で応募していることとそれぞれ矛盾する。",
         "choices_ja": [
-          "読む時間がなくなったため、貴誌の定期購読を解約したく存じます。",
+          "残念ながら、私はまだマーケティングやソーシャルメディアの経験がまったくありません。",
           "その役割の中で、私は文章力とデータ分析の力を身につけました。",
-          "コルテス・フーズは来春、本社をデンバーに移転します。",
-          "貴社の事務所は市立図書館の向かいのハーパービルの5階にあります。"
+          "私はわずか6か月勤務しただけで同社を退職しました。",
+          "そのため、コルテス・フーズに残り、応募を取り下げることにいたしました。"
         ]
       },
       {
@@ -4184,18 +4184,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Please remember that concert tickets cannot be exchanged for cash or returned after the day of purchase.",
-          "The violins you ordered will be delivered to your home by Friday, so please be there to sign for them.",
+          "Unfortunately, we have not yet found a use for the money you sent.",
+          "We were sorry to learn that you have decided not to make a donation to our orchestra this year.",
           "Because of donors like you, we are able to keep our lesson fees low for every family.",
-          "Our director studied at a music school in Vienna."
+          "The violins you donated are now being repaired by a local craftsman."
         ],
         "answer": 2,
-        "explanation_ja": "寄付への感謝の流れで、その成果を述べるのが自然。2つ目は寄付者が楽器を注文した話になり不適切。",
+        "explanation_ja": "寄付への感謝の流れで、その成果を述べるのが自然。他は、すでに寄付を受けたこと、寄付されたのがバイオリンではなくお金であること、その寄付で新しい楽器を購入したことと矛盾する。",
         "choices_ja": [
-          "コンサートのチケットは現金に換えたり、購入日の翌日以降に返品したりできないことにご注意ください。",
-          "ご注文のバイオリンは金曜日までにご自宅へ配達されますので、ご在宅のうえ受け取りの署名をお願いします。",
+          "残念ながら、お送りいただいたお金の使い道はまだ見つかっていません。",
+          "今年は当楽団へのご寄付を見送られると伺い、残念に思いました。",
           "皆様のような寄付者のおかげで、私たちはすべての家庭にとってレッスン料を低く保つことができています。",
-          "当楽団の代表はウィーンの音楽学校で学びました。"
+          "ご寄贈いただいたバイオリンは現在、地元の職人が修理しています。"
         ]
       },
       {
@@ -4261,17 +4261,17 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Our new store in Boston will open its doors next year.",
-          "We are sorry to announce that our shop on Fulton Avenue has now closed permanently.",
-          "Our mechanics enjoy going on long cycling trips together during their summer vacations.",
+          "Please note that our shop repairs only cars and motorcycles.",
+          "Because we have no mechanics of our own, all repairs are sent to another company.",
+          "Repairs are accepted by appointment only, so customers without one will be turned away.",
           "Most repairs are finished the same day, so you can be back on the road quickly."
         ],
         "answer": 3,
-        "explanation_ja": "整備の紹介に続き、修理の所要日数を述べるのが自然。他は修理店の広告の流れに合わない。",
+        "explanation_ja": "整備の紹介に続き、修理の所要日数を述べるのが自然。他は、自転車の修理店であること、自店の整備士が点検すること、予約が不要なこととそれぞれ矛盾する。",
         "choices_ja": [
-          "ボストンの新店舗は来年開店します。",
-          "残念ながら、フルトン通りの当店は閉店いたしました。",
-          "当店の整備士は、夏休みに一緒に長距離の自転車旅行を楽しんでいます。",
+          "当店で修理するのは自動車とオートバイのみですので、ご了承ください。",
+          "当店には専属の整備士がいないため、修理はすべて他社に委託しています。",
+          "修理は予約制のため、ご予約のないお客様はお断りいたします。",
           "ほとんどの修理は当日中に終わりますので、すぐに再び走り出せます。"
         ]
       },
@@ -4338,18 +4338,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "The mayor will travel to Washington to meet with officials next week and return on Friday evening.",
+          "The council rejected the plan because it would cost too much.",
           "The plan was first proposed by a group of local residents two years ago.",
-          "Main Street is the longest road in the state.",
-          "Several new restaurants have opened in the suburbs, and most of them serve Italian food."
+          "Cyclists have been using the new lanes since early spring.",
+          "No one in the city has spoken in favor of the project so far."
         ],
         "answer": 1,
-        "explanation_ja": "可決と工事予定の説明に続き、計画の経緯を述べるのが自然。他は自転車レーンの話題から外れる。",
+        "explanation_ja": "可決と工事予定の説明に続き、計画の経緯を述べるのが自然。他は、計画が可決されたこと、工事がこれからであること、次の文に賛成者が出てくることと矛盾する。",
         "choices_ja": [
-          "市長は来週、当局者に会うためワシントンへ行き、金曜日の夜に戻ります。",
+          "費用がかかりすぎるため、市議会はその計画を否決しました。",
           "この計画は、2年前に地元住民のグループによって最初に提案されました。",
-          "メイン通りは州で最も長い道路です。",
-          "郊外では新しいレストランがいくつか開店し、そのほとんどがイタリア料理を出しています。"
+          "自転車利用者は春先から新しいレーンを利用しています。",
+          "これまでのところ、市内でその計画に賛成の声を上げた人はいません。"
         ]
       },
       {
@@ -4416,17 +4416,17 @@
         "kind": "文挿入",
         "choices": [
           "Please rinse all cans and bottles before putting them in a bin.",
-          "The copy rooms will be moved to the second floor next year.",
-          "Employees may bring bins from home for their own use.",
-          "The cafeteria will offer a discount on lunch this Friday to celebrate the company's anniversary."
+          "Food waste should also be thrown into the blue bins.",
+          "The bins were removed from every floor last month.",
+          "Cans and bottles must therefore be taken home by employees."
         ],
         "answer": 0,
         "explanation_ja": "回収できるものの説明に続き、出し方の注意を述べるのが自然。",
         "choices_ja": [
           "箱に入れる前に、缶とボトルはすべてすすいでください。",
-          "コピー室は来年2階に移ります。",
-          "従業員は自宅から自分用の箱を持ち込んでもかまいません。",
-          "カフェテリアは会社の創立記念を祝い、今週金曜日にランチを割引します。"
+          "生ごみも青い箱に捨ててください。",
+          "箱は先月、すべての階から撤去されました。",
+          "そのため、缶とボトルは従業員が家に持ち帰らなければなりません。"
         ]
       },
       {
@@ -4553,17 +4553,17 @@
         "kind": "文挿入",
         "choices": [
           "This small hotel is a short walk from the waterfront and the main train station.",
-          "I have worked as a hotel manager for more than twenty years, and I enjoy training new employees.",
-          "The Seattle Aquarium will be closed for repairs this month.",
-          "Please enclose a check for the full amount with your order and mail it to the address below."
+          "For these reasons, I cannot recommend this hotel to anyone who is visiting Seattle.",
+          "We only stopped here for lunch and did not stay overnight.",
+          "I was very disappointed that this hotel does not serve breakfast or any other meals."
         ],
         "answer": 0,
-        "explanation_ja": "レビューの冒頭で、ホテルの立地を紹介するのが自然。他はレビューの流れに合わない。",
+        "explanation_ja": "レビューの冒頭で、ホテルの立地を紹介するのが自然。他は、3泊したこと、朝食が付いていること、星5つの高い評価と矛盾する。",
         "choices_ja": [
           "この小さなホテルは、ウォーターフロントと中央駅から歩いてすぐです。",
-          "私は20年以上ホテルの支配人として働いており、新入社員の指導を楽しんでいます。",
-          "シアトル水族館は今月、修理のため閉館します。",
-          "ご注文時に全額分の小切手を同封し、下記の住所へ郵送してください。"
+          "これらの理由から、シアトルを訪れる方にこのホテルはお勧めできません。",
+          "私たちは昼食に立ち寄っただけで、宿泊はしませんでした。",
+          "このホテルが朝食もその他の食事も提供していないことに、とてもがっかりしました。"
         ]
       },
       {
@@ -4629,17 +4629,17 @@
       {
         "kind": "文挿入",
         "choices": [
-          "The warehouse will be expanded by the end of next year to make room for larger trucks.",
-          "Employees may take vacation days after six months of service if their manager approves the request.",
-          "Our company was founded in 1998 by two former truck drivers.",
+          "The session will finish before noon, so there will be no tour of the warehouse.",
+          "Please bring your own lunch, as no food or drinks will be provided during the day.",
+          "Since all sessions will be held online, there is no need to come to the office.",
           "Attendance is required for all employees who joined the company this month."
         ],
         "answer": 3,
         "explanation_ja": "オリエンテーションの日程に続き、出席が必須であることを述べるのが自然。",
         "choices_ja": [
-          "倉庫は大型トラック用の場所を確保するため、来年末までに拡張されます。",
-          "上司が申請を承認すれば、従業員は勤続6か月後から休暇を取れます。",
-          "当社は1998年に元トラック運転手2人によって創業されました。",
+          "説明会は正午前に終わるため、倉庫の見学はありません。",
+          "当日は飲食物の提供がありませんので、昼食は各自ご持参ください。",
+          "すべてのセッションはオンラインで行われるため、出社の必要はありません。",
           "出席は、今月入社したすべての社員に必須です。"
         ]
       },
@@ -4783,18 +4783,18 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Our clinic has been open every weekday since 2005.",
-          "All patients must bring a photo ID and an insurance card to their first visit.",
+          "We are moving because our current office is too large for our needs.",
+          "Our telephone number will also change when we open the new office.",
           "The move will allow us to see more patients and offer extended evening hours.",
-          "Dr. Reyes will attend a medical conference on children's dentistry in Chicago in April."
+          "All appointments in the first week of March have been canceled."
         ],
         "answer": 2,
         "explanation_ja": "移転の知らせに続き、移転の目的・利点を述べるのが自然。",
         "choices_ja": [
-          "当院は2005年から平日毎日診療しています。",
-          "初回の来院時には、すべての患者様が写真付き身分証と保険証をお持ちください。",
+          "現在の診療所は当院には広すぎるため、移転いたします。",
+          "新しい診療所の開院に伴い、電話番号も変わります。",
           "この移転により、より多くの患者様を診察でき、夜間の診療時間も延長できるようになります。",
-          "レイエス医師は4月にシカゴで開かれる小児歯科の医学会に出席します。"
+          "3月第1週のご予約はすべて取り消しとなりました。"
         ]
       },
       {
@@ -5031,16 +5031,16 @@
       {
         "kind": "文挿入",
         "choices": [
-          "The grinder will be sold exclusively in domestic stores until the end of next year.",
-          "Our office recently moved to a larger building downtown.",
+          "As a result, the whole manual will be ready for delivery a day earlier than planned.",
+          "Because the diagrams need no translation, our work on the manual is now complete.",
           "These diagrams contain new labels that must be translated and reformatted.",
-          "We have attached the invoice for last year's website project."
+          "Unfortunately, our translators have not yet been able to start the main chapters."
         ],
         "choices_ja": [
-          "このグラインダーは来年末まで国内店舗のみで販売されます。",
-          "弊社は最近ダウンタウンのより広いビルへ移転しました。",
+          "その結果、マニュアル全体を予定より1日早く納品できる見込みです。",
+          "図表は翻訳の必要がないため、マニュアルに関する弊社の作業はこれで完了しました。",
           "これらの図表には翻訳と再レイアウトが必要な新しいラベルが含まれています。",
-          "昨年のウェブサイト案件の請求書を添付いたしました。"
+          "残念ながら、弊社の翻訳者はまだ主要な章に着手できておりません。"
         ],
         "answer": 2,
         "explanation_ja": "追加で届いた6点の図表を These diagrams で受け、納期延長を依頼する理由につながる文が自然。"
@@ -5049,15 +5049,15 @@
         "kind": "語彙",
         "choices": [
           "acceptable",
-          "enthusiastic",
-          "fragile",
-          "silent"
+          "hesitant",
+          "punctual",
+          "respective"
         ],
         "choices_ja": [
           "受け入れ可能な・差し支えない",
-          "熱心な",
-          "壊れやすい",
-          "静かな"
+          "ためらっている",
+          "時間を守る",
+          "それぞれの"
         ],
         "answer": 0,
         "explanation_ja": "印刷業者にとってその日程が「問題ない・受け入れ可能であれば」の意味で acceptable が適切。"
@@ -5092,15 +5092,15 @@
         "kind": "文挿入",
         "choices": [
           "To ensure a safe and smooth visit, please review the following rules before you arrive.",
-          "Our cold-storage trucks deliver fresh produce to twelve regional supermarkets every morning before sunrise.",
-          "Thank you for submitting your final exam papers ahead of schedule.",
-          "Parking permits may be purchased online for $20 per month."
+          "Unfortunately, our center does not allow groups of students to enter the building for tours.",
+          "Thank you for visiting our distribution center with your class last Friday.",
+          "As there are no rules to follow, you may wear any shoes and clothes you like."
         ],
         "choices_ja": [
           "安全で円滑な見学のため、ご来場前に以下の規則をご確認ください。",
-          "弊社の冷蔵トラックは毎朝日の出前に、12の地域スーパーへ生鮮食品を配送しています。",
-          "期末試験のレポートを予定より早くご提出いただきありがとうございます。",
-          "駐車許可証はオンラインで月額20ドルにて購入できます。"
+          "残念ながら、当センターでは学生の団体が見学のために建物に入ることを認めていません。",
+          "先週の金曜日はクラスの皆さんで当物流センターをご訪問いただき、ありがとうございました。",
+          "守るべき規則は特にありませんので、お好きな靴や服装でお越しください。"
         ],
         "answer": 0,
         "explanation_ja": "歓迎の挨拶の後、直後に続く靴やベストなどの安全規則の導入となる文が最適。"
@@ -5202,16 +5202,16 @@
       {
         "kind": "文挿入",
         "choices": [
-          "The twelfth-floor elevator will not stop at the basement garage.",
+          "Eating and drinking are not permitted anywhere in the garden.",
           "During high winds or thunderstorms, the garden doors will lock automatically for safety.",
-          "Tenants must renew their mailbox keys at the front desk in the main lobby by Friday afternoon.",
-          "Monthly parking rates will increase by $5 for all tenants and their registered visitors in July."
+          "Because there are no lights along the paths, the garden must still close before it gets dark.",
+          "For this reason, the garden will now close three hours earlier than it did before on weekdays."
         ],
         "choices_ja": [
-          "12階行きエレベーターは地下駐車場には止まりません。",
+          "庭園内での飲食は一切禁止されています。",
           "強風や雷雨の際は、安全のため庭園のドアが自動的に施錠されます。",
-          "入居者は金曜日の午後までにメインロビーの受付で郵便受けの鍵を更新する必要があります。",
-          "7月から、すべての入居者と登録済みの来訪者を対象に月極駐車料金が5ドル値上げされます。"
+          "通路沿いに照明がないため、庭園は引き続き暗くなる前に閉めなければなりません。",
+          "このため、庭園の平日の閉園時刻は以前より3時間早くなります。"
         ],
         "answer": 1,
         "explanation_ja": "照明の設置に続き、庭園の利用にかかわる悪天候時の安全規則を補足する文が文脈に合う。"
@@ -5262,16 +5262,16 @@
       {
         "kind": "文挿入",
         "choices": [
-          "New bicycle lanes are being painted along Oak Street and two nearby avenues this fall.",
+          "There is no charge for renewals this year, so permit holders do not need to make a payment.",
           "Renewals can be completed online twenty-four hours a day by credit or debit card.",
-          "Commuters must purchase a separate rail pass for express buses.",
-          "The station coffee shop near the east entrance will close early on Sunday afternoons."
+          "Applications must be made in person at the station because we do not offer an online form.",
+          "Every locker will be removed on August 31, and no permits will be issued after that date."
         ],
         "choices_ja": [
-          "今秋、オーク通りと近くの2本の大通り沿いに新しい自転車レーンが整備されます。",
+          "今年の更新は無料のため、許可証をお持ちの方はお支払いの必要がありません。",
           "更新手続きは、クレジットカードまたはデビットカードを使って24時間オンラインで行えます。",
-          "通勤者は急行バス用に別途鉄道パスを購入する必要があります。",
-          "東口近くにある駅構内のカフェは日曜日の午後に早く閉店します。"
+          "オンラインの申請書はご用意していないため、申し込みは駅の窓口で直接行う必要があります。",
+          "ロッカーは8月31日にすべて撤去され、その日以降、許可証は発行されません。"
         ],
         "answer": 1,
         "explanation_ja": "直前のオンライン更新フォームと年会費の支払いに続けて、支払い手段と受付時間を説明する文が自然。"
@@ -5400,15 +5400,15 @@
         "kind": "文挿入",
         "choices": [
           "This maintenance will improve print quality and reduce paper jams.",
-          "New employee badges can be picked up at the reception desk on the first floor.",
-          "The cafeteria will serve a hot breakfast starting at 7:30 A.M.",
-          "All laptops must be returned to the IT office before Friday."
+          "The work will take all day, so the printers will not be available again until Thursday.",
+          "Employees may continue to use these printers during the work.",
+          "Only the copier in the first-floor mailroom will be serviced."
         ],
         "choices_ja": [
           "このメンテナンスにより、印刷品質が向上し紙詰まりが減少します。",
-          "新しい社員証は1階の受付デスクでお受け取りいただけます。",
-          "社員食堂では午前7時30分から温かい朝食を提供します。",
-          "すべてのノートパソコンは金曜日までにIT部門へ返却する必要があります。"
+          "作業は終日かかるため、プリンターは木曜日まで再び使用できません。",
+          "従業員は作業中もこれらのプリンターを引き続き使用できます。",
+          "整備の対象となるのは、1階の郵便室にあるコピー機だけです。"
         ],
         "answer": 0,
         "explanation_ja": "ファームウェア更新とローラー清掃の実施に続き、その目的・効果を説明する文が自然。"
@@ -5493,19 +5493,19 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Paper vouchers are still sold at the vending machine beside the main entrance for $2.",
-          "The civic center swimming pool is closed every Tuesday morning.",
+          "The new routers will be installed in the meeting rooms next month.",
+          "This network is for staff only and is not open to the public.",
           "Simply accept the brief usage terms on your browser screen to get online.",
-          "Meeting rooms on the second floor must be booked at least three weeks in advance."
+          "As a result, video calls are no longer possible in the building."
         ],
         "choices_ja": [
-          "紙のバウチャーは引き続き正面入口横の自動販売機で2ドルで販売されています。",
-          "公民館のプールは毎週火曜日の午前中に閉鎖されます。",
+          "新しいルーターは来月、会議室に設置される予定です。",
+          "このネットワークは職員専用で、一般には公開されていません。",
           "ブラウザ画面で簡単な利用規約に同意するだけでオンラインに接続できます。",
-          "2階の会議室は少なくとも3週間前までに予約する必要があります。"
+          "その結果、館内ではビデオ通話ができなくなりました。"
         ],
         "answer": 2,
-        "explanation_ja": "バウチャーコード不要になったことに続き、新しい簡単な接続手順を説明する文が適切。紙のバウチャーを販売中とする文は前文と合わない。"
+        "explanation_ja": "来館者がネットワークに接続できるようになったという案内に続き、簡単な接続手順を説明する文が適切。他は、ルーターが設置済みであること、来館者が利用できること、ビデオ通話が快適になることと矛盾する。"
       },
       {
         "kind": "語彙",
@@ -5724,16 +5724,16 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Apple prices at downtown markets fell slightly last autumn after an unusually large harvest across the state.",
+          "Because the ponds are still under construction, no water can be collected until the following winter.",
           "Each pond can hold up to half a million gallons and uses floating covers to limit evaporation.",
-          "State inspectors closed two rural bridges for structural repairs.",
-          "The grant application window for new farm equipment closes in December, two months earlier than last year."
+          "The orchards will therefore need to pump far more groundwater than before.",
+          "The orchards paid for the whole project without any public funding."
         ],
         "choices_ja": [
-          "州全体で例年にない豊作となった後、ダウンタウン市場のリンゴ価格は昨秋わずかに下落しました。",
+          "貯留池はまだ建設中のため、次の冬まで水を集めることができません。",
           "各貯留池は最大50万ガロンを貯水でき、蒸発を抑える浮遊カバーを備えています。",
-          "州の検査官は構造補修のため地方の橋2本を閉鎖しました。",
-          "新型農業機械向けの助成金申請受付は、昨年より2か月早く12月に締め切られます。"
+          "そのため、果樹園は以前よりもはるかに多くの地下水をくみ上げる必要があります。",
+          "果樹園は公的資金を一切受けずに、事業費を全額負担しました。"
         ],
         "answer": 1,
         "explanation_ja": "雨水を集めて貯蔵するシステムの説明に続き、貯留池の容量と蒸発対策を補足する文が自然。"
@@ -5801,15 +5801,15 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Tickets for the winter ballet series sold out within two hours.",
-          "The lobby snack bar recently switched to paper beverage cups in order to reduce plastic waste.",
-          "Acoustic engineers also redesigned the outdoor bandstand in Central Park for summer concerts last year.",
+          "However, the system cannot be used by people who wear hearing aids.",
+          "The theater paid for all of this work without any outside support.",
+          "Engineers will begin installing it under the main auditorium floor at the end of next year.",
           "This technology cuts background noise and makes dialogue easier to hear from any seat."
         ],
         "choices_ja": [
-          "冬のバレエ公演のチケットは2時間以内に完売しました。",
-          "ロビーの売店では最近、プラスチックごみを減らすため紙製の飲料カップに切り替えました。",
-          "音響技術者は昨年、夏のコンサート向けにセントラルパークの屋外音楽堂も再設計しました。",
+          "しかし、このシステムは補聴器を着用している人には利用できません。",
+          "劇場は外部の支援を一切受けずに、この工事の全費用を負担しました。",
+          "技術者は来年末に、メインホールの床下への設置を開始する予定です。",
           "この技術により背景の雑音が抑えられ、どの席からでも台詞が聞き取りやすくなります。"
         ],
         "answer": 3,
@@ -5879,15 +5879,15 @@
         "kind": "文挿入",
         "choices": [
           "The firm is investing $14 million in modern fiber-cleaning machinery for the wing.",
-          "The riverfront walking trail will reopen to joggers and cyclists after seasonal flood repairs.",
-          "Several downtown bookstores have switched to digital gift cards.",
-          "Postal shipping rates for overseas parcels rose slightly in January."
+          "Alderbrook plans to close the plant as demand for plastic-free packaging continues to fall.",
+          "The expansion is not expected to create any new jobs at the plant.",
+          "The new wing has been in full operation since the end of last year."
         ],
         "choices_ja": [
           "同社はこの新棟に最新の繊維洗浄装置を導入するため1,400万ドルを投じます。",
-          "川沿いの遊歩道は季節的な洪水補修の後、ジョギングや自転車の利用者に再開放されます。",
-          "ダウンタウンの複数の書店がデジタルギフトカードへ切り替えました。",
-          "海外小包の郵便配送料は1月にわずかに引き上げられました。"
+          "プラスチック不使用の包装材の需要が減り続けているため、オルダーブルック社は工場を閉鎖する予定です。",
+          "今回の拡張によって、工場に新たな雇用が生まれる見込みはありません。",
+          "新棟は昨年末から全面的に稼働しています。"
         ],
         "answer": 0,
         "explanation_ja": "新生産ラインの説明に続き、その投資額と導入設備を補足する文が記事の流れに最も合う。"
@@ -5955,16 +5955,16 @@
       {
         "kind": "文挿入",
         "choices": [
-          "The campus cafeteria closes at 4 P.M. on weekdays.",
-          "Parking permits for day students are sold in the main office on the first floor.",
+          "Classes are held in the morning, while most people are at work.",
+          "The course is open only to certified accountants who have many years of experience.",
           "Every class is taught in small groups by experienced certified accountants.",
-          "Graduates from last year's culinary program opened three local cafes in the downtown area."
+          "Textbooks are not covered by the tuition fee, so students must buy them separately."
         ],
         "choices_ja": [
-          "学内のカフェテリアは平日午後4時に閉店します。",
-          "昼間部学生向けの駐車許可証は1階の事務室で販売されています。",
+          "授業は、ほとんどの人が仕事をしている午前中に行われます。",
+          "この講座は、長年の経験を持つ公認会計士のみが受講できます。",
           "すべての授業は経験豊富な公認会計士が少人数で指導します。",
-          "昨年の調理課程の卒業生は地元のダウンタウン地区に3軒のカフェを開きました。"
+          "教科書は受講料に含まれていないため、受講生は別途購入する必要があります。"
         ],
         "answer": 2,
         "explanation_ja": "授業時間割の説明に続き、講師陣と少人数指導という講座の強みを紹介する文が自然につながる。"
@@ -6050,15 +6050,15 @@
         "kind": "文挿入",
         "choices": [
           "Certified technicians typically complete the entire installation in a single day.",
-          "Utility bills typically rise during the coldest weeks of January.",
-          "Our downtown showroom is closed on national holidays.",
-          "Commercial wind turbines are manufactured at our northern facility and shipped to customers overseas."
+          "Be sure to refill the fuel tank at least once every three months.",
+          "The battery does not work in homes that have rooftop solar panels.",
+          "Because the engine is loud, we suggest placing the unit as far from your home as possible."
         ],
         "choices_ja": [
           "認定技術者が通常1日で設置作業全体を完了します。",
-          "光熱費は通常、1月の最も寒い時期に上昇します。",
-          "ダウンタウンのショールームは祝日に休業いたします。",
-          "商業用風力タービンは北部の工場で製造され、海外の顧客へ出荷されています。"
+          "少なくとも3か月に1回は、必ず燃料タンクを補充してください。",
+          "このバッテリーは、屋根にソーラーパネルがある住宅では作動しません。",
+          "エンジンの音が大きいため、本体はできるだけご自宅から離して設置することをお勧めします。"
         ],
         "answer": 0,
         "explanation_ja": "製品の利点説明に続き、導入の手軽さ（1日で設置完了）を述べる文が保証・申込案内へ自然につながる。"
@@ -6109,15 +6109,15 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Outdoor lawn mowing is offered to homeowners from April through October each year.",
-          "Ceramic pots are shipped from our warehouse in three business days.",
-          "Office furniture must be cleared from the hallway before carpet cleaning begins.",
+          "You will need to water the plants yourself between visits.",
+          "Our specialists come to your building only once a year.",
+          "All of our plants are artificial, so they never need any water or sunlight.",
           "If any plant ever declines, we replace it promptly at no extra charge."
         ],
         "choices_ja": [
-          "屋外の芝刈りサービスは毎年4月から10月まで、住宅所有者向けに提供しています。",
-          "陶器製の鉢は3営業日以内に倉庫から発送されます。",
-          "カーペット清掃を始める前に、オフィス家具を廊下から移動する必要があります。",
+          "訪問と訪問の間は、お客様ご自身で植物に水をやる必要があります。",
+          "当社の専門スタッフがお客様の建物に伺うのは年に1回だけです。",
+          "当社の植物はすべて人工のものなので、水も日光も一切必要ありません。",
           "万が一植物が弱ってしまった場合も、追加料金なしで速やかに交換いたします。"
         ],
         "answer": 3,
@@ -6203,15 +6203,15 @@
       {
         "kind": "文挿入",
         "choices": [
-          "All customers must bring their own spare wheel nuts to the shop on the day of service.",
-          "We also sell bicycle helmets, camping lanterns, and picnic blankets at the front counter.",
-          "Winter wiper blades are currently out of stock until December.",
+          "Unfortunately, we have no space to store tires for our customers.",
+          "Please allow three full days for our mechanics to change your tires.",
+          "Appointments can be made only by visiting the shop in person.",
           "That means you never have to lift dirty, heavy tires into your trunk again."
         ],
         "choices_ja": [
-          "お客様は全員、作業当日に予備のホイールナットをご持参ください。",
-          "正面カウンターでは自転車用ヘルメットやキャンプ用ランタン、ピクニック用シートも販売しています。",
-          "冬用ワイパーブレードは12月まで在庫切れとなっております。",
+          "申し訳ございませんが、当店にはお客様のタイヤを保管する場所がありません。",
+          "整備士によるタイヤ交換には、丸3日間を見込んでください。",
+          "ご予約は、直接ご来店いただいた場合にのみ承ります。",
           "つまり、汚れて重いタイヤをもう二度とトランクに積み込む必要はありません。"
         ],
         "answer": 3,
@@ -6223,13 +6223,13 @@
           "refund",
           "delivery",
           "inspection",
-          "prescription"
+          "commute"
         ],
         "choices_ja": [
           "返金",
           "配送",
           "点検",
-          "処方箋"
+          "通勤"
         ],
         "answer": 2,
         "explanation_ja": "無料のバッテリー・ブレーキ「点検（inspection）」という自動車整備の定番表現。"
@@ -6264,15 +6264,15 @@
         "kind": "文挿入",
         "choices": [
           "Clients can pay securely by card or bank transfer right from the invoice link.",
-          "Our printed desk calendars are shipped nationwide to retail customers every November.",
-          "Freelancers must file their annual returns with the tax office before the April deadline.",
-          "LedgerBee offices are located on the fifth floor of the Harbor Tower."
+          "The software is designed only for large corporations with their own accounting teams.",
+          "Unfortunately, LedgerBee cannot turn a quote into an invoice, so you must start over.",
+          "However, you must still write each payment reminder by hand."
         ],
         "choices_ja": [
           "クライアントは請求書リンクから直接、カードや銀行振込で安全に支払えます。",
-          "当社の印刷版卓上カレンダーは毎年11月に全国の小売顧客へ発送されます。",
-          "フリーランスは4月の締切までに税務署へ年次確定申告を行う必要があります。",
-          "レジャービーのオフィスはハーバータワーの5階にあります。"
+          "このソフトは、自社の経理チームを持つ大企業専用に設計されています。",
+          "残念ながら、LedgerBeeは見積書を請求書に変換できないため、最初から作り直す必要があります。",
+          "ただし、支払いの督促状は今までどおり1通ずつ手で書かなければなりません。"
         ],
         "answer": 0,
         "explanation_ja": "請求書作成・自動リマインダーの機能紹介に続き、顧客側の支払い方法の簡便さを伝える文が自然につながる。"
@@ -6340,15 +6340,15 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Parking spaces in the north garage will be repainted this weekend.",
-          "New sales representatives must complete a defensive-driving course within their first three months.",
-          "Fuel prices at highway rest stops tend to rise during summer holidays and long weekends.",
+          "Drivers should therefore take the card home at the end of each day.",
+          "Be sure to keep every paper receipt, as you must attach them to your monthly expense report.",
+          "The new card will not require you to enter a PIN or any other number.",
           "The card is strictly for fuel purchases and may not be used for car washes or snacks."
         ],
         "choices_ja": [
-          "北駐車場の駐車区画は今週末に塗り直されます。",
-          "新入りの営業担当者は最初の3か月以内に安全運転講習を修了する必要があります。",
-          "高速道路のサービスエリアの燃料価格は夏休み期間や連休に上昇しがちです。",
+          "そのため、運転者は毎日の終わりにカードを自宅へ持ち帰ってください。",
+          "毎月の経費報告書に添付する必要があるため、紙の領収書は必ずすべて保管してください。",
+          "新しいカードでは、暗証番号やその他の番号を入力する必要はありません。",
           "このカードは燃料購入専用であり、洗車や軽食には使用できません。"
         ],
         "answer": 3,
@@ -6511,16 +6511,16 @@
       {
         "kind": "文挿入",
         "choices": [
-          "The annual company holiday dinner will be held on December 12.",
-          "Supplier invoices for December must be submitted to the accounting department before the twentieth of the month.",
+          "Calendars and pens from suppliers must be returned without exception.",
+          "This means that gift cards are the only presents that employees may receive from suppliers and clients.",
           "Whenever you are uncertain, please consult your manager or our office before accepting an item.",
-          "Our charity drive collected over two hundred winter coats last year."
+          "Our company has never set a limit on the value of the gifts that employees may accept from suppliers."
         ],
         "choices_ja": [
-          "恒例の社内忘年会は12月12日に開催されます。",
-          "12月分の取引先請求書は同月20日までに経理部へ提出する必要があります。",
+          "仕入先からのカレンダーやペンは、例外なく返却しなければなりません。",
+          "つまり、従業員が仕入先や顧客から受け取ってよい贈り物はギフトカードだけです。",
           "迷った場合は、品物を受け取る前に上司または当室へご相談ください。",
-          "昨年のチャリティ活動では200着以上の冬用コートが集まりました。"
+          "当社は、従業員が仕入先から受け取ってよい贈り物の金額に上限を設けたことがありません。"
         ],
         "answer": 2,
         "explanation_ja": "受領可否の基準を示した直後に、判断に迷った際の相談先を案内する文が自然につながる。"
@@ -6571,15 +6571,15 @@
       {
         "kind": "文挿入",
         "choices": [
-          "The building's heating system is inspected every October by a certified technician from an outside company.",
-          "Paid vacation requests for spring should be submitted through the staff portal by the end of February.",
-          "Snow shovels and rock salt are stored beside the loading dock.",
+          "Employees who stay home on those days will have one day of paid leave deducted.",
+          "All office staff must therefore come to work as usual, even when trains are not running.",
+          "We will not send any text messages, so please call the office each morning for updates.",
           "Please remember to take your work laptop and charger home whenever rough weather is forecast."
         ],
         "choices_ja": [
-          "ビルの暖房設備は毎年10月に外部業者の認定技術者によって点検されています。",
-          "春の有給休暇申請は2月末までにスタッフポータルから提出してください。",
-          "雪かきスコップと融雪塩は荷捌き場の横に保管されています。",
+          "そのような日に自宅にとどまる従業員は、有給休暇が1日分差し引かれます。",
+          "そのため、電車が運行していないときでも、オフィス勤務の職員は全員、通常どおり出社しなければなりません。",
+          "テキストメッセージはお送りしませんので、最新情報は毎朝オフィスに電話して確認してください。",
           "悪天候が予報されているときは、社用ノートパソコンと充電器を忘れずに自宅へ持ち帰ってください。"
         ],
         "answer": 3,
@@ -6648,16 +6648,16 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Annual performance bonuses are distributed to all eligible employees during the final week of December.",
+          "Because the program is new this year, we do not yet know whether it will be useful to participants.",
           "Our team provides monthly conversation prompts and brief reflection guides to support each pair.",
-          "New interns will attend a separate orientation session in early June before joining their assigned departments.",
-          "Video conferencing rooms on the fourth floor require a key card."
+          "All of these meetings must be held in person, and participants are not allowed to talk over video.",
+          "The program lasts only one week, so pairs will meet every day until it ends."
         ],
         "choices_ja": [
-          "年次業績賞与は12月の最終週に、対象となる全社員に支給されます。",
+          "このプログラムは今年始まったばかりなので、参加者の役に立つかどうかはまだ分かりません。",
           "当チームは各ペアを支援するため、毎月、話題のヒントと短い振り返りガイドを提供します。",
-          "新しいインターンは配属先の部署に加わる前に、6月初旬に別のオリエンテーションに参加します。",
-          "4階のビデオ会議室にはカードキーが必要です。"
+          "これらの面談はすべて対面で行う必要があり、参加者がビデオで話すことは認められていません。",
+          "プログラムの期間は1週間だけなので、ペアは終了まで毎日面談します。"
         ],
         "answer": 1,
         "explanation_ja": "月1時間の面談内容の説明に続き、人材開発チームからの支援（話題のヒント等）を紹介する文が自然につながる。"
@@ -6802,16 +6802,16 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Advanced ceramic artists may rent private shelving by the month at our second studio location.",
+          "Remember to buy your own clay and tools in advance, since the studio does not supply them.",
           "Please also remove rings and wristwatches so they do not get scratched by gritty clay.",
-          "Our studio gift certificates never expire and can be redeemed online or by telephone at any time.",
-          "Local cafes use handmade mugs crafted by our senior instructors."
+          "This class is intended only for people with years of experience.",
+          "You will be able to take your finished bowl home on the same day."
         ],
         "choices_ja": [
-          "上級陶芸家は当スタジオの2号店で、月単位で専用の棚を借りることができます。",
+          "スタジオでは用意しておりませんので、粘土と道具は事前に各自で忘れずにご購入ください。",
           "ざらついた粘土で傷つかないよう、指輪や腕時計も外してください。",
-          "スタジオのギフト券に有効期限はなく、オンラインまたは電話でいつでも利用できます。",
-          "地元のカフェでは当スタジオの上級講師が作ったマグカップを使用しています。"
+          "このクラスは、長年の経験がある方のみを対象としています。",
+          "完成した器は、その日のうちにお持ち帰りいただけます。"
         ],
         "answer": 1,
         "explanation_ja": "服装と髪型の注意事項に続き、指輪・腕時計を外すよう促す文が自然な流れになる。"
@@ -7017,15 +7017,15 @@
         "kind": "文挿入",
         "choices": [
           "Next year's issues will feature brand-new national park maps and winter camping guides.",
-          "Our printing press was relocated to a new warehouse on the outskirts of the city in the spring of 2018.",
-          "Advertisers must submit camera-ready artwork to our design department at least six weeks before publication.",
-          "Back issues from previous decades are archived at the city library."
+          "The October issue will be the last one we ever publish, as the magazine is closing down for good.",
+          "Your subscription was renewed automatically last week, so there is nothing more you need to do.",
+          "We are sorry that you have not received any issues of our magazine since you subscribed last year."
         ],
         "choices_ja": [
           "来年の号では、まったく新しい国立公園の地図や冬季キャンプガイドを特集します。",
-          "当社の印刷工場は2018年の春に市郊外の新しい倉庫へ移転しました。",
-          "広告主は少なくとも発行6週間前までにデザイン部へ完全版下データを提出する必要があります。",
-          "過去のバックナンバーは市立図書館に保管されています。"
+          "本誌は廃刊となるため、10月号が最後に発行する号となります。",
+          "お客様の定期購読は先週自動的に更新されましたので、これ以上のお手続きは不要です。",
+          "昨年ご購読を開始されて以来、本誌が一度もお手元に届いていないとのこと、申し訳ございません。"
         ],
         "answer": 0,
         "explanation_ja": "今年の特集を楽しんだか尋ねた直後に、来年の見どころを伝えて更新意欲を高める文が最も自然。"
@@ -7110,16 +7110,16 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Branch lobbies are closed on federal banking holidays.",
-          "Lost or stolen cards should be reported immediately to our customer hotline, which is open twenty-four hours a day.",
+          "As a result, cardmembers will no longer earn any points on travel purchases.",
+          "Finally, your interest rate will rise by two percent, and your monthly billing date will move to the fifteenth.",
           "In addition, you will receive four complimentary visits per year to partner airport lounges worldwide.",
-          "Mortgage applicants can upload income statements and other supporting documents through our secure online portal."
+          "Please contact us by October 31 to receive a new card with a different number."
         ],
         "choices_ja": [
-          "支店の窓口は連邦銀行休業日に休業いたします。",
-          "紛失・盗難に遭ったカードは、24時間対応の専用窓口へ直ちにご連絡ください。",
+          "その結果、カード会員の皆様は、旅行関連のご購入でポイントを獲得できなくなります。",
+          "最後に、金利が2パーセント上がり、毎月の請求日が15日に変更されます。",
           "さらに、世界中の提携空港ラウンジを年間4回無料でご利用いただけるようになります。",
-          "住宅ローン申込者は安全なオンラインポータルから収入証明書やその他の必要書類を提出できます。"
+          "番号の異なる新しいカードをお受け取りになるには、10月31日までにご連絡ください。"
         ],
         "answer": 2,
         "explanation_ja": "First, Second に続く3つ目の旅行特典（In addition, ...）を紹介する文が最も自然につながる。"
@@ -7187,16 +7187,16 @@
       {
         "kind": "文挿入",
         "choices": [
-          "The laundry room on the basement level now accepts contactless cards.",
-          "Residents must renew their parking stickers before the end of June.",
+          "Residents will also be without cold water from early morning until late evening.",
+          "The new boiler was installed last month, and it has been working well since then.",
           "Technicians will not need to enter individual apartments, so you do not need to be home.",
-          "Trash collection will move from Friday to Saturday during weeks that include a national holiday."
+          "Since the work will be done at night, most residents will not notice any change."
         ],
         "choices_ja": [
-          "地下階のランドリールームでは非接触型カードが使えるようになりました。",
-          "入居者は6月末までに駐車ステッカーを更新する必要があります。",
+          "入居者の皆様は、早朝から夜遅くまで冷水もご利用いただけません。",
+          "新しいボイラーは先月設置され、それ以来順調に稼働しています。",
           "作業員が個別の住戸へ立ち入る必要はないため、ご在宅の必要はありません。",
-          "国の祝日を含む週はゴミ収集が金曜日から土曜日へ変更になります。"
+          "作業は夜間に行われるため、ほとんどの入居者の方は変化に気づかないでしょう。"
         ],
         "answer": 2,
         "explanation_ja": "給湯停止時間の案内に続き、入居者が気になる「立ち会い・室内立ち入りの要否」を伝える文が自然。"
@@ -7265,15 +7265,15 @@
         "kind": "文挿入",
         "choices": [
           "You and your family are also invited to our awards reception at City Hall on June 14.",
-          "Applications for next year's summer internship at the foundation's main office open in November.",
-          "Library study rooms must be reserved at least forty-eight hours in advance through the online system.",
-          "The foundation's annual charity golf outing was rained out last month."
+          "Unfortunately, the committee has decided not to offer you a scholarship this academic year.",
+          "However, we have not yet begun reviewing applications and will contact you again in the fall.",
+          "There is no need to reply to this letter, as the money has already been sent to your school."
         ],
         "choices_ja": [
           "6月14日に市庁舎で開かれる表彰式にも、ご家族とご一緒にお招きいたします。",
-          "来年度の財団本部での夏季インターンシップの応募受付は11月に始まります。",
-          "図書館の学習室は少なくとも48時間前までにオンラインシステムで予約する必要があります。",
-          "財団の恒例チャリティゴルフ大会は先月雨天中止になりました。"
+          "残念ながら、委員会は今年度、あなたに奨学金を支給しないことを決定しました。",
+          "しかし、応募書類の審査はまだ始まっておらず、秋に改めてご連絡いたします。",
+          "奨学金はすでにあなたの学校へ送金済みですので、この手紙に返信する必要はありません。"
         ],
         "answer": 0,
         "explanation_ja": "選考理由の称賛に続き、表彰式への招待を伝える文が受諾手続きの案内へ自然につながる。"
@@ -7325,15 +7325,15 @@
         "kind": "文挿入",
         "choices": [
           "Even more impressive, the quiet motor lets me vacuum in the evening without disturbing my neighbors.",
-          "The apartment complex recently repainted all hallway doors and replaced the lighting near the main entrance.",
-          "Replacement vacuum bags are sold in packs of twelve at most hardware stores and can also be ordered online.",
-          "I plan to hire a professional carpet-cleaning service next spring."
+          "Unfortunately, it is so heavy that I need someone to help me whenever I carry it to another floor of my building.",
+          "However, it must stay plugged into a wall outlet while in use, so I can only clean close to the sockets.",
+          "I have not had a chance to use it yet, but I will update this review once I have tried it on my floors."
         ],
         "choices_ja": [
           "さらに印象的なのは、静音モーターのおかげで隣人に気兼ねなく夜でも掃除機をかけられる点です。",
-          "アパートの管理会社は最近、廊下のドアをすべて塗り直し、正面玄関付近の照明を交換しました。",
-          "交換用の掃除機紙パックは、ほとんどのホームセンターで12枚入りで販売されており、オンラインでも注文できます。",
-          "来春は専門のカーペット清掃業者を雇う予定です。"
+          "残念ながら、とても重いので、建物の別の階へ運ぶたびに誰かに手伝ってもらう必要があります。",
+          "しかし、使用中は壁のコンセントに差し込んでおく必要があるので、コンセントの近くしか掃除できません。",
+          "まだ使う機会がありませんが、自宅の床で試したらこのレビューを更新します。"
         ],
         "answer": 0,
         "explanation_ja": "軽さと取り回しの良さを褒めた直後に、もう一つの長所（静音性）を挙げる文が自然に続く。"
@@ -7402,15 +7402,15 @@
         "kind": "文挿入",
         "choices": [
           "The casters also glide quietly across my wooden floor without leaving marks.",
-          "Our office downtown recently installed standing desks on the third floor for the sales team.",
-          "Dining tables made of solid oak require careful polishing at least twice a year.",
-          "The shipping box arrived two days before my internet router was installed."
+          "Unfortunately, the chair has no back support, so my back still hurts.",
+          "The chair was delivered fully built, so I did not have to assemble it.",
+          "The thick leather back also makes me feel hot during long meetings."
         ],
         "choices_ja": [
           "キャスターも木製フローリングの上を傷つけずに静かに転がります。",
-          "ダウンタウンのオフィスでは最近、営業チームのために3階にスタンディングデスクを導入しました。",
-          "無垢材のオーク製ダイニングテーブルは少なくとも年2回の丁寧な磨きが必要です。",
-          "配送箱はインターネットルーター設置の2日前に届きました。"
+          "残念ながら、この椅子には背中の支えがないため、いまだに腰が痛みます。",
+          "椅子は完成品で届いたので、組み立てる必要はありませんでした。",
+          "さらに、厚い革の背もたれのせいで、長い会議中は暑く感じます。"
         ],
         "answer": 0,
         "explanation_ja": "背もたれとランバーサポートの長所に続けて、キャスターの良さ（also）を述べる文が自然につながる。"
@@ -7478,16 +7478,16 @@
       {
         "kind": "文挿入",
         "choices": [
-          "The bookstore across the street hosts poetry readings by local authors on the first Thursday of every month.",
+          "Since there were no seats outside, we had to eat at a small table next to the noisy kitchen.",
           "Soft blankets were draped over the patio chairs, and potted herbs added a lovely scent.",
-          "We forgot to bring our reusable grocery bags to the farmers' market near the station last weekend.",
-          "Parking meters downtown are free on national holidays."
+          "We were the only customers there, so the whole cafe was quiet from the moment we arrived.",
+          "After waiting for over an hour, we gave up and went to a different restaurant."
         ],
         "choices_ja": [
-          "向かいの書店では毎月第1木曜日に地元作家による詩の朗読会が開かれます。",
+          "屋外の席が空いていなかったので、騒がしい厨房の隣の小さなテーブルで食べなければなりませんでした。",
           "パティオの椅子には柔らかなひざ掛けが掛けられ、鉢植えのハーブが心地よい香りを漂わせていました。",
-          "先週末、駅近くのファーマーズマーケットへエコバッグを持って行くのを忘れました。",
-          "ダウンタウンのパーキングメーターは祝日に無料になります。"
+          "客は私たちだけだったので、到着したときから店全体が静かでした。",
+          "1時間以上待った後、私たちはあきらめて別のレストランに行きました。"
         ],
         "answer": 1,
         "explanation_ja": "直前で裏のパティオ席に通されたと述べており、パティオの雰囲気を描写する文が最も自然。"
@@ -7496,15 +7496,15 @@
         "kind": "語彙",
         "choices": [
           "delicious",
-          "comfortable",
-          "empty",
-          "crowded"
+          "bland",
+          "disappointing",
+          "stale"
         ],
         "choices_ja": [
           "とても美味しい",
-          "快適な",
-          "空の",
-          "混雑した"
+          "味が薄い",
+          "期待外れの",
+          "新鮮でない"
         ],
         "answer": 0,
         "explanation_ja": "パンケーキに続いて姉の料理も同様に「とても美味しかった（equally delicious）」が適切。"
@@ -7556,15 +7556,15 @@
         "kind": "文挿入",
         "choices": [
           "The telescoping handle also locks firmly at three heights without wobbling.",
-          "Airport security lines tend to move faster before 7 A.M., especially on weekdays.",
-          "My next consulting assignment will be in Vancouver this October.",
-          "Most airlines charge an extra fee for checked bags that weigh over fifty pounds."
+          "Sadly, the case has no wheels, so I must carry it through the airport.",
+          "There is only one open space inside, with nothing to divide it.",
+          "However, the shell cracked badly during my very first trip with it."
         ],
         "choices_ja": [
           "伸縮ハンドルもガタつかず、3段階の高さでしっかり固定されます。",
-          "空港の保安検査の列は、特に平日は朝7時前の方が早く進む傾向があります。",
-          "私の次のコンサルティング案件は今年10月のバンクーバーです。",
-          "ほとんどの航空会社は重さが50ポンドを超える預け荷物に追加料金を課します。"
+          "残念ながら、このケースには車輪がないので、空港内では持ち運ばなければなりません。",
+          "内部は仕切りのない1つの空間になっているだけです。",
+          "しかし、最初の旅行で外装に大きなひびが入ってしまいました。"
         ],
         "answer": 0,
         "explanation_ja": "外装と車輪の使い勝手を述べた直後に、ハンドルの使いやすさを付け加える文が自然につながる。"
@@ -7606,13 +7606,13 @@
       {
         "kind": "語彙",
         "choices": [
-          "participate",
+          "reimburse",
           "recommend",
           "borrow",
           "repair"
         ],
         "choices_ja": [
-          "参加する",
+          "払い戻す",
           "勧める",
           "借りる",
           "修理する"
@@ -7632,15 +7632,15 @@
       {
         "kind": "文挿入",
         "choices": [
-          "Subway fares in my city increased by twenty-five cents last January, which surprised many daily commuters.",
-          "Montreal's winter festival attracts thousands of international tourists who come to see the ice sculptures.",
-          "Wireless earbuds should be charged overnight before long flights.",
+          "However, each episode lasts over an hour, so I can never finish one on my short trip to the office.",
+          "The lessons only teach phrases for tourists, so they are of no use for conversations in the workplace.",
+          "The app does not include any audio, so you need to read every lesson on the screen.",
           "Each episode also includes a brief transcript and a three-question quiz to reinforce new phrases."
         ],
         "choices_ja": [
-          "私の住む市の地下鉄運賃は昨年1月に25セント値上がりし、毎日通勤する多くの人を驚かせました。",
-          "モントリオールの冬祭りには、氷の彫刻を見に何千人もの外国人観光客が訪れます。",
-          "ワイヤレスイヤホンは長距離フライトの前に一晩充電しておくべきです。",
+          "しかし、各エピソードは1時間を超えるため、会社までの短い通勤時間では1本も聞き終えられません。",
+          "レッスンでは観光客向けの表現しか教えないため、職場での会話には役に立ちません。",
+          "このアプリには音声が一切ないため、すべてのレッスンを画面で読む必要があります。",
           "各エピソードには新しい表現を定着させる短い書き起こしと3問のクイズも付いています。"
         ],
         "answer": 3,
@@ -7991,13 +7991,13 @@
       {
         "choices": [
           "recommend",
-          "congratulate",
+          "discontinue",
           "recall",
           "recycle"
         ],
         "choices_ja": [
           "勧める",
-          "（人を）祝う",
+          "廃番にする",
           "回収する",
           "再資源化する"
         ],
@@ -8378,13 +8378,13 @@
           "attribute",
           "entitle",
           "deliver",
-          "collaborate"
+          "distribute"
         ],
         "choices_ja": [
           "～の結果とみなす",
           "～に権利を与える",
           "届ける",
-          "協力する"
+          "分配する"
         ],
         "answer": 0,
         "explanation_ja": "attribute A to B は「AをBが原因だと考える」の意味です。ここでは生育差の原因を特定の土に求めることです。",
@@ -8590,15 +8590,15 @@
       {
         "choices": [
           "clearance",
-          "weight",
-          "volume",
-          "temperature"
+          "width",
+          "thickness",
+          "brightness"
         ],
         "choices_ja": [
           "物が収まる空き",
-          "重量",
-          "量・音量",
-          "温度"
+          "幅",
+          "厚さ",
+          "明るさ"
         ],
         "answer": 0,
         "explanation_ja": "台を伸ばせる天井の余裕を指すので clearance が適切です。",
@@ -8803,13 +8803,13 @@
       },
       {
         "choices": [
-          "If the image is too short, shred the paper slip first and then rescan the copy using a longer page setting.",
+          "Keep the original and rescan its upper right corner using the default page setting.",
           "If that corner is missing, keep the original and rescan it using a longer page setting.",
           "There is no need to rescan an image with a missing corner as long as the order number is readable.",
           "You do not need to compare the corners if the image file has the correct name."
         ],
         "choices_ja": [
-          "画像が短い場合、先に紙の注文票を細断してから、より長い用紙設定で写しを読み取ります。",
+          "元の伝票を残し、初期の用紙設定で右上の角を読み取り直してください。",
           "右下が欠けている場合は、原本を残して、より長い用紙設定で読み取り直します。",
           "注文番号が読めれば、角が欠けた画像を読み取り直す必要はありません。",
           "画像ファイルの名前が正しければ、角を見比べる必要はありません。"
@@ -10811,7 +10811,7 @@
           "Leave the test drawer closed while you remove its front panel."
         ],
         "choices_ja": [
-          "取っ手に付属のねじを入れられる穴の幅か確認してください。",
+          "取っ手に付属のねじが通るだけの取り付け穴の幅があるか確認してください。",
           "端の下に研磨材の残りが付いていないか見てください。",
           "取っ手はすべて梱包前に仕入先が洗って丁寧に乾燥させました。",
           "前板を外す間、試験用の引き出しは閉めたままにしてください。"

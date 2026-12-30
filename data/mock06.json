@@ -1789,16 +1789,16 @@
           "explanation": "直後に「各作業台は約20分間オフラインになる」とあるため、業務の妨げを避けて2台ずつ交換する旨を述べる文が自然につながります。",
           "choices": [
             {
-              "en": "The break room refrigerator will be cleaned on Saturday, so please take any food home on Friday.",
-              "ja": "休憩室の冷蔵庫は土曜日に清掃されますので、食品は金曜日に持ち帰ってください。"
+              "en": "Technicians will upgrade all eight stations at once on Saturday morning.",
+              "ja": "技術者は土曜の午前に8台すべてを一度に更新します。"
             },
             {
               "en": "To avoid slowing down fulfillment, technicians will upgrade two stations at a time.",
               "ja": "出荷作業を遅らせないよう、技術者は一度に2台ずつ更新します。"
             },
             {
-              "en": "Forklift operators must renew their safety badges in July by completing a short training course.",
-              "ja": "フォークリフト運転手は7月に短い講習を受けて安全証を更新する必要があります。"
+              "en": "The new printers will instead be installed at the loading dock sometime in the middle of next month.",
+              "ja": "新しいプリンターは代わりに、来月中旬ごろに荷積み場へ設置されます。"
             },
             {
               "en": "Cardboard pallets are now stored near the south exit.",

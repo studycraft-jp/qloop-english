@@ -1128,7 +1128,7 @@
      "会員資格を解約する",
      "代わりに日曜日の陶芸教室に参加する",
      "キャンセル待ちリストに入る",
-     "今後の月分のクレジットを受け取る"
+     "今後の受講料に充当できる振替分を受け取る"
     ]
    }
   ]
@@ -1761,7 +1761,7 @@
     "explanation_ja": "最後に、カーラが住所を確認すると言っている。",
     "question_ja": "男性は何を確認するよう求められると考えられますか。",
     "choices_ja": [
-     "シャツにどのロゴデザインが好みか",
+     "シャツにはどのロゴデザインを使いたいか",
      "シャツをどこに配達するか",
      "レースがいつ始まるか",
      "シャツを何枚刷り直してほしいか"
@@ -4975,7 +4975,7 @@
     "question": "What is implied about loan advisors?",
     "choices": [
      "They will contact callers within one business day.",
-     "They work only on weekends and public holidays.",
+     "They answer calls only on weekday mornings.",
      "They are available to speak with callers at any hour.",
      "They answer calls immediately."
     ],
@@ -4983,8 +4983,8 @@
     "explanation_ja": "loan advisors will return calls within one business day と述べている。",
     "question_ja": "融資アドバイザーについて何が示唆されていますか。",
     "choices_ja": [
-     "1営業日以内に電話をかけてきた人に連絡する。",
-     "週末と祝日のみ勤務している。",
+     "電話をかけてきた人に1営業日以内に連絡する。",
+     "平日の午前中にのみ電話に対応する。",
      "いつでも電話をかけてきた人と話すことができる。",
      "電話にすぐ応答する。"
     ]
@@ -5853,18 +5853,18 @@
     "question": "What are drivers advised to do on Saturday?",
     "choices": [
      "Allow more travel time and avoid the shore road",
-     "Drive only at night",
+     "Use the coastal road to save travel time",
      "Use the harbor parking lot instead of street parking",
-     "Stay home all weekend"
+     "Postpone all Saturday trips until Sunday afternoon"
     ],
     "answer": 0,
     "explanation_ja": "土曜は移動に余裕を持ち、海岸道路を避けるよう勧めている。",
     "question_ja": "土曜日、ドライバーは何をするよう勧められていますか。",
     "choices_ja": [
      "移動時間に余裕を持ち、海岸沿いの道を避ける",
-     "夜間だけ運転する",
+     "移動時間を節約するため海岸道路を使う",
      "路上駐車の代わりに港の駐車場を利用する",
-     "週末ずっと家にいる"
+     "土曜の外出はすべて日曜の午後に延期する"
     ]
    }
   ]
@@ -6173,7 +6173,7 @@
     "question": "Why does the speaker say, \"I know you mentioned that you have to drive a long way to reach us\"?",
     "choices": [
      "To explain a problem with parking spaces at the clinic",
-     "To suggest the listener move closer",
+     "To ask the listener to leave earlier for the visit",
      "To show she is considerate of the listener's travel",
      "To recommend a different clinic near the listener's home"
     ],
@@ -6182,7 +6182,7 @@
     "question_ja": "話し手が「遠くから車で来なければならないとおっしゃっていましたね」と言うのはなぜですか。",
     "choices_ja": [
      "クリニックの駐車スペースの問題を説明するため",
-     "聞き手に引っ越しを勧めるため",
+     "来院のためにもっと早く出発するよう頼むため",
      "聞き手の移動に配慮していることを示すため",
      "聞き手の自宅近くにある別のクリニックを勧めるため"
     ]
@@ -6694,7 +6694,7 @@
      "著者のイベントと店内レイアウトの変更",
      "店の営業時間の変更",
      "1階での新しいカフェのオープン",
-     "ミステリー小説と雑誌の全店での割引"
+     "店内全体でのミステリー小説と雑誌の割引"
     ]
    },
    {
@@ -7263,7 +7263,7 @@
     "explanation_ja": "4か国で工場を開設したチームを率いたと述べている。",
     "question_ja": "ヘレン・パークは前の会社で何をしましたか。",
     "choices_ja": [
-     "海外営業スタッフの新人を研修した",
+     "海外営業部門の新任スタッフを指導した",
      "法務部門を管理した",
      "海外で生産を拡大するチームを率いた",
      "製品の包装をデザインした"
@@ -11430,7 +11430,7 @@
    {
     "question": "What does the speaker mean when she says, \"we can't wait for latecomers\"?",
     "choices": [
-     "The tour is too crowded to continue after lunch",
+     "Passengers will have only twenty minutes for lunch",
      "The market will close before noon",
      "Some passengers have not paid for their seats on the tour",
      "The bus will leave on time even if someone is missing"
@@ -11439,7 +11439,7 @@
     "explanation_ja": "12時15分までにバスに戻るよう求めた直後の発言で、遅れた人がいても時間通りに出発するという意味。",
     "question_ja": "話し手が「we can't wait for latecomers」と言うとき、何を意味していますか。",
     "choices_ja": [
-     "ツアーは混みすぎていて昼食後は続けられない。",
+     "乗客の昼食時間は20分しかない。",
      "市場は正午前に閉まる。",
      "まだツアーの座席料金を支払っていない乗客がいる。",
      "誰かがいなくてもバスは時間通りに出発する。"
@@ -14395,13 +14395,13 @@
     "question": "What will the second man do next?",
     "question_ja": "2人目の男性は次に何をしますか。",
     "choices": [
-     "Unpack the flour pallet in the dry pantry",
+     "Unload the bags of flour from the pallet in the dry pantry",
      "Start mixing the sourdough",
-     "Drive to the flour mill to pick up whole wheat",
+     "Drive to the flour mill to pick up whole-wheat flour",
      "Contact the supplier about an exchange"
     ],
     "choices_ja": [
-     "乾物庫で小麦粉のパレットを解く",
+     "乾物庫でパレットから小麦粉の袋を下ろす",
      "サワードウをこね始める",
      "全粒粉を受け取りに製粉所まで車で向かう",
      "仕入れ先に交換について連絡する"
@@ -17222,7 +17222,7 @@
      "市立図書館を6館新設すること",
      "通勤用駐車場に太陽光パネル付き屋根を設置すること",
      "市営駐車場3か所の駐車料金を引き上げること",
-     "市の通勤用バスを電気自動車に置き換えること"
+     "市の通勤用バスを電動バスに置き換えること"
     ],
     "answer": 1,
     "explanation_ja": "「市営の通勤用駐車場3か所に太陽光パネル付きの屋根を設置する案を全会一致で承認した」と報じている。"
@@ -18709,8 +18709,8 @@
     "choices": [
      "A selection of tile finishes",
      "A price sheet audit",
-     "A photography room inspection",
-     "A tile shipping demonstration"
+     "A photo room inspection",
+     "A demonstration of tile shipping"
     ],
     "choices_ja": [
      "タイルの仕上げの選定",
@@ -18810,15 +18810,15 @@
    {
     "choices": [
      "A person contributing audio",
-     "A presenter hosting today's show",
+     "A presenter on the show",
      "A producer choosing clips",
-     "A station employee leaving work"
+     "A studio sound engineer"
     ],
     "choices_ja": [
      "音声素材を提供する人",
-     "今日の番組を担当する司会者",
+     "番組の司会者",
      "録音を選ぶプロデューサー",
-     "退勤する放送局員"
+     "スタジオの音響技術者"
     ],
     "answer": 0,
     "explanation_ja": "父親の話を録音し、番組への提供について問い合わせています。",
@@ -18845,15 +18845,15 @@
    },
    {
     "choices": [
-     "Broadcast the father's first interview",
+     "Air a live interview",
      "Replay an old show",
-     "Change the next recording deadline",
+     "Extend the deadline",
      "Capture verbal consent"
     ],
     "choices_ja": [
-     "父親の初回インタビューを放送する",
+     "インタビューを生放送する",
      "過去の放送を再生する",
-     "次回の録音募集の締め切りを変更する",
+     "締め切りを延ばす",
      "口頭での同意を録音する"
     ],
     "answer": 3,
@@ -19138,15 +19138,15 @@
    {
     "choices": [
      "To prevent a sudden descent",
-     "To expose the middle height mark",
+     "To reveal the middle mark",
      "To read a warning label",
-     "To find the cord below the bench"
+     "To reach the bench cord"
     ],
     "choices_ja": [
      "天板が急に下がるのを防ぐため",
-     "真ん中の高さの目盛りを見えるようにするため",
+     "真ん中の目盛りを見えるようにするため",
      "注意ラベルを読むため",
-     "作業台の下のひもを見つけるため"
+     "作業台のひもに手が届くようにするため"
     ],
     "answer": 0,
     "explanation_ja": "天板に物を載せたままだと、軽い物でも天板が急に下がることがあります。",
@@ -19155,15 +19155,15 @@
    },
    {
     "choices": [
-     "Put the toolbox back on top.",
+     "Put away the toolbox.",
      "Remove the handle.",
-     "Place the pin beside the middle mark.",
+     "Put the pin beside the mark.",
      "Reset the bench height."
     ],
     "choices_ja": [
-     "工具箱を天板に戻す。",
+     "工具箱を片付ける。",
      "ハンドルを外す。",
-     "真ん中の目盛りのそばにピンを置く。",
+     "目盛りのそばにピンを置く。",
      "作業台の高さを元に戻す。"
     ],
     "answer": 3,
@@ -19227,13 +19227,13 @@
     "choices": [
      "How to choose fair visitors",
      "When to schedule a dance rehearsal",
-     "Which jam jars to use as prizes",
+     "Which jams to give as prizes",
      "Where to evaluate food entries"
     ],
     "choices_ja": [
      "フェアの来場者をどう選ぶか",
      "ダンスのリハーサルをいつ行うか",
-     "どの瓶入りジャムを賞品にするか",
+     "どのジャムを賞品にするか",
      "食品の出品作をどこで審査するか"
     ],
     "answer": 3,
@@ -19549,14 +19549,14 @@
    },
    {
     "choices": [
-     "A defective ink pad installed that morning",
-     "A fractured number wheel inside the stamp",
+     "A faulty ink pad installed that day",
+     "A broken number wheel in the stamp",
      "Adhesive material attached to the stamp",
-     "A broken counter edge"
+     "A broken edge on the counter"
     ],
     "choices_ja": [
-     "その日の朝に取り付けたインクパッドの不良",
-     "スタンプの中の数字の輪が割れたこと",
+     "その日に取り付けたインクパッドの不良",
+     "スタンプの中の数字の輪が壊れたこと",
      "スタンプに付いた粘着性の物",
      "カウンターのふちが壊れたこと"
     ],
@@ -19569,13 +19569,13 @@
     "choices": [
      "The paint is now dry.",
      "The stamp is usable again.",
-     "The month wheel needs replacing.",
+     "A new wheel is needed.",
      "The receipts require another ink pad."
     ],
     "choices_ja": [
      "塗料はもう乾いた。",
      "日付印はまた使える。",
-     "月の輪を交換する必要がある。",
+     "新しい数字の輪が必要だ。",
      "領収書には別のインクパッドが必要だ。"
     ],
     "answer": 1,
@@ -19634,14 +19634,14 @@
    {
     "choices": [
      "A practical hiring exercise",
-     "A new returns policy for customers",
-     "A written guide to the product collection",
+     "A new returns policy",
+     "A guide to the products",
      "A survey for interviewers"
     ],
     "choices_ja": [
      "採用のための実技課題",
-     "顧客向けの新しい返品方針",
-     "商品一覧の案内書",
+     "新しい返品方針",
+     "商品の案内書",
      "面接担当者向けのアンケート"
     ],
     "answer": 0,
@@ -19670,13 +19670,13 @@
    {
     "choices": [
      "A list of the panel's favorite candidates",
-     "A copy of each applicant's sales record",
+     "The applicants' sales records",
      "Guidelines for accepting returns",
      "A reply from the customer"
     ],
     "choices_ja": [
      "面接委員のお気に入りの候補者一覧",
-     "応募者それぞれの販売記録の写し",
+     "応募者の販売記録",
      "返品を受け付ける際の基準",
      "顧客からの返信"
     ],
@@ -19737,7 +19737,7 @@
     "choices": [
      "Order numbers disappear from the display.",
      "Names are transcribed incorrectly.",
-     "Clients do not receive the order sheets.",
+     "Clients do not get order sheets.",
      "Some order sheets are missing."
     ],
     "choices_ja": [
@@ -19753,13 +19753,13 @@
    },
    {
     "choices": [
-     "She wants the trainees to play a game.",
+     "She wants the trainees to try a search game.",
      "She thinks the trainees already know the orders.",
      "She wants the records to be easy to find.",
      "She wants the copies put away before people start listening."
     ],
     "choices_ja": [
-     "研修生にゲームをさせたいから。",
+     "研修生に物探しのゲームをさせたいから。",
      "研修生はもう注文の内容を知っていると思うから。",
      "資料をすぐ確認できるようにしたいから。",
      "話を聞き始める前に控えを片付けてほしいから。"
@@ -19856,15 +19856,15 @@
    {
     "choices": [
      "It is tied to a boat.",
-     "It is resting on the bridge deck.",
+     "It rests on the bridge.",
      "It is secured from below.",
-     "It is held by a long boat hook."
+     "It is held by a rope."
     ],
     "choices_ja": [
      "船につながれている。",
-     "橋の床に載っている。",
+     "橋の上に載っている。",
      "下側から固定されている。",
-     "長いボートフックで押さえられている。"
+     "ロープで留められている。"
     ],
     "answer": 2,
     "explanation_ja": "樽の下に鎖があり、流れで回っても同じ支柱のそばから離れません。",
@@ -19940,14 +19940,14 @@
    {
     "choices": [
      "A worker at a storage-supply shop",
-     "The club's model airplane instructor",
-     "A mechanic repairing the woman's car",
+     "The airplane club's instructor",
+     "A mechanic repairing a car",
      "A driver delivering supplies"
     ],
     "choices_ja": [
      "収納用品店の店員",
      "模型飛行機クラブの指導者",
-     "女性の車を修理する整備士",
+     "車を修理する整備士",
      "用品を届ける運転手"
     ],
     "answer": 0,
@@ -19976,15 +19976,15 @@
    {
     "choices": [
      "They indicate the size of each screw.",
-     "They must be replaced after every meeting.",
+     "They must be replaced periodically.",
      "They should withstand repeated handling.",
-     "They were added by members of the model club."
+     "They were added by club members."
     ],
     "choices_ja": [
      "各ネジの大きさを示す。",
-     "集まりのたびに取り替えが必要だ。",
+     "定期的に取り替えが必要だ。",
      "繰り返し扱っても消えにくい。",
-     "模型クラブの会員が付けた。"
+     "クラブの会員が付けた。"
     ],
     "answer": 2,
     "explanation_ja": "番号は箱自体に成形されていて、トランクでこすれても消えないと言っています。",
@@ -20046,15 +20046,15 @@
    {
     "choices": [
      "Which shelter to repair",
-     "Where to take their clients for lunch",
+     "Where to eat with clients",
      "How to reach a work location",
-     "How to build a new entrance near the wall"
+     "How to build an entrance"
     ],
     "choices_ja": [
      "どの待合所を修理するか",
-     "顧客をどこへ昼食に連れていくか",
+     "顧客とどこで食事をするか",
      "作業現場にどう行くか",
-     "塀の近くに新しい入口をどう造るか"
+     "入口をどう造るか"
     ],
     "answer": 2,
     "explanation_ja": "丘にある現場へのバスでの行き方を検討しています。",
@@ -20267,13 +20267,13 @@
    },
    {
     "choices": [
-     "Repair it at the table.",
+     "Repair it at one of the tables.",
      "Replace it with a practice piece.",
      "Mark it with a demonstrator's name badge.",
      "Record the reported fault."
     ],
     "choices_ja": [
-     "作業台で修理する。",
+     "作業台の一つで修理する。",
      "練習用の品と交換する。",
      "実演役の名札で目印を付ける。",
      "聞いた不具合を記録する。"
@@ -20476,14 +20476,14 @@
    {
     "choices": [
      "The presentation must last an hour.",
-     "The server needs to connect it in the courtyard.",
-     "The bench will be moved farther into the restaurant.",
+     "The server must connect it outside.",
+     "The bench will be moved elsewhere.",
      "The cable may need an indirect route."
     ],
     "choices_ja": [
      "発表が1時間続く必要があるから。",
-     "給仕係が中庭で接続しなければならないから。",
-     "ベンチを店内のさらに奥へ動かすから。",
+     "給仕係が屋外で接続しなければならないから。",
+     "ベンチを別の場所へ動かすから。",
      "ケーブルを回り道させる必要があるかもしれないから。"
     ],
     "answer": 3,
@@ -20561,14 +20561,14 @@
     "choices": [
      "An adhesive sheet is coming unstuck.",
      "The blinds do not close at night.",
-     "The heating will not switch on in the morning.",
-     "A pane cracked behind the display lettering."
+     "The heating fails in the morning.",
+     "A pane cracked behind the letters."
     ],
     "choices_ja": [
      "貼ってあるフィルムがはがれかけている。",
      "夜にブラインドが閉まらない。",
-     "朝に暖房が入らない。",
-     "展示文字の裏で窓ガラスが割れた。"
+     "朝に暖房が動かない。",
+     "文字の裏で窓ガラスが割れた。"
     ],
     "answer": 0,
     "explanation_ja": "朝に来ると、窓に貼ったフィルムの角が浮いています。",
@@ -20578,14 +20578,14 @@
    {
     "choices": [
      "A defect in the shop's blinds",
-     "Excessive daytime heat from the display",
-     "An uneven cut through the printed letters",
+     "Heat from the display lights",
+     "An uneven cut in the lettering",
      "Moisture collecting on the glass"
     ],
     "choices_ja": [
      "店のブラインドの不具合",
-     "展示部分の昼間の熱しすぎ",
-     "印刷文字を横切る不ぞろいな切り口",
+     "展示用の照明の熱",
+     "文字部分の不ぞろいな切り口",
      "ガラスにたまる水分"
     ],
     "answer": 3,
@@ -20595,16 +20595,16 @@
    },
    {
     "choices": [
-     "Turn the shop heat off during the day.",
+     "Turn off the shop heating.",
      "Replace the lowest pane.",
      "Reduce the size of the graphic.",
-     "Remove the lettering from the film."
+     "Remove all of the lettering."
     ],
     "choices_ja": [
-     "昼間も店の暖房を切る。",
+     "店の暖房を切る。",
      "一番下のガラスを交換する。",
      "貼る絵柄を小さくする。",
-     "フィルムから文字を取り除く。"
+     "文字をすべて取り除く。"
     ],
     "answer": 2,
     "explanation_ja": "女性が濡れる所より上に小さめのフィルムを貼るよう提案し、男性は文字を残して絵を切り詰められると述べました。",
@@ -20763,16 +20763,16 @@
   "questions": [
    {
     "choices": [
-     "How to install a screen on the street",
+     "How to install a street screen",
      "How to staff the service desk",
      "How to communicate payment status",
-     "How to issue new customer reference numbers"
+     "How to issue reference numbers"
     ],
     "choices_ja": [
-     "通りに画面をどう設置するか",
+     "街頭の画面をどう設置するか",
      "窓口に人をどう配置するか",
      "支払い状況をどう知らせるか",
-     "顧客に新しい参照番号をどう発行するか"
+     "参照番号をどう発行するか"
     ],
     "answer": 2,
     "explanation_ja": "支払いが確定したかという問い合わせに、個々の情報を守りながら対応する方法を考えています。",
@@ -20802,7 +20802,7 @@
      "A list of recently cleared customer payments",
      "Instructions for changing a reference number",
      "A way to check privately from home",
-     "The service desk's opening hours"
+     "The opening hours of the service desk"
     ],
     "choices_ja": [
      "最近確定した顧客の支払い一覧",
@@ -20884,14 +20884,14 @@
    {
     "choices": [
      "The front of the clock",
-     "Workers painting the face from below",
-     "The builders lowering the tower clock to the ground",
+     "The face from underneath",
+     "The tower being painted",
      "Work on the rear mechanism"
     ],
     "choices_ja": [
      "時計の正面",
-     "真下から文字盤を塗る職人",
-     "塔の時計を地上に下ろす職人",
+     "真下から見た文字盤",
+     "塗装中の塔",
      "裏側の機構の作業"
     ],
     "answer": 3,
@@ -20903,14 +20903,14 @@
     "choices": [
      "Getting a different pass",
      "Observing from farther away",
-     "Standing directly beneath the tower",
-     "Watching the clock from the stairs inside"
+     "Standing below the tower",
+     "Watching from the stairs"
     ],
     "choices_ja": [
      "別の券を受け取ること",
      "少し離れた場所から見学すること",
      "塔の真下に立つこと",
-     "中の階段から時計を見ること"
+     "階段から見学すること"
     ],
     "answer": 1,
     "explanation_ja": "奥の柵のそばなら、塔の足元ほど急な角度で見上げずに済むと勧めています。",
@@ -20969,14 +20969,14 @@
     "choices": [
      "He cannot use his desk.",
      "He cannot drill into the walls.",
-     "He cannot move the desk from his previous home.",
-     "He cannot carry a heavy shelf back from the shop."
+     "He cannot bring his old desk.",
+     "He cannot carry a heavy shelf home."
     ],
     "choices_ja": [
      "机を使えない。",
      "壁に穴を開けられない。",
-     "以前の家から机を運べない。",
-     "重い棚を店から持ち帰れない。"
+     "以前の机を持ち込めない。",
+     "重い棚を家まで持ち帰れない。"
     ],
     "answer": 1,
     "explanation_ja": "引っ越し先では壁に穴を開けられないと話します。",
@@ -21004,14 +21004,14 @@
    {
     "choices": [
      "To count how many come with the adhesive rail",
-     "To find a matching clamp for each bottle",
-     "To compare their color with his wall paint",
+     "To find a matching clamp for each empty bottle",
+     "To compare the clamp color with his wall paint",
      "To see whether they fit the available gap"
     ],
     "choices_ja": [
      "粘着レールにいくつ付属するか数えるため",
-     "瓶ごとに合う固定具を見つけるため",
-     "固定具と壁の塗装色を見比べるため",
+     "空き瓶ごとに合う固定具を見つけるため",
+     "固定具の色と壁の塗装色を見比べるため",
      "空いている隙間に収まるか確かめるため"
     ],
     "answer": 3,
@@ -21111,14 +21111,14 @@
     "choices": [
      "Send it ahead by courier.",
      "Use a temporary storage service.",
-     "Ask the event host to join them for lunch.",
-     "Leave it at the airport's unstaffed entrance."
+     "Have the organizer carry it.",
+     "Leave it at an unstaffed entrance."
     ],
     "choices_ja": [
      "宅配便で先に送る。",
      "一時預かりのサービスを利用する。",
-     "催事の主催者に昼食に来てもらう。",
-     "空港の無人入口に置いていく。"
+     "主催者に運んでもらう。",
+     "無人の入口に置いていく。"
     ],
     "answer": 1,
     "explanation_ja": "有人の手荷物カウンターに食事中預ける案に賛成しています。",
@@ -21175,14 +21175,14 @@
   "questions": [
    {
     "choices": [
-     "The main doors fail to open from inside.",
-     "A cabinet blocks access to the hall.",
+     "The main doors do not open.",
+     "A cabinet blocks a doorway.",
      "A door closes too forcefully.",
      "The rubber stop is missing."
     ],
     "choices_ja": [
-     "正面ドアが内側から開かない。",
-     "戸棚が体育館への通行をふさいでいる。",
+     "正面ドアが開かない。",
+     "戸棚が出入口をふさいでいる。",
      "出入口のドアが勢いよく閉まる。",
      "ゴムの緩衝材がなくなっている。"
     ],
@@ -21500,13 +21500,13 @@
    {
     "choices": [
      "Hold it unopened for specific requests.",
-     "Return it to the bakery.",
+     "Return it to the bakery for new packaging.",
      "Put it in the same spot as both other baskets.",
      "Set out one of its rolls for guests to sample."
     ],
     "choices_ja": [
      "要望があったときのため未開封で取っておく。",
-     "パン工房へ返す。",
+     "包装し直してもらうためパン工房へ返す。",
      "他のかご2つと同じ場所に並べる。",
      "中のパンを1個出して客に試食してもらう。"
     ],
@@ -21589,14 +21589,14 @@
     "choices": [
      "Its rear handle has fallen off.",
      "It stops abruptly in one direction.",
-     "The projector plug does not fit the socket.",
-     "It is too wide for the classroom door."
+     "The plug does not fit the socket.",
+     "It is too wide for the doorway."
     ],
     "choices_ja": [
      "後方の取っ手が外れている。",
      "一方向で急に止まる。",
-     "プロジェクターのプラグが差込口に合わない。",
-     "幅が広くて教室のドアを通らない。"
+     "プラグが差込口に合わない。",
+     "幅が広くて出入口を通らない。"
     ],
     "answer": 1,
     "explanation_ja": "台車のこちら側を先にして進むと急に止まり、逆の向きでは問題ないと述べています。",
@@ -21624,13 +21624,13 @@
    {
     "choices": [
      "The rear wheels are fitted with wider tires.",
-     "The plug is disconnected before each trip.",
+     "The plug is removed before trips.",
      "The narrow wheel is taken off.",
      "The wire is secured out of the way."
     ],
     "choices_ja": [
      "後ろの車輪に幅広いタイヤを付ける。",
-     "移動のたびにプラグを抜く。",
+     "移動の前にプラグを抜く。",
      "細い車輪を取り外す。",
      "コードが邪魔にならない位置に固定される。"
     ],
@@ -21726,14 +21726,14 @@
    {
     "choices": [
      "Meet both groups on discussion days.",
-     "Take over scheduling for all supervisors.",
-     "Stop working the morning shift for a month.",
+     "Handle scheduling for supervisors.",
+     "Skip morning shifts for a month.",
      "Attend every other meeting."
     ],
     "choices_ja": [
-     "討議のある日に両班と話せるようにする。",
-     "監督者全員の予定調整を引き継ぐ。",
-     "午前の勤務を1か月間やめる。",
+     "討議のある日に両班と会う",
+     "監督者の予定調整を担当する。",
+     "午前の勤務を1か月間休む。",
      "1回おきに会議に出席する。"
     ],
     "answer": 0,
@@ -21912,12 +21912,12 @@
    {
     "choices": [
      "A driveway used by two properties",
-     "A new number for the man's house",
+     "A new street number for the man's house",
      "The office where drivers collect mail",
      "A studio that has moved to another road"
     ],
     "choices_ja": [
-     "2つの敷地が共用する車道",
+     "2つの敷地が共用する進入路",
      "男性宅の新しい番地",
      "配達員が郵便を集荷する事務所",
      "別の道路に移転した工房"
@@ -21999,16 +21999,16 @@
   "questions": [
    {
     "choices": [
-     "Polished tiles to fit an entryway",
-     "A replacement handle for a metal pin",
+     "Polished tiles for an entryway",
+     "A new handle for an old brush",
      "A cleaning tool for a smooth floor",
-     "A mat with soft material at its edge"
+     "A mat with a soft rubber edge"
     ],
     "choices_ja": [
-     "玄関に敷く磨きタイル",
-     "金属ピン用の交換ハンドル",
+     "玄関用の磨きタイル",
+     "古いブラシ用の新しい取っ手",
      "滑らかな床用の清掃道具",
-     "端に柔らかい材料の付いたマット"
+     "柔らかいゴムの縁が付いたマット"
     ],
     "answer": 2,
     "explanation_ja": "玄関の磨きタイルに傷を付けずに掃除するためのブラシを探しています。",
@@ -22122,13 +22122,13 @@
      "The northern trail is longer than the route map shows.",
      "They will arrive before that entrance opens.",
      "The bus has enough room for all the bags.",
-     "The cabin key could be delivered after midday."
+     "The cabin key will arrive after midday."
     ],
     "choices_ja": [
      "北側の道が地図の表示より長い。",
      "その入口が開く前に着いてしまう。",
      "バスには荷物を全て置く空間がある。",
-     "小屋の鍵は正午以降に届けられる。"
+     "小屋の鍵は正午過ぎに届く。"
     ],
     "answer": 1,
     "explanation_ja": "朝には平坦な北側を通れないため、距離より通行可能時刻を優先します。",
@@ -22138,15 +22138,15 @@
    {
     "choices": [
      "On a borrowed cart",
-     "On the bus to the north entrance",
+     "In a suitcase on wheels",
      "In a bag worn on his back",
-     "In a box left outside the cabin"
+     "In a box with handles"
     ],
     "choices_ja": [
      "借りたカートに載せて",
-     "北側入口行きのバスに載せて",
+     "車輪付きのスーツケースに入れて",
      "背負うかばんに入れて",
-     "小屋の外に置かれた箱に入れて"
+     "取っ手付きの箱に入れて"
     ],
     "answer": 2,
     "explanation_ja": "上り坂を歩くので重い物はリュックに入れると言っています。",
@@ -22309,16 +22309,16 @@
   "questions": [
    {
     "choices": [
-     "Keeping the program from blowing off the table",
+     "Keeping programs from blowing away",
      "Finding enough reeds for everyone",
      "Making a process visible to spectators",
-     "Making the finished basket stay tightly closed"
+     "Making a finished basket stay closed"
     ],
     "choices_ja": [
-     "プログラムが机から飛ばされないようにすること",
+     "プログラムが風で飛ばされないようにすること",
      "全員分のアシを用意すること",
      "観客から工程が見えるようにすること",
-     "完成したかごがきちんと閉まるようにすること"
+     "完成したかごが閉じたままになるようにすること"
     ],
     "answer": 2,
     "explanation_ja": "実演中に手を離さず、観客がかごの裏の作業を見られる方法を考えています。",
@@ -22329,14 +22329,14 @@
     "choices": [
      "The basket is fastened to the table.",
      "She needs both hands for the material.",
-     "The mirror will be placed inside the basket.",
-     "The audience is standing directly under her arms."
+     "The mirror is inside the basket.",
+     "The audience is standing too close to her."
     ],
     "choices_ja": [
      "かごが机に固定されているから。",
      "材料を扱うのに両手が必要だから。",
-     "かごの中に鏡を置くから。",
-     "観客が腕の真下に立っているから。"
+     "かごの中に鏡が入っているから。",
+     "観客が彼女に近づきすぎているから。"
     ],
     "answer": 1,
     "explanation_ja": "編む材料のアシをたるませないように両手で押さえる必要があります。",
@@ -22553,7 +22553,7 @@
     "choices": [
      "Staff will install a replacement.",
      "The man will change rooms.",
-     "The desk clerk will repair the bathtub.",
+     "The clerk will fix the bathtub.",
      "A courier will deliver a new floor tray."
     ],
     "choices_ja": [
@@ -22652,14 +22652,14 @@
    {
     "choices": [
      "Alter the position of the fastening piece.",
-     "Smooth the corner with some sandpaper.",
-     "Replace the entire door with a wider panel.",
+     "Smooth the door's corner with some sandpaper.",
+     "Replace the entire door with a narrower panel.",
      "Move the parcel chute permanently into the shade."
     ],
     "choices_ja": [
      "留め具の位置を変える。",
-     "紙やすりで角を滑らかにする。",
-     "ドア全体を幅広のパネルに交換する。",
+     "ドアの角を紙やすりで滑らかにする。",
+     "ドア全体を幅の狭いパネルに交換する。",
      "投入口を日陰に移設する。"
     ],
     "answer": 0,
@@ -22941,13 +22941,13 @@
     "choices": [
      "It shows the yard after the mill was removed.",
      "It predates a change to the wall.",
-     "It was revised after Plan C was photographed.",
+     "It was revised after Plan C.",
      "It can only be seen in person."
     ],
     "choices_ja": [
      "製粉所の撤去後の敷地を示している。",
      "壁に変更を加える前の版である。",
-     "図面Cの撮影後に改訂された。",
+     "図面Cより後に改訂された。",
      "窓口でしか見られない。"
     ],
     "answer": 1,
@@ -23233,13 +23233,13 @@
     "choices": [
      "Keeping a cover raised during use",
      "Moving a bench out of the practice center",
-     "Repairing a bent music stand",
+     "Repairing the legs of a music stand",
      "Opening the left door of the shared center"
     ],
     "choices_ja": [
      "利用中にふたを上げたままにすること",
      "練習センターからベンチを運び出すこと",
-     "曲がった譜面台を修理すること",
+     "譜面台の脚を修理すること",
      "共用施設の左のドアを開くこと"
     ],
     "answer": 0,
@@ -23371,13 +23371,13 @@
     "choices": [
      "The pencils on each table",
      "The names on the registration list",
-     "The seats allocated before the quiz",
+     "The seats at each table",
      "The answer sheets handed in"
     ],
     "choices_ja": [
      "各テーブルの鉛筆",
-     "登録用紙にある氏名",
-     "クイズ開始前に割り当てた席",
+     "登録者名簿にある氏名",
+     "各テーブルの席",
      "提出された回答用紙"
     ],
     "answer": 3,
@@ -23543,13 +23543,13 @@
     "choices": [
      "His companion plans to draw the scenery.",
      "He wants to check the tide chart.",
-     "A coat rack must be available at the table.",
-     "His guest has reserved the restaurant platform."
+     "The table must be near a coat rack.",
+     "His guest has reserved the platform."
     ],
     "choices_ja": [
      "同行者が景色を描くつもりだから。",
      "潮位表を確認したいから。",
-     "席にコート掛けが付いている必要があるから。",
+     "コート掛けの近くの席でなければならないから。",
      "同行者が高くなっている場所を予約したから。"
     ],
     "answer": 0,
@@ -23766,7 +23766,7 @@
      "That day's earnings",
      "Money kept for training",
      "Receipts from morning customers",
-     "Goods left on the stalls"
+     "Goods left on stalls"
     ],
     "choices_ja": [
      "その日の売上金",
@@ -23782,15 +23782,15 @@
    {
     "choices": [
      "Wait while the money is counted.",
-     "Replace the previous shift's training receipt.",
+     "Replace the previous shift's receipt.",
      "Describe the reasoning for each action.",
-     "Lock all the morning stalls before trading begins."
+     "Lock the stalls before opening time."
     ],
     "choices_ja": [
      "お金が数えられるのを待つ。",
-     "前シフトの研修用レシートを取り替える。",
+     "前シフトのレシートを取り替える。",
      "行動ごとに判断の理由を述べる。",
-     "営業前に朝市の屋台全部を施錠する。"
+     "営業開始前に屋台を施錠する。"
     ],
     "answer": 2,
     "explanation_ja": "作業を進めながら、なぜその判断をしたのか説明してもらうよう提案しています。",
@@ -23842,13 +23842,13 @@
    {
     "choices": [
      "The lab is out of stickers.",
-     "New cases do not have handles for the cards.",
+     "New cases do not have handles.",
      "Teams must photograph every sticker separately.",
      "Labels may refer to a different item."
     ],
     "choices_ja": [
      "試験室のシールが切れているから。",
-     "新しいケースにはカードを付ける取っ手がないから。",
+     "新しいケースには取っ手がないから。",
      "各チームが各シールを個別に撮影しなければならないから。",
      "ラベルが別の品を指すことがあるから。"
     ],
@@ -24015,13 +24015,13 @@
    },
    {
     "choices": [
-     "Lenses for all of the older models",
+     "Lenses for older models",
      "Serial number stickers",
      "Ready-to-use power sources",
      "Brochures listing the used equipment"
     ],
     "choices_ja": [
-     "全旧型機種に対応するレンズ",
+     "旧型機種用のレンズ",
      "製造番号のシール",
      "すぐに使える電源",
      "中古機材の一覧パンフレット"
@@ -24215,14 +24215,14 @@
     "choices": [
      "A shortage of trucks",
      "A change to disposal billing",
-     "A new entrance for commercial vehicles",
-     "A program to collect old mattresses at home"
+     "A new commercial entrance",
+     "A mattress collection plan"
     ],
     "choices_ja": [
      "トラックの不足",
      "廃棄物処理の料金計算の変更",
-     "業者の車用の新しい入口",
-     "家庭で古いマットレスを回収する制度"
+     "業者用の新しい入口",
+     "マットレスの回収計画"
     ],
     "answer": 1,
     "explanation_ja": "新しい計量器の導入で、搬入重量を1キログラム単位で請求できるようになります。",
@@ -24231,15 +24231,15 @@
    },
    {
     "choices": [
-     "The person will be sent to the commercial entrance.",
+     "The person must use the commercial entrance.",
      "The weight-based portion of the bill may fall.",
-     "The load will still be rounded to ten kilograms.",
+     "The load will be rounded to ten kilograms.",
      "The person will be charged the mattress fee."
     ],
     "choices_ja": [
-     "その人は業者用入口へ案内される。",
+     "その人は業者用入口を使わなければならない。",
      "重量に応じた料金が下がる可能性がある。",
-     "重量は依然として10キログラム単位で切り上げられる。",
+     "重量は10キログラム単位で切り上げられる。",
      "その人はマットレスの処理料金を請求される。"
     ],
     "answer": 1,
@@ -24328,14 +24328,14 @@
    {
     "choices": [
      "An estimate of the cost",
-     "A demonstration on a new backpack",
-     "A temporary replacement sleeping bag",
-     "A guide to zipper care"
+     "A demo of the repair",
+     "A spare sleeping bag",
+     "A zipper care guide"
     ],
     "choices_ja": [
      "費用の見積もり",
-     "新しいリュックでの実演",
-     "一時的な代わりの寝袋",
+     "修理の実演",
+     "予備の寝袋",
      "ファスナーの手入れの手引き"
     ],
     "answer": 0,
@@ -24371,14 +24371,14 @@
     "choices": [
      "Introducing a guest contributor",
      "Opening a new shop",
-     "Collecting cards from the audience",
-     "Explaining how to apply for archive funding"
+     "Collecting completed cards",
+     "Requesting archive funding"
     ],
     "choices_ja": [
      "協力者であるゲストを紹介する",
      "新しい店を開く",
-     "聴衆からカードを回収する",
-     "資料館への助成金の申請方法を説明する"
+     "記入済みのカードを回収する",
+     "資料館への資金提供を求める"
     ],
     "answer": 0,
     "explanation_ja": "地区の歴史資料館で写真を整理する女性とその活動を紹介し、これから本人に話してもらうところです。",
@@ -24407,14 +24407,14 @@
     "choices": [
      "The places in the photos",
      "When the images were taken",
-     "Which chair the speaker will use",
-     "How to reach the neighborhood archive"
+     "Where the speaker sits",
+     "The way to the archive"
     ],
     "choices_ja": [
      "写真に写った場所",
      "写真が撮られた時期",
-     "話し手が座る椅子",
-     "地区の資料館への行き方"
+     "話し手が座る場所",
+     "資料館への行き方"
     ],
     "answer": 1,
     "explanation_ja": "カードには写真の場所が示されていますが、年は空欄です。",
@@ -24483,16 +24483,16 @@
    },
    {
     "choices": [
-     "Whether the leaves have stopped dripping",
+     "Whether the leaves are dripping",
      "Whether the wind is blocked",
      "Whether the opening is horizontal",
-     "Whether the readings match in all three spots"
+     "Whether the readings match"
     ],
     "choices_ja": [
-     "葉からしずくが落ちなくなったかどうか",
+     "葉からしずくが落ちているかどうか",
      "風が遮られているかどうか",
      "開口部が水平かどうか",
-     "3か所すべての測定値が一致しているかどうか"
+     "測定値が一致しているかどうか"
     ],
     "answer": 2,
     "explanation_ja": "地面に傾斜があっても雨量計の上端を水平にするため、縁の気泡で確認します。",
@@ -24604,13 +24604,13 @@
    {
     "choices": [
      "Technicians making new control panels",
-     "Trainers preparing the second crew",
+     "Trainers teaching new crews",
      "Customers checking samples",
      "Staff scheduling equipment use"
     ],
     "choices_ja": [
      "新しい操作盤を作る技術者",
-     "次の班の研修を準備する指導員",
+     "新しい班を教える指導員",
      "見本を確認する顧客",
      "機械の利用予定を組む社員"
     ],
@@ -24795,15 +24795,15 @@
    },
    {
     "choices": [
-     "An unopened bag of the closest blend",
-     "A purchase receipt from a different shop",
-     "A sample from the sealed board",
+     "An unopened bag of a blend",
+     "A receipt from another shop",
+     "A sample from the board",
      "The instructions for their dish"
     ],
     "choices_ja": [
-     "最も似たブレンドの未開封の袋",
-     "別の店での購入レシート",
-     "密閉された板から取った見本",
+     "ブレンドの未開封の袋",
+     "別の店のレシート",
+     "見本の板から取った香辛料",
      "料理の作り方を書いたもの"
     ],
     "answer": 3,
@@ -25263,14 +25263,14 @@
    },
    {
     "choices": [
-     "An untouched cloth from the dry pile",
-     "A sample stored for longer than an hour",
+     "A dry cloth left untouched",
+     "A sample stored for an hour",
      "A cloth from a lower bar",
      "A linen folded on a level surface"
     ],
     "choices_ja": [
-     "触っていない乾いた山の布",
-     "1時間以上保管した見本",
+     "触らずに置いた乾いた布",
+     "1時間保管した見本",
      "下の棒から外した布",
      "平らな場所の上でたたんだリネン"
     ],
@@ -25479,13 +25479,13 @@
    },
    {
     "choices": [
-     "The sign has to come down for an entire day.",
+     "The sign has to come down for a day.",
      "Access depends on another shop's approval.",
      "The wall anchors cannot be reached from any ladder.",
      "The new arm is not in stock yet."
     ],
     "choices_ja": [
-     "看板を一日中外しておく必要があるから。",
+     "看板を一日外しておく必要があるから。",
      "作業場所への立入りに隣店の許可が要るから。",
      "どのはしごでも壁のアンカーまで届かないから。",
      "新しい腕金の在庫がまだないから。"
@@ -25540,9 +25540,9 @@
    {
     "choices": [
      "At a shop that mixes coatings",
-     "In a laboratory that tests glass bottles",
+     "In a lab that tests glass bottles",
      "At a pottery studio",
-     "At a showroom for bathroom tiles"
+     "At a bathroom tile showroom"
     ],
     "choices_ja": [
      "塗料を調合する店",
@@ -25734,13 +25734,13 @@
      "The largest frame in the production room",
      "A sample with a corrected section",
      "The apprentices' window",
-     "A collection of unused colored thread"
+     "A collection of unused thread"
     ],
     "choices_ja": [
      "製作室で最も大きい枠",
      "一部を織り直した見本",
      "見習いが使った窓",
-     "未使用の色糸のコレクション"
+     "未使用の糸のコレクション"
     ],
     "answer": 1,
     "explanation_ja": "右手の棚には、いったんほどいて織り直した部分の見本があります。",
@@ -25791,14 +25791,14 @@
    },
    {
     "choices": [
-     "The time of cleaning at the town's bus stops",
-     "The order in which all streets are cleaned",
+     "The bus stop cleaning time",
+     "The order of the streets",
      "The number of cleaning rounds",
      "The amount of litter"
     ],
     "choices_ja": [
-     "町のバス停付近を清掃する時刻",
-     "すべての通りを清掃する順番",
+     "バス停付近の清掃時刻",
+     "通りを清掃する順番",
      "清掃の巡回回数",
      "ごみの量"
     ],
@@ -25851,14 +25851,14 @@
   "questions": [
    {
     "choices": [
-     "Stop a balcony door from being opened",
-     "Replace a worn screw",
-     "Keep the entire balcony warmer in winter",
+     "Lock a balcony door securely",
+     "Replace a worn door screw",
+     "Keep the whole balcony warm in winter",
      "Reduce movement that causes noise"
     ],
     "choices_ja": [
-     "ベランダのドアが開かないようにする。",
-     "傷んだねじを交換する。",
+     "ベランダのドアをしっかり施錠する。",
+     "傷んだドアのねじを交換する。",
      "冬にベランダ全体を暖かく保つ。",
      "音の原因となるがたつきを抑える。"
     ],
@@ -25889,13 +25889,13 @@
     "choices": [
      "Take home a demonstration handle.",
      "Move several balcony doors to another position.",
-     "Try it on a locked door at home for a season.",
+     "Use it at home for a season.",
      "Practice detaching it in the store."
     ],
     "choices_ja": [
      "実演用の取っ手を持ち帰る。",
      "ベランダのドアをいくつも移設する。",
-     "自宅の施錠したドアに一季節試しに使う。",
+     "自宅で一季節使ってみる。",
      "店内で取り外しを試す。"
     ],
     "answer": 3,
@@ -26085,13 +26085,13 @@
   "questions": [
    {
     "choices": [
-     "A list of finished repairs near the caller",
+     "A list of finished repairs nearby",
      "Confirmation that a submission was received",
-     "A chance to update the caller's phone number",
+     "A chance to update a phone number",
      "The technician's contact details for every job"
     ],
     "choices_ja": [
-     "電話した人の近くで終わった修理の一覧",
+     "近くで終わった修理の一覧",
      "提出物が届いたことの確認",
      "電話番号を修正する機会",
      "すべての作業について技術者の連絡先"
@@ -26121,13 +26121,13 @@
    },
    {
     "choices": [
-     "Submit a fresh request with a different code.",
+     "Submit a request with a new code.",
      "Remain connected for personal assistance.",
      "Press two to get a new code.",
-     "Close the repair record from the telephone menu."
+     "Close the record from the phone menu."
     ],
     "choices_ja": [
-     "別のコードで修理依頼を再提出する。",
+     "新しいコードで修理依頼を提出する。",
      "電話を切らず係員の対応を待つ。",
      "2を押して新しいコードを得る。",
      "電話のメニューで修理記録を終了する。"
@@ -26242,13 +26242,13 @@
    {
     "choices": [
      "Opening another bookkeeping desk",
-     "Changing the booth number on the statement",
+     "Changing the booth number",
      "Applying a credit to another purchase",
      "Making a second payment for the old display"
     ],
     "choices_ja": [
      "経理の窓口をもう一つ開設すること",
-     "明細上のブース番号を変えること",
+     "ブース番号を変えること",
      "余った支払金を別の注文に充てること",
      "古い展示の代金を二重に払うこと"
     ],
@@ -26259,16 +26259,16 @@
    },
    {
     "choices": [
-     "The treasurer has to sign the confirmation first.",
+     "The treasurer has to sign it first.",
      "A credit should be recorded beforehand.",
-     "The cost of the new display may go up.",
-     "The payment slip has already been mailed."
+     "The new display may cost more.",
+     "The payment slip was already mailed."
     ],
     "choices_ja": [
-     "先に会計責任者が確認書に署名する必要があるから。",
+     "先に会計責任者が署名する必要があるから。",
      "その前に充当分を記録しておくべきだから。",
      "新しい展示の費用が上がるかもしれないから。",
-     "払込票をすでに郵送したから。"
+     "払込票がすでに郵送されたから。"
     ],
     "answer": 1,
     "explanation_ja": "確認書を変更すると払込票の金額も変わるため、先に充当分を計上させたいと説明しています。",
@@ -26280,13 +26280,13 @@
      "When the confirmation arrives",
      "If the bill doesn't reflect the change",
      "Before the treasurer looks at the transfer request",
-     "If they want to keep the old total permanently"
+     "If they want to keep the old total"
     ],
     "choices_ja": [
      "確認書が届いたとき",
      "請求明細に変更が反映されていない場合",
      "会計責任者が振替依頼を見る前",
-     "元の合計額を恒久的に維持したい場合"
+     "元の合計額を維持したい場合"
     ],
     "answer": 1,
     "explanation_ja": "次の明細書が来ても新しい残額が表示されていなければ電話するよう案内しています。",
@@ -26320,15 +26320,15 @@
    {
     "choices": [
      "Return them handle-end up.",
-     "Remove every rubber cover before returning them.",
-     "Leave them by the stairs.",
-     "Bring one sample at a time to the checkout clerk."
+     "Take off their covers.",
+     "Put them by the stairs.",
+     "Take them to a cashier."
     ],
     "choices_ja": [
      "持ち手を上にして戻す。",
-     "ゴムカバーをすべて外してから戻す。",
+     "カバーを外す。",
      "階段のそばに置く。",
-     "レジ係に見本を1本ずつ持っていく。"
+     "レジ係のところへ持っていく。"
     ],
     "answer": 0,
     "explanation_ja": "新しいスタンドでは持ち手を上にした向きで戻します。",
@@ -26357,14 +26357,14 @@
     "choices": [
      "In the old stand",
      "On a store counter",
-     "Under the display of snow equipment",
-     "Beside the rubber covers in the base cups"
+     "Under the snow display",
+     "In a base cup"
     ],
     "choices_ja": [
      "古いスタンド",
      "カウンターの上",
      "雪用具展示の下",
-     "底の受けのゴムカバーのそば"
+     "底の受けの中"
     ],
     "answer": 1,
     "explanation_ja": "カバーが合わないポールは無理に入れず、カウンターに置くよう求めています。",
@@ -26397,15 +26397,15 @@
   "questions": [
    {
     "choices": [
-     "People returning rented bikes outside the station",
+     "People returning rented bikes",
      "Staff replacing the bars",
-     "Customers buying tickets for a later train",
+     "Customers buying train tickets",
      "Passengers bringing cycles aboard"
     ],
     "choices_ja": [
-     "駅の外でレンタサイクルを返す人",
+     "レンタサイクルを返す人",
      "棒を交換する職員",
-     "後の列車の乗車券を買う客",
+     "列車の乗車券を買う客",
      "自転車を車内に持ち込む乗客"
     ],
     "answer": 3,
@@ -26417,13 +26417,13 @@
     "choices": [
      "An unused slot may be assigned to someone.",
      "Yellow bars are for staff bicycles.",
-     "The screen will stay blank until the train leaves.",
+     "The screen stays blank until departure.",
      "Passengers must leave the carriage to make a reservation."
     ],
     "choices_ja": [
      "使われていない区画も予約済みの場合がある。",
      "黄色い棒は職員の自転車用である。",
-     "列車が出発するまで画面に何も出ない。",
+     "発車まで画面には何も表示されない。",
      "予約するには乗客が車両を出る必要がある。"
     ],
     "answer": 0,
@@ -26434,15 +26434,15 @@
    {
     "choices": [
      "Each bicycle's tire pressure",
-     "The booking information on every passenger's ticket",
+     "Each passenger's ticket",
      "How each cycle has been placed",
-     "Whether the train can depart with the carriage door open"
+     "Whether the carriage door is closed"
     ],
     "choices_ja": [
      "自転車ごとのタイヤの空気圧",
-     "各人の乗車券の予約情報",
+     "各乗客の乗車券",
      "各自転車の置き方",
-     "車両のドアを開けたまま発車できるか"
+     "車両のドアが閉まっているかどうか"
     ],
     "answer": 2,
     "explanation_ja": "係員が自転車の固定位置を確認します。",
@@ -26475,16 +26475,16 @@
   "questions": [
    {
     "choices": [
-     "An additional dock for large boats",
+     "A dock for large boats",
      "The source of the stone",
      "A route for people on foot",
-     "The route by which the basin was drained"
+     "A channel for drainage"
     ],
     "choices_ja": [
-     "大型船用の追加の船着き場",
+     "大型船用の船着き場",
      "石の産地",
      "歩行者の通路",
-     "水域の排水に使った経路"
+     "排水用の水路"
     ],
     "answer": 2,
     "explanation_ja": "水を抜いたあとにできた歩行者の通路を示しています。",
@@ -26493,15 +26493,15 @@
    },
    {
     "choices": [
-     "Compare the color of the two strips.",
-     "Count the number of boats on the old plan.",
-     "Find the label beside the glass floor.",
+     "Compare the colors of the strips.",
+     "Count the boats on the old plan.",
+     "Read the label by the glass floor.",
      "Observe how the two outlines overlap."
     ],
     "choices_ja": [
-     "2つの帯の色を比べる。",
+     "帯の色を比べる。",
      "古い図面で船の数を数える。",
-     "ガラス床の横の札を探す。",
+     "ガラス床のそばの札を読む。",
      "輪郭がどのように重なるか見る。"
     ],
     "answer": 3,
@@ -26513,14 +26513,14 @@
     "choices": [
      "An earlier drawing of the area",
      "A full-sized water gate",
-     "A display of different stone colors",
-     "A marked glass panel for visitors to walk on"
+     "A display of stone colors",
+     "A glass panel to walk on"
     ],
     "choices_ja": [
      "以前の周辺図",
      "実寸の水門",
-     "異なる色の石の展示",
-     "来館者が歩ける目印付きのガラス板"
+     "石の色の展示",
+     "上を歩けるガラス板"
     ],
     "answer": 0,
     "explanation_ja": "次の部屋では、水が抜かれる前に描かれた古い図面を見ると言っています。",
@@ -26711,15 +26711,15 @@
     "question": "What does the speaker mainly do?",
     "question_ja": "話し手は主に何をしていますか。",
     "choices": [
-     "Asks guests to repair the water jugs",
+     "Asks guests to repair water jugs",
      "Explains how to buy boxes of mosaic tiles",
-     "Reports a problem with a shop upstairs",
+     "Reports a problem at a repair shop",
      "Introduces a presenter and his method"
     ],
     "choices_ja": [
      "来客に水差しの修理を頼む",
      "箱入りのモザイクタイルの購入方法を説明する",
-     "上の階の店の問題を報告する",
+     "修理店で起きた問題を報告する",
      "登壇者とその手法を紹介する"
     ],
     "answer": 3,
@@ -26823,15 +26823,15 @@
    },
    {
     "choices": [
-     "Behind the counter's scanning equipment",
-     "On the side of the original package",
-     "Under the trolley's flat board",
+     "Behind the scanning machine",
+     "On the original package",
+     "Under the trolley's board",
      "With the day's delivery records"
     ],
     "choices_ja": [
-     "受付台の読み取り機器の裏",
-     "元の荷物の側面",
-     "台車の平らな板の下",
+     "読み取り機器の裏",
+     "元の荷物の表面",
+     "台車の板の下",
      "その日の配達記録と同じ場所"
     ],
     "answer": 3,
@@ -27372,13 +27372,13 @@
      "Attachments for their machines",
      "Equipment for every other workshop",
      "Extra testing instruments",
-     "Copies of all current membership applications"
+     "Copies of membership forms"
     ],
     "choices_ja": [
      "自分たちの機械への取付部品",
      "ほかの全工房で使う装置",
      "追加の試験機器",
-     "現在の加入申請書の写し一式"
+     "加入申請書の写し"
     ],
     "answer": 0,
     "explanation_ja": "持ち込む機械に付ける金具はグループごとに持参します。",
@@ -27411,14 +27411,14 @@
   "questions": [
    {
     "choices": [
-     "Customers ordering pots for home delivery",
-     "Companies installing doors at garden centers",
+     "Customers ordering plant pots",
+     "Companies fitting shop doors",
      "Businesses selling potted plants",
      "Groups selling garden soil"
     ],
     "choices_ja": [
-     "宅配で植木鉢を注文する顧客",
-     "園芸店にドアを取り付ける会社",
+     "植木鉢を注文する顧客",
+     "店舗のドアを取り付ける会社",
      "鉢植えを販売する店",
      "園芸用土を販売する団体"
     ],
