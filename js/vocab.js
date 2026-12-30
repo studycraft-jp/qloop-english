@@ -296,7 +296,7 @@ export function renderVocab(el, data, part) {
           <div class="vbar"><i></i></div>
           <span class="cnt" id="vCount"></span>
         </div>
-        <div class="vways" aria-hidden="true"><span>← チェック</span><span>覚えた →</span></div>
+        <div class="vways" aria-hidden="true"${getSettings().flick === false ? ' style="visibility:hidden"' : ''}><span>← チェック</span><span>覚えた →</span></div>
         <div class="vdeckwrap"><div class="vdeck" id="vDeck"></div>${speechSupported ? '<button class="vear" id="vSpeak" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a6 6 0 0 1 0 8"/></svg></button>' : ''}</div>
         <div class="vtrays">
           <button class="vtray ng" type="button" data-r="unsure"><b>0</b><i class="vedges"></i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4h12l-3 4 3 4H6"/></svg><span>チェック</span></button>
@@ -517,6 +517,7 @@ export function renderVocab(el, data, part) {
     speakExBtn?.addEventListener('click', () => playVocab(w.example, speakExBtn, vocabAudio[w.id]?.ex));
     swipe(deck, {
       pick: () => (finished ? null : card),
+      off: () => getSettings().flick === false,
       drag: (node, dx) => {
         if (node !== card) return;
         put(node, { transform: `translate(${dx}px,${Math.abs(dx) * .15}px) rotate(${dx / 30}deg)`, opacity: 1 });

@@ -454,6 +454,7 @@ export function renderStats(el, data) {
       <label>読み上げ速度 <b id="rateV">${Number(s.rate).toFixed(1)}倍</b><input id="setRate" type="range" min="0.6" max="1.2" step="0.1" value="${s.rate}"></label>
       <p class="hint">遅い 0.6倍 〜 速い 1.2倍。練習中は、ここで選んだ速さが基準です。</p>
       <label class="chk"><input id="setAuto" type="checkbox" role="switch" ${s.autoSpeak !== false ? 'checked' : ''}> 単語カードが出たら自動で発音する</label>
+      <label class="chk"><input id="setFlick" type="checkbox" role="switch" ${s.flick !== false ? 'checked' : ''}> 単語カードを左右のフリックで仕分ける</label>
       <button class="btn" id="checkUpdate" type="button">アプリの新しい版を確認</button>
       <p class="hint" id="updateStatus" role="status"></p>
       <button class="btn install-guide-restore" id="restoreInstallGuide" type="button">ホーム画面への追加方法を表示</button>
@@ -568,6 +569,7 @@ export function renderStats(el, data) {
     el.querySelector('#rateV').textContent = Number(e.target.value).toFixed(1) + '倍';
   };
   el.querySelector('#setAuto').onchange = e => setSettings({ autoSpeak: e.target.checked });
+  el.querySelector('#setFlick').onchange = e => setSettings({ flick: e.target.checked });
 
   function showBackupDate() {
     const last = getSettings().lastBackupDate;
