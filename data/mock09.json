@@ -1789,12 +1789,12 @@
           "explanation": "直前に空いている日を挙げているので、希望日を尋ねる文が自然につながります。",
           "choices": [
             {
-              "en": "We regret that we no longer clean chimneys.",
-              "ja": "残念ながら、煙突掃除は現在承っておりません。"
+              "en": "We regret that we no longer clean chimneys in your area.",
+              "ja": "残念ながら、お住まいの地域での煙突掃除は現在承っておりません。"
             },
             {
-              "en": "Your chimney was cleaned on all three dates.",
-              "ja": "煙突はこの3日間すべてで掃除しました。"
+              "en": "Unfortunately, we cannot make any cleaning visits during September this year.",
+              "ja": "あいにく、今年の9月は掃除の訪問が一切できません。"
             },
             {
               "en": "Winter is usually colder in the mountains.",
@@ -2186,8 +2186,8 @@
           "explanation": "機械ではなく the smell が大変で、洗い方を見つけるのに2年かかりました。",
           "choices": [
             {
-              "en": "Finding enough workers",
-              "ja": "十分な働き手を見つけること。"
+              "en": "Finding enough skilled workers",
+              "ja": "熟練した働き手を十分に見つけること。"
             },
             {
               "en": "Removing an unpleasant odor",
@@ -2198,8 +2198,8 @@
               "ja": "機械を作ること。"
             },
             {
-              "en": "Selling carpets abroad",
-              "ja": "カーペットを海外で売ること。"
+              "en": "Selling the carpets in other countries",
+              "ja": "カーペットを他の国々で売ること。"
             }
           ],
           "answer": 1
@@ -2272,8 +2272,8 @@
               "ja": "じょうろを受け取るため。"
             },
             {
-              "en": "To vote on a spending plan",
-              "ja": "支出計画に投票するため。"
+              "en": "To vote on a plan for spending the savings",
+              "ja": "積立金の使い道の計画に投票するため。"
             },
             {
               "en": "To join the committee",
@@ -2308,12 +2308,12 @@
               "ja": "3名の乗客を乗せられる。"
             },
             {
-              "en": "They all last for at least thirty minutes.",
-              "ja": "すべて30分以上かかる。"
+              "en": "They all last for at least thirty minutes from takeoff to landing.",
+              "ja": "すべて離陸から着陸まで30分以上かかる。"
             },
             {
-              "en": "They are open to children of any age.",
-              "ja": "何歳の子どもでも乗れる。"
+              "en": "They are open to children of any age who fly with an adult.",
+              "ja": "大人と一緒なら何歳の子どもでも乗れる。"
             }
           ],
           "answer": 0

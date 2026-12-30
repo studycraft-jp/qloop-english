@@ -101,18 +101,18 @@
         "question": "What is Mr. Ellery asked to send?",
         "choices": [
           "A copy of his receipt",
-          "The broken panel",
+          "The broken panel in its original packaging",
           "A picture showing the damage",
-          "A signed refund form"
+          "A signed form requesting a refund"
         ],
         "answer": 2,
         "evidence": "please send us a photo of the damage",
         "explanation_ja": "破損した部品の返送は不要だが、破損の写真を送るよう求められている。",
         "choices_ja": [
           "領収書のコピー",
-          "破損したパネル",
+          "元の梱包に入れた破損パネル",
           "破損箇所が写った写真",
-          "署名入りの返金申請書"
+          "返金を求める署名入りの申請書"
         ]
       },
       {
@@ -340,7 +340,7 @@
         "choices": [
           "It will start at 10 a.m.",
           "It requires a new laptop.",
-          "It has been postponed by a day.",
+          "It has been postponed until the remote control arrives.",
           "It will take place at the Eastgate branch."
         ],
         "answer": 3,
@@ -349,7 +349,7 @@
         "choices_ja": [
           "午前10時に開始される。",
           "新しいノートパソコンが必要である。",
-          "1日延期された。",
+          "リモコンが届くまで延期された。",
           "イーストゲート支店で行われる。"
         ]
       }
@@ -744,7 +744,7 @@
           "A bigger room for exercise",
           "A warm-water pool",
           "A station for public transportation nearby",
-          "Parking set aside for patients"
+          "A parking area with spaces set aside for patients"
         ],
         "answer": 2,
         "explanation_ja": "第1段落に広い運動室、温水プール、専用駐車場は挙がっているが、公共交通の駅は書かれていない。",
@@ -752,7 +752,7 @@
           "より広い運動用ルーム",
           "温水プール",
           "近くにある公共交通機関の駅",
-          "患者専用の駐車場"
+          "患者専用スペースのある駐車場"
         ]
       },
       {
@@ -912,18 +912,18 @@
         "question": "According to Ms. Marsh, what has been the greatest difficulty?",
         "choices": [
           "Teaching members to operate the machines",
-          "Repairing damaged cameras",
+          "Repairing cameras damaged during weekly flights",
           "Paying for the equipment",
-          "Finding enough farms to join"
+          "Finding enough farms to join the rotating schedule"
         ],
         "answer": 0,
         "evidence": "the biggest challenge has been training",
         "explanation_ja": "第3段落で最大の課題はトレーニング(操作経験がない会員への指導)だと述べている。",
         "choices_ja": [
           "組合員に機器の操作を教えること",
-          "破損したカメラを修理すること",
+          "毎週の飛行中に破損したカメラを修理すること",
           "機材の購入費用を賄うこと",
-          "参加する農家を十分に見つけること"
+          "交代制の利用に参加する農家を十分に見つけること"
         ]
       },
       {
@@ -1993,17 +1993,17 @@
       {
         "question": "What is NOT listed as a duty of the coordinator?",
         "choices": [
-          "Dealing with serious complaints",
+          "Dealing personally with serious customer complaints",
           "Installing equipment at customers' homes",
-          "Making timetables for agents",
+          "Making weekly timetables for support agents",
           "Examining call statistics"
         ],
         "answer": 1,
         "explanation_ja": "業務に宅内機器の設置は含まれない。他はシフト作成、通話データ分析、エスカレーションされた苦情対応として挙げられている。",
         "choices_ja": [
-          "重大な苦情への対応",
+          "顧客からの重大な苦情への直接の対応",
           "顧客宅への機器の設置",
-          "担当者のシフト表作成",
+          "サポート担当者の週間シフト表の作成",
           "通話統計の分析"
         ]
       },
@@ -2697,18 +2697,18 @@
       {
         "question": "What problem does Ms. Hall report with the paper?",
         "choices": [
-          "It was the wrong size.",
-          "It was wet.",
-          "It was delivered late.",
+          "It was the wrong size for her office printer.",
+          "It was wet when it arrived.",
+          "It was delivered later than promised.",
           "She received more than she ordered."
         ],
         "answer": 3,
         "evidence": "I ordered eight boxes of copy paper, not ten",
         "explanation_ja": "メールで8箱注文したのに10箱だったと述べる。",
         "choices_ja": [
-          "サイズを間違えて届けられた。",
-          "濡れていた。",
-          "配達が遅れた。",
+          "オフィスのプリンターに合わないサイズだった。",
+          "届いたときに濡れていた。",
+          "約束より遅れて配達された。",
           "注文した数より多く届いた。"
         ]
       },
@@ -3598,7 +3598,7 @@
         "question": "What is the purpose of the advertisement?",
         "choices": [
           "To promote a building materials sale",
-          "To explain a change in shipping procedures",
+          "To explain a change in shipping procedures to current employees",
           "To announce the opening of a new warehouse",
           "To find someone to manage a team of warehouse workers"
         ],
@@ -3607,7 +3607,7 @@
         "explanation_ja": "冒頭と第1段落で、Tillbrookの施設の倉庫主任(12名のチームを率いる)を募集している。",
         "choices_ja": [
           "建材セールを宣伝すること",
-          "出荷手続きの変更を説明すること",
+          "出荷手続きの変更を現在の従業員に説明すること",
           "新しい倉庫の開設を発表すること",
           "倉庫作業員のチームを管理する人材を募集すること"
         ]
@@ -3938,8 +3938,8 @@
         "question": "Why did the reviewer's team switch to the software?",
         "choices": [
           "Their team had grown beyond fifty people.",
-          "Their previous software cost too much.",
-          "A major client asked them to change.",
+          "Their previous software cost too much for a small team.",
+          "A major client asked them to use the same planning tool.",
           "Their old spreadsheet system was too hard to manage."
         ],
         "answer": 3,
@@ -3947,8 +3947,8 @@
         "explanation_ja": "第1段落: spreadsheet-based system became impossible to manage。",
         "choices_ja": [
           "チームが50人を超える規模に拡大したため",
-          "以前使っていたソフトが高額すぎたため",
-          "大口顧客から変更を求められたため",
+          "以前使っていたソフトが小さなチームには高額すぎたため",
+          "大口顧客から同じ計画管理ツールを使うよう求められたため",
           "従来のスプレッドシートでの管理が難しすぎたため"
         ]
       }
@@ -4952,7 +4952,7 @@
       {
         "question": "When will Ms. Lopez most likely be unable to attend an interview?",
         "choices": [
-          "On April 30",
+          "On the application deadline, April 30",
           "During the week of May 5",
           "After June 1",
           "On weekends"
@@ -4960,7 +4960,7 @@
         "answer": 1,
         "explanation_ja": "面接は5月5日の週だが、彼女は5月5日〜9日は海外にいる。",
         "choices_ja": [
-          "4月30日",
+          "応募締め切り日の4月30日",
           "5月5日の週",
           "6月1日以降",
           "週末"
@@ -5105,18 +5105,18 @@
         "question": "Why did Mr. Watanabe write to Blue Heron Kayak Tours?",
         "choices": [
           "To cancel a reservation",
-          "To complain about a price",
+          "To complain about the price of an earlier tour",
           "To inquire about a tour for his colleagues",
-          "To apply for a job as a guide"
+          "To apply for a summer job as a kayaking guide"
         ],
         "answer": 2,
         "evidence": "organizing an outing for my company's sales team",
         "explanation_ja": "会社の営業チームのレクリエーションとして、ツアーについて問い合わせている。",
         "choices_ja": [
           "予約を取り消すため。",
-          "料金に苦情を言うため。",
+          "以前のツアーの料金に苦情を言うため。",
           "同僚のためのツアーについて問い合わせるため。",
-          "ガイドの職に応募するため。"
+          "カヤックガイドの夏季の職に応募するため。"
         ]
       },
       {
@@ -5189,18 +5189,18 @@
       {
         "question": "What is the purpose of the letter?",
         "choices": [
-          "To advertise a new exhibition",
+          "To advertise a new exhibition to local schoolteachers",
           "To request a donation",
           "To thank a volunteer and suggest a new activity",
-          "To announce a change in admission fees"
+          "To announce a change in admission fees starting in May"
         ],
         "answer": 2,
         "explanation_ja": "ボランティアへの感謝と、スペイン語ツアーの案内役の打診が主な内容。",
         "choices_ja": [
-          "新しい展覧会を宣伝するため。",
+          "新しい展覧会を地元の教員に宣伝するため。",
           "寄付を依頼するため。",
           "ボランティアに感謝し、新しい活動を提案するため。",
-          "入館料の変更を知らせるため。"
+          "5月からの入館料の変更を知らせるため。"
         ]
       },
       {
@@ -5367,7 +5367,7 @@
         "question": "What is the purpose of the notice?",
         "choices": [
           "To announce a new carpool service",
-          "To ask employees to avoid Elm Street",
+          "To ask employees to avoid Elm Street during the repaving",
           "To introduce a new parking attendant",
           "To explain parking options during construction work"
         ],
@@ -5375,7 +5375,7 @@
         "explanation_ja": "A駐車場の再舗装中に使える駐車場所を知らせている。",
         "choices_ja": [
           "新しい相乗りサービスを知らせるため。",
-          "従業員にエルム通りを避けるよう頼むため。",
+          "再舗装の期間中、従業員にエルム通りを避けるよう頼むため。",
           "新しい駐車場係を紹介するため。",
           "工事中の駐車の選択肢を説明するため。"
         ]
@@ -5533,8 +5533,8 @@
       {
         "question": "What does Mr. Ramirez ask about?",
         "choices": [
-          "Whether he can start before September",
-          "Whether the wage can be raised",
+          "Whether he can start work before the new shop opens",
+          "Whether the wage can be raised to match his hotel pay",
           "Whether he can work from home",
           "Whether he can have an interview later in the day"
         ],
@@ -5542,8 +5542,8 @@
         "evidence": "schedule my interview after 3 p.m.",
         "explanation_ja": "午後3時以降に面接を設定できるか尋ねている。",
         "choices_ja": [
-          "9月より前に働き始められるか。",
-          "賃金を上げられるか。",
+          "新店舗の開店前に働き始められるか。",
+          "ホテルでの給料に合わせて賃金を上げられるか。",
           "在宅で働けるか。",
           "面接を日中の遅い時間にできるか。"
         ]
@@ -5735,14 +5735,14 @@
       {
         "question": "What are office managers recommended to do on Friday evening?",
         "choices": [
-          "Leave hallway lights switched on",
-          "Call Building Engineering at 555-0136",
+          "Leave hallway lights switched on until the generator test is over",
+          "Call Building Engineering at 555-0136 to schedule a generator test",
           "Unplug all desktop computers",
           "Save open server files and power off non-essential lab gear"
         ],
         "choices_ja": [
-          "廊下の照明を点けたままにする",
-          "ビル設備課（555-0136）に電話する",
+          "発電機のテストが終わるまで廊下の照明を点けたままにする",
+          "ビル設備課（555-0136）に電話して発電機のテストの日程を決める",
           "すべてのデスクトップパソコンの電源コードを抜く",
           "開いているサーバーファイルを保存し不要な実験機器の電源を切る"
         ],
@@ -6006,14 +6006,14 @@
       {
         "question": "What will Sam do next?",
         "choices": [
-          "Convert pages 6 and 7 to CMYK",
-          "Drive to Ridgeway Press to pick up copies",
+          "Convert pages 6 and 7 to CMYK and upload the fixed PDF",
+          "Drive to Ridgeway Press to pick up the printed copies",
           "Contact the printing representative for a new proof",
           "Postpone next Thursday's showroom event"
         ],
         "choices_ja": [
-          "6〜7ページをCMYKに変換する",
-          "リッジウェイ印刷へ車で受け取りに行く",
+          "6〜7ページをCMYKに変換し、修正したPDFをアップロードする",
+          "リッジウェイ印刷へ車で印刷物を受け取りに行く",
           "新しい校正を依頼するため印刷会社の担当者に電話する",
           "来週木曜日のショールームイベントを延期する"
         ],
@@ -6056,14 +6056,14 @@
       {
         "question": "Which service was provided at no additional charge?",
         "choices": [
-          "Pruning fourteen maple trees",
-          "Removing the damaged oak branch",
+          "Pruning fourteen maple trees along the main walkway",
+          "Removing the damaged oak branch over the parking lot",
           "Hauling away wood chips and cleaning the site",
           "Replacing two cracked sprinkler heads"
         ],
         "choices_ja": [
-          "カエデ14本の剪定",
-          "破損したオーク枝の撤去",
+          "中央通路沿いのカエデ14本の剪定",
+          "駐車場の上に張り出した破損したオーク枝の撤去",
           "木くずの搬出と現場清掃",
           "ひび割れたスプリンクラーヘッド2個の交換"
         ],
@@ -6074,13 +6074,13 @@
       {
         "question": "What is indicated about the sprinkler repair?",
         "choices": [
-          "It is already included in the $1,008 total.",
+          "It is already included in the total of $1,008 shown on the invoice.",
           "It was finished on May 9.",
           "It will not be scheduled until the client approves an estimate.",
           "It must be handled by a municipal plumber."
         ],
         "choices_ja": [
-          "すでに1,008ドルの合計に含まれている。",
+          "すでに請求書に記載された合計1,008ドルに含まれている。",
           "5月9日に完了している。",
           "顧客が見積もりを承認するまで手配されない。",
           "市の配管業者が対応しなければならない。"
@@ -6599,14 +6599,14 @@
         "question": "What is the main topic of the article?",
         "choices": [
           "The positive economic impact of a new pedestrian bridge",
-          "Delays in renovating a commuter train station",
-          "A dispute over freight-yard traffic regulations",
+          "Delays in renovating a commuter train station near the pier",
+          "A dispute over traffic regulations at a busy freight yard",
           "Plans to build a new waterfront hotel"
         ],
         "choices_ja": [
           "新しい歩道橋がもたらした良好な経済効果",
-          "通勤鉄道駅の改修工事の遅延",
-          "貨物操車場の交通規制をめぐる対立",
+          "桟橋近くの通勤鉄道駅の改修工事の遅延",
+          "混雑する貨物操車場の交通規制をめぐる対立",
           "新しいウォーターフロントホテルの建設計画"
         ],
         "answer": 0,
@@ -6685,14 +6685,14 @@
         "choices": [
           "The Midday Loop also stops at the Highland shopping district.",
           "The Midday Loop runs every ten minutes.",
-          "The Midday Loop accepts cash payments.",
-          "The Midday Loop serves only three office buildings."
+          "The Midday Loop accepts cash payments from guests and contractors.",
+          "The Midday Loop serves only three of the six office buildings."
         ],
         "choices_ja": [
           "昼間循環便はハイランド商業地区にも停車する。",
           "昼間循環便は10分間隔で運行される。",
-          "昼間循環便は現金払いを受け付ける。",
-          "昼間循環便はオフィスビル3棟のみに停車する。"
+          "昼間循環便は来客や請負業者からの現金払いを受け付ける。",
+          "昼間循環便はオフィスビル6棟のうち3棟のみに停車する。"
         ],
         "answer": 0,
         "evidence": "stopping at the Highland shopping district as well as the subway station",
@@ -6719,16 +6719,16 @@
       {
         "question": "How do employees of participating companies ride the shuttle for free?",
         "choices": [
-          "By showing a digital receipt on their phone",
+          "By showing a digital receipt on their phone to the driver",
           "By tapping their building badge on the onboard reader",
           "By registering their license plate online",
-          "By picking up a monthly pass from security"
+          "By picking up a monthly pass from the building security desk"
         ],
         "choices_ja": [
-          "スマートフォンでデジタル領収書を見せる",
+          "スマートフォンでデジタル領収書を運転手に見せる",
           "車内のリーダーに入館バッジをかざす",
           "オンラインで車のナンバーを登録する",
-          "警備室で月間パスを受け取る"
+          "ビルの警備室で月間パスを受け取る"
         ],
         "answer": 1,
         "evidence": "tapping their company building badge on the reader beside the driver",
@@ -7112,15 +7112,15 @@
         "question": "What is one new benefit taking effect on November 1?",
         "choices": [
           "Individual Members will receive four guest passes a year.",
-          "Annual membership dues will drop below $75.",
+          "Annual membership dues will drop below $75 for online renewals.",
           "The museum will stay open until 8:00 P.M. daily.",
-          "Members will receive free coffee every Saturday."
+          "Members will receive free coffee every Saturday at the rooftop bar."
         ],
         "choices_ja": [
           "個人会員は年間4枚のゲストパスを受け取れるようになる。",
-          "年会費が75ドル未満に引き下げられる。",
+          "オンラインで更新すると年会費が75ドル未満に引き下げられる。",
           "美術館が毎日午後8時まで開館するようになる。",
-          "会員は毎週土曜日に無料でコーヒーを飲める。"
+          "会員は毎週土曜日に屋上のバーで無料でコーヒーを飲める。"
         ],
         "answer": 0,
         "evidence": "receive four complimentary single-use guest passes per year (up from two)",
@@ -8087,13 +8087,13 @@
         "choices": [
           "No additional rental charge will be made for it.",
           "It was rented for only one day.",
-          "It was taken back by Marcus.",
+          "It was collected from the guesthouse by a shop employee.",
           "It was used in the parking area."
         ],
         "choices_ja": [
           "追加のレンタル料金はかからない。",
           "1日だけ借りられた。",
-          "マーカスが引き取りに来た。",
+          "店の従業員がゲストハウスまで引き取りに来た。",
           "駐車場で使われた。"
         ],
         "answer": 0,
@@ -8966,14 +8966,14 @@
     "questions": [
       {
         "choices": [
-          "It will be torn down this summer.",
-          "It was once used as a cannery.",
+          "It will be torn down after production stops in July.",
+          "It was once used as a cannery by another company.",
           "Its layout has cost the company business.",
           "Its loading dock is too small."
         ],
         "choices_ja": [
-          "この夏に取り壊される。",
-          "かつて缶詰工場として使われていた。",
+          "7月に生産が止まった後、取り壊される。",
+          "かつて別の会社が缶詰工場として使っていた。",
           "建物の造りのせいで会社は仕事を逃してきた。",
           "荷物の積み下ろし場が小さすぎる。"
         ],
@@ -10009,15 +10009,15 @@
       },
       {
         "choices": [
-          "It leaves dark marks on the control panel.",
+          "It leaves dark marks on the control panel during the test.",
           "It absorbs liquid too fast to show small differences.",
-          "It turns the arrows toward the wrong side.",
+          "It makes the printed arrows fade before the test ends.",
           "It cannot be clipped into the yellow holder."
         ],
         "choices_ja": [
-          "操作盤に濃い跡を残すから。",
+          "テスト中に操作盤に濃い跡を残すから。",
           "液を早く吸いすぎて小さな差が見えないから。",
-          "矢印を逆側に向けてしまうから。",
+          "テストが終わる前に印刷した矢印が薄れてしまうから。",
           "黄色いホルダーに留められないから。"
         ],
         "answer": 1,

@@ -673,8 +673,8 @@
           "explanation": "週末の午後、上の部屋でダンス教室が練習していると伝えています。",
           "choices": [
             {
-              "en": "A shortage of tables",
-              "ja": "テーブルの不足。"
+              "en": "A shortage of tables in the ballroom",
+              "ja": "宴会場のテーブルの不足。"
             },
             {
               "en": "A rise in weekend prices",
@@ -685,8 +685,8 @@
               "ja": "別の部屋からの騒音の可能性。"
             },
             {
-              "en": "Building work in November",
-              "ja": "11月の建物の工事。"
+              "en": "Building work scheduled for early November",
+              "ja": "11月上旬に予定されている建物の工事。"
             }
           ],
           "answer": 2
@@ -698,12 +698,12 @@
           "explanation": "練習は週末の午後だけなので、平日の大会には影響しないという意味です。",
           "choices": [
             {
-              "en": "To complain that a room is unavailable",
-              "ja": "部屋が使えないことに不満を言うため。"
+              "en": "To complain that a room is unavailable on weekends",
+              "ja": "週末に部屋が使えないことに不満を言うため。"
             },
             {
-              "en": "To ask for a discount on weekdays",
-              "ja": "平日の割引を頼むため。"
+              "en": "To ask for a discount on weekday room reservations",
+              "ja": "平日の部屋の予約の割引を頼むため。"
             },
             {
               "en": "To show that a problem will not affect him",
@@ -1026,12 +1026,12 @@
           "explanation": "ひなの名前の案を、売店の横の箱に入れるよう案内しています。",
           "choices": [
             {
-              "en": "By calling another number",
-              "ja": "別の番号に電話する。"
+              "en": "By calling another telephone number",
+              "ja": "別の電話番号に電話する。"
             },
             {
-              "en": "By sending in photographs",
-              "ja": "写真を送る。"
+              "en": "By sending in photographs of the chicks",
+              "ja": "ひなの写真を送る。"
             },
             {
               "en": "By leaving suggestions in a box",
@@ -1813,12 +1813,12 @@
           "explanation": "直後の「そうすれば不足分を請求できる」につながるのは、足りない数を書き留めるという指示です。",
           "choices": [
             {
-              "en": "The trays are made from recycled plastic.",
-              "ja": "トレーは再生プラスチック製です。"
+              "en": "The trays are made from recycled plastic and can be washed at high temperatures.",
+              "ja": "トレーは再生プラスチック製で、高温で洗えます。"
             },
             {
-              "en": "Please check the tires before you leave the bakery.",
-              "ja": "工場を出る前にタイヤを点検してください。"
+              "en": "Please check the tires before you leave the bakery and report any problems to the garage.",
+              "ja": "工場を出る前にタイヤを点検し、問題があれば整備場に報告してください。"
             },
             {
               "en": "If a shop cannot give you enough, write the number on the delivery slip.",
@@ -1997,8 +1997,8 @@
           "explanation": "最初に two tokens が渡され、1枚で1時間教えてもらえます。",
           "choices": [
             {
-              "en": "A list of teachers in the area",
-              "ja": "地域の講師の一覧。"
+              "en": "A printed list of teachers who live in the area",
+              "ja": "地域に住む講師の印刷された一覧。"
             },
             {
               "en": "Enough credit for two hours of lessons",
@@ -2009,8 +2009,8 @@
               "ja": "木曜日の夜の無料の食事。"
             },
             {
-              "en": "A set of needles and thread",
-              "ja": "針と糸のセット。"
+              "en": "A set of needles and thread for repairing clothes",
+              "ja": "衣類を直すための針と糸のセット。"
             }
           ],
           "answer": 1
@@ -2161,8 +2161,8 @@
           "explanation": "聞き手が疲れてきたことに気づける人を求めていると話しています。",
           "choices": [
             {
-              "en": "Experience in the theater",
-              "ja": "演劇の経験。"
+              "en": "Previous experience in the theater",
+              "ja": "過去の演劇の経験。"
             },
             {
               "en": "Attention to how listeners feel",
@@ -2173,8 +2173,8 @@
               "ja": "並外れて美しい声。"
             },
             {
-              "en": "An ability to read very fast",
-              "ja": "とても速く読む能力。"
+              "en": "An ability to read long texts very fast",
+              "ja": "長い文章をとても速く読む能力。"
             }
           ],
           "answer": 1
@@ -2186,8 +2186,8 @@
           "explanation": "一人で出向く前に、1か月間ベテランと一緒に働くとあります。",
           "choices": [
             {
-              "en": "They work only in hospitals at first.",
-              "ja": "最初は病院だけで働く。"
+              "en": "They work only in hospitals during their first year.",
+              "ja": "最初の1年間は病院だけで働く。"
             },
             {
               "en": "They train with an experienced colleague.",
@@ -2218,12 +2218,12 @@
           "explanation": "玄関の扉の青が、2年で普通より大きく色あせました。",
           "choices": [
             {
-              "en": "His front door would not close.",
-              "ja": "玄関の扉が閉まらなかった。"
+              "en": "His front door would not close properly.",
+              "ja": "玄関の扉がきちんと閉まらなかった。"
             },
             {
-              "en": "He had ordered too much paint.",
-              "ja": "塗料を注文しすぎた。"
+              "en": "He had ordered too much paint for the door.",
+              "ja": "扉用の塗料を注文しすぎた。"
             },
             {
               "en": "His photographs had been lost.",

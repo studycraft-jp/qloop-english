@@ -542,8 +542,8 @@
               "ja": "レンタカーのラウンジが閉まる。"
             },
             {
-              "en": "A shuttle will depart for downtown.",
-              "ja": "中心街行きのシャトルが出発する。"
+              "en": "A shuttle will depart for the downtown garage.",
+              "ja": "中心街の駐車場行きのシャトルが出発する。"
             },
             {
               "en": "The daily rental fee will increase.",
@@ -591,16 +591,16 @@
           "explanation": "仕入先の営業担当の留守番電話に伝言を残したと述べています。",
           "choices": [
             {
-              "en": "He emailed the print shop.",
-              "ja": "印刷所にメールを送った。"
+              "en": "He emailed the final files to the print shop.",
+              "ja": "印刷所に最終ファイルをメールで送った。"
             },
             {
               "en": "He measured a sample planter.",
               "ja": "見本プランターの寸法を測った。"
             },
             {
-              "en": "He approved the cover colors.",
-              "ja": "表紙の色を承認した。"
+              "en": "He approved the colors for the catalog cover.",
+              "ja": "カタログの表紙の色を承認した。"
             },
             {
               "en": "He left a message for a supplier.",
@@ -673,8 +673,8 @@
           "explanation": "金曜2時15分に別医師（メンデス医師）の枠が空いていると案内しています。",
           "choices": [
             {
-              "en": "An earlier slot on Thursday morning",
-              "ja": "木曜午前の早い枠"
+              "en": "An earlier slot on Thursday morning with Dr. Okafor",
+              "ja": "オカフォー医師の木曜午前の早い枠"
             },
             {
               "en": "A Friday afternoon visit with another dentist",
@@ -812,8 +812,8 @@
           "explanation": "ゼロ・ウェイストの取り組みにより使い捨てスリーブの発注を中止したためです。",
           "choices": [
             {
-              "en": "The supplier went out of business.",
-              "ja": "仕入先が廃業したため。"
+              "en": "The supplier of the sleeves went out of business.",
+              "ja": "スリーブの仕入先が廃業したため。"
             },
             {
               "en": "The company ended disposable sleeve orders.",
@@ -824,8 +824,8 @@
               "ja": "コーヒーマシンが修理中のため。"
             },
             {
-              "en": "Staff moved the station to the lobby.",
-              "ja": "コーヒーステーションをロビーへ移したため。"
+              "en": "Staff moved the whole coffee station to the lobby.",
+              "ja": "コーヒーステーションを丸ごとロビーへ移したため。"
             }
           ],
           "answer": 1
@@ -976,16 +976,16 @@
           "explanation": "発車ホームが4番線から7番線へ変更されたことを伝えています。",
           "choices": [
             {
-              "en": "The departure time has been delayed.",
-              "ja": "発車時刻が遅れる。"
+              "en": "The departure time has been delayed by maintenance.",
+              "ja": "保守作業のため発車時刻が遅れる。"
             },
             {
               "en": "The dining car is closed for repairs.",
               "ja": "食堂車が修理のため休業する。"
             },
             {
-              "en": "Seat reservations have been canceled.",
-              "ja": "座席指定が取り消された。"
+              "en": "All seat reservations for today have been canceled.",
+              "ja": "本日の座席指定がすべて取り消された。"
             },
             {
               "en": "The train will depart from a different platform.",
@@ -1026,8 +1026,8 @@
           "explanation": "中央エレベーター付近の紺色ジャケットを着た係員に声をかけるよう案内しています。",
           "choices": [
             {
-              "en": "The ticket office clerk",
-              "ja": "切符売り場の係員"
+              "en": "The ticket office clerk near the main entrance",
+              "ja": "正面入口付近の切符売り場の係員"
             },
             {
               "en": "The dining car manager",
@@ -1062,16 +1062,16 @@
               "ja": "注文品が仕上がったことを顧客に知らせるため"
             },
             {
-              "en": "To recommend a different frame style",
-              "ja": "別の額のスタイルを勧めるため"
+              "en": "To recommend a different frame style for her prints",
+              "ja": "プリントに別の額のスタイルを勧めるため"
             },
             {
               "en": "To confirm a delivery address",
               "ja": "配達先住所を確認するため"
             },
             {
-              "en": "To ask for additional payment",
-              "ja": "追加料金の支払いを求めるため"
+              "en": "To ask a customer to make an additional payment",
+              "ja": "顧客に追加料金の支払いを求めるため"
             }
           ],
           "answer": 0
@@ -1095,8 +1095,8 @@
               "ja": "従業員が棚卸しを行うため。"
             },
             {
-              "en": "The building's power will be shut off.",
-              "ja": "建物の電源が落とされるため。"
+              "en": "The building's power will be shut off for repairs.",
+              "ja": "修理で建物の電源が落とされるため。"
             }
           ],
           "answer": 2
@@ -1108,12 +1108,12 @@
           "explanation": "スマートフォンで確認メールを提示すればよいと案内しています。",
           "choices": [
             {
-              "en": "A photo of the artwork",
-              "ja": "作品の写真"
+              "en": "A photo of the original watercolor prints",
+              "ja": "元の水彩プリントの写真"
             },
             {
-              "en": "A driver's license",
-              "ja": "運転免許証"
+              "en": "A driver's license with her current address",
+              "ja": "現住所の載った運転免許証"
             },
             {
               "en": "A credit card statement",
@@ -1896,8 +1896,8 @@
               "ja": "面接では過去のプロジェクト事例を2点お話しいただきます。"
             },
             {
-              "en": "Parking validation is provided at the lobby desk.",
-              "ja": "駐車券の割引処理はロビー受付で行います。"
+              "en": "Parking validation is provided at the lobby desk for all visiting applicants.",
+              "ja": "来社される応募者の駐車券の割引処理は、ロビー受付で行います。"
             },
             {
               "en": "Your first paycheck will be issued at month's end.",
@@ -1997,8 +1997,8 @@
           "explanation": "事前予約は不要で、到着順（in order of arrival）に対応します。",
           "choices": [
             {
-              "en": "By online reservation only",
-              "ja": "オンライン予約のみ"
+              "en": "By advance reservation on the co-op's website",
+              "ja": "組合のウェブサイトでの事前予約"
             },
             {
               "en": "By co-op membership number",
@@ -2009,8 +2009,8 @@
               "ja": "先着順"
             },
             {
-              "en": "By telephone the Friday before",
-              "ja": "前日の金曜に電話で"
+              "en": "By telephone on the Friday before the clinic",
+              "ja": "修理会の前の金曜に電話で"
             }
           ],
           "answer": 2
@@ -2030,8 +2030,8 @@
               "ja": "変速機の調整"
             },
             {
-              "en": "Borrowing a floor pump",
-              "ja": "フロアポンプの貸し出し"
+              "en": "Borrowing a floor pump at no cost",
+              "ja": "フロアポンプの無料貸し出し"
             },
             {
               "en": "Repairing electric motors",
@@ -2614,8 +2614,8 @@
           "explanation": "正規販売店（SoundMart）で昨年11月に購入しており、2年以内のスイッチ不具合だからです。",
           "choices": [
             {
-              "en": "He bought an extended three-year plan.",
-              "ja": "3年間の延長プランを購入したため。"
+              "en": "He paid for an extended three-year plan when he bought the headphones.",
+              "ja": "ヘッドホンの購入時に3年間の延長プランに加入したため。"
             },
             {
               "en": "He purchased the item from an authorized retailer within two years.",
@@ -2626,8 +2626,8 @@
               "ja": "ヘッドホンが配送中に破損したため。"
             },
             {
-              "en": "He brought the unit directly to the service center.",
-              "ja": "サービスセンターへ直接持ち込んだため。"
+              "en": "He brought the unit directly to the service center for a full inspection.",
+              "ja": "点検のためサービスセンターへ製品を直接持ち込んだため。"
             }
           ],
           "answer": 1
@@ -2639,8 +2639,8 @@
           "explanation": "紛失防止のため、キャリングケースと音声ケーブルを自宅に置くよう案内しています。",
           "choices": [
             {
-              "en": "The prepaid shipping label",
-              "ja": "着払い発送伝票"
+              "en": "The prepaid shipping label attached to the email",
+              "ja": "メールに添付された送料前払いの発送伝票"
             },
             {
               "en": "The original itemized receipt",
@@ -2651,8 +2651,8 @@
               "ja": "キャリングケースと音声ケーブル"
             },
             {
-              "en": "The serial number sticker",
-              "ja": "シリアル番号のシール"
+              "en": "The sticker showing the serial number",
+              "ja": "シリアル番号が書かれたシール"
             }
           ],
           "answer": 2

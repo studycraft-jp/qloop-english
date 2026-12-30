@@ -677,7 +677,7 @@
               "ja": "昼休み中もサウナが稼働していたこと。"
             },
             {
-              "en": "Locker room lights were left on all weekend.",
+              "en": "Locker room lights were left on throughout the entire weekend.",
               "ja": "週末中ずっと更衣室の照明がついていたこと。"
             },
             {
@@ -685,8 +685,8 @@
               "ja": "夜間に廊下の空調機2台が省エネモードに入らなかったこと。"
             },
             {
-              "en": "New treadmills drew more power than expected.",
-              "ja": "新しいランニングマシンが予想以上に電力を消費したこと。"
+              "en": "New treadmills drew far more power than the staff had expected.",
+              "ja": "新しいランニングマシンがスタッフの予想をはるかに超える電力を消費したこと。"
             }
           ],
           "answer": 2
@@ -759,8 +759,8 @@
               "ja": "試験中にセンサーが過熱するため。"
             },
             {
-              "en": "The assembly arm cannot support the extra weight.",
-              "ja": "組立アームが余分な重さに耐えられないため。"
+              "en": "The assembly arm cannot support the extra weight of the housing.",
+              "ja": "組立アームが筐体の余分な重さに耐えられないため。"
             },
             {
               "en": "The team's stainless bolts will not fit through the holes.",
@@ -845,12 +845,12 @@
               "ja": "紙袋に印刷されたレシピカード。"
             },
             {
-              "en": "Bonus points for bringing reusable jars",
-              "ja": "再利用瓶を持参した際のボーナスポイント。"
+              "en": "Bonus points for bringing reusable jars and bags to the store",
+              "ja": "再利用できる瓶や袋を店に持参した際のボーナスポイント。"
             },
             {
-              "en": "Live parking lot availability maps",
-              "ja": "駐車場のリアルタイム空き状況マップ。"
+              "en": "Live maps showing available spaces in the parking lot",
+              "ja": "駐車場の空きスペースを示すリアルタイムマップ。"
             }
           ],
           "answer": 0
@@ -874,8 +874,8 @@
               "ja": "次期アップデート向けの通知切替機能の設計。"
             },
             {
-              "en": "Connecting the app to a third-party coupon site",
-              "ja": "外部クーポンサイトとのアプリ連携。"
+              "en": "Connecting the app to a third-party coupon site for shoppers",
+              "ja": "買い物客向けの外部クーポンサイトとのアプリ連携。"
             }
           ],
           "answer": 2
@@ -976,16 +976,16 @@
           "explanation": "外海航路に濃い朝霧が発生しているためです。",
           "choices": [
             {
-              "en": "A mechanical inspection is underway.",
-              "ja": "機械点検を実施しているため。"
+              "en": "A mechanical inspection of the engines is underway.",
+              "ja": "エンジンの機械点検を実施しているため。"
             },
             {
               "en": "Heavy fog has reduced visibility in the channel.",
               "ja": "濃い霧で航路の視界が悪いため。"
             },
             {
-              "en": "A cargo vessel is unloading at Gate Four.",
-              "ja": "貨物船が4番ゲートで荷下ろし中のため。"
+              "en": "A cargo vessel is unloading its containers at Gate Four.",
+              "ja": "貨物船が4番ゲートでコンテナを荷下ろし中のため。"
             },
             {
               "en": "Ticket scanners at the plaza are offline.",
@@ -1005,16 +1005,16 @@
               "ja": "直ちに車を2番ゲートへ移動する。"
             },
             {
-              "en": "Reconfirm their reservations at the ticket window",
-              "ja": "チケット窓口で予約を再確認する。"
+              "en": "Reconfirm their reservations at the ticket window before boarding",
+              "ja": "乗船前にチケット窓口で予約を再確認する。"
             },
             {
               "en": "Stay near the boarding plaza until the lane lights turn green",
               "ja": "誘導灯が青になるまで乗船広場付近で待つ。"
             },
             {
-              "en": "Board the ferry on foot ahead of other travelers",
-              "ja": "他の乗客より先に徒歩で乗船する。"
+              "en": "Board the ferry on foot ahead of all the other waiting travelers",
+              "ja": "待っている他の乗客全員より先に徒歩で乗船する。"
             }
           ],
           "answer": 2
@@ -1062,8 +1062,8 @@
               "ja": "検査の結果を伝えるため。"
             },
             {
-              "en": "To confirm a prescription refill is ready",
-              "ja": "処方薬の補充完了を知らせるため。"
+              "en": "To confirm that a prescription refill is ready for pickup",
+              "ja": "処方薬の補充が済み、受け取れることを知らせるため。"
             },
             {
               "en": "To remind a client about a Saturday appointment",
@@ -1173,8 +1173,8 @@
               "ja": "キーパッドを拭いて充電ラックに戻す。"
             },
             {
-              "en": "Log the serial number in a paper binder",
-              "ja": "紙のバインダーに製造番号を記録する。"
+              "en": "Log the receiver's serial number in a binder at the desk",
+              "ja": "デスクのバインダーに受信機の製造番号を記録する。"
             },
             {
               "en": "Replace the disposable earphones",
@@ -1247,8 +1247,8 @@
           "explanation": "駅での乗り換えをゆとりあるものにし、アルプス急行区間で全員に窓側席を確保するためです。",
           "choices": [
             {
-              "en": "To meet local hotel fire regulations",
-              "ja": "現地ホテルの消防規定を満たすため。"
+              "en": "To meet the fire safety regulations of local family-run hotels",
+              "ja": "家族経営の現地ホテルの消防規定を満たすため。"
             },
             {
               "en": "To reduce the cost of tour guides",
@@ -1259,8 +1259,8 @@
               "ja": "乗り換えを円滑にし窓側席を確保するため。"
             },
             {
-              "en": "To allow extra space for bicycles on board",
-              "ja": "車内に自転車用のスペースを確保するため。"
+              "en": "To allow extra space for passengers' bicycles on the train",
+              "ja": "列車内に乗客の自転車用のスペースを確保するため。"
             }
           ],
           "answer": 2
@@ -1308,8 +1308,8 @@
               "ja": "2番カウンター裏の冷蔵保管庫。"
             },
             {
-              "en": "In the main warehouse across the street",
-              "ja": "通り向かいの主倉庫。"
+              "en": "In the main warehouse across the street from the pharmacy",
+              "ja": "薬局の通り向かいの主倉庫。"
             },
             {
               "en": "Inside the waiting-room supply cabinet",
@@ -1333,12 +1333,12 @@
               "ja": "薬局の開店時刻が1時間早まる。"
             },
             {
-              "en": "Vaccinations will be offered by appointment only.",
-              "ja": "予防接種が完全予約制になる。"
+              "en": "Vaccinations will be offered only to patients with appointments.",
+              "ja": "予防接種が予約済みの患者のみに限られる。"
             },
             {
-              "en": "Insurance cards are no longer checked in person.",
-              "ja": "保険証の対面確認が廃止される。"
+              "en": "Insurance cards are no longer checked in person at the counter.",
+              "ja": "カウンターでの保険証の対面確認が廃止される。"
             },
             {
               "en": "Walk-in patients can register for shots on a tablet kiosk.",
@@ -1789,8 +1789,8 @@
           "explanation": "前の文で南門の一時閉鎖を伝えているため、その時間帯に東側通路の仮設回収箱を使うよう案内する文が自然につながります。",
           "choices": [
             {
-              "en": "New bicycle racks were added near the lobby last spring.",
-              "ja": "昨春、ロビー近くに新しい駐輪ラックが増設されました。"
+              "en": "New bicycle racks were added near the lobby last spring at the request of several residents.",
+              "ja": "昨春、数名の住民の要望により、ロビー近くに新しい駐輪ラックが増設されました。"
             },
             {
               "en": "During those hours, residents may use the temporary bins along the east walkway.",
@@ -1801,8 +1801,8 @@
               "ja": "毎月の家賃明細は第1火曜日に郵送されます。"
             },
             {
-              "en": "Gardeners trim the courtyard hedges every Thursday afternoon.",
-              "ja": "庭師は毎週木曜の午後に中庭の生け垣を剪定します。"
+              "en": "Gardeners trim the courtyard hedges every Thursday afternoon from early spring until late autumn.",
+              "ja": "庭師は早春から晩秋まで、毎週木曜の午後に中庭の生け垣を剪定します。"
             }
           ],
           "answer": 1
@@ -1928,8 +1928,8 @@
               "ja": "土曜日の窓口営業時間は午前9時から午後3時までで変更ありません。"
             },
             {
-              "en": "International customs forms require a notarized stamp.",
-              "ja": "国際税関書類には公証印が必要です。"
+              "en": "International customs forms require a notarized stamp and two forms of photo identification.",
+              "ja": "国際税関書類には公証印と写真付き身分証2点が必要です。"
             }
           ],
           "answer": 2
@@ -1997,8 +1997,8 @@
           "explanation": "午後1時まで無料で、1人につき道具2点まで（a limit of two tools per visitor）という制限があります。",
           "choices": [
             {
-              "en": "It costs five dollars per tool.",
-              "ja": "道具1点につき5ドルかかる。"
+              "en": "It costs five dollars for each tool that is sharpened.",
+              "ja": "研ぐ道具1点につき5ドルかかる。"
             },
             {
               "en": "Each visitor may have up to two tools sharpened.",
@@ -2009,8 +2009,8 @@
               "ja": "電動トリマーのみ受け付ける。"
             },
             {
-              "en": "It begins after one o'clock in the afternoon.",
-              "ja": "午後1時以降に開始される。"
+              "en": "It begins after one o'clock and lasts for one hour.",
+              "ja": "午後1時以降に始まり、1時間行われる。"
             }
           ],
           "answer": 1
@@ -2054,16 +2054,16 @@
           "explanation": "試作グループの換気と作業台スペースを拡充するためと述べられています。",
           "choices": [
             {
-              "en": "Room 208 is being converted into an executive office.",
-              "ja": "208号室が役員室に改装されるため。"
+              "en": "Room 208 is being converted into an office for senior executives.",
+              "ja": "208号室が上級役員用の執務室に改装されるため。"
             },
             {
               "en": "The new room offers better ventilation and workbench space.",
-              "ja": "新しい部屋のほうが換気と作業台スペースが広いため。"
+              "ja": "新しい部屋のほうが換気がよく、作業台のスペースも広いため。"
             },
             {
-              "en": "The electrical outlets in Room 208 failed inspection.",
-              "ja": "208号室のコンセントが点検に通らなかったため。"
+              "en": "The electrical outlets in Room 208 failed a recent safety inspection.",
+              "ja": "208号室のコンセントが最近の安全点検に通らなかったため。"
             },
             {
               "en": "Two additional metal printers were delivered downstairs.",
@@ -2140,16 +2140,16 @@
               "ja": "ほつれたリアブレーキケーブルの交換。"
             },
             {
-              "en": "Installing two new rubber tires",
-              "ja": "新しいゴムタイヤ2本の装着。"
+              "en": "Replacing both of the worn rubber tires",
+              "ja": "摩耗したゴムタイヤ2本の交換。"
             },
             {
               "en": "Straightening a bent metal frame",
               "ja": "曲がった金属フレームの矯正。"
             },
             {
-              "en": "Mounting a rear cargo rack",
-              "ja": "後部荷台の取り付け。"
+              "en": "Mounting a cargo rack over the rear wheel",
+              "ja": "後輪の上への荷台の取り付け。"
             }
           ],
           "answer": 0
@@ -2230,8 +2230,8 @@
               "ja": "暖かい季節に天然ガス消費量を約40パーセント削減すること。"
             },
             {
-              "en": "Allowing the mill to sell surplus electricity to the city",
-              "ja": "余剰電力を市へ売却できるようにすること。"
+              "en": "Allowing the mill to sell surplus electricity to the city every summer",
+              "ja": "毎年夏に余剰電力を市へ売却できるようにすること。"
             }
           ],
           "answer": 2
@@ -2243,16 +2243,16 @@
           "explanation": "複数年契約の前に検証済みの環境データ（verified environmental data）を求める傾向が強まっています。",
           "choices": [
             {
-              "en": "Custom-embroidered pillowcases",
-              "ja": "特注刺しゅう入りの枕カバー。"
+              "en": "Custom-embroidered pillowcases and towels",
+              "ja": "特注刺しゅう入りの枕カバーとタオル。"
             },
             {
               "en": "Weekly overnight laundry pickup",
               "ja": "毎週の夜間リネン回収。"
             },
             {
-              "en": "Shorter six-month supply agreements",
-              "ja": "より短い6か月間の供給契約。"
+              "en": "Shorter supply agreements lasting only six months",
+              "ja": "わずか6か月間の、より短い供給契約。"
             },
             {
               "en": "Verified environmental performance data",
@@ -2300,8 +2300,8 @@
           "explanation": "24時間入室、専用移動カート、月2枚のゲストパスはスタジオパートナープランのみの特典です。",
           "choices": [
             {
-              "en": "Access to the sewing studio",
-              "ja": "縫製スタジオの利用権。"
+              "en": "Weekday access to the woodshop and sewing studio",
+              "ja": "平日の木工室と縫製スタジオの利用権。"
             },
             {
               "en": "Use of the laser cutter",
@@ -2312,8 +2312,8 @@
               "ja": "月間ゲストパスと24時間入室。"
             },
             {
-              "en": "Discounted annual prepayment",
-              "ja": "年間一括払いの割引。"
+              "en": "Two free months for paying a year in advance",
+              "ja": "1年分の前払いによる2か月分の無料特典。"
             }
           ],
           "answer": 2
@@ -2333,8 +2333,8 @@
               "ja": "週末の利用時間とレーザー加工機が必要なため。"
             },
             {
-              "en": "She plans to teach sewing classes on Sundays.",
-              "ja": "日曜日に縫製教室を開く予定のため。"
+              "en": "She plans to teach sewing classes to beginners on Sundays.",
+              "ja": "日曜日に初心者向けの縫製教室を開く予定のため。"
             },
             {
               "en": "She requires four storage cubbies for timber.",
@@ -2589,12 +2589,12 @@
           "explanation": "ボランティアの携帯バッジスキャナーの電池が切れていたためです。",
           "choices": [
             {
-              "en": "He forgot to bring his conference badge.",
-              "ja": "会議用バッジを持参し忘れたため。"
+              "en": "He forgot to bring his conference badge to the second session.",
+              "ja": "2つ目の分科会に会議用バッジを持参し忘れたため。"
             },
             {
-              "en": "The room reached maximum seating capacity.",
-              "ja": "部屋が満席に達していたため。"
+              "en": "The room had already reached its maximum seating capacity.",
+              "ja": "部屋がすでに満席に達していたため。"
             },
             {
               "en": "The volunteer's handheld scanner ran out of battery.",
@@ -2618,16 +2618,16 @@
               "ja": "修了証を受け取るには2つの出席記録が必要なため。"
             },
             {
-              "en": "His employer requires a printed receipt for lunch.",
-              "ja": "勤務先が昼食の印刷領収書を求めているため。"
+              "en": "His employer requires a printed receipt for the conference lunch.",
+              "ja": "勤務先が会議での昼食の印刷領収書を求めているため。"
             },
             {
               "en": "He wants to be invited to the closing panel.",
               "ja": "閉会パネルに招待されたいため。"
             },
             {
-              "en": "His registration ID was misspelled on his badge.",
-              "ja": "バッジの登録IDがつづり間違いだったため。"
+              "en": "His registration ID was misspelled on his conference badge.",
+              "ja": "会議用バッジの登録IDがつづり間違いだったため。"
             }
           ],
           "answer": 0
@@ -2647,8 +2647,8 @@
               "ja": "コールドチェーン包装が業務と無関係だったため。"
             },
             {
-              "en": "Room 2A was closed for audiovisual repairs.",
-              "ja": "2A室がAV機器修理のため閉鎖されていたため。"
+              "en": "Room 2A was closed that afternoon for audiovisual repairs.",
+              "ja": "その日の午後、2A室がAV機器修理のため閉鎖されていたため。"
             },
             {
               "en": "It took place at the same time as Ms. Santoro's talk.",

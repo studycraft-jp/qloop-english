@@ -496,8 +496,8 @@
               "ja": "水彩画がまだ乾いていないため。"
             },
             {
-              "en": "The studio closed early for an exhibition.",
-              "ja": "展示会のためスタジオが早閉めしたため。"
+              "en": "The artist asked for the painting to be shown at an exhibition first.",
+              "ja": "画家が先に展覧会で絵を展示したいと頼んだため。"
             }
           ],
           "answer": 0
@@ -509,7 +509,7 @@
           "explanation": "月曜日までオフィスに飾る必要がないためです。",
           "choices": [
             {
-              "en": "He will be out of town until next Friday.",
+              "en": "He will be out of town on business until next Friday.",
               "ja": "来週金曜日まで出張で不在だから。"
             },
             {
@@ -521,8 +521,8 @@
               "ja": "月曜日まで作品を飾る必要がないから。"
             },
             {
-              "en": "The studio offered to deliver it to his office.",
-              "ja": "スタジオがオフィスへ配達すると申し出たから。"
+              "en": "The studio offered to deliver the artwork to his office.",
+              "ja": "スタジオが作品をオフィスへ配達すると申し出たから。"
             }
           ],
           "answer": 2
@@ -538,12 +538,12 @@
               "ja": "今日の午後4時。"
             },
             {
-              "en": "Monday morning before work",
-              "ja": "月曜日の出勤前。"
+              "en": "Monday morning on his way to the office",
+              "ja": "月曜日の朝の出勤途中。"
             },
             {
-              "en": "Tomorrow morning at ten o'clock",
-              "ja": "明日の午前10時。"
+              "en": "Tomorrow morning shortly after ten o'clock",
+              "ja": "明日の午前10時過ぎ。"
             },
             {
               "en": "Tomorrow afternoon around two o'clock",
@@ -685,8 +685,8 @@
               "ja": "木曜日に季節限定バターのパレットを出荷することによって。"
             },
             {
-              "en": "By relocating empty bottles to the west dock",
-              "ja": "空き瓶を西側ドックへ移すことによって。"
+              "en": "By relocating empty milk bottles to the west loading dock",
+              "ja": "空の牛乳瓶を西側の積み込みドックへ移すことによって。"
             }
           ],
           "answer": 2
@@ -902,12 +902,12 @@
               "ja": "より大型の空港シャトルへの変更を伝えるため。"
             },
             {
-              "en": "To ask her group to check out an hour earlier",
-              "ja": "1時間早くチェックアウトするよう頼むため。"
+              "en": "To ask her group to check out an hour earlier than planned",
+              "ja": "予定より1時間早くチェックアウトするよう頼むため。"
             },
             {
-              "en": "To collect an extra luggage fee in advance",
-              "ja": "追加手荷物料金を事前に徴収するため。"
+              "en": "To collect an extra fee for the group's luggage in advance",
+              "ja": "団体の追加手荷物料金を事前に徴収するため。"
             }
           ],
           "answer": 1
@@ -976,12 +976,12 @@
           "explanation": "3番通路のテラコッタ製プランター（terracotta planters）がすべて25パーセント引きです。",
           "choices": [
             {
-              "en": "Wooden patio furniture sets",
-              "ja": "木製パティオ家具セット。"
+              "en": "Wooden patio furniture sets near the entrance",
+              "ja": "入口近くの木製パティオ家具セット。"
             },
             {
-              "en": "Indoor ferns near the fountain",
-              "ja": "噴水近くの室内シダ植物。"
+              "en": "Indoor ferns near the greenhouse fountain",
+              "ja": "温室の噴水近くの室内シダ植物。"
             },
             {
               "en": "Packets of wildflower seeds",
@@ -1062,8 +1062,8 @@
               "ja": "ノヴァクさんが水曜日の早め配送を依頼したため。"
             },
             {
-              "en": "A power outage is expected in the warehouse tomorrow.",
-              "ja": "明日倉庫で停電が予定されているため。"
+              "en": "A power outage is expected in the roastery's warehouse tomorrow morning.",
+              "ja": "明朝、焙煎所の倉庫で停電が予定されているため。"
             },
             {
               "en": "The main roaster drum has scheduled maintenance tomorrow morning.",
@@ -1112,12 +1112,12 @@
               "ja": "請求先住所を更新するため。"
             },
             {
-              "en": "To confirm the back kitchen door code",
-              "ja": "裏口厨房ドアの暗証番号を伝えるため。"
+              "en": "To confirm the door code for the café's back kitchen",
+              "ja": "カフェの裏口厨房ドアの暗証番号を確認するため。"
             },
             {
-              "en": "To postpone the order until Friday",
-              "ja": "注文を金曜日まで延期するため。"
+              "en": "To postpone the delivery of her order until Friday",
+              "ja": "注文の配送を金曜日まで延期するため。"
             },
             {
               "en": "To add decaf coffee bags before tonight's roast",
@@ -1169,16 +1169,16 @@
               "ja": "周囲の雑音から話し手の声を明瞭に分離できる。"
             },
             {
-              "en": "It operates for twenty hours on a single battery.",
-              "ja": "1回の充電で20時間動作する。"
+              "en": "It operates for up to twenty hours on a single battery charge.",
+              "ja": "1回の充電で最大20時間動作する。"
             },
             {
               "en": "It connects simultaneously to four computers.",
               "ja": "4台のパソコンに同時接続できる。"
             },
             {
-              "en": "It includes free podcast hosting for one year.",
-              "ja": "1年間の無料ポッドキャスト配信が付く。"
+              "en": "It includes free podcast hosting for the first full year.",
+              "ja": "最初の1年間の無料ポッドキャスト配信が付く。"
             }
           ],
           "answer": 0
@@ -1272,12 +1272,12 @@
           "explanation": "保守カートが通れるよう、デッキホースや釣り具を桟橋収納箱に片付けるよう求めています。",
           "choices": [
             {
-              "en": "Move their boats to Pier C",
-              "ja": "船をC桟橋へ移動させる。"
+              "en": "Move their boats from Piers A and B to Pier C",
+              "ja": "船をA・B桟橋からC桟橋へ移動させる。"
             },
             {
-              "en": "Unplug their shore power cables",
-              "ja": "陸上電源ケーブルを抜く。"
+              "en": "Unplug their shore power cables from the pedestals",
+              "ja": "電源ポストから陸上電源ケーブルを抜く。"
             },
             {
               "en": "Renew their seasonal slip permits",
@@ -1333,7 +1333,7 @@
               "ja": "働く保護者が仕事終わりに受診できるようにするため。"
             },
             {
-              "en": "To make up for closing on Saturday mornings",
+              "en": "To make up for being closed to patients on Saturday mornings",
               "ja": "土曜午前の休診分を補うため。"
             },
             {
@@ -1341,8 +1341,8 @@
               "ja": "新人看護師に追加の研修時間を確保するため。"
             },
             {
-              "en": "To handle seasonal sports physical exams only",
-              "ja": "季節のスポーツ健康診断のみに対応するため。"
+              "en": "To handle a seasonal rush of student sports physical exams",
+              "ja": "学生のスポーツ健診が集中する時期に対応するため。"
             }
           ],
           "answer": 0
@@ -1789,16 +1789,16 @@
           "explanation": "直後に「各作業台は約20分間オフラインになる」とあるため、業務の妨げを避けて2台ずつ交換する旨を述べる文が自然につながります。",
           "choices": [
             {
-              "en": "The break room refrigerator will be cleaned on Saturday.",
-              "ja": "休憩室の冷蔵庫は土曜日に清掃されます。"
+              "en": "The break room refrigerator will be cleaned on Saturday, so please take any food home on Friday.",
+              "ja": "休憩室の冷蔵庫は土曜日に清掃されますので、食品は金曜日に持ち帰ってください。"
             },
             {
               "en": "To avoid slowing down fulfillment, technicians will upgrade two stations at a time.",
               "ja": "出荷作業を遅らせないよう、技術者は一度に2台ずつ更新します。"
             },
             {
-              "en": "Forklift operators must renew their safety badges in July.",
-              "ja": "フォークリフト運転手は7月に安全証を更新する必要があります。"
+              "en": "Forklift operators must renew their safety badges in July by completing a short training course.",
+              "ja": "フォークリフト運転手は7月に短い講習を受けて安全証を更新する必要があります。"
             },
             {
               "en": "Cardboard pallets are now stored near the south exit.",
@@ -1904,8 +1904,8 @@
               "ja": "メイン通り沿いのパーキングメーターは硬貨のみ対応です。"
             },
             {
-              "en": "Volunteer ushers meet on the first Tuesday of each month.",
-              "ja": "ボランティア案内係は毎月第1火曜日に集まります。"
+              "en": "Volunteer ushers meet on the first Tuesday of each month to plan their schedules and review safety rules.",
+              "ja": "ボランティア案内係は毎月第1火曜日に集まり、予定を立てて安全規則を確認します。"
             }
           ],
           "answer": 1
@@ -2243,16 +2243,16 @@
           "explanation": "事前予約が必要な本館とは異なり、新別館は予約なしの一般来館者（walk-in visitors）を受け入れます。",
           "choices": [
             {
-              "en": "It will charge a small fee for overhead scanning.",
-              "ja": "オーバーヘッドスキャンに少額の料金がかかる。"
+              "en": "It will charge visitors a small fee for using overhead scanners.",
+              "ja": "オーバーヘッドスキャナーの利用に少額の料金がかかる。"
             },
             {
               "en": "It will stay open seven days a week.",
               "ja": "年中無休で毎日開館する。"
             },
             {
-              "en": "It will lend original lighthouse logs to students.",
-              "ja": "学生に原本の灯台日誌を貸し出す。"
+              "en": "It will lend original lighthouse logs to students and historians.",
+              "ja": "学生や歴史研究者に原本の灯台日誌を貸し出す。"
             },
             {
               "en": "It will accept walk-in visitors without appointments.",
@@ -2457,8 +2457,8 @@
           "explanation": "昨年1月14日購入のため2年保証期間内であり、内蔵ポンプは保証対象だからです。",
           "choices": [
             {
-              "en": "The pump was damaged during shipping to Tacoma.",
-              "ja": "タコマへの輸送中にポンプが破損したため。"
+              "en": "The pump was damaged while the machine was being shipped to Tacoma.",
+              "ja": "タコマへの製品の輸送中にポンプが破損したため。"
             },
             {
               "en": "He holds a commercial café service account.",
@@ -2482,11 +2482,11 @@
           "explanation": "本体をすでに開封しているため（since the machine is already open）工賃が免除されています。",
           "choices": [
             {
-              "en": "Because gaskets are covered for the first year",
-              "ja": "ガスケットは初年度保証対象だから。"
+              "en": "Because gaskets are covered for the first year after purchase",
+              "ja": "ガスケットは購入後1年間は保証対象だから。"
             },
             {
-              "en": "Because the turnaround time exceeded seven days",
+              "en": "Because the turnaround time was longer than seven business days",
               "ja": "修理日数が7営業日を超えたから。"
             },
             {

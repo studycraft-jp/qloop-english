@@ -490,8 +490,8 @@
               "ja": "価格がない。"
             },
             {
-              "en": "The bags are too small.",
-              "ja": "袋が小さすぎる。"
+              "en": "The bags are too small for the seeds.",
+              "ja": "袋が種に対して小さすぎる。"
             },
             {
               "en": "Some seals are loose.",
@@ -618,12 +618,12 @@
               "ja": "プレゼンの場所"
             },
             {
-              "en": "The arrival time of a train",
-              "ja": "列車の到着時刻"
+              "en": "The arrival time of an overnight train",
+              "ja": "夜行列車の到着時刻"
             },
             {
-              "en": "The drinks to be served",
-              "ja": "提供する飲み物"
+              "en": "The drinks to be served to the client",
+              "ja": "顧客に提供する飲み物"
             },
             {
               "en": "The length of a film",
@@ -679,12 +679,12 @@
               "ja": "カードの情報を保護する"
             },
             {
-              "en": "Hold several guest passes",
-              "ja": "複数の来客証を入れる"
+              "en": "Hold several guest passes at once",
+              "ja": "複数の来客証をまとめて入れる"
             },
             {
-              "en": "Make a badge easier to scan",
-              "ja": "読み取りを容易にする"
+              "en": "Make a badge easier to scan at the door",
+              "ja": "入口での読み取りを容易にする"
             }
           ],
           "answer": 1
@@ -757,8 +757,8 @@
               "ja": "看板が倒れた。"
             },
             {
-              "en": "Supplies ran out before noon.",
-              "ja": "正午前に材料が切れた。"
+              "en": "Ingredients for the soup ran out before noon.",
+              "ja": "正午前にスープの材料が切れた。"
             },
             {
               "en": "The entrance was locked.",
@@ -778,8 +778,8 @@
           "explanation": "入口で代金を受け取る案を水曜に試します。",
           "choices": [
             {
-              "en": "Start a delivery route",
-              "ja": "配送経路を新設する"
+              "en": "Start a delivery route to nearby offices",
+              "ja": "近くのオフィスへの配送経路を新設する"
             },
             {
               "en": "Test a different payment procedure",
@@ -864,16 +864,16 @@
               "ja": "ランプを交換する"
             },
             {
-              "en": "Return a shipment",
-              "ja": "荷物を返送する"
+              "en": "Return a shipment to the supplier",
+              "ja": "荷物を仕入先に返送する"
             },
             {
               "en": "Visit the tenant's floor",
               "ja": "入居者の階に行く"
             },
             {
-              "en": "Attend a trade show",
-              "ja": "見本市に行く"
+              "en": "Attend a trade show out of town",
+              "ja": "遠方の見本市に行く"
             }
           ],
           "answer": 2
@@ -892,16 +892,16 @@
           "explanation": "試聴端末は5分の音声用です。",
           "choices": [
             {
-              "en": "The size of a tour group",
-              "ja": "見学人数"
+              "en": "The maximum size of a museum tour group",
+              "ja": "博物館の見学の最大人数"
             },
             {
               "en": "The duration of an audio segment",
               "ja": "音声の長さ"
             },
             {
-              "en": "The hours of a ferry service",
-              "ja": "渡船の運航時間"
+              "en": "The hours of a local ferry service",
+              "ja": "地域の渡船の運航時間"
             },
             {
               "en": "The weight of a bag",
@@ -921,8 +921,8 @@
               "ja": "地域の交通機関"
             },
             {
-              "en": "A museum renovation",
-              "ja": "博物館の改修"
+              "en": "A museum's recent renovation project",
+              "ja": "博物館の最近の改修工事"
             },
             {
               "en": "A musical performance",
@@ -1024,16 +1024,16 @@
           "explanation": "券で1割引きになり、特注品は除外されます。",
           "choices": [
             {
-              "en": "To take another tour for free",
-              "ja": "無料で再見学するため"
+              "en": "To take another tour of the glassworks for free",
+              "ja": "無料でガラス工房を再見学するため"
             },
             {
               "en": "To commission a custom item",
               "ja": "特注品を注文するため"
             },
             {
-              "en": "To collect a photograph",
-              "ja": "写真を受け取るため"
+              "en": "To collect a photograph taken during the tour",
+              "ja": "見学中に撮った写真を受け取るため"
             },
             {
               "en": "To get a discount on selected purchases",
@@ -1356,16 +1356,16 @@
               "ja": "買い物客が空き箱を返す。"
             },
             {
-              "en": "Visitors receive a free chart.",
-              "ja": "価格表を無料で配る。"
+              "en": "Visitors receive a free chart of book prices.",
+              "ja": "本の価格表を無料で配る。"
             },
             {
               "en": "A box of books is sold for a fixed price.",
               "ja": "箱単位で本を定額販売する。"
             },
             {
-              "en": "Some writers sign their books.",
-              "ja": "作家がサインする。"
+              "en": "Some writers sign copies of their latest books.",
+              "ja": "作家が最新作にサインする。"
             }
           ],
           "answer": 2
@@ -1787,8 +1787,8 @@
           "explanation": "他店のカップも戻るという後文の理由を補います。",
           "choices": [
             {
-              "en": "All cups must be purchased in advance.",
-              "ja": "カップはすべて前払いです。"
+              "en": "All cups must be purchased in advance by market visitors.",
+              "ja": "カップはすべて来場者が事前に購入しなければなりません。"
             },
             {
               "en": "They need not return to the original vendor.",
@@ -1918,16 +1918,16 @@
               "ja": "そこで木曜夜間を土曜午前の試行に切り替えます。"
             },
             {
-              "en": "The weekday counter will close permanently.",
-              "ja": "平日の窓口は廃止します。"
+              "en": "The weekday counter will close permanently, and its staff will move to another branch.",
+              "ja": "平日の窓口は廃止し、担当者は別の店舗へ移ります。"
             },
             {
               "en": "We need a larger space for tools.",
               "ja": "工具用の広い場所が必要です。"
             },
             {
-              "en": "The survey will be sent out next month.",
-              "ja": "アンケートは来月送ります。"
+              "en": "The survey will be sent out next month to everyone who has used our repair shop.",
+              "ja": "アンケートは来月、当修理店を利用した方全員に送ります。"
             }
           ],
           "answer": 0
@@ -2184,16 +2184,16 @@
           "explanation": "電子レシートの欄に印を付けるよう案内しています。",
           "choices": [
             {
-              "en": "Register at the kitchen door",
-              "ja": "厨房の入口で登録する"
+              "en": "Sign up on a paper list at the kitchen door",
+              "ja": "厨房の入口にある紙の名簿に登録する"
             },
             {
               "en": "Pay a parking charge",
               "ja": "駐輪料金を払う"
             },
             {
-              "en": "Call the mechanic directly",
-              "ja": "整備士に直接電話する"
+              "en": "Call the mechanic directly during café hours",
+              "ja": "カフェの営業時間中に整備士に直接電話する"
             },
             {
               "en": "Select an option on an electronic receipt",
@@ -2224,8 +2224,8 @@
               "ja": "部屋の予約方法の変更を説明する"
             },
             {
-              "en": "To announce a building closure",
-              "ja": "建物の閉鎖を告知する"
+              "en": "To announce the closure of the basement rooms",
+              "ja": "地下の部屋の閉鎖を告知する"
             },
             {
               "en": "To recruit a software team",
@@ -2612,16 +2612,16 @@
           "explanation": "レビューを紙面から外すと、契約で指定された広告との位置関係を保てません。",
           "choices": [
             {
-              "en": "The photographer refuses online publication.",
-              "ja": "写真家がオンライン掲載を拒んでいるため。"
+              "en": "The photographer refuses to allow any online publication of the photos.",
+              "ja": "写真家が写真のオンライン掲載を一切拒んでいるため。"
             },
             {
               "en": "The sponsor owns the website.",
               "ja": "スポンサーがサイトを所有しているため。"
             },
             {
-              "en": "The guide has already been printed.",
-              "ja": "案内が印刷済みのため。"
+              "en": "The guide has already been printed and can no longer be changed.",
+              "ja": "案内がすでに印刷済みで、もう変更できないため。"
             },
             {
               "en": "It would separate two items required to appear together.",

@@ -492,12 +492,12 @@
               "ja": "遺失物の窓口。"
             },
             {
-              "en": "At a dental clinic",
-              "ja": "歯科医院。"
+              "en": "At a dental clinic's front desk",
+              "ja": "歯科医院の受付。"
             },
             {
-              "en": "At a tram repair depot",
-              "ja": "路面電車の修理車庫。"
+              "en": "At a tram company's repair depot",
+              "ja": "路面電車会社の修理車庫。"
             }
           ],
           "answer": 1
@@ -517,12 +517,12 @@
               "ja": "1日しか保管されない。"
             },
             {
-              "en": "They must be claimed in the evening.",
-              "ja": "夕方に受け取らなければならない。"
+              "en": "They must be claimed in person on the same evening.",
+              "ja": "当日の夕方に本人が受け取らなければならない。"
             },
             {
-              "en": "They are listed on a Web site.",
-              "ja": "ウェブサイトに掲載される。"
+              "en": "They are listed on a Web site the next morning.",
+              "ja": "翌朝ウェブサイトに掲載される。"
             }
           ],
           "answer": 0
@@ -923,8 +923,8 @@
               "ja": "雑誌の権利が切れる。"
             },
             {
-              "en": "An anthology will be printed.",
-              "ja": "作品集が印刷される。"
+              "en": "An anthology will be sent to the printer.",
+              "ja": "作品集が印刷所に送られる。"
             },
             {
               "en": "A night market will open.",
@@ -944,8 +944,8 @@
           "explanation": "自分で短くするので the exact word limit をメールで知らせてほしいと頼んでいます。",
           "choices": [
             {
-              "en": "An advance copy of a book",
-              "ja": "本の見本。"
+              "en": "An advance copy of the spring travel anthology",
+              "ja": "春の旅行作品集の見本。"
             },
             {
               "en": "A later printing date",
@@ -956,8 +956,8 @@
               "ja": "長さの条件についての情報。"
             },
             {
-              "en": "Help with cutting some text",
-              "ja": "文章を削る作業の手伝い。"
+              "en": "Help with cutting some sections of the text",
+              "ja": "文章の一部を削る作業の手伝い。"
             }
           ],
           "answer": 2
@@ -1255,12 +1255,12 @@
               "ja": "融資を受けずに事業を広げた。"
             },
             {
-              "en": "He still works at a street stall.",
-              "ja": "今も露店で働いている。"
+              "en": "He still works at a street stall every week.",
+              "ja": "今も毎週露店で働いている。"
             },
             {
-              "en": "He once worked as a pilot.",
-              "ja": "以前パイロットとして働いていた。"
+              "en": "He once worked as a pilot for a major airline.",
+              "ja": "以前大手航空会社でパイロットとして働いていた。"
             }
           ],
           "answer": 1
@@ -1308,16 +1308,16 @@
               "ja": "予定より早く完了した。"
             },
             {
-              "en": "It cost more than expected.",
-              "ja": "予想より費用がかかった。"
+              "en": "It cost more than the office had expected.",
+              "ja": "事務所の予想より費用がかかった。"
             },
             {
               "en": "It will begin on Monday.",
               "ja": "月曜日に始まる。"
             },
             {
-              "en": "It was done by an outside firm.",
-              "ja": "外部の会社が行った。"
+              "en": "It was done by an outside scanning firm.",
+              "ja": "外部のスキャン会社が行った。"
             }
           ],
           "answer": 0
@@ -1821,12 +1821,12 @@
               "ja": "著者は今年はもう本を書かないことにしました。"
             },
             {
-              "en": "The painters will choose the color of the walls themselves.",
-              "ja": "塗装業者が壁の色を自分たちで選びます。"
+              "en": "The painters will choose the color of the walls themselves before they begin the work.",
+              "ja": "塗装業者は作業を始める前に、壁の色を自分たちで選びます。"
             },
             {
-              "en": "We will therefore stop selling novels at the front counter.",
-              "ja": "そのため、店頭カウンターでの小説の販売をやめます。"
+              "en": "We will therefore stop selling novels at the front counter until the meeting is over.",
+              "ja": "そのため、会合が終わるまで店頭カウンターでの小説の販売をやめます。"
             }
           ],
           "answer": 0
@@ -1896,12 +1896,12 @@
               "ja": "昆布は紙や石けんを作るのにも使えます。"
             },
             {
-              "en": "The sheds were rebuilt after a fire ten years ago.",
-              "ja": "小屋は10年前の火災の後に建て直されました。"
+              "en": "The sheds were rebuilt after a fire that broke out ten years ago.",
+              "ja": "小屋は10年前に起きた火災の後に建て直されました。"
             },
             {
-              "en": "Tours always leave at ten o'clock in the morning.",
-              "ja": "見学は必ず午前10時に出発します。"
+              "en": "Tours always leave at ten o'clock in the morning, even in the winter months.",
+              "ja": "見学は冬の間でも必ず午前10時に出発します。"
             },
             {
               "en": "Please check our Web site on the evening before your visit.",
@@ -2186,16 +2186,16 @@
           "explanation": "商店街のそばに停留所を設けると約束しています。",
           "choices": [
             {
-              "en": "By offering them space in the market",
-              "ja": "市場の中に場所を提供すると申し出た。"
+              "en": "By offering them space to sell goods in the central market",
+              "ja": "中央市場の中に販売場所を提供すると申し出た。"
             },
             {
               "en": "By delaying the work until the autumn",
               "ja": "工事を秋まで遅らせた。"
             },
             {
-              "en": "By lowering the rents on Fenn Road",
-              "ja": "フェン通りの賃料を下げた。"
+              "en": "By lowering the rents for shops on Fenn Road",
+              "ja": "フェン通りの店舗の賃料を下げた。"
             },
             {
               "en": "By agreeing to add a stop near their shops",
@@ -2300,8 +2300,8 @@
           "explanation": "料理の規則に、外部のケータリングは except the Orangery とあり、この部屋では使えません。",
           "choices": [
             {
-              "en": "It is available in the evening.",
-              "ja": "夜間も利用できる。"
+              "en": "It is available for private events in the evening.",
+              "ja": "夜間も貸し切りの催しに利用できる。"
             },
             {
               "en": "Food from outside cannot be brought in.",
@@ -2312,8 +2312,8 @@
               "ja": "専用の音響設備がある。"
             },
             {
-              "en": "It is the largest of the rooms.",
-              "ja": "部屋の中で最も広い。"
+              "en": "It is the largest of the three event rooms.",
+              "ja": "催し用の3部屋の中で最も広い。"
             }
           ],
           "answer": 1
@@ -2486,16 +2486,16 @@
               "ja": "1点が不足している。"
             },
             {
-              "en": "A mirror is cracked.",
-              "ja": "鏡にひびが入っている。"
+              "en": "A mirror was cracked during delivery.",
+              "ja": "配送中に鏡にひびが入った。"
             },
             {
               "en": "One item is the wrong color.",
               "ja": "1点の色が違う。"
             },
             {
-              "en": "A shelf is too large.",
-              "ja": "棚が大きすぎる。"
+              "en": "A shelf is too large for the wall.",
+              "ja": "棚が壁に対して大きすぎる。"
             }
           ],
           "answer": 2
@@ -2532,8 +2532,8 @@
           "explanation": "有資格者の取り付けが保証の条件で、温熱式タオル掛けもこの日に取り付けてもらう予定です。",
           "choices": [
             {
-              "en": "It was arranged by the Tidewell driver.",
-              "ja": "タイドウェル社の運転手が手配した。"
+              "en": "It was arranged by the driver who delivered the order.",
+              "ja": "注文品を届けた運転手が手配した。"
             },
             {
               "en": "It should keep the towel rail's guarantee valid.",
@@ -2544,8 +2544,8 @@
               "ja": "ブラックウェル店で行われる。"
             },
             {
-              "en": "It will be too late to return any items.",
-              "ja": "どの商品も返品できない時期になる。"
+              "en": "It will be too late by then to return any of the items.",
+              "ja": "その時点では、どの商品も返品できなくなっている。"
             }
           ],
           "answer": 1
@@ -2668,12 +2668,12 @@
               "ja": "9月15日。"
             },
             {
-              "en": "On June 30",
-              "ja": "6月30日。"
+              "en": "At the end of June",
+              "ja": "6月末。"
             },
             {
-              "en": "On July 15",
-              "ja": "7月15日。"
+              "en": "In the middle of July",
+              "ja": "7月中旬。"
             },
             {
               "en": "On July 8",

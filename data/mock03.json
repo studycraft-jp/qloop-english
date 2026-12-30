@@ -488,16 +488,16 @@
               "ja": "午前の会議が予定より早く終わったため。"
             },
             {
-              "en": "She was unhappy with the room temperature.",
-              "ja": "室温に不満があったため。"
+              "en": "She was unhappy with the temperature in her room.",
+              "ja": "泊まった部屋の室温に不満があったため。"
             },
             {
               "en": "Her afternoon train was canceled.",
               "ja": "午後の電車が運休になったため。"
             },
             {
-              "en": "She is moving to another hotel downtown.",
-              "ja": "中心街の別ホテルへ移るため。"
+              "en": "She is moving to another hotel closer to downtown.",
+              "ja": "中心街により近い別ホテルへ移るため。"
             }
           ],
           "answer": 0
@@ -685,8 +685,8 @@
               "ja": "カフェの申請が期限後だったため"
             },
             {
-              "en": "Because neighboring shops filed a complaint",
-              "ja": "近隣店舗から苦情が出たため"
+              "en": "Because neighboring shops filed a complaint about noise",
+              "ja": "近隣店舗から騒音の苦情が出たため"
             }
           ],
           "answer": 0
@@ -702,12 +702,12 @@
               "ja": "市の決定に異議申し立てをする"
             },
             {
-              "en": "Hiring additional lunch servers",
-              "ja": "ランチ帯の給仕係を追加採用する"
+              "en": "Hiring additional servers for the lunch rush",
+              "ja": "昼の混雑時に備えて給仕係を追加採用する"
             },
             {
-              "en": "Painting the front wall",
-              "ja": "正面の壁を塗装する"
+              "en": "Painting the front wall before the weekend",
+              "ja": "週末前に正面の壁を塗装する"
             },
             {
               "en": "Ordering folding outdoor furniture",
@@ -730,8 +730,8 @@
           "explanation": "ノートパソコンが10分ごとに社内Wi-Fiから切断される症状です。",
           "choices": [
             {
-              "en": "His phone cannot join the office network.",
-              "ja": "スマートフォンが社内ネットワークに接続できない。"
+              "en": "His phone cannot join the office network from his desk.",
+              "ja": "自席でスマートフォンが社内ネットワークに接続できない。"
             },
             {
               "en": "His laptop repeatedly drops its Wi-Fi connection.",
@@ -816,16 +816,16 @@
               "ja": "伴奏者の名前を表紙に載せること"
             },
             {
-              "en": "To change the order of the musical pieces",
-              "ja": "演奏曲目の順番を変更すること"
+              "en": "To change the order of the musical pieces in the program",
+              "ja": "プログラムの演奏曲目の順番を変更すること"
             },
             {
               "en": "To shorten her printed biography",
               "ja": "掲載する略歴を短くすること"
             },
             {
-              "en": "To receive twenty extra booklets",
-              "ja": "冊子を20部余分に受け取ること"
+              "en": "To receive twenty extra copies of the program booklet",
+              "ja": "プログラム冊子を20部余分に受け取ること"
             }
           ],
           "answer": 0
@@ -841,16 +841,16 @@
               "ja": "印刷会社が大量割引を提示したため。"
             },
             {
-              "en": "Local schools requested free copies.",
-              "ja": "地元の学校が無料配布を希望したため。"
+              "en": "Local schools requested free copies for students.",
+              "ja": "地元の学校が生徒への無料配布を希望したため。"
             },
             {
               "en": "Ticket sales exceeded the original count.",
               "ja": "チケット販売数が当初の部数を超えたため。"
             },
             {
-              "en": "A second performance was added.",
-              "ja": "追加公演が決まったため。"
+              "en": "A second performance was added to the schedule.",
+              "ja": "日程に追加公演が加わったため。"
             }
           ],
           "answer": 2
@@ -923,16 +923,16 @@
               "ja": "店員がスキャン前にふたを外す。"
             },
             {
-              "en": "A ten-percent discount is applied.",
-              "ja": "10%の割引が適用される。"
+              "en": "A ten-percent discount is applied to refilled items.",
+              "ja": "詰め替え商品に10%の割引が適用される。"
             },
             {
               "en": "The container weight is deducted automatically.",
               "ja": "容器の重さが自動で差し引かれる。"
             },
             {
-              "en": "The items are transferred into paper bags.",
-              "ja": "商品が紙袋に移し替えられる。"
+              "en": "The items are transferred into paper bags by a clerk.",
+              "ja": "店員によって商品が紙袋に移し替えられる。"
             }
           ],
           "answer": 2
@@ -948,16 +948,16 @@
               "ja": "計量機のすぐ横"
             },
             {
-              "en": "At the coffee counter",
-              "ja": "コーヒーカウンター"
+              "en": "At the coffee counter near the exit",
+              "ja": "出口近くのコーヒーカウンター"
             },
             {
               "en": "Behind the checkout lanes",
               "ja": "レジ通路の後ろ"
             },
             {
-              "en": "In the spice aisle",
-              "ja": "スパイス売り場"
+              "en": "On the top shelf of the spice aisle",
+              "ja": "スパイス売り場の最上段の棚"
             }
           ],
           "answer": 0
@@ -1001,8 +1001,8 @@
           "explanation": "1階の常設彫刻ギャラリーとミュージアムショップは通常通り6時まで営業します。",
           "choices": [
             {
-              "en": "The East Wing coat check",
-              "ja": "東館のクローク"
+              "en": "The East Wing coat and umbrella counter",
+              "ja": "東館のコートと傘の預かり所"
             },
             {
               "en": "The rooftop terrace cafe",
@@ -1308,16 +1308,16 @@
               "ja": "コンサルティング会社の登記方法"
             },
             {
-              "en": "How to negotiate freelance contracts",
-              "ja": "フリーランス契約の交渉方法"
+              "en": "How to negotiate contracts with freelance designers",
+              "ja": "フリーランスのデザイナーとの契約交渉の方法"
             },
             {
               "en": "A spreadsheet for tracking tax estimates",
               "ja": "予定納税額を管理する表計算シート"
             },
             {
-              "en": "A mobile app for scanning receipts",
-              "ja": "レシート読み取り用のスマホアプリ"
+              "en": "A mobile app for scanning and sorting receipts",
+              "ja": "レシート読み取り・整理用のスマホアプリ"
             }
           ],
           "answer": 2
@@ -1354,16 +1354,16 @@
           "explanation": "ダウンロード可能な表計算テンプレートとスライド資料のメールが届きます。",
           "choices": [
             {
-              "en": "A printed bookkeeping handbook",
-              "ja": "印刷版の記帳ハンドブック"
+              "en": "A printed handbook on freelance bookkeeping",
+              "ja": "フリーランス向け記帳の印刷版ハンドブック"
             },
             {
               "en": "A coupon for tax software",
               "ja": "税務ソフトの割引クーポン"
             },
             {
-              "en": "A certificate of completion",
-              "ja": "受講修了証"
+              "en": "A certificate of completion for the webinar",
+              "ja": "ウェビナーの受講修了証"
             },
             {
               "en": "An email with the template and slides",
@@ -1789,16 +1789,16 @@
           "explanation": "書式変更の案内と口座振替継続の説明の間で、料金体系自体は変わらないことを補足する文が最も自然です。",
           "choices": [
             {
-              "en": "Water service will be shut off on July 1.",
-              "ja": "7月1日に断水を実施します。"
+              "en": "Water service will be shut off throughout the district on July 1.",
+              "ja": "7月1日に地区全域で断水を実施します。"
             },
             {
               "en": "Your billing rates and calculation methods remain unchanged.",
               "ja": "料金単価や計算方法に変更はありません。"
             },
             {
-              "en": "All recycling bins must be returned to city hall.",
-              "ja": "リサイクル容器はすべて市役所へ返却してください。"
+              "en": "All recycling bins must be returned to city hall by the end of the month.",
+              "ja": "リサイクル容器はすべて月末までに市役所へ返却してください。"
             },
             {
               "en": "New meters will be installed in every kitchen.",
@@ -1892,8 +1892,8 @@
           "explanation": "続く文（9月15日開店前までに設置完了）の前に、設営にかかる所要時間の目安を示す文が最も自然につながります。",
           "choices": [
             {
-              "en": "The summer clearance sale has been extended to October.",
-              "ja": "夏の在庫処分セールは10月まで延長されました。"
+              "en": "The summer clearance sale has been extended to the last weekend of October.",
+              "ja": "夏の在庫処分セールは10月の最終週末まで延長されました。"
             },
             {
               "en": "Assembly takes approximately ninety minutes for two staff members.",
@@ -1976,8 +1976,8 @@
               "ja": "月・水・金の午前"
             },
             {
-              "en": "Every weekday at six o'clock",
-              "ja": "毎平日の午前6時"
+              "en": "Every weekday from six to nine o'clock in the morning",
+              "ja": "毎平日の午前6時から9時まで"
             },
             {
               "en": "Tuesday mornings until eleven",
@@ -2005,12 +2005,12 @@
               "ja": "フロントに顔写真付き身分証を預ける"
             },
             {
-              "en": "By registering online before arrival",
-              "ja": "来館前にオンライン登録する"
+              "en": "By registering on the center's website before arrival",
+              "ja": "来館前に施設のウェブサイトで登録する"
             },
             {
-              "en": "By paying a five-dollar rental fee",
-              "ja": "5ドルのレンタル料を支払う"
+              "en": "By paying a five-dollar rental fee to the staff",
+              "ja": "係員に5ドルのレンタル料を支払う"
             }
           ],
           "answer": 1
@@ -2140,15 +2140,15 @@
               "ja": "月々の電気代が安いこと"
             },
             {
-              "en": "Direct access to a freight railway",
-              "ja": "貨物鉄道へ直結していること"
+              "en": "Direct access to a railway station for freight deliveries",
+              "ja": "貨物輸送用の鉄道駅へ直結していること"
             },
             {
               "en": "Enough space to add a weekend retail counter",
               "ja": "週末の小売カウンターを併設できる広さがあること"
             },
             {
-              "en": "Free parking for workshop guests",
+              "en": "Free parking spaces for guests attending workshops",
               "ja": "ワークショップ参加者向けの無料駐車場"
             }
           ],
@@ -2190,8 +2190,8 @@
               "ja": "再生綿から地元で製造されている。"
             },
             {
-              "en": "It is imported from Italy each autumn.",
-              "ja": "毎秋イタリアから輸入されている。"
+              "en": "It is imported from a supplier in Italy each autumn.",
+              "ja": "毎秋イタリアの業者から輸入されている。"
             },
             {
               "en": "It is coated with waterproof wax.",
@@ -2457,8 +2457,8 @@
           "explanation": "年間400ドルの作業靴・工具手当（work-boot and tool allowance）が含まれます。",
           "choices": [
             {
-              "en": "$400 for tablet software",
-              "ja": "タブレットソフト代400ドル"
+              "en": "$400 for tablet software and data plans",
+              "ja": "タブレットのソフトと通信プラン代400ドル"
             },
             {
               "en": "$680 for dental insurance",
@@ -2469,8 +2469,8 @@
               "ja": "作業靴と工具代400ドル"
             },
             {
-              "en": "$620 for fuel expenses",
-              "ja": "燃料費620ドル"
+              "en": "$620 for fuel and vehicle expenses",
+              "ja": "燃料費と車両費620ドル"
             }
           ],
           "answer": 2
@@ -2486,16 +2486,16 @@
               "ja": "飲食店向け機器の修理経験を4年間持っている。"
             },
             {
-              "en": "He previously worked at ClearStream's Denver office.",
-              "ja": "以前にクリアストリームのデンバー拠点で働いていた。"
+              "en": "He previously worked as a technician at ClearStream's Denver office.",
+              "ja": "以前にクリアストリームのデンバー拠点で技術者として働いていた。"
             },
             {
-              "en": "He completed a two-year plumbing degree last month.",
-              "ja": "先月2年間の配管課程を修了した。"
+              "en": "He completed a two-year plumbing degree at a local college last month.",
+              "ja": "先月、地元の大学で2年間の配管課程を修了した。"
             },
             {
-              "en": "He designed tablets for clinic filtration units.",
-              "ja": "診療所向け浄水器のタブレットを設計した。"
+              "en": "He designed water filtration systems for several medical clinics.",
+              "ja": "複数の診療所向けに浄水システムを設計した。"
             }
           ],
           "answer": 0
@@ -2672,8 +2672,8 @@
               "ja": "スウィフトフレイトが週末便を休止するため。"
             },
             {
-              "en": "A health inspector is visiting on Monday.",
-              "ja": "月曜に衛生検査官が訪れるため。"
+              "en": "A health inspector is visiting the restaurant on Monday morning.",
+              "ja": "月曜の朝に衛生検査官が店を訪れるため。"
             },
             {
               "en": "A private tasting dinner is scheduled for November 15.",

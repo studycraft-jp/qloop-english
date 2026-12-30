@@ -599,12 +599,12 @@
               "ja": "壁が塗り直された。"
             },
             {
-              "en": "An interview was recorded.",
-              "ja": "インタビューが録音された。"
+              "en": "An interview was recorded with a new guest.",
+              "ja": "新しいゲストのインタビューが録音された。"
             },
             {
-              "en": "A power failure occurred.",
-              "ja": "停電が起きた。"
+              "en": "A power failure occurred in the building.",
+              "ja": "建物で停電が起きた。"
             }
           ],
           "answer": 0
@@ -677,12 +677,12 @@
               "ja": "近くの市場で働いている。"
             },
             {
-              "en": "She has joined an orchestra.",
-              "ja": "オーケストラに入った。"
+              "en": "She has joined a local youth orchestra.",
+              "ja": "地元の青少年オーケストラに入った。"
             },
             {
-              "en": "She dislikes the sound of drums.",
-              "ja": "ドラムの音が嫌いだ。"
+              "en": "She dislikes the loud sound of the drums.",
+              "ja": "ドラムの大きな音が嫌いだ。"
             },
             {
               "en": "She will play a different instrument.",
@@ -698,8 +698,8 @@
           "explanation": "値段を決める弦楽器の担当者が2時まで昼食で不在だからです。",
           "choices": [
             {
-              "en": "A price list is being updated.",
-              "ja": "価格表を更新中だから。"
+              "en": "A price list is being updated by the owner.",
+              "ja": "店主が価格表を更新中だから。"
             },
             {
               "en": "The violin has been damaged.",
@@ -710,8 +710,8 @@
               "ja": "専門の担当者が店を離れているから。"
             },
             {
-              "en": "The shop is closing for the day.",
-              "ja": "店がその日の営業を終えるところだから。"
+              "en": "The shop is closing early for the day.",
+              "ja": "店がその日は早めに営業を終えるところだから。"
             }
           ],
           "answer": 2
@@ -780,8 +780,8 @@
           "explanation": "you'll have to find another spot for the bags と、袋の置き場所を探すよう言われています。",
           "choices": [
             {
-              "en": "Order an additional table",
-              "ja": "テーブルを追加注文する。"
+              "en": "Order an additional table for the dinner",
+              "ja": "夕食会用にテーブルを追加注文する。"
             },
             {
               "en": "Revise a seating chart",
@@ -792,8 +792,8 @@
               "ja": "袋の新しい置き場所を見つける。"
             },
             {
-              "en": "Call the Valmont group",
-              "ja": "ヴァルモント社に電話する。"
+              "en": "Call the Valmont group about the seats",
+              "ja": "座席の件でヴァルモントの団体に電話する。"
             }
           ],
           "answer": 2
@@ -1112,16 +1112,16 @@
               "ja": "新しいカタログが必要だから。"
             },
             {
-              "en": "They want to place a bid.",
-              "ja": "入札をしたいから。"
+              "en": "They want to place a bid by telephone.",
+              "ja": "電話で入札をしたいから。"
             },
             {
               "en": "They can assist callers in Italian.",
               "ja": "イタリア語で電話の応対を手伝えるから。"
             },
             {
-              "en": "They have to leave early.",
-              "ja": "早く帰らなければならないから。"
+              "en": "They have to leave before the auction ends.",
+              "ja": "オークションが終わる前に帰らなければならないから。"
             }
           ],
           "answer": 2
@@ -1194,16 +1194,16 @@
               "ja": "封筒を2枚以上注文する。"
             },
             {
-              "en": "By sending in scissors with a knife",
-              "ja": "包丁と一緒にはさみを送る。"
+              "en": "By sending in scissors together with a kitchen knife",
+              "ja": "台所用の包丁と一緒にはさみを送る。"
             },
             {
               "en": "By saying where they heard about the company",
               "ja": "会社をどこで知ったかを伝える。"
             },
             {
-              "en": "By writing a review of the program",
-              "ja": "番組の感想を書く。"
+              "en": "By writing a review of the program on a Web site",
+              "ja": "ウェブサイトに番組の感想を書く。"
             }
           ],
           "answer": 2
@@ -1793,12 +1793,12 @@
               "ja": "当工房は私の祖父が創業しました。"
             },
             {
-              "en": "Lampshades should be cleaned with a dry cloth.",
-              "ja": "ランプシェードは乾いた布でお手入れください。"
+              "en": "Lampshades should be cleaned with a soft, dry cloth once a week.",
+              "ja": "ランプシェードは週に1回、柔らかい乾いた布でお手入れください。"
             },
             {
-              "en": "We are sorry that you have canceled your order.",
-              "ja": "ご注文を取り消されたとのこと、残念に思います。"
+              "en": "We are very sorry to hear that you have canceled your order.",
+              "ja": "ご注文を取り消されたと伺い、大変残念に思います。"
             },
             {
               "en": "The remaining eight need another week in our kiln.",
@@ -1928,8 +1928,8 @@
               "ja": "通りの向かいにクリーニング店が開店しました。"
             },
             {
-              "en": "Lost clothing is kept at the building office.",
-              "ja": "衣類の忘れ物は管理事務所で保管しています。"
+              "en": "Lost clothing is kept at the building office for up to thirty days.",
+              "ja": "衣類の忘れ物は管理事務所で最長30日間保管しています。"
             }
           ],
           "answer": 1
@@ -2026,16 +2026,16 @@
               "ja": "ぬれていれば処分される。"
             },
             {
-              "en": "They are washed every evening.",
-              "ja": "毎晩洗濯される。"
+              "en": "They are washed every evening by the staff.",
+              "ja": "毎晩、係員が洗濯する。"
             },
             {
               "en": "They are donated in August.",
               "ja": "8月に寄付される。"
             },
             {
-              "en": "They can be rented for $5.",
-              "ja": "5ドルで借りられる。"
+              "en": "They can be rented for $5 at the town hall.",
+              "ja": "町役場で5ドルで借りられる。"
             }
           ],
           "answer": 0
@@ -2054,8 +2054,8 @@
           "explanation": "10時にピアノの調律の予約が入っています。",
           "choices": [
             {
-              "en": "To repair a doorbell",
-              "ja": "呼び鈴を修理するため。"
+              "en": "To repair a broken doorbell",
+              "ja": "壊れた呼び鈴を修理するため。"
             },
             {
               "en": "To work on an instrument",
@@ -2066,8 +2066,8 @@
               "ja": "パンを届けるため。"
             },
             {
-              "en": "To collect some felt",
-              "ja": "フェルトを受け取るため。"
+              "en": "To collect some strips of felt",
+              "ja": "フェルトの帯を受け取るため。"
             }
           ],
           "answer": 1
@@ -2116,8 +2116,8 @@
               "ja": "作業場所に材料を置く。"
             },
             {
-              "en": "Reschedule her next visit",
-              "ja": "次の訪問の予定を変える。"
+              "en": "Reschedule her visit to the Dorrance house",
+              "ja": "ドランス家への訪問の予定を変える。"
             }
           ],
           "answer": 2
@@ -2161,16 +2161,16 @@
           "explanation": "新しいひもの代金を返金し、今後は長いひもを付けると約束しました。",
           "choices": [
             {
-              "en": "It sent her another pair of boots.",
-              "ja": "別の靴を1足送った。"
+              "en": "It sent her another pair of boots free of charge.",
+              "ja": "無料で別の靴を1足送った。"
             },
             {
               "en": "It asked her to return the boots.",
               "ja": "靴を返品するよう頼んだ。"
             },
             {
-              "en": "It explained how to tie the laces.",
-              "ja": "靴ひもの結び方を説明した。"
+              "en": "It explained a better way to tie the laces.",
+              "ja": "靴ひものより良い結び方を説明した。"
             },
             {
               "en": "It covered the cost of her new laces.",
@@ -2304,11 +2304,11 @@
               "ja": "エプロン。"
             },
             {
-              "en": "A packed lunch",
-              "ja": "弁当。"
+              "en": "A packed lunch for the break",
+              "ja": "休憩時間に食べる弁当。"
             },
             {
-              "en": "A printed recipe",
+              "en": "A printed copy of the recipes",
               "ja": "印刷したレシピ。"
             },
             {
@@ -2532,8 +2532,8 @@
           "explanation": "the service is still being tested と、まだ試験運行中であることを挙げています。",
           "choices": [
             {
-              "en": "The number of riders is growing.",
-              "ja": "乗客の数が増えているから。"
+              "en": "The number of riders is growing every week.",
+              "ja": "乗客の数が毎週増えているから。"
             },
             {
               "en": "Her shift will soon change.",
@@ -2544,8 +2544,8 @@
               "ja": "まだ試験期間中だから。"
             },
             {
-              "en": "Taxi fares have just gone up.",
-              "ja": "タクシー料金が上がったばかりだから。"
+              "en": "Taxi fares in the city have just gone up.",
+              "ja": "市内のタクシー料金が上がったばかりだから。"
             }
           ],
           "answer": 2
@@ -2564,8 +2564,8 @@
           "explanation": "former fish cannery と、以前は魚の缶詰工場だったと書かれています。",
           "choices": [
             {
-              "en": "It is next to a train station.",
-              "ja": "鉄道の駅の隣にある。"
+              "en": "It is a short walk from a train station.",
+              "ja": "鉄道の駅から歩いてすぐの所にある。"
             },
             {
               "en": "It has three floors.",
@@ -2664,12 +2664,12 @@
           "explanation": "水曜日はテーブルを配達するため都合が悪いと書いています。",
           "choices": [
             {
-              "en": "View an available unit",
-              "ja": "空き部屋を見学する。"
+              "en": "View one of the available units",
+              "ja": "空いている部屋の1つを見学する。"
             },
             {
-              "en": "Sign a one-year lease",
-              "ja": "1年契約に署名する。"
+              "en": "Sign a lease for one full year",
+              "ja": "丸1年の賃貸契約に署名する。"
             },
             {
               "en": "Put up a sign",

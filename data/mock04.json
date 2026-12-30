@@ -492,8 +492,8 @@
               "ja": "カフェが毎週のコーヒー注文を取り消したこと。"
             },
             {
-              "en": "Several beverage kegs were damaged in storage.",
-              "ja": "飲料用の樽が複数、保管中に破損したこと。"
+              "en": "Several beverage kegs were damaged during overnight storage.",
+              "ja": "飲料用の樽が複数、夜間の保管中に破損したこと。"
             },
             {
               "en": "A driver called in sick before his shift.",
@@ -509,8 +509,8 @@
           "explanation": "ケンジが2時の病院配送後に使わせてくれる断熱貨物トラックを借りることに決めています。",
           "choices": [
             {
-              "en": "By renting a small van from an outside agency",
-              "ja": "外部業者から小型バンを借りることによって。"
+              "en": "By renting a small van from an outside agency for the afternoon",
+              "ja": "午後の間だけ外部業者から小型バンを借りることによって。"
             },
             {
               "en": "By postponing the delivery until tomorrow morning",
@@ -521,8 +521,8 @@
               "ja": "2時以降に同僚の断熱トラックを使うことによって。"
             },
             {
-              "en": "By asking the café manager to pick up the order",
-              "ja": "カフェの店長に注文品を取りに来てもらうことによって。"
+              "en": "By asking the café manager to come and pick up the kegs herself",
+              "ja": "カフェの店長に自分で樽を取りに来てもらうことによって。"
             }
           ],
           "answer": 2
@@ -702,11 +702,11 @@
               "ja": "温室で写真家と会う。"
             },
             {
-              "en": "Order paper samples from a new vendor",
-              "ja": "新しい業者に紙見本を注文する。"
+              "en": "Order paper samples from a new printing vendor",
+              "ja": "新しい印刷業者に紙見本を注文する。"
             },
             {
-              "en": "Present the revised map to the board",
+              "en": "Present the revised map to the board of directors",
               "ja": "修正後の地図を理事会に提示する。"
             },
             {
@@ -780,8 +780,8 @@
           "explanation": "バックルームから新品を持ってきて保証開始日を更新すると述べています。",
           "choices": [
             {
-              "en": "Order a replacement dial from the factory",
-              "ja": "工場から交換用ダイヤルを取り寄せる。"
+              "en": "Order a replacement dial directly from the factory",
+              "ja": "工場から交換用ダイヤルを直接取り寄せる。"
             },
             {
               "en": "Fetch a new unit and update the warranty date",
@@ -792,8 +792,8 @@
               "ja": "他店舗に電話して在庫数を確認する。"
             },
             {
-              "en": "Test the defective oven in the repair bay",
-              "ja": "修理スペースで故障したオーブンを検証する。"
+              "en": "Test the defective oven in the store's repair bay",
+              "ja": "店の修理スペースで故障したオーブンを検証する。"
             }
           ],
           "answer": 1
@@ -866,12 +866,12 @@
               "ja": "部署全体の業績評価。"
             },
             {
-              "en": "A final sign-off meeting with clients",
-              "ja": "顧客との最終承認会議。"
+              "en": "A final sign-off meeting with payroll clients",
+              "ja": "給与業務の顧客との最終承認会議。"
             },
             {
-              "en": "A full shutdown of the old server",
-              "ja": "旧サーバーの完全停止。"
+              "en": "A complete shutdown of the old payroll server",
+              "ja": "旧給与サーバーの完全停止。"
             },
             {
               "en": "A practice session for two new employees",
@@ -988,8 +988,8 @@
               "ja": "新たな政府の研究助成金。"
             },
             {
-              "en": "Faster approval for commercial permits",
-              "ja": "商業用許可の承認迅速化。"
+              "en": "Faster approval of permits for commercial projects",
+              "ja": "商業プロジェクト用許可の承認迅速化。"
             }
           ],
           "answer": 0
@@ -1001,8 +1001,8 @@
           "explanation": "現場チームへの配送時間を短縮するため、2か所目の地域倉庫を開設すると説明しています。",
           "choices": [
             {
-              "en": "To manufacture battery units locally",
-              "ja": "バッテリーを現地製造するため。"
+              "en": "To manufacture battery units for local customers",
+              "ja": "地元の顧客向けにバッテリーを製造するため。"
             },
             {
               "en": "To house a new customer call center",
@@ -1013,7 +1013,7 @@
               "ja": "設置チームへの配送を早めるため。"
             },
             {
-              "en": "To host public product demonstrations",
+              "en": "To host product demonstrations for the general public",
               "ja": "一般向けの製品実演会を開くため。"
             }
           ],
@@ -1026,16 +1026,16 @@
           "explanation": "スタッフポータルで公開される年次の安全再認定講座を完了する必要があります。",
           "choices": [
             {
-              "en": "Submit updated vehicle mileage logs",
-              "ja": "最新の車両走行記録を提出する。"
+              "en": "Submit updated mileage logs for all company vehicles",
+              "ja": "全社用車の最新の走行記録を提出する。"
             },
             {
               "en": "Complete an online safety recertification course",
               "ja": "オンラインの安全再認定講座を修了する。"
             },
             {
-              "en": "Attend an in-person tour of the Bayside site",
-              "ja": "ベイサイド拠点の現地見学会に参加する。"
+              "en": "Attend an in-person tour of the new Bayside warehouse",
+              "ja": "ベイサイドの新倉庫の現地見学会に参加する。"
             },
             {
               "en": "Return outdated tool kits to the main office",
@@ -1112,8 +1112,8 @@
               "ja": "再印刷された封筒の代金を支払うため。"
             },
             {
-              "en": "To extend the store's pickup hours",
-              "ja": "店舗の受取時間を延長してもらうため。"
+              "en": "To ask the store to extend its pickup hours tomorrow",
+              "ja": "明日の店舗の受取時間を延長してもらうため。"
             },
             {
               "en": "To approve a new ink color sample",
@@ -1251,8 +1251,8 @@
               "ja": "旧型急行バスの退役。"
             },
             {
-              "en": "The opening of a new airport terminal",
-              "ja": "新しい空港ターミナルの開業。"
+              "en": "The opening of a new passenger terminal at the airport",
+              "ja": "空港の新しい旅客ターミナルの開業。"
             },
             {
               "en": "The expansion of tap-to-pay to neighborhood lines",
@@ -1817,16 +1817,16 @@
               "ja": "屋上テラスも冬季閉鎖となります。"
             },
             {
-              "en": "New employee badges will be issued next year.",
-              "ja": "新しい社員証は来年発行されます。"
+              "en": "New employee badges will be issued next year to all staff who work in the building.",
+              "ja": "新しい社員証は来年、この建物で働く全職員に発行されます。"
             },
             {
               "en": "Mailroom and package receiving services will continue operating as usual.",
               "ja": "郵便室および荷物受取業務は通常どおり稼働します。"
             },
             {
-              "en": "Parking permits must be renewed at the city hall.",
-              "ja": "駐車許可証は市役所で更新する必要があります。"
+              "en": "Parking permits must be renewed at the city hall by the last business day of the month.",
+              "ja": "駐車許可証は月の最終営業日までに市役所で更新する必要があります。"
             }
           ],
           "answer": 2
@@ -2079,8 +2079,8 @@
           "explanation": "B棟1階の出荷ドックと冷蔵区画は別系統の冷却回路のため影響を受けないと書かれています。",
           "choices": [
             {
-              "en": "The office wing on Building B's upper floors",
-              "ja": "B棟上階のオフィス区画。"
+              "en": "The office wing on Building B's upper floors above the shipping dock",
+              "ja": "出荷ドックの上にあるB棟上階のオフィス区画。"
             },
             {
               "en": "The break room next to the chiller valve",
@@ -2165,12 +2165,12 @@
               "ja": "ラップの大皿1枚と陶器マグ10個。"
             },
             {
-              "en": "Two pitchers of iced tea and lemon wedges",
-              "ja": "アイスティー2ピッチャーとカットレモン。"
+              "en": "Two pitchers of iced tea and a bowl of lemon wedges",
+              "ja": "アイスティー2ピッチャーとカットレモン1鉢。"
             },
             {
-              "en": "Seven folding tables and tablecloths",
-              "ja": "折りたたみテーブル7台とテーブルクロス。"
+              "en": "Seven folding tables with matching white tablecloths",
+              "ja": "折りたたみテーブル7台とそろいの白いテーブルクロス。"
             },
             {
               "en": "A box of assorted pastries for dessert",
@@ -2226,8 +2226,8 @@
               "ja": "ろくろを倍増させ、釉薬室を新設すること。"
             },
             {
-              "en": "Lower weekend workshop tuition by half",
-              "ja": "週末ワークショップの受講料を半額にすること。"
+              "en": "Lower the tuition for weekend beginner workshops by half",
+              "ja": "週末の初心者向けワークショップの受講料を半額にすること。"
             },
             {
               "en": "Host an international ceramics trade fair",
@@ -2400,16 +2400,16 @@
           "explanation": "理事の経営するベーカリーを通じて軽食を別途手配するためと述べています。",
           "choices": [
             {
-              "en": "Her group will eat lunch at a nearby restaurant.",
-              "ja": "近くのレストランで昼食を取る予定だから。"
+              "en": "Her group will eat lunch at a restaurant near the pavilion.",
+              "ja": "会場近くのレストランで昼食を取る予定だから。"
             },
             {
               "en": "The summit will end before noon.",
               "ja": "サミットが正午前に終わるから。"
             },
             {
-              "en": "The pavilion does not allow food inside Cedar Hall.",
-              "ja": "シーダーホール内は飲食禁止だから。"
+              "en": "The pavilion does not allow food or drinks inside Cedar Hall.",
+              "ja": "シーダーホール内は飲食物の持ち込みが禁止だから。"
             },
             {
               "en": "A board member's bakery is supplying the refreshments.",
@@ -2461,16 +2461,16 @@
               "ja": "アルミ製底面の裏に刻印された番号を確認する。"
             },
             {
-              "en": "By weighing the stove on a kitchen scale",
-              "ja": "キッチンスケールでコンロの重さを量る。"
+              "en": "By counting the number of screws on the bottom of the stove",
+              "ja": "コンロの底面にあるねじの数を数える。"
             },
             {
               "en": "By inspecting the color of the brass valve",
               "ja": "真鍮製バルブの色を目視確認する。"
             },
             {
-              "en": "By entering their store receipt number online",
-              "ja": "店舗レシート番号をオンライン入力する。"
+              "en": "By entering their store receipt number on the recall page",
+              "ja": "店舗レシートの番号をリコール用ページに入力する。"
             }
           ],
           "answer": 0
@@ -2589,12 +2589,12 @@
           "explanation": "講師のビクター・オセイ氏に急遽州外での家族の用事が入ったためです。",
           "choices": [
             {
-              "en": "The Media Lab scanners needed repairs.",
-              "ja": "メディアラボのスキャナー修理が必要だったため。"
+              "en": "The scanners in the Media Lab had to be sent out for repairs.",
+              "ja": "メディアラボのスキャナーを修理に出す必要があったため。"
             },
             {
-              "en": "Fewer than five people registered for it.",
-              "ja": "申込者が5名未満だったため。"
+              "en": "Fewer than five people had registered for it by the deadline.",
+              "ja": "締切までの申込者が5名未満だったため。"
             },
             {
               "en": "The instructor has an unexpected family commitment.",

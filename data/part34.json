@@ -270,7 +270,7 @@
    {
     "question": "Why does the man decline the walnut version?",
     "choices": [
-     "It has fewer shelves.",
+     "It has fewer shelves than the oak one.",
      "He wants it to match his desk.",
      "It is too expensive.",
      "He needs it immediately."
@@ -279,7 +279,7 @@
     "explanation_ja": "男性は「机に合わせたいのでオーク材が大事」と言っている。",
     "question_ja": "男性はなぜウォルナット材のものを断っていますか。",
     "choices_ja": [
-     "棚の数が少ないから。",
+     "オーク材のものより棚の数が少ないから。",
      "机に合わせたいから。",
      "値段が高すぎるから。",
      "すぐに必要だから。"
@@ -475,8 +475,8 @@
     "question": "What does the man suggest the woman do until Wednesday?",
     "choices": [
      "Use equipment on other floors",
-     "Order a new machine",
-     "Wait for a technician",
+     "Order a new machine for the third floor",
+     "Wait for a technician to arrive",
      "Print documents at home"
     ],
     "answer": 0,
@@ -484,26 +484,26 @@
     "question_ja": "男性は水曜日まで女性にどうするよう提案していますか。",
     "choices_ja": [
      "他の階の機器を使う",
-     "新しい機械を注文する",
-     "技術者を待つ",
+     "3階用に新しい機械を注文する",
+     "技術者が来るのを待つ",
      "自宅で書類を印刷する"
     ]
    },
    {
     "question": "What will the man do this morning?",
     "choices": [
-     "Call a technician",
+     "Call a technician about the printer",
      "Pick up a part",
-     "Move the printer",
+     "Move the printer to another floor",
      "Post a notice on the machine"
     ],
     "answer": 3,
     "explanation_ja": "男性は「今朝、貼り紙をしておく」と言っている。",
     "question_ja": "男性は今朝何をしますか。",
     "choices_ja": [
-     "技術者に電話する",
+     "プリンターの件で技術者に電話する",
      "部品を受け取りに行く",
-     "プリンターを移動する",
+     "プリンターを別の階に移動する",
      "機械に注意書きを貼る"
     ]
    }
@@ -567,7 +567,7 @@
     "question": "What event are the speakers planning?",
     "choices": [
      "A company anniversary party",
-     "A retirement dinner",
+     "A retirement dinner for a manager",
      "A job fair",
      "A product launch"
     ],
@@ -576,7 +576,7 @@
     "question_ja": "話し手たちはどのような行事を計画していますか。",
     "choices_ja": [
      "会社の記念パーティー",
-     "退職祝いの夕食会",
+     "部長の退職祝いの夕食会",
      "就職フェア",
      "新製品の発表会"
     ]
@@ -586,8 +586,8 @@
     "choices": [
      "Print the invitations",
      "Tell the caterer the number of guests",
-     "Finish the slideshow",
-     "Reserve the venue"
+     "Finish the slideshow about company history",
+     "Reserve the venue for the anniversary party"
     ],
     "answer": 1,
     "explanation_ja": "最初の男性が「金曜までにケータリング業者に人数を伝える必要がある」と言っている。",
@@ -595,15 +595,15 @@
     "choices_ja": [
      "招待状を印刷する",
      "ケータリング業者に人数を伝える",
-     "スライドショーを仕上げる",
-     "会場を予約する"
+     "会社の歴史についてのスライドショーを仕上げる",
+     "記念パーティーの会場を予約する"
     ]
    },
    {
     "question": "What will the first man do today?",
     "choices": [
-     "Create a slideshow",
-     "Visit the venue",
+     "Create a slideshow about the company",
+     "Visit the venue to check the layout",
      "Call the caterer",
      "Ask employees for photographs"
     ],
@@ -611,8 +611,8 @@
     "explanation_ja": "最初の男性は「今日、全社員に写真提出のリマインドを送る」と述べている。",
     "question_ja": "1人目の男性は今日何をしますか。",
     "choices_ja": [
-     "スライドショーを作成する",
-     "会場を訪れる",
+     "会社についてのスライドショーを作成する",
+     "会場を訪れて配置を確認する",
      "ケータリング業者に電話する",
      "従業員に写真の提出を依頼する"
     ]
@@ -809,7 +809,7 @@
      "Inform the kitchen about dietary needs",
      "Send a menu by mail",
      "Ask the friend to call back",
-     "Move the group to a larger room"
+     "Move the group to a larger dining room upstairs"
     ],
     "answer": 0,
     "explanation_ja": "男性は「厨房に伝え、シェフが適した料理を用意する」と言っている。",
@@ -818,7 +818,7 @@
      "食事制限について厨房に伝える",
      "メニューを郵送する",
      "友人に折り返し電話するよう頼む",
-     "団体をもっと広い部屋に移す"
+     "団体を上の階のもっと広い食事室に移す"
     ]
    }
   ]
@@ -909,8 +909,8 @@
     "question": "What will the man do tomorrow?",
     "choices": [
      "Buy a new sink",
-     "Meet the woman at her office",
-     "Repair the faucet himself",
+     "Meet the woman at her office in the morning",
+     "Repair the kitchen faucet by himself",
      "Let the plumber into the apartment"
     ],
     "answer": 3,
@@ -918,8 +918,8 @@
     "question_ja": "男性は明日何をしますか。",
     "choices_ja": [
      "新しい流し台を購入する",
-     "女性の職場で会う",
-     "自分で蛇口を修理する",
+     "午前中に女性の職場で会う",
+     "自分で台所の蛇口を修理する",
      "配管工を部屋に入れる"
     ]
    }
@@ -993,26 +993,26 @@
     "question": "Why does the man want to make the change?",
     "choices": [
      "The ovens will be repaired soon.",
-     "Ingredients now arrive earlier.",
+     "Ingredients now arrive earlier than they did last month.",
      "Customers from a nearby building want bread in the morning.",
-     "A competing bakery has closed."
+     "A competing bakery on the same street has recently closed down."
     ],
     "answer": 2,
     "explanation_ja": "隣のオフィスビルの人々が8時前にパンを求めていると説明している。",
     "question_ja": "男性はなぜ変更したいのですか。",
     "choices_ja": [
      "オーブンがまもなく修理されるから。",
-     "材料が以前より早く届くようになったから。",
+     "材料が先月より早く届くようになったから。",
      "近くのビルの客が朝にパンを求めているから。",
-     "競合のパン屋が閉店したから。"
+     "同じ通りの競合のパン屋が最近閉店したから。"
     ]
    },
    {
     "question": "What will the man probably do next?",
     "choices": [
      "Fix an oven",
-     "Call the office tower",
-     "Order more flour",
+     "Call the office tower about its opening hours",
+     "Order more flour for the morning shift",
      "Speak with a coworker about his schedule"
     ],
     "answer": 3,
@@ -1020,8 +1020,8 @@
     "question_ja": "男性は次に何をすると考えられますか。",
     "choices_ja": [
      "オーブンを修理する",
-     "オフィスビルに電話する",
-     "小麦粉を追加注文する",
+     "オフィスビルに開館時間について電話する",
+     "朝のシフト用に小麦粉を追加注文する",
      "同僚の勤務予定について話をする"
     ]
    }
@@ -1083,7 +1083,7 @@
      "To sign up for a new course",
      "To request a refund",
      "To ask about a class she registered for",
-     "To complain about an instructor"
+     "To complain about an instructor's teaching style"
     ],
     "answer": 2,
     "explanation_ja": "登録した土曜の陶芸教室の件で電話していると冒頭で述べている。",
@@ -1092,7 +1092,7 @@
      "新しい講座に申し込むため",
      "返金を依頼するため",
      "申し込んだ教室について尋ねるため",
-     "講師について苦情を言うため"
+     "講師の教え方について苦情を言うため"
     ]
    },
    {
@@ -1117,7 +1117,7 @@
     "question": "What does the woman decide to do?",
     "choices": [
      "Cancel her membership",
-     "Attend the Sunday class",
+     "Attend the pottery class on Sunday instead",
      "Join the waiting list",
      "Accept a credit for a future month"
     ],
@@ -1126,9 +1126,9 @@
     "question_ja": "女性は何をすることにしましたか。",
     "choices_ja": [
      "会員資格を解約する",
-     "日曜日の教室に参加する",
+     "代わりに日曜日の陶芸教室に参加する",
      "キャンセル待ちリストに入る",
-     "来月分のクレジットを受け取る"
+     "今後の月分のクレジットを受け取る"
     ]
    }
   ]
@@ -1187,7 +1187,7 @@
     "question": "Why does the man want a different tent?",
     "choices": [
      "It costs too much.",
-     "It was damaged in the rain.",
+     "It was damaged in the rain during his last trip.",
      "The one he has is too heavy to carry far.",
      "It is the wrong color."
     ],
@@ -1196,7 +1196,7 @@
     "question_ja": "男性はなぜ別のテントがほしいのですか。",
     "choices_ja": [
      "値段が高すぎるから。",
-     "雨で破損したから。",
+     "前回の旅行中に雨で破損したから。",
      "持っているものは重すぎて遠くまで運べないから。",
      "色が違うから。"
     ]
@@ -1399,36 +1399,36 @@
     "question": "What are the speakers mainly discussing?",
     "choices": [
      "Reducing a library budget",
-     "Extending library hours",
+     "Extending library hours during exams",
      "Installing new equipment in a library",
-     "Hiring additional library staff"
+     "Hiring additional library staff for the summer"
     ],
     "answer": 2,
     "explanation_ja": "セルフ貸出機の設置と配置換えが話題。",
     "question_ja": "話し手たちは主に何について話していますか。",
     "choices_ja": [
      "図書館の予算削減",
-     "図書館の開館時間の延長",
+     "試験期間中の図書館の開館時間の延長",
      "図書館への新しい機器の設置",
-     "図書館職員の追加採用"
+     "夏に向けた図書館職員の追加採用"
     ]
    },
    {
     "question": "Where will the photocopier be moved?",
     "choices": [
-     "Near the reference desk",
+     "Near the reference desk on the first floor",
      "Beside the entrance",
      "Next to the study rooms upstairs",
-     "Into a storage room"
+     "Into a storage room behind the entrance"
     ],
     "answer": 2,
     "explanation_ja": "「2階の自習室の隣に移す」と述べている。",
     "question_ja": "コピー機はどこに移されますか。",
     "choices_ja": [
-     "レファレンスデスクの近く",
+     "1階のレファレンスデスクの近く",
      "入口のそば",
      "2階の自習室の隣",
-     "倉庫"
+     "入口の奥にある倉庫"
     ]
    },
    {
@@ -1436,8 +1436,8 @@
     "choices": [
      "Volunteers will take an exam.",
      "A technician will show how to use the machines.",
-     "New signs will be printed.",
-     "The library will close for repairs."
+     "New signs will be printed for the study rooms.",
+     "The library will close for repairs to its power cable."
     ],
     "answer": 1,
     "explanation_ja": "月曜に業者の技術者が実演に来ると言っている。",
@@ -1445,8 +1445,8 @@
     "choices_ja": [
      "ボランティアが試験を受ける。",
      "技術者が機械の使い方を実演する。",
-     "新しい案内表示が印刷される。",
-     "図書館が修理のため休館する。"
+     "自習室用の新しい案内表示が印刷される。",
+     "図書館が電源ケーブルの修理のため休館する。"
     ]
    }
   ]
@@ -1506,7 +1506,7 @@
     "choices": [
      "Whether to continue considering a job applicant",
      "How to revise a job description",
-     "How to train a new employee",
+     "How to train a new employee on an inventory system",
      "Which supplier to choose"
     ],
     "answer": 0,
@@ -1515,25 +1515,25 @@
     "choices_ja": [
      "応募者の選考を継続するかどうか",
      "職務内容説明書をどう改訂するか",
-     "新入社員をどう教育するか",
+     "新入社員に在庫管理システムをどう教えるか",
      "どの仕入先を選ぶか"
     ]
    },
    {
     "question": "What does the man imply when he says, \"you can't teach attitude\"?",
     "choices": [
-     "He wants to change the interview questions.",
+     "He wants to change the interview questions to focus on work experience.",
      "He values the candidate's personal qualities over missing experience.",
-     "He thinks the candidate needs more training.",
+     "He thinks the candidate needs more training before the second interview.",
      "He doubts the references are honest."
     ],
     "answer": 1,
     "explanation_ja": "医療経験の不足があっても、人柄・姿勢を重視して進めるべきだという含意。",
     "question_ja": "男性が「姿勢は教えられない」と言う際、何をほのめかしていますか。",
     "choices_ja": [
-     "面接の質問を変えたい。",
+     "面接の質問を職務経験中心に変えたい。",
      "経験不足よりも候補者の人柄を重視している。",
-     "候補者にはさらなる研修が必要だと考えている。",
+     "2次面接の前に、候補者にはさらなる研修が必要だと考えている。",
      "推薦者の話が正直ではないと疑っている。"
     ]
    },
@@ -1541,8 +1541,8 @@
     "question": "What will the woman probably do next?",
     "choices": [
      "Visit the hospital",
-     "Call the references again",
-     "Prepare a contract",
+     "Call the references again to check his experience",
+     "Prepare a contract with a hospital supplier",
      "Contact the applicant about an interview"
     ],
     "answer": 3,
@@ -1550,8 +1550,8 @@
     "question_ja": "女性は次に何をすると考えられますか。",
     "choices_ja": [
      "病院を訪問する",
-     "推薦者に再度電話する",
-     "契約書を準備する",
+     "推薦者に再度電話して彼の経験を確認する",
+     "病院の仕入先との契約書を準備する",
      "応募者に面接について連絡する"
     ]
    }
@@ -1608,8 +1608,8 @@
     "choices": [
      "A projector is broken.",
      "Bad weather is expected for an outdoor event.",
-     "A permit was denied.",
-     "Ticket sales are low."
+     "A permit for the event was denied.",
+     "Ticket sales are low for the volleyball tournament."
     ],
     "answer": 1,
     "explanation_ja": "屋外イベントの日に大雨の予報が出ている。",
@@ -1617,16 +1617,16 @@
     "choices_ja": [
      "プロジェクターが壊れている。",
      "屋外行事に悪天候が予想されている。",
-     "許可が下りなかった。",
-     "チケットの売れ行きが悪い。"
+     "行事の許可が下りなかった。",
+     "バレーボール大会のチケットの売れ行きが悪い。"
     ]
    },
    {
     "question": "Why can the speakers not use the school gym?",
     "choices": [
      "It is being cleaned.",
-     "It is far from the town.",
-     "It is too small.",
+     "It is far from the center of town.",
+     "It is too small to hold the expected audience.",
      "It is already being used by another group."
     ],
     "answer": 3,
@@ -1634,8 +1634,8 @@
     "question_ja": "話し手たちはなぜ学校の体育館を使えませんか。",
     "choices_ja": [
      "清掃中だから。",
-     "町から遠いから。",
-     "狭すぎるから。",
+     "町の中心部から遠いから。",
+     "見込まれる観客を収容するには狭すぎるから。",
      "すでに別の団体が使用するから。"
     ]
    },
@@ -1645,7 +1645,7 @@
      "Reserve the gym",
      "Borrow a projector",
      "Revise some promotional materials",
-     "Contact the volunteers"
+     "Contact the volunteers about the new schedule"
     ],
     "answer": 2,
     "explanation_ja": "「今夜チラシを直す」と言っている。",
@@ -1654,7 +1654,7 @@
      "体育館を予約する",
      "プロジェクターを借りる",
      "宣伝用の資料を修正する",
-     "ボランティアに連絡する"
+     "新しい予定についてボランティアに連絡する"
     ]
    }
   ]
@@ -1717,8 +1717,8 @@
     "question": "What problem does the man have?",
     "choices": [
      "His shirts have the wrong logo color.",
-     "The shirts are the wrong size.",
-     "His order has not arrived.",
+     "The shirts are the wrong size for the runners.",
+     "His order has not arrived at the shop yet.",
      "He was charged twice."
     ],
     "answer": 0,
@@ -1726,8 +1726,8 @@
     "question_ja": "男性はどのような問題を抱えていますか。",
     "choices_ja": [
      "シャツのロゴの色が違う。",
-     "シャツのサイズが違う。",
-     "注文品が届いていない。",
+     "シャツのサイズがランナーに合っていない。",
+     "注文品がまだ店に届いていない。",
      "二重に請求された。"
     ]
    },
@@ -1735,36 +1735,36 @@
     "question": "What will the shop do for the man?",
     "choices": [
      "Reprint the shirts and deliver them at no cost",
-     "Send the shirts to the race site",
+     "Send the shirts to the race site on Sunday morning",
      "Change the order form",
-     "Give him a partial refund"
+     "Give him a partial refund for the delay"
     ],
     "answer": 0,
     "explanation_ja": "金曜正午までに刷り直し、無料で配達すると申し出ている。",
     "question_ja": "店は男性のために何をしますか。",
     "choices_ja": [
      "シャツを刷り直し、無料で配達する",
-     "シャツをレース会場へ送る",
+     "日曜日の朝にシャツをレース会場へ送る",
      "注文書を変更する",
-     "一部を返金する"
+     "遅れに対して一部を返金する"
     ]
    },
    {
     "question": "What will the man most likely be asked to confirm?",
     "choices": [
-     "Which logo design he prefers",
+     "Which logo design he prefers for the shirts",
      "Where the shirts should be delivered",
      "When the race begins",
-     "How many shirts he wants"
+     "How many shirts he wants to have reprinted"
     ],
     "answer": 1,
     "explanation_ja": "最後に、カーラが住所を確認すると言っている。",
     "question_ja": "男性は何を確認するよう求められると考えられますか。",
     "choices_ja": [
-     "どのロゴデザインが好みか",
+     "シャツにどのロゴデザインが好みか",
      "シャツをどこに配達するか",
      "レースがいつ始まるか",
-     "シャツを何枚ほしいか"
+     "シャツを何枚刷り直してほしいか"
     ]
    }
   ]
@@ -1822,8 +1822,8 @@
    {
     "question": "What event is the man planning?",
     "choices": [
-     "A wedding reception",
-     "A business lunch",
+     "A wedding reception for one of his relatives",
+     "A business lunch with some new clients",
      "A birthday party",
      "A farewell dinner for a retiring colleague"
     ],
@@ -1831,8 +1831,8 @@
     "explanation_ja": "「退職祝いの夕食」と言っている。",
     "question_ja": "男性はどのような行事を計画していますか。",
     "choices_ja": [
-     "結婚披露宴",
-     "ビジネスランチ",
+     "親戚の結婚披露宴",
+     "新しい顧客とのビジネスランチ",
      "誕生日パーティー",
      "退職する同僚の送別夕食会"
     ]
@@ -1840,7 +1840,7 @@
    {
     "question": "What does the man mean when he says, \"I'd rather not freeze my guests\"?",
     "choices": [
-     "He is worried about the food.",
+     "He is worried about the food being served cold.",
      "He wants colder drinks.",
      "He prefers a later time.",
      "He does not want to use the garden room."
@@ -1849,7 +1849,7 @@
     "explanation_ja": "暖房が不十分なガーデンルームを避けたいという意味。",
     "question_ja": "男性が「招待客を凍えさせたくはありません」と言う際、何を意味していますか。",
     "choices_ja": [
-     "料理を心配している。",
+     "料理が冷めた状態で出されることを心配している。",
      "もっと冷たい飲み物がほしい。",
      "もっと遅い時間を希望している。",
      "ガーデンルームを使いたくない。"
@@ -1859,7 +1859,7 @@
     "question": "What does the woman ask the man to do by Wednesday?",
     "choices": [
      "Send a list of vegetarian guests",
-     "Pay a deposit",
+     "Pay a deposit to hold the table in the main dining area",
      "Tell the restaurant the final number of guests",
      "Choose the main dishes"
     ],
@@ -1868,7 +1868,7 @@
     "question_ja": "女性は水曜日までに男性に何をするよう求めていますか。",
     "choices_ja": [
      "ベジタリアンの招待客の一覧を送る",
-     "手付金を支払う",
+     "メインダイニングの席を確保するために手付金を支払う",
      "レストランに最終的な人数を伝える",
      "メインの料理を選ぶ"
     ]
@@ -1930,8 +1930,8 @@
     "choices": [
      "Her supplier has closed.",
      "Some cooling equipment is not working.",
-     "Her truck will not start.",
-     "A festival was canceled."
+     "Her truck will not start on cold mornings.",
+     "A festival was canceled at the last minute."
     ],
     "answer": 1,
     "explanation_ja": "フードトラックの冷蔵庫が冷えなくなったと述べている。",
@@ -1939,8 +1939,8 @@
     "choices_ja": [
      "仕入先が閉まってしまった。",
      "冷却機器が動かない。",
-     "トラックのエンジンがかからない。",
-     "フェスティバルが中止になった。"
+     "寒い朝にトラックのエンジンがかからない。",
+     "フェスティバルが直前になって中止になった。"
     ]
    },
    {
@@ -2035,8 +2035,8 @@
     "question": "Why is the woman asking the man for help?",
     "choices": [
      "She is feeling sick.",
-     "Her flight has been delayed.",
-     "She has not finished her slides.",
+     "Her flight has been delayed until Thursday evening.",
+     "She has not finished her slides for the presentation.",
      "A family event conflicts with a client meeting."
     ],
     "answer": 3,
@@ -2044,8 +2044,8 @@
     "question_ja": "女性はなぜ男性に助けを求めていますか。",
     "choices_ja": [
      "体調が悪いから。",
-     "便が遅れているから。",
-     "スライドが完成していないから。",
+     "便が木曜日の夕方まで遅れているから。",
+     "プレゼンテーションのスライドが完成していないから。",
      "家族の行事が顧客との会議と重なっているから。"
     ]
    },
@@ -2071,7 +2071,7 @@
     "question": "What will the woman probably do tonight?",
     "choices": [
      "Reserve a video conference room.",
-     "Attend her daughter's rehearsal.",
+     "Attend her daughter's rehearsal for the concert.",
      "Send an explanation of the pricing details.",
      "Call the client directly."
     ],
@@ -2080,7 +2080,7 @@
     "question_ja": "女性は今夜何をすると考えられますか。",
     "choices_ja": [
      "ビデオ会議室を予約する",
-     "娘のリハーサルに出席する",
+     "娘の演奏会のリハーサルに出席する",
      "価格の詳細についての説明を送る",
      "顧客に直接電話する"
     ]
@@ -2266,7 +2266,7 @@
     "choices": [
      "She prefers not to rest overnight while traveling.",
      "The tickets are sold out.",
-     "It arrives too late for the conference.",
+     "It arrives too late for the opening of the conference.",
      "It costs more than flying."
     ],
     "answer": 0,
@@ -2275,7 +2275,7 @@
     "choices_ja": [
      "移動中に夜を過ごすのを避けたいから。",
      "切符が売り切れているから。",
-     "会議に間に合わない時間に着くから。",
+     "会議の開会に間に合わない時間に着くから。",
      "飛行機より高いから。"
     ]
    },
@@ -2284,7 +2284,7 @@
     "choices": [
      "Submit the expense form",
      "Search for a hotel within a price limit",
-     "Contact the conference organizers",
+     "Contact the conference organizers about the venue",
      "Buy airline tickets"
     ],
     "answer": 1,
@@ -2293,7 +2293,7 @@
     "choices_ja": [
      "経費申請書を提出する",
      "価格上限内のホテルを探す",
-     "会議の主催者に連絡する",
+     "会場について会議の主催者に連絡する",
      "航空券を購入する"
     ]
    }
@@ -2352,18 +2352,18 @@
    {
     "question": "What does the woman want to do?",
     "choices": [
-     "Cancel a reservation",
+     "Cancel a reservation for a party",
      "Book a space for a celebration",
-     "Sign up for a class",
+     "Sign up for a class at the center",
      "Hold a job fair"
     ],
     "answer": 1,
     "explanation_ja": "退職パーティーのために部屋を予約したいと述べている。",
     "question_ja": "女性は何をしたいと思っていますか。",
     "choices_ja": [
-     "予約をキャンセルする",
+     "パーティーの予約をキャンセルする",
      "お祝いの会のために会場を予約する",
-     "講座に申し込む",
+     "センターの講座に申し込む",
      "就職フェアを開催する"
     ]
    },
@@ -2372,7 +2372,7 @@
     "choices": [
      "She does not want to hold a party.",
      "The room's closing time may not suit her event.",
-     "She wants to arrive earlier.",
+     "She wants to arrive earlier to decorate the room.",
      "She is unsure about the date."
     ],
     "answer": 1,
@@ -2381,7 +2381,7 @@
     "choices_ja": [
      "パーティーを開きたくない。",
      "部屋の閉館時間が行事に合わないかもしれない。",
-     "もっと早く到着したい。",
+     "部屋の飾り付けをするためにもっと早く到着したい。",
      "日付に自信がない。"
     ]
    },
@@ -2500,8 +2500,8 @@
     "choices": [
      "Send a notice about a sign-up deadline",
      "Count seats at the park",
-     "Pay the deposit to the park",
-     "Call the caterer"
+     "Pay the deposit to the park for the pavilion",
+     "Call the caterer about the menu"
     ],
     "answer": 0,
     "explanation_ja": "announcement を書いて午後に送ると言っている。",
@@ -2509,8 +2509,8 @@
     "choices_ja": [
      "申込期限についてのお知らせを送る",
      "公園の座席数を数える",
-     "公園に手付金を支払う",
-     "ケータリング業者に電話する"
+     "公園にパビリオンの手付金を支払う",
+     "メニューについてケータリング業者に電話する"
     ]
    }
   ]
@@ -2604,8 +2604,8 @@
    {
     "question": "What will the man probably do next?",
     "choices": [
-     "Show her the top-floor suite",
-     "Call the festival organizers",
+     "Show her the top-floor suite facing the street",
+     "Call the festival organizers about the noise",
      "Change the booking and prepare a key card",
      "Refund her first night"
     ],
@@ -2613,8 +2613,8 @@
     "explanation_ja": "I'll update your reservation and have your key card ready と言っている。",
     "question_ja": "男性は次に何をすると考えられますか。",
     "choices_ja": [
-     "最上階のスイートを案内する",
-     "フェスティバルの主催者に電話する",
+     "通りに面した最上階のスイートを案内する",
+     "騒音についてフェスティバルの主催者に電話する",
      "予約を変更し、カードキーを準備する",
      "1泊目を返金する"
     ]
@@ -2711,18 +2711,18 @@
     "question": "What will the man probably do next?",
     "choices": [
      "Ask for a refund",
-     "Return on Friday",
+     "Return on Friday to pick up the laptop",
      "Have a drink nearby while he waits",
-     "Buy a new laptop"
+     "Buy a new laptop with a longer warranty"
     ],
     "answer": 2,
     "explanation_ja": "I'll wait nearby and get a coffee と言っている。",
     "question_ja": "男性は次に何をすると考えられますか。",
     "choices_ja": [
      "返金を求める",
-     "金曜日に再来店する",
+     "金曜日にノートパソコンを受け取りに再来店する",
      "待つ間に近くで飲み物を飲む",
-     "新しいノートパソコンを買う"
+     "保証期間のより長い新しいノートパソコンを買う"
     ]
    }
   ]
@@ -3091,7 +3091,7 @@
     "question": "What is the man arranging?",
     "choices": [
      "Transportation for a business trip",
-     "A hotel stay for a vacation",
+     "A hotel stay for a vacation in Port Alder",
      "A flight to a conference",
      "A rental car for a family"
     ],
@@ -3100,7 +3100,7 @@
     "question_ja": "男性は何を手配していますか。",
     "choices_ja": [
      "出張のための交通手段",
-     "休暇のためのホテル宿泊",
+     "ポート・オルダーでの休暇のためのホテル宿泊",
      "会議に向かうための飛行機",
      "家族のためのレンタカー"
     ]
@@ -3326,7 +3326,7 @@
     "choices": [
      "A seating area is too small.",
      "A projector is not working properly.",
-     "A roof needs to be repaired.",
+     "A roof needs to be repaired before the festival.",
      "A door is locked."
     ],
     "answer": 1,
@@ -3335,7 +3335,7 @@
     "choices_ja": [
      "客席エリアが狭すぎる。",
      "プロジェクターが正常に動作していない。",
-     "屋根の修理が必要である。",
+     "映画祭の前に屋根の修理が必要である。",
      "ドアに鍵がかかっている。"
     ]
    },
@@ -3344,7 +3344,7 @@
     "choices": [
      "Seating layouts for two possible theaters",
      "A reminder text to volunteers",
-     "An order form for a projector part",
+     "An order form for a replacement projector part",
      "A list of confirmed documentaries"
     ],
     "answer": 0,
@@ -3353,7 +3353,7 @@
     "choices_ja": [
      "2つの劇場の可能性に備えた座席配置図",
      "ボランティアへの確認のテキストメッセージ",
-     "プロジェクター部品の注文書",
+     "プロジェクターの交換部品の注文書",
      "上映が確定したドキュメンタリーの一覧"
     ]
    }
@@ -4272,19 +4272,19 @@
    {
     "question": "What are listeners invited to do?",
     "choices": [
-     "Apply for a parking permit",
+     "Apply for a new employee parking permit",
      "Attend a safety training",
      "Sign a card for a retiring colleague",
-     "Order lunch online"
+     "Order lunch online for Friday's event"
     ],
     "answer": 2,
     "explanation_ja": "最後に、退職するドーソンさんのカードに署名したい人はテーブルにあると案内している。",
     "question_ja": "聞き手は何をするよう勧められていますか。",
     "choices_ja": [
-     "駐車許可証を申請する",
+     "新しい従業員用駐車許可証を申請する",
      "安全研修を受ける",
      "退職する同僚のためにカードに署名する",
-     "オンラインで昼食を注文する"
+     "金曜日の行事の昼食をオンラインで注文する"
     ]
    }
   ]
@@ -4350,19 +4350,19 @@
    {
     "question": "What will happen if Ms. Imura does not respond?",
     "choices": [
-     "The clinic will call again tonight.",
+     "The clinic will call her again later tonight.",
      "The visit will take place at the new time.",
      "She will be charged a fee.",
-     "Her appointment will be cancelled."
+     "Her appointment will be cancelled by the clinic."
     ],
     "answer": 1,
     "explanation_ja": "Otherwise, there is no need to reply とあり、返信なしなら変更後の午後の時間で進む。",
     "question_ja": "イムラさんが返答しなかった場合、どうなりますか。",
     "choices_ja": [
-     "クリニックが今夜もう一度電話する。",
+     "クリニックが今夜遅くにもう一度電話する。",
      "新しい時間に来院することになる。",
      "料金を請求される。",
-     "予約が取り消される。"
+     "クリニックによって予約が取り消される。"
     ]
    }
   ]
@@ -4392,7 +4392,7 @@
    {
     "question": "Where is the announcement most likely being made?",
     "choices": [
-     "At a restaurant",
+     "At a restaurant with outdoor seating",
      "At a hotel",
      "At a home improvement store",
      "At a bank"
@@ -4401,7 +4401,7 @@
     "explanation_ja": "Home and Garden の店で、家具・塗料・棚・レジなどの話から小売店と分かる。",
     "question_ja": "このアナウンスはどこで流されていると考えられますか。",
     "choices_ja": [
-     "レストラン",
+     "屋外席のあるレストラン",
      "ホテル",
      "ホームセンター",
      "銀行"
@@ -4411,7 +4411,7 @@
     "question": "What is being discounted for the next two hours?",
     "choices": [
      "Items for use outside the house",
-     "Paint supplies",
+     "Paint supplies at the back of the store",
      "Store shelving",
      "Packets of flower seeds"
     ],
@@ -4420,7 +4420,7 @@
     "question_ja": "今後2時間、何が値引きされますか。",
     "choices_ja": [
      "屋外で使う品物",
-     "塗料用品",
+     "店の奥にある塗料用品",
      "店の棚",
      "花の種の袋"
     ]
@@ -4507,18 +4507,18 @@
     "question": "What will happen at ten o'clock?",
     "choices": [
      "The station will open.",
-     "The kiosk will close.",
+     "The kiosk near the entrance will close.",
      "More information will be given.",
-     "Tickets will expire."
+     "Tickets for the train will expire."
     ],
     "answer": 2,
     "explanation_ja": "we will provide another update at ten o'clock と述べている。",
     "question_ja": "10時に何が起こりますか。",
     "choices_ja": [
      "駅が開く。",
-     "売店が閉まる。",
+     "入口近くの売店が閉まる。",
      "さらに情報が提供される。",
-     "切符の有効期限が切れる。"
+     "その列車の切符の有効期限が切れる。"
     ]
    }
   ]
@@ -4627,7 +4627,7 @@
     "question": "What is the report mainly about?",
     "choices": [
      "A new television program",
-     "A road construction project",
+     "A road construction project near the coast",
      "A festival schedule",
      "An upcoming change in the weather"
     ],
@@ -4636,7 +4636,7 @@
     "question_ja": "この報道は主に何についてですか。",
     "choices_ja": [
      "新しいテレビ番組",
-     "道路工事計画",
+     "海岸近くの道路工事計画",
      "祭りのスケジュール",
      "天候の今後の変化"
     ]
@@ -4723,18 +4723,18 @@
     "question": "How can customers receive a free router?",
     "choices": [
      "By recommending a friend",
-     "By signing a two-year contract",
+     "By signing a two-year contract for Internet service",
      "By referring to the advertisement when ordering",
-     "By visiting a store"
+     "By visiting a store in the Greenfield area"
     ],
     "answer": 2,
     "explanation_ja": "Mention this advertisement で無料ルーターが付く。",
     "question_ja": "顧客はどうすれば無料のルーターを受け取れますか。",
     "choices_ja": [
      "友人を紹介する",
-     "2年契約を結ぶ",
+     "インターネットサービスの2年契約を結ぶ",
      "注文時にこの広告を伝える",
-     "店舗を訪れる"
+     "グリーンフィールド地区の店舗を訪れる"
     ]
    },
    {
@@ -4879,7 +4879,7 @@
     "question": "What must be completed within the first two weeks?",
     "choices": [
      "A login request",
-     "A benefits form",
+     "An enrollment form for benefits",
      "A safety training session",
      "A client project"
     ],
@@ -4888,7 +4888,7 @@
     "question_ja": "最初の2週間以内に完了しなければならないことは何ですか。",
     "choices_ja": [
      "ログインの申請",
-     "福利厚生の書類",
+     "福利厚生の加入申込書",
      "安全研修の受講",
      "顧客プロジェクト"
     ]
@@ -4975,8 +4975,8 @@
     "question": "What is implied about loan advisors?",
     "choices": [
      "They will contact callers within one business day.",
-     "They work only on weekends.",
-     "They are available at any hour.",
+     "They work only on weekends and public holidays.",
+     "They are available to speak with callers at any hour.",
      "They answer calls immediately."
     ],
     "answer": 0,
@@ -4984,8 +4984,8 @@
     "question_ja": "融資アドバイザーについて何が示唆されていますか。",
     "choices_ja": [
      "1営業日以内に電話をかけてきた人に連絡する。",
-     "週末のみ勤務している。",
-     "いつでも対応できる。",
+     "週末と祝日のみ勤務している。",
+     "いつでも電話をかけてきた人と話すことができる。",
      "電話にすぐ応答する。"
     ]
    }
@@ -5053,18 +5053,18 @@
     "question": "What should Ms. Tanaka do if the new time is inconvenient?",
     "choices": [
      "Phone the speaker before the end of the day",
-     "Visit the store on Saturday",
+     "Visit the furniture store on Saturday morning",
      "Wait for the driver to call",
-     "Send an e-mail next week"
+     "Send an e-mail to the store next week"
     ],
     "answer": 0,
     "explanation_ja": "call me back ... before five p.m. today と言っている。",
     "question_ja": "新しい時間が都合悪い場合、タナカさんはどうすべきですか。",
     "choices_ja": [
      "今日中に話し手に電話をする",
-     "土曜日に店を訪れる",
+     "土曜日の午前中に家具店を訪れる",
      "運転手からの電話を待つ",
-     "来週メールを送る"
+     "来週、店にメールを送る"
     ]
    }
   ]
@@ -5175,7 +5175,7 @@
      "At a farm that produces syrup",
      "At a science museum",
      "At a bakery",
-     "At a cooking school"
+     "At a cooking school for beginners"
     ],
     "answer": 0,
     "explanation_ja": "Maple Farm tour と sugar woods、boiling house から。",
@@ -5184,7 +5184,7 @@
      "シロップを生産する農場",
      "科学博物館",
      "パン屋",
-     "料理学校"
+     "初心者向けの料理学校"
     ]
    },
    {
@@ -5268,8 +5268,8 @@
    {
     "question": "What did Dr. Soto do in Port Alden?",
     "choices": [
-     "She taught at a university",
-     "She managed a harbor business",
+     "She taught urban planning at a university",
+     "She managed a business that operated in the harbor",
      "She wrote a book about fishing",
      "She led a project to transform old buildings"
     ],
@@ -5277,8 +5277,8 @@
     "explanation_ja": "turned an abandoned warehouse district into a public market とある。",
     "question_ja": "ソト博士はポート・オールデンで何をしましたか。",
     "choices_ja": [
-     "大学で教えた",
-     "港湾関連の事業を経営した",
+     "大学で都市計画を教えた",
+     "港で営業する事業を経営した",
      "漁業に関する本を書いた",
      "古い建物を変革するプロジェクトを率いた"
     ]
@@ -5488,7 +5488,7 @@
    {
     "question": "What is the main purpose of the announcement?",
     "choices": [
-     "To introduce a new member of the facilities team",
+     "To introduce a new member of the facilities team to staff",
      "To explain how to order office supplies",
      "To ask staff to reserve meeting rooms",
      "To inform employees about relocating office equipment"
@@ -5497,7 +5497,7 @@
     "explanation_ja": "プリンターの移設と移動中の対応を伝える連絡。",
     "question_ja": "このアナウンスの主な目的は何ですか。",
     "choices_ja": [
-     "施設管理チームの新メンバーを紹介すること",
+     "施設管理チームの新メンバーを社員に紹介すること",
      "事務用品の注文方法を説明すること",
      "会議室の予約をスタッフに求めること",
      "オフィス機器の移設について従業員に知らせること"
@@ -5507,7 +5507,7 @@
     "question": "What should employees do with a large document during the move?",
     "choices": [
      "Wait until the move is finished",
-     "Use the printer in the kitchen",
+     "Use one of the large printers near the kitchen",
      "Ask the mailroom to copy it",
      "Send it to a print shop on a lower level"
     ],
@@ -5516,7 +5516,7 @@
     "question_ja": "移設の間、従業員は大きな書類をどうすべきですか。",
     "choices_ja": [
      "移設が終わるまで待つ",
-     "キッチンのプリンターを使う",
+     "キッチン近くの大型プリンターの1台を使う",
      "郵便室にコピーを頼む",
      "下の階の印刷店に送る"
     ]
@@ -5654,8 +5654,8 @@
     "choices": [
      "A temporary change in train schedules",
      "A lost item",
-     "A new ticket price",
-     "A station renovation plan"
+     "A new ticket price for local trains",
+     "A renovation plan for one of the stations"
     ],
     "answer": 0,
     "explanation_ja": "線路工事による運行ダイヤの変更を案内している。",
@@ -5663,8 +5663,8 @@
     "choices_ja": [
      "列車の時刻表の一時的な変更",
      "落とし物",
-     "新しい運賃",
-     "駅の改装計画"
+     "普通列車の新しい運賃",
+     "駅の1つの改装計画"
     ]
    },
    {
@@ -5688,19 +5688,19 @@
    {
     "question": "What can passengers with tickets for the canceled train do?",
     "choices": [
-     "Get a full refund only",
+     "Collect a full refund at the ticket office",
      "Take another train without paying more",
      "Request a taxi",
-     "Receive a free meal"
+     "Receive a free meal while they wait"
     ],
     "answer": 1,
     "explanation_ja": "運休列車の切符の人は前後の列車に追加料金なしで乗れる。",
     "question_ja": "運休となった列車の切符を持つ乗客は何ができますか。",
     "choices_ja": [
-     "全額払い戻しのみを受ける",
+     "切符売り場で全額の払い戻しを受ける",
      "追加料金なしで別の列車に乗る",
      "タクシーを依頼する",
-     "無料の食事を受け取る"
+     "待っている間に無料の食事を受け取る"
     ]
    }
   ]
@@ -5770,8 +5770,8 @@
    {
     "question": "What will the visitors be able to do at the gift shop?",
     "choices": [
-     "Collect a free vase",
-     "Watch another demonstration",
+     "Collect a free vase made during the demonstration",
+     "Watch another demonstration by one of the museum's artists",
      "Join a longer tour",
      "Receive a small price reduction with their wristbands"
     ],
@@ -5779,8 +5779,8 @@
     "explanation_ja": "売店でリストバンドを見せると割引になる。",
     "question_ja": "見学者はギフトショップで何ができますか。",
     "choices_ja": [
-     "無料の花瓶を受け取る",
-     "別の実演を見る",
+     "実演中に作られた無料の花瓶を受け取る",
+     "美術館のアーティストによる別の実演を見る",
      "より長いツアーに参加する",
      "リストバンドを見せて少し値引きを受ける"
     ]
@@ -5818,7 +5818,7 @@
     "choices": [
      "The opening of a new harbor",
      "A forecast of stormy weekend conditions",
-     "A road construction project",
+     "A road construction project along the coast",
      "A sports event result"
     ],
     "answer": 1,
@@ -5827,26 +5827,26 @@
     "choices_ja": [
      "新しい港の開業",
      "週末の荒れた天候の予報",
-     "道路工事計画",
+     "海岸沿いの道路工事計画",
      "スポーツの試合結果"
     ]
    },
    {
     "question": "Why was the boat parade rescheduled?",
     "choices": [
-     "The harbor will be closed",
+     "The harbor will be closed for repairs on Saturday",
      "A festival ended early",
      "The weather is expected to be better on Sunday",
-     "Too few boats signed up"
+     "Too few boats signed up to take part on Saturday"
     ],
     "answer": 2,
     "explanation_ja": "日曜午後には空が晴れる予報のため、パレードが移された。",
     "question_ja": "ボートパレードが日程変更されたのはなぜですか。",
     "choices_ja": [
-     "港が閉鎖されるから",
+     "土曜日は修理のため港が閉鎖されるから",
      "祭りが早く終わったから",
      "日曜日は天気が良くなる見込みだから",
-     "参加するボートが少なすぎたから"
+     "土曜日に参加を申し込んだボートが少なすぎたから"
     ]
    },
    {
@@ -5854,7 +5854,7 @@
     "choices": [
      "Allow more travel time and avoid the shore road",
      "Drive only at night",
-     "Use the harbor parking lot",
+     "Use the harbor parking lot instead of street parking",
      "Stay home all weekend"
     ],
     "answer": 0,
@@ -5863,7 +5863,7 @@
     "choices_ja": [
      "移動時間に余裕を持ち、海岸沿いの道を避ける",
      "夜間だけ運転する",
-     "港の駐車場を利用する",
+     "路上駐車の代わりに港の駐車場を利用する",
      "週末ずっと家にいる"
     ]
    }
@@ -5998,19 +5998,19 @@
    {
     "question": "What must be done before booking a hotel?",
     "choices": [
-     "Call the portal helpdesk",
+     "Call the help desk for the Expense Portal",
      "Pay a deposit",
      "Get approval from a supervisor",
-     "Upload a receipt"
+     "Upload a photograph of a receipt"
     ],
     "answer": 2,
     "explanation_ja": "ホテル代は予約前に上司の承認が必要。",
     "question_ja": "ホテルを予約する前にしなければならないことは何ですか。",
     "choices_ja": [
-     "ポータルのヘルプデスクに電話する",
+     "経費ポータルのヘルプデスクに電話する",
      "保証金を支払う",
      "上司の承認を得る",
-     "領収書をアップロードする"
+     "領収書の写真をアップロードする"
     ]
    },
    {
@@ -6018,7 +6018,7 @@
     "choices": [
      "Leave for a trip",
      "Complete a practice form in pairs",
-     "Watch a video",
+     "Watch a video about business travel",
      "Log in to the portal alone"
     ],
     "answer": 1,
@@ -6027,7 +6027,7 @@
     "choices_ja": [
      "出張に出発する",
      "ペアで練習用の用紙に記入する",
-     "ビデオを見る",
+     "出張に関するビデオを見る",
      "1人でポータルにログインする"
     ]
    }
@@ -6077,8 +6077,8 @@
     "question": "What will happen on Thursday?",
     "choices": [
      "A production line will be temporarily stopped for equipment work",
-     "A safety inspection will take place",
-     "A training course will begin",
+     "A safety inspector from the regional office will check the work areas",
+     "A training course for forklift operators will begin",
      "Workers will move to a new building"
     ],
     "answer": 0,
@@ -6086,8 +6086,8 @@
     "question_ja": "木曜日に何が起こりますか。",
     "choices_ja": [
      "設備作業のため、生産ラインが一時停止される。",
-     "安全検査が行われる。",
-     "研修コースが始まる。",
+     "地域事務所の安全検査官が作業場所を点検する。",
+     "フォークリフト運転者向けの研修コースが始まる。",
      "作業員が新しい建物に移る。"
     ]
    },
@@ -6172,19 +6172,19 @@
    {
     "question": "Why does the speaker say, \"I know you mentioned that you have to drive a long way to reach us\"?",
     "choices": [
-     "To explain a parking problem",
+     "To explain a problem with parking spaces at the clinic",
      "To suggest the listener move closer",
      "To show she is considerate of the listener's travel",
-     "To recommend a different clinic"
+     "To recommend a different clinic near the listener's home"
     ],
     "answer": 2,
     "explanation_ja": "遠方から来ることを考慮し、到着前に連絡したと続けているので、相手への配慮を示す発言。",
     "question_ja": "話し手が「遠くから車で来なければならないとおっしゃっていましたね」と言うのはなぜですか。",
     "choices_ja": [
-     "駐車場の問題を説明するため",
+     "クリニックの駐車スペースの問題を説明するため",
      "聞き手に引っ越しを勧めるため",
      "聞き手の移動に配慮していることを示すため",
-     "別のクリニックを勧めるため"
+     "聞き手の自宅近くにある別のクリニックを勧めるため"
     ]
    }
   ]
@@ -6292,8 +6292,8 @@
    {
     "question": "What is the speaker doing?",
     "choices": [
-     "Giving farming lessons",
-     "Announcing a book sale",
+     "Giving a lesson on farming methods",
+     "Announcing a sale of a new book",
      "Introducing a guest presenter",
      "Opening a new farm"
     ],
@@ -6301,8 +6301,8 @@
     "explanation_ja": "基調講演者を紹介している。",
     "question_ja": "話し手は何をしていますか。",
     "choices_ja": [
-     "農業の講義をしている",
-     "本の販売を告知している",
+     "農法についての講義をしている",
+     "新しい本の販売を告知している",
      "ゲスト講演者を紹介している",
      "新しい農場を開業している"
     ]
@@ -6330,8 +6330,8 @@
     "choices": [
      "To encourage the audience to stay attentive",
      "To announce a break",
-     "To ask people to leave early",
-     "To apologize for a late start"
+     "To ask people to leave the forum early",
+     "To apologize for starting the event later than planned"
     ],
     "answer": 0,
     "explanation_ja": "疲れを認めつつ聞く価値があると続けているので、聴衆に集中を促す意図。",
@@ -6339,8 +6339,8 @@
     "choices_ja": [
      "聴衆に集中し続けるよう促すため",
      "休憩を告知するため",
-     "人々に早めの退席を求めるため",
-     "開始の遅れを謝罪するため"
+     "人々にフォーラムからの早めの退席を求めるため",
+     "イベントの開始が予定より遅れたことを謝罪するため"
     ]
    }
   ]
@@ -6407,7 +6407,7 @@
     "question": "What will listeners do after the talk?",
     "choices": [
      "Watch a training video",
-     "Repair damaged books",
+     "Repair damaged books in the gray cart",
      "Collect identification badges",
      "Reshelve returned books"
     ],
@@ -6416,7 +6416,7 @@
     "question_ja": "聞き手は話の後に何をしますか。",
     "choices_ja": [
      "研修ビデオを見る",
-     "破損した本を修理する",
+     "灰色のカートにある破損した本を修理する",
      "身分証明用のバッジを受け取る",
      "返却された本を棚に戻す"
     ]
@@ -6468,8 +6468,8 @@
     "choices": [
      "Who the emergency operator is",
      "Where service interruptions are happening",
-     "How much they owe",
-     "When the office reopens"
+     "How much they owe on their monthly statement",
+     "When the office will reopen for business"
     ],
     "answer": 1,
     "explanation_ja": "1を押すと現在の停電状況の案内が聞ける。",
@@ -6477,8 +6477,8 @@
     "choices_ja": [
      "緊急対応オペレーターが誰であるか",
      "サービスの中断が起きている場所",
-     "自分がいくら支払う必要があるか",
-     "事務所がいつ再開するか"
+     "毎月の明細で自分がいくら支払う必要があるか",
+     "事務所がいつ営業を再開するか"
     ]
    },
    {
@@ -6546,7 +6546,7 @@
     "choices": [
      "The head of the employee's department",
      "The president of the company",
-     "The manager of the finance team",
+     "The manager in charge of the finance team",
      "The employee's direct supervisor"
     ],
     "answer": 0,
@@ -6555,7 +6555,7 @@
     "choices_ja": [
      "社員の所属部署の部長",
      "会社の社長",
-     "財務チームのマネージャー",
+     "財務チームを担当するマネージャー",
      "社員の直属の上司"
     ]
    },
@@ -6685,7 +6685,7 @@
      "An author appearance and a change in store layout",
      "A change in the store's opening hours",
      "The opening of a new cafe on the first floor",
-     "A discount on mystery novels and magazines"
+     "A storewide discount on mystery novels and magazines"
     ],
     "answer": 0,
     "explanation_ja": "サイン会の案内と雑誌コーナーの移動が主な内容。",
@@ -6694,7 +6694,7 @@
      "著者のイベントと店内レイアウトの変更",
      "店の営業時間の変更",
      "1階での新しいカフェのオープン",
-     "ミステリー小説と雑誌の割引"
+     "ミステリー小説と雑誌の全店での割引"
     ]
    },
    {
@@ -6720,7 +6720,7 @@
     "choices": [
      "The line will form at the second floor register",
      "Customers without a ticket cannot take part in the signing",
-     "Customers must buy a book before the signing begins",
+     "Customers must buy the new book before the signing event begins",
      "Tickets are sold only to registered members"
     ],
     "answer": 1,
@@ -6729,7 +6729,7 @@
     "choices_ja": [
      "列は2階のレジに作られる",
      "整理券のない客はサイン会に参加できない",
-     "サイン会の開始前に本を購入しなければならない",
+     "サイン会の開始前に新刊を購入しなければならない",
      "整理券は登録会員にのみ販売される"
     ]
    }
@@ -6766,7 +6766,7 @@
     "choices": [
      "To inform travelers about changes affecting a departure",
      "To invite passengers to join a loyalty program",
-     "To announce the cancellation of an overseas flight",
+     "To announce that an overseas flight has been canceled today",
      "To explain how to claim lost luggage"
     ],
     "answer": 0,
@@ -6775,7 +6775,7 @@
     "choices_ja": [
      "旅行者に出発に関わる変更を知らせること",
      "乗客にロイヤリティプログラムへの加入を勧めること",
-     "海外便の欠航を知らせること",
+     "本日の海外便が欠航になったことを知らせること",
      "紛失した荷物の請求方法を説明すること"
     ]
    },
@@ -6881,7 +6881,7 @@
      "Some vehicles will not be allowed on the ferry",
      "Payments for some cars have already been refunded",
      "Certain car reservations could now be for different departure times",
-     "The parking area has been relocated to another terminal"
+     "The parking area for cars has been relocated to another ferry terminal"
     ],
     "answer": 2,
     "explanation_ja": "車の予約の一部は出発時刻が変更されている可能性があり、だから事前確認が必要という意味。",
@@ -6890,7 +6890,7 @@
      "一部の車両はフェリーに乗せられない",
      "一部の車の支払いはすでに返金された",
      "一部の車の予約は別の出発時刻になっている可能性がある",
-     "駐車場が別のターミナルに移された"
+     "車の駐車場が別のフェリーターミナルに移された"
     ]
    }
   ]
@@ -7078,7 +7078,7 @@
     "choices": [
      "To update drivers on a road problem and ways around it",
      "To advertise a new bus company",
-     "To explain why a river is closed to boats",
+     "To explain why part of the river is now closed to all boats",
      "To announce the opening of a new bridge"
     ],
     "answer": 0,
@@ -7087,7 +7087,7 @@
     "choices_ja": [
      "ドライバーに道路の問題と迂回方法を伝えること",
      "新しいバス会社を宣伝すること",
-     "川が船の航行に対して閉鎖されている理由を説明すること",
+     "川の一部が現在すべての船に対して閉鎖されている理由を説明すること",
      "新しい橋の開通を知らせること"
     ]
    },
@@ -7112,8 +7112,8 @@
    {
     "question": "What does the speaker mean when he says, \"it's no shortcut\"?",
     "choices": [
-     "The other bridge is hard to find on a map",
-     "The other bridge is closed to cars",
+     "The other bridge is hard for drivers to find on a map",
+     "The other bridge is closed to cars until noon",
      "The other bridge will not save drivers any time",
      "The other bridge is a more scenic route"
     ],
@@ -7121,8 +7121,8 @@
     "explanation_ja": "\"no shortcut\" は「近道ではない」、つまり迂回路を使っても時間の短縮にはならない、という意味。直前で迂回路を勧めたうえで、期待しすぎないよう注意を促している。",
     "question_ja": "話し手が「it's no shortcut」と言う時、何を意味していますか。",
     "choices_ja": [
-     "もう一方の橋は地図で見つけにくい",
-     "もう一方の橋は車両通行止めである",
+     "もう一方の橋はドライバーが地図で見つけにくい",
+     "もう一方の橋は正午まで車両通行止めである",
      "もう一方の橋でも時間の節約にはならない",
      "もう一方の橋のほうが景色がよい道である"
     ]
@@ -7254,7 +7254,7 @@
    {
     "question": "What did Helen Park do at her previous company?",
     "choices": [
-     "She trained new members of the sales staff",
+     "She trained new members of the international sales staff",
      "She managed the legal department",
      "She headed a team that expanded production overseas",
      "She designed the packaging for products"
@@ -7263,7 +7263,7 @@
     "explanation_ja": "4か国で工場を開設したチームを率いたと述べている。",
     "question_ja": "ヘレン・パークは前の会社で何をしましたか。",
     "choices_ja": [
-     "営業スタッフの新人を研修した",
+     "海外営業スタッフの新人を研修した",
      "法務部門を管理した",
      "海外で生産を拡大するチームを率いた",
      "製品の包装をデザインした"
@@ -7335,7 +7335,7 @@
      "Around ten minutes",
      "A little under thirty minutes",
      "Nearly two hours",
-     "About one hour"
+     "About an hour and fifteen minutes"
     ],
     "answer": 1,
     "explanation_ja": "待ち時間は約25分と述べている。",
@@ -7344,7 +7344,7 @@
      "約10分",
      "30分弱",
      "2時間近く",
-     "約1時間"
+     "約1時間15分"
     ]
    },
    {
@@ -7644,19 +7644,19 @@
    {
     "question": "What problem does the woman report?",
     "choices": [
-     "A part was missing from the box.",
+     "An important part was missing from the box.",
      "The appliance is not working properly.",
      "She was charged twice for it.",
-     "The wrong model was delivered."
+     "The wrong model was delivered to her home."
     ],
     "answer": 1,
     "explanation_ja": "ボウルがぐらつき、モーターから異音がするので、製品の不具合を訴えている。",
     "question_ja": "女性はどのような問題を報告していますか。",
     "choices_ja": [
-     "箱から部品が欠けていた",
+     "箱から重要な部品が欠けていた",
      "器具が正常に動作していない",
      "二重に請求された",
-     "違うモデルが届けられた"
+     "違うモデルが自宅に届けられた"
     ]
    },
    {
@@ -7797,7 +7797,7 @@
      "Send menu choices to the team",
      "Ask for a larger cafeteria room",
      "Request a price estimate from a caterer",
-     "Reserve a table at Luigi's"
+     "Reserve a table at Luigi's for fifteen people"
     ],
     "answer": 2,
     "explanation_ja": "第2の男性は「サンライズ・キッチンに見積もりを取れます」と言い、女性が「お願い」と答えている。メールを送るのは女性。",
@@ -7806,7 +7806,7 @@
      "チームにメニューの選択肢を送る",
      "より広い食堂の部屋を依頼する",
      "仕出し業者に見積もりを依頼する",
-     "ルイジーズのテーブルを予約する"
+     "ルイジーズに15人分のテーブルを予約する"
     ]
    }
   ]
@@ -9058,18 +9058,18 @@
    {
     "question": "What are the speakers preparing for?",
     "choices": [
-     "A budget meeting",
+     "A budget meeting with managers",
      "A job interview",
-     "A product launch",
+     "A product launch in the western region",
      "A presentation for a client"
     ],
     "answer": 3,
     "explanation_ja": "冒頭で 'The client presentation is on Wednesday' と言っている。",
     "question_ja": "話し手たちは何の準備をしていますか。",
     "choices_ja": [
-     "予算会議",
+     "管理職との予算会議",
      "就職面接",
-     "製品の発売",
+     "西部地域での製品の発売",
      "クライアント向けのプレゼンテーション"
     ]
    },
@@ -10546,19 +10546,19 @@
    {
     "question": "What does the speaker mean when he says, \"don't wait until the last minute\"?",
     "choices": [
-     "Shoppers must use the coupon today",
+     "Shoppers must use the coupon by closing time",
      "Shoppers should start checking out soon",
      "The store will open late tomorrow",
-     "The lanes are closing for repairs"
+     "The checkout lanes are closing for repairs"
     ],
     "answer": 1,
     "explanation_ja": "直前で「レジは閉店時間後は開かない」と述べ、8時45分までにレジへ来るよう促している。つまり早めに会計を始めてほしいという意味。",
     "question_ja": "話し手が「don't wait until the last minute」と言うとき、何を意味していますか。",
     "choices_ja": [
-     "買い物客は今日中にクーポンを使わなければならない。",
+     "買い物客は閉店時間までにクーポンを使わなければならない。",
      "買い物客は早めに会計を始めるべきだ。",
      "店は明日遅く開店する。",
-     "レジは修理のため閉鎖される。"
+     "会計レジは修理のため閉鎖される。"
     ]
    }
   ]
@@ -10593,7 +10593,7 @@
     "question": "What is the announcement about?",
     "choices": [
      "A delay caused by equipment trouble",
-     "A cancelled airport service",
+     "A cancelled shuttle bus service to the airport",
      "A station closed for repairs",
      "A change in ticket prices"
     ],
@@ -10602,7 +10602,7 @@
     "question_ja": "このお知らせは何についてですか。",
     "choices_ja": [
      "機器のトラブルによる遅延",
-     "空港サービスの運休",
+     "空港行きシャトルバスの運休",
      "修理のため閉鎖された駅",
      "運賃の変更"
     ]
@@ -10839,18 +10839,18 @@
     "question": "What is being advertised?",
     "choices": [
      "A new car model",
-     "A car repair shop",
+     "A shop that repairs used cars",
      "A weekend sale of used cars",
-     "A car rental service"
+     "A car rental service for travelers"
     ],
     "answer": 2,
     "explanation_ja": "Fall Clearance Sale と every used sedan から中古車の週末セール。",
     "question_ja": "何が宣伝されていますか。",
     "choices_ja": [
      "新型車",
-     "自動車修理工場",
+     "中古車を修理する店",
      "中古車の週末セール",
-     "レンタカーサービス"
+     "旅行者向けのレンタカーサービス"
     ]
    },
    {
@@ -11021,18 +11021,18 @@
     "question": "What are employees told never to do?",
     "choices": [
      "Share links with colleagues",
-     "Set expiration dates on files",
+     "Set expiration dates on links to shared files",
      "Send customer details by personal email",
-     "Store files in the secure system"
+     "Store customer files in the secure system"
     ],
     "answer": 2,
     "explanation_ja": "Never send customer information through personal email が根拠。リンク共有は推奨されている。",
     "question_ja": "従業員は何を決してしないよう言われていますか。",
     "choices_ja": [
      "同僚とリンクを共有する",
-     "ファイルに有効期限を設定する",
+     "共有ファイルへのリンクに有効期限を設定する",
      "顧客情報を個人のメールで送る",
-     "ファイルを安全なシステムに保存する"
+     "顧客ファイルを安全なシステムに保存する"
     ]
    },
    {
@@ -11087,7 +11087,7 @@
      "To recruit managers for a training session",
      "To introduce a new calendar system",
      "To inform staff about upcoming performance meetings",
-     "To announce a change in the review schedule"
+     "To announce a change in the performance review schedule"
     ],
     "answer": 2,
     "explanation_ja": "冒頭で「四半期ごとの人事評価(performance reviews)についてのお知らせ」と述べ、面談の日程や準備を説明している。",
@@ -11096,7 +11096,7 @@
      "研修会のために管理職を募集すること",
      "新しいカレンダーシステムを紹介すること",
      "今後の人事評価面談について社員に知らせること",
-     "評価スケジュールの変更を知らせること"
+     "人事評価のスケジュールの変更を知らせること"
     ]
    },
    {
@@ -11168,8 +11168,8 @@
     "choices": [
      "To confirm an appointment for next week",
      "To report problems found during an inspection",
-     "To say that a repair has been completed",
-     "To ask about a warranty on some parts"
+     "To say that a repair to the brakes has been completed",
+     "To ask about the warranty on the rear brake pads"
     ],
     "answer": 1,
     "explanation_ja": "「今朝点検が終わり、ブレーキに想定以上の修理が必要」と点検で見つかった問題を伝えている。修理はまだ始まっていない。",
@@ -11177,8 +11177,8 @@
     "choices_ja": [
      "来週の予約を確認するため",
      "点検で見つかった問題を報告するため",
-     "修理が完了したことを伝えるため",
-     "部品の保証について尋ねるため"
+     "ブレーキの修理が完了したことを伝えるため",
+     "後輪ブレーキパッドの保証について尋ねるため"
     ]
    },
    {
@@ -11350,7 +11350,7 @@
     "choices": [
      "Carousel three",
      "The customs office",
-     "The arrivals lobby",
+     "The information desk in the arrivals lobby",
      "The baggage service desk"
     ],
     "answer": 3,
@@ -11359,7 +11359,7 @@
     "choices_ja": [
      "3番ターンテーブル",
      "税関事務所",
-     "到着ロビー",
+     "到着ロビーの案内デスク",
      "手荷物サービスデスク"
     ]
    },
@@ -11430,18 +11430,18 @@
    {
     "question": "What does the speaker mean when she says, \"we can't wait for latecomers\"?",
     "choices": [
-     "The tour is too crowded to continue",
+     "The tour is too crowded to continue after lunch",
      "The market will close before noon",
-     "Some passengers have not paid yet",
+     "Some passengers have not paid for their seats on the tour",
      "The bus will leave on time even if someone is missing"
     ],
     "answer": 3,
     "explanation_ja": "12時15分までにバスに戻るよう求めた直後の発言で、遅れた人がいても時間通りに出発するという意味。",
     "question_ja": "話し手が「we can't wait for latecomers」と言うとき、何を意味していますか。",
     "choices_ja": [
-     "ツアーは混みすぎていて続けられない。",
+     "ツアーは混みすぎていて昼食後は続けられない。",
      "市場は正午前に閉まる。",
-     "まだ料金を支払っていない乗客がいる。",
+     "まだツアーの座席料金を支払っていない乗客がいる。",
      "誰かがいなくてもバスは時間通りに出発する。"
     ]
    },
@@ -11696,7 +11696,7 @@
     "choices": [
      "Buy tickets for a fundraiser",
      "Offer time or supplies for a new location",
-     "Vote for a place to build a pantry",
+     "Vote for the best place to build a second pantry",
      "Join a church volunteer group"
     ],
     "answer": 1,
@@ -11705,7 +11705,7 @@
     "choices_ja": [
      "資金集めイベントのチケットを買う",
      "新しい拠点のために時間や物資を提供する",
-     "パントリーを建てる場所に投票する",
+     "2か所目のパントリーを建てるのに最適な場所に投票する",
      "教会のボランティアグループに参加する"
     ]
    }
@@ -11776,19 +11776,19 @@
    {
     "question": "What are volunteers told to do after their shifts?",
     "choices": [
-     "Take some vegetables home",
+     "Take home some of the vegetables they picked",
      "Wash and return the tools they used",
      "Lock the greenhouse door",
-     "Sign out at the green shed"
+     "Sign out at the green shed before leaving"
     ],
     "answer": 1,
     "explanation_ja": "「活動後、使ったものはすべて洗って戻す」と指示している。野菜は持ち帰り禁止。",
     "question_ja": "ボランティアはシフト後に何をするよう言われていますか。",
     "choices_ja": [
-     "野菜を持ち帰る",
+     "収穫した野菜の一部を持ち帰る",
      "使った道具を洗って返す",
      "温室のドアに鍵をかける",
-     "緑の物置で退出の記録をする"
+     "帰る前に緑の物置で退出の記録をする"
     ]
    }
   ]
@@ -12414,18 +12414,18 @@
    {
     "question": "What does the speaker mean when he says, \"we would not have survived without her\"?",
     "choices": [
-     "The department has too few workers.",
+     "The accounting department has too few workers.",
      "The payroll system is still broken.",
-     "Nancy should have stayed longer.",
+     "Nancy should have stayed at the company longer.",
      "Nancy's work was essential to the company."
     ],
     "answer": 3,
     "explanation_ja": "システム停止時にナンシーが手作業で給与を回したという例の後の発言で、彼女の貢献が不可欠だったという意味。",
     "question_ja": "話し手が「we would not have survived without her」と言うとき、何を意味していますか。",
     "choices_ja": [
-     "部署の人手が少なすぎる。",
+     "経理部の人手が少なすぎる。",
      "給与システムはまだ壊れている。",
-     "ナンシーはもっと長く在籍すべきだった。",
+     "ナンシーはもっと長く会社に在籍すべきだった。",
      "ナンシーの仕事は会社にとって欠かせないものだった。"
     ]
    },
@@ -13533,14 +13533,14 @@
     "choices": [
      "A storage room lock is broken.",
      "A warning light is flashing on an airflow monitor.",
-     "A maintenance logbook is missing.",
-     "A shipment of chemicals was delayed."
+     "A maintenance logbook is missing from the storage room.",
+     "A shipment of chemicals was delayed until next Thursday."
     ],
     "choices_ja": [
      "保管室の鍵が壊れている。",
      "風量モニターの警告ランプが点滅している。",
-     "整備記録簿が見当たらない。",
-     "化学薬品の配送が遅れている。"
+     "保管室から整備記録簿がなくなっている。",
+     "化学薬品の配送が来週の木曜日まで遅れている。"
     ],
     "answer": 1,
     "explanation_ja": "女性は「化学薬品保管室の風量モニターが月曜日から黄色く点滅している」と報告している。"
@@ -13842,13 +13842,13 @@
     "question_ja": "女性が現在のロックでは不十分だと考えるのはなぜですか。",
     "choices": [
      "The keypad buttons are worn out.",
-     "The door does not latch properly.",
+     "The door does not latch properly in cold weather.",
      "The security code is given to outsiders.",
      "The battery runs out too quickly."
     ],
     "choices_ja": [
      "暗証番号のボタンが摩耗しているから。",
-     "ドアがきちんと閉まらないから。",
+     "寒いときにドアがきちんと閉まらないから。",
      "暗証番号が外部の人に共有されているから。",
      "電池の消耗が早すぎるから。"
     ],
@@ -14087,13 +14087,13 @@
     "choices": [
      "Print the final seating charts",
      "Taste the dinner menu",
-     "Welcome the award winners",
+     "Welcome the award winners at the hotel ballroom",
      "Test the audio equipment at the venue"
     ],
     "choices_ja": [
      "最終版の座席表を印刷する",
      "ディナーメニューを試食する",
-     "受賞者を出迎える",
+     "ホテルの宴会場で受賞者を出迎える",
      "会場で音響機器のテストをする"
     ],
     "answer": 3,
@@ -14395,15 +14395,15 @@
     "question": "What will the second man do next?",
     "question_ja": "2人目の男性は次に何をしますか。",
     "choices": [
-     "Unpack the pallet in the pantry",
+     "Unpack the flour pallet in the dry pantry",
      "Start mixing the sourdough",
-     "Drive to the flour mill",
+     "Drive to the flour mill to pick up whole wheat",
      "Contact the supplier about an exchange"
     ],
     "choices_ja": [
-     "乾物庫でパレットを解く",
+     "乾物庫で小麦粉のパレットを解く",
      "サワードウをこね始める",
-     "製粉所まで車で向かう",
+     "全粒粉を受け取りに製粉所まで車で向かう",
      "仕入れ先に交換について連絡する"
     ],
     "answer": 3,
@@ -14909,15 +14909,15 @@
     "question": "What does the woman ask the man to give her?",
     "question_ja": "女性は男性に何を渡すよう頼んでいますか。",
     "choices": [
-     "A receipt for the deposit",
+     "A receipt for the twenty-percent deposit",
      "A printed copy of the menu options",
-     "Photos of the glass sunroom",
+     "Photos of the glass-enclosed sunroom",
      "His business card"
     ],
     "choices_ja": [
-     "予約金の領収書",
+     "20パーセントの予約金の領収書",
      "印刷されたメニュー一覧",
-     "ガラス張りサンルームの写真",
+     "ガラス張りのサンルームの写真",
      "彼の名刺"
     ],
     "answer": 1,
@@ -15114,14 +15114,14 @@
     "question_ja": "女性は正午前に同僚たちへ何をするよう伝える予定ですか。",
     "choices": [
      "Move to the second floor",
-     "Postpone the magazine deadline",
-     "Install a new security patch",
+     "Postpone the magazine deadline until evening",
+     "Install a new security patch on their laptops",
      "Save their work on their own computers"
     ],
     "choices_ja": [
      "2階へ移動すること",
-     "雑誌の締切を延期すること",
-     "新しいセキュリティパッチをインストールすること",
+     "雑誌の締切を夕方まで延期すること",
+     "ノートパソコンに新しいセキュリティパッチをインストールすること",
      "自分のパソコンに作業内容を保存すること"
     ],
     "answer": 3,
@@ -15389,14 +15389,14 @@
     "choices": [
      "To explain that a truck is being repaired",
      "To confirm they already carry the likely replacement part",
-     "To ask for parking space in front of the house",
-     "To warn that traffic may delay the visit"
+     "To ask the customer for parking space in front of the house",
+     "To warn that traffic may delay the Thursday visit"
     ],
     "choices_ja": [
      "トラックが修理中であることを説明するため",
      "想定される交換部品をすでに積んでいると伝えるため",
-     "家の前に駐車スペースをお願いするため",
-     "渋滞で訪問が遅れるかもしれないと注意するため"
+     "家の前に駐車スペースを用意するよう客にお願いするため",
+     "渋滞で木曜日の訪問が遅れるかもしれないと注意するため"
     ],
     "answer": 1,
     "explanation_ja": "女性は「当社の技術者はノルディック製乾燥機用のベルトをトラックに積んでいる」と部品がすでにあることを伝えている。"
@@ -15630,13 +15630,13 @@
      "To schedule a welcome lunch",
      "To reserve conference rooms",
      "To add them to the interns' welcome folders",
-     "To submit them to the IT department"
+     "To submit them to the IT department for approval"
     ],
     "choices_ja": [
      "歓迎ランチを予約するため",
      "会議室を予約するため",
      "インターンのウェルカムフォルダに入れるため",
-     "IT部門へ提出するため"
+     "承認を得るためにIT部門へ提出するため"
     ],
     "answer": 2,
     "explanation_ja": "女性は「ウェルカムフォルダに入れたいので木曜日までに組み合わせを送って」と言っている。"
@@ -15937,14 +15937,14 @@
     "question": "What does the woman ask Neil to include in the draft listing?",
     "question_ja": "女性はニールに公募の原稿へ何を含めるよう頼んでいますか。",
     "choices": [
-     "The salary range for the role",
-     "The names of the junior inspectors",
+     "The salary range for the senior inspector role",
+     "The names of the junior inspectors on the floor",
      "The revised safety certification requirement",
      "Frank's retirement date"
     ],
     "choices_ja": [
-     "その職種の給与水準",
-     "若手検査官たちの名前",
+     "上級検査官の職の給与水準",
+     "現場の若手検査官たちの名前",
      "更新された安全資格要件",
      "フランクの退職日"
     ],
@@ -16165,13 +16165,13 @@
     "question": "What can participants request for free?",
     "question_ja": "参加者は何を無料で申し込むことができますか。",
     "choices": [
-     "New office chairs",
+     "New office chairs with arm supports",
      "Larger computer monitors",
      "Wrist rests and monitor stands",
      "Standing desks"
     ],
     "choices_ja": [
-     "新しいオフィスチェア",
+     "ひじ掛け付きの新しいオフィスチェア",
      "より大きなパソコンモニター",
      "リストレストとモニター台",
      "スタンディングデスク"
@@ -16511,13 +16511,13 @@
     "question": "What will attendees receive?",
     "question_ja": "参加者は何を受け取れますか。",
     "choices": [
-     "A free sample of wood stain",
+     "A free sample of waterproof wood stain",
      "A discount coupon for painting tools",
      "A printed deck-building guide",
      "A pair of work gloves"
     ],
     "choices_ja": [
-     "木材用ステインの無料サンプル",
+     "防水性の木材用ステインの無料サンプル",
      "塗装用具の割引クーポン",
      "印刷されたデッキ製作ガイド",
      "作業用手袋1組"
@@ -16576,13 +16576,13 @@
     "question_ja": "本日終了する特典は何ですか。",
     "choices": [
      "Half-price framing services",
-     "Free brushes with any purchase",
+     "Free brushes with any purchase of canvas",
      "Double loyalty points on canvas packs",
      "Extended evening shopping hours"
     ],
     "choices_ja": [
      "額装サービスの半額割引",
-     "購入者全員への筆の無料進呈",
+     "キャンバス購入者全員への筆の無料進呈",
      "キャンバスお得用パックのポイント2倍",
      "夜間の営業時間延長"
     ],
@@ -17215,14 +17215,14 @@
     "choices": [
      "Building six new public libraries",
      "Adding solar-panel roofs to commuter parking lots",
-     "Raising fees at municipal garages",
-     "Replacing city buses with electric models"
+     "Raising parking fees at three municipal garages",
+     "Replacing the city's commuter buses with electric models"
     ],
     "choices_ja": [
      "市立図書館を6館新設すること",
      "通勤用駐車場に太陽光パネル付き屋根を設置すること",
-     "市営駐車場の料金を引き上げること",
-     "市バスを電気自動車に置き換えること"
+     "市営駐車場3か所の駐車料金を引き上げること",
+     "市の通勤用バスを電気自動車に置き換えること"
     ],
     "answer": 1,
     "explanation_ja": "「市営の通勤用駐車場3か所に太陽光パネル付きの屋根を設置する案を全会一致で承認した」と報じている。"
@@ -17787,16 +17787,16 @@
     "question": "Why is Hiroshi Takahashi being honored tonight?",
     "question_ja": "タカハシ・ヒロシ氏が今夜表彰されるのはなぜですか。",
     "choices": [
-     "He is retiring after twelve years.",
+     "He is retiring after twelve years as a baker.",
      "He won a national baking contest.",
      "He is receiving a community business award.",
-     "He donated ovens to local schools."
+     "He donated baking ovens to several local schools."
     ],
     "choices_ja": [
-     "12年の勤務を経て退職するから。",
+     "パン職人としての12年を経て引退するから。",
      "全国パン焼き大会で優勝したから。",
      "地域企業賞を受賞するから。",
-     "地元の学校にオーブンを寄付したから。"
+     "地元のいくつかの学校にパン焼き用オーブンを寄付したから。"
     ],
     "answer": 2,
     "explanation_ja": "話し手は「今夜、地域企業賞（Community Enterprise Award）をタカハシ氏に贈呈する」と述べている。"
@@ -17807,13 +17807,13 @@
     "choices": [
      "It pays participants while they train.",
      "It lasts for twelve months.",
-     "It is open only to farm workers.",
+     "It is open only to workers from regional farms.",
      "It began just last year."
     ],
     "choices_ja": [
      "研修中に参加者へ給与が支払われる。",
      "期間は12か月間である。",
-     "農場労働者のみが対象である。",
+     "地域の農場の労働者のみが対象である。",
      "ちょうど昨年始まった。"
     ],
     "answer": 0,
@@ -17869,13 +17869,13 @@
     "question": "What is suggested about the symposium?",
     "question_ja": "シンポジウムについて何が示唆されていますか。",
     "choices": [
-     "It is being held at a hospital.",
+     "It is being held in a conference room at a hospital.",
      "It takes place every month.",
      "It is being broadcast online.",
      "It was already under way before this workshop."
     ],
     "choices_ja": [
-     "病院で開催されている。",
+     "病院の会議室で開催されている。",
      "毎月開催されている。",
      "オンラインで中継されている。",
      "このワークショップより前にすでに始まっていた。"
@@ -17888,13 +17888,13 @@
     "question_ja": "エレナ・ノヴァク氏の専門は何ですか。",
     "choices": [
      "Designing accessible digital interfaces",
-     "Managing hospital budgets",
-     "Building public transit schedules",
+     "Managing budgets for public hospitals",
+     "Building schedules for public transit agencies",
      "Selling mobile phone hardware"
     ],
     "choices_ja": [
      "誰でも使いやすいデジタル画面の設計",
-     "病院の予算管理",
+     "公立病院の予算管理",
      "公共交通機関のダイヤ編成",
      "携帯電話本体の販売"
     ],
@@ -17987,13 +17987,13 @@
     "question": "How should docents report a flashing red humidity gauge?",
     "question_ja": "赤く点滅する湿度計を見つけた場合、解説員はどのように報告すべきですか。",
     "choices": [
-     "By sending an email to the curator",
+     "By sending an email to the curator on duty that day",
      "By resetting the gauge manually",
      "By closing the gallery doors",
      "By notifying security on the hallway intercom"
     ],
     "choices_ja": [
-     "学芸員にメールを送る",
+     "その日の担当の学芸員にメールを送る",
      "手動で湿度計をリセットする",
      "展示室のドアを閉める",
      "廊下のインターホンで警備室に連絡する"
@@ -18117,14 +18117,14 @@
     "choices": [
      "The guest's business card",
      "A signed corporate authorization letter",
-     "A receipt for prepaid breakfast",
-     "The guest's loyalty tier"
+     "A receipt for the guest's prepaid breakfast",
+     "The guest's loyalty tier in the mobile app"
     ],
     "choices_ja": [
      "宿泊客の名刺",
      "会社の署名入り承認書",
-     "事前支払い済みの朝食領収書",
-     "宿泊客の会員ランク"
+     "宿泊客の事前支払い済みの朝食領収書",
+     "モバイルアプリ上の宿泊客の会員ランク"
     ],
     "answer": 1,
     "explanation_ja": "「個人のクレジットカードの仮押さえを省く前に、必ず会社の署名入り承認書が予約に添付されていることを確認する」と指示している。"
@@ -18626,15 +18626,15 @@
     "question_ja": "2を押すべきなのはどのような人ですか。",
     "choices": [
      "Couples planning a pavilion wedding",
-     "Annual members adding a guest card",
+     "Annual members adding a guest card to their pass",
      "Organizers booking a tour for a large group",
-     "Visitors checking daily ticket prices"
+     "Visitors checking ticket prices and feeding times"
     ],
     "choices_ja": [
      "パビリオンでの結婚式を計画しているカップル",
-     "ゲストカードを追加したい年間会員",
+     "年間パスにゲストカードを追加したい年間会員",
      "大人数グループのツアーを予約する担当者",
-     "当日の入園料を確認したい来園者"
+     "入園料とえさやりの時間を確認したい来園者"
     ],
     "answer": 2,
     "explanation_ja": "「15名以上の学校・地域団体向けガイドツアーの手配は2を押してください」と案内している。"
@@ -19549,14 +19549,14 @@
    },
    {
     "choices": [
-     "A defective replacement ink pad",
-     "A fractured number wheel",
+     "A defective ink pad installed that morning",
+     "A fractured number wheel inside the stamp",
      "Adhesive material attached to the stamp",
      "A broken counter edge"
     ],
     "choices_ja": [
-     "交換用インクパッドの不良",
-     "数字の輪が割れたこと",
+     "その日の朝に取り付けたインクパッドの不良",
+     "スタンプの中の数字の輪が割れたこと",
      "スタンプに付いた粘着性の物",
      "カウンターのふちが壊れたこと"
     ],
@@ -24717,16 +24717,16 @@
    },
    {
     "choices": [
-     "Write both hall names next to the red ticket.",
-     "Find a second ticket from the performance.",
+     "Write the names of both halls next to the pale red ticket.",
+     "Find a second ticket from the same performance.",
      "Bring a blank notebook to the exchange.",
      "Check a written record for identifying information."
     ],
     "choices_ja": [
-     "赤い券の横に両方の会場名を書く。",
-     "その公演の2枚目の券を探す。",
-     "未使用の手帳を鑑定所に持ってくる。",
-     "書き残した記録に特定の手掛かりがないか調べる。"
+     "薄い赤色の券の横に両方の会場名を書く。",
+     "同じ公演の2枚目の券を探す。",
+     "未使用の手帳を交換会に持ってくる。",
+     "書き残した記録に、特定につながる情報がないか調べる。"
     ],
     "answer": 3,
     "explanation_ja": "券が挟まっていた手帳で、券と同じ日付の横に演奏者名などがないか確認するよう頼んでいます。",
