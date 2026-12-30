@@ -1,4 +1,5 @@
 import { esc } from './quiz.js';
+import { ICON } from './speech.js';
 
 const ABBR_RE = /\b(Mr|Mrs|Ms|Dr|Prof|Jr|Sr|St|No|vs|etc|Inc|Ltd|Co|Corp|Dept|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|a\.m|p\.m|U\.S|U\.K|e\.g|i\.e)\./gi;
 const DOT_TOKEN = '\uE000';
@@ -165,8 +166,8 @@ export function bilingualPart2Html(q, speechSupported) {
     return `<div class="bi-pair">${enHtml}${jaHtml}</div>`;
   }).join('');
   const quick = speechSupported ? `<div class="script-actions">
-    <button type="button" class="btn sm" data-p2play="prompt">▶ 問いだけ</button>
-    ${q.readChoices ? '<button type="button" class="btn sm" data-p2play="answer">▶ 正解の応答だけ</button>' : ''}
+    <button type="button" class="btn sm" data-p2play="prompt">${ICON.play}問いだけ</button>
+    ${q.readChoices ? '<button type="button" class="btn sm" data-p2play="answer">${ICON.play}正解の応答だけ</button>' : ''}
     <button type="button" class="btn sm" data-p2toggle="en" aria-pressed="false">英文を隠す</button>
     ${q.script_ja ? '<button type="button" class="btn sm" data-p2toggle="ja" aria-pressed="false">和訳を隠す</button>' : ''}
   </div>` : '';

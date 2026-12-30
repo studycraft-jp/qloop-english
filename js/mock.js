@@ -4,7 +4,7 @@ import { skeleton } from './intro.js';
 import { toast, smooth } from './motion.js';
 import { answerReason, answerTime, questionTools, readingHtml, readingLayout, shortChoices, esc } from './quiz.js';
 import { photoCreditHtml } from './credit.js';
-import { playSegments, sequenceSegments, dialogueSegments, speechSupported, stopSpeech, unlockAudio } from './speech.js';
+import { playSegments, sequenceSegments, dialogueSegments, speechSupported, stopSpeech, unlockAudio, ICON } from './speech.js';
 import { formLink } from './forms.js';
 import { bilingualMockSourceHtml, setSplitMode, scrollSourceToEvidence } from './bilingual.js';
 
@@ -334,7 +334,7 @@ function questionHTML(item, chosen, review = false) {
   }
   // Part 1 の解答中は、写真と A〜D が1画面に収まるよう、4つを横1列に並べる。
   const blind = part === 1 && !review;
-  if (part <= 4) media += `${button('mockPlay', '▶ 音声を再生', 'wide')}<p class="hint" id="mockAudio" role="status"></p>${
+  if (part <= 4) media += `${button('mockPlay', `${ICON.play}音声を再生`, 'wide')}<p class="hint" id="mockAudio" role="status"></p>${
     blind ? '<p class="hint mock-reading" id="mockReading" aria-hidden="true"></p>' : ''}`;
   const fit = part >= 6 && !review;
   if (part >= 6) {
@@ -504,8 +504,8 @@ function takeExam(el, items, state, home) {
     const btn = find('#mockPlay');
     const used = state.played[item.key];
     btn.disabled = !speechSupported || !!used || !!activeAudio;
-    btn.textContent = !speechSupported ? '音声を利用できません' : activeAudio ? '再生中…'
-      : used ? '再生済み' : failed ? '再試行する' : '▶ 音声を再生';
+    btn.innerHTML = !speechSupported ? '音声を利用できません' : activeAudio ? '再生中…'
+      : used ? '再生済み' : failed ? '再試行する' : `${ICON.play}音声を再生`;
     find('#mockAudio').textContent = !speechSupported || failed
       ? '音声を確認できません。「次へ」でスキップできます。'
       : item.part >= 3 ? `音声は1回です。設問 ${item.n} / ${item.group.questions.length}` : '音声は1回です。';
@@ -640,13 +640,13 @@ function showScore(el, items, result, home) {
         if (part === 1) {
           return `<div class="split-p1-media">
             <figure class="photo"><img src="${esc(group.image)}" alt="出題写真"></figure>
-            ${button('mockPlay', '▶ 音声を再生', 'wide')}
+            ${button('mockPlay', `${ICON.play}音声を再生`, 'wide')}
             <p class="hint" id="mockAudio" role="status"></p>
             ${photoCreditHtml(group.credit)}
           </div>`;
         }
         if (part <= 4) {
-          return `${button('mockPlay', '▶ 音声を再生', 'wide')}<p class="hint" id="mockAudio" role="status"></p>
+          return `${button('mockPlay', `${ICON.play}音声を再生`, 'wide')}<p class="hint" id="mockAudio" role="status"></p>
             ${bilingualMockSourceHtml(group, part)}`;
         }
         return bilingualMockSourceHtml(group, part, part === 6 ? curItem.n : null);

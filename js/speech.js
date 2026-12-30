@@ -1,5 +1,12 @@
 import { getSettings, setSettings } from './storage.js';
 
+const fi = d => `<svg class="fi" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+export const ICON = {
+  play: fi('<path d="M7 4.5v15L19.5 12z"/>'),
+  stop: fi('<rect x="6" y="6" width="12" height="12" rx="1.5"/>'),
+  spk: fi('<path d="M3 9v6h4l6 5.5v-17L7 9z"/><path class="w" d="M16 9a4 4 0 0 1 0 6M18.5 6a8 8 0 0 1 0 12"/>'),
+};
+
 const synth = window.speechSynthesis;
 let voices = [];
 let jaVoices = [];
@@ -391,7 +398,7 @@ export function bindPlayback(root, getSegments, state, { onSkip, solving = false
   const options = segments.map((s, k) => `<option value="${k}">${s.label ?? k + 1}</option>`).join('');
   row.innerHTML = `
     <div class="play-main">
-      <button type="button" class="btn primary play-btn" data-act="play"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="play-label">▶ 再生</span></button>
+      <button type="button" class="btn primary play-btn" data-act="play"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="play-label">${ICON.play}再生</span></button>
       <button type="button" class="btn" data-act="skip" hidden>採点せずスキップ</button>
       ${solving ? '' : '<button type="button" class="btn" data-act="repeat" aria-expanded="false">区間リピート</button>'}
     </div>
@@ -430,9 +437,9 @@ export function bindPlayback(root, getSegments, state, { onSkip, solving = false
     if (!isPlaying()) mode = '';
     const active = mode || (state?.used && isPlaying() ? 'play' : '');
     playBtn.classList.toggle('is-playing', !!active && isPlaying());
-    playBtn.querySelector('.play-label').textContent = active === 'play' ? (state ? '再生中…' : '■ 停止')
-      : progress.failed ? '▶ 再試行' : state?.used ? '再生済み' : progress.finished ? '▶ もう一度' : '▶ 再生';
-    if (loopBtn) loopBtn.textContent = active === 'loop' ? '■ 停止' : 'くり返し再生';
+    playBtn.querySelector('.play-label').innerHTML = active === 'play' ? (state ? '再生中…' : `${ICON.stop}停止`)
+      : progress.failed ? `${ICON.play}再試行` : state?.used ? '再生済み' : progress.finished ? `${ICON.play}もう一度` : `${ICON.play}再生`;
+    if (loopBtn) loopBtn.innerHTML = active === 'loop' ? `${ICON.stop}停止` : 'くり返し再生';
     playBtn.disabled = !!state?.used || active === 'loop';
     skipBtn.hidden = !progress.failed || !onSkip;
     if (repeatBtn) repeatBtn.hidden = !!state;

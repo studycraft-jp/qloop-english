@@ -1,6 +1,6 @@
 import { load, applyCard, getSettings, setSettings, getKnownWords, getVocabSeen, checkedTest, getMyWords } from './storage.js';
 import { dateStr } from './srs.js';
-import { stopSpeech, speechSupported, playSegments, unlockAudio } from './speech.js';
+import { stopSpeech, speechSupported, playSegments, unlockAudio, ICON } from './speech.js';
 import { streak } from './stats.js';
 import { finishHtml } from './finish.js';
 import { renderHomePlan } from './plan.js';
@@ -328,11 +328,11 @@ export function renderVocab(el, data, part) {
     const labels = new Map([[speakBtn, getSettings().autoSpeak ? 'もう一度聞く' : '発音を聞く'], [speakExBtn, '例文を聞く']]);
     let audioGen = 0;
     let activeBtn = null;
-    function idle(btn, text = `🔊 ${labels.get(btn)}`) {
+    function idle(btn, html = `${ICON.spk}${labels.get(btn)}`) {
       if (!btn) return;
       // カード内の丸ボタンは絵だけなので、名前は読み上げ用に持たせる
       if (btn === speakBtn) btn.setAttribute('aria-label', labels.get(btn));
-      else btn.textContent = text;
+      else btn.innerHTML = html;
       btn.setAttribute('aria-pressed', 'false');
     }
     function quiet() {
@@ -353,7 +353,7 @@ export function renderVocab(el, data, part) {
       const gen = audioGen;
       activeBtn = btn;
       if (btn === speakBtn) btn.setAttribute('aria-label', '停止');
-      else btn.textContent = '■ 停止';
+      else btn.innerHTML = `${ICON.stop}停止`;
       btn.setAttribute('aria-pressed', 'true');
       unlockAudio();
       const ok = await playSegments([segment(text, clip)], { alive: () => gen === audioGen && el.isConnected }).catch(() => false);

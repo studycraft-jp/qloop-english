@@ -2621,3 +2621,7 @@ body.inquiz .app:has(.vdone){padding-bottom:calc(env(safe-area-inset-bottom,0px)
 body.inquiz .inapp-notice { display: none; }
 .inapp-notice > span { flex: 1 1 100%; }
 .inapp-notice a.btn { display: inline-flex; align-items: center; justify-content: center; color: inherit; text-decoration: none; }
+
+/* 文字の絵文字の代わりに使う塗りつぶしのアイコン。押した先がボタンになるように、アイコンは押せないようにする */
+svg.fi{display:inline-block;width:1.05em;height:1.05em;fill:currentColor;stroke:none;vertical-align:-.15em;margin-right:.3em;flex:none;pointer-events:none}
+svg.fi .w{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
